@@ -8,6 +8,8 @@
 
 ## Research Findings
 
+- Phase 6 reproduced the clean-checkout benchmark and all tested Compose behavior. Hosted push and PR passed. The shared model scored 0.9949 public-test macro F1 versus 0.9916 for the separate pair. Both learned candidates flagged zero of 120 benign reference-app requests per family. See the [final evidence index](docs/final-evidence.md).
+
 - Phase 5 passed 24 simulated decisions, 5 ordinary proxy flows and 2 frozen offline model fixtures. Restart verification preserved both finding states and the closed sanitized incident. Stopping the single proxy interrupted access until recovery. See the [protection report](docs/phase-5-protection.md).
 
 - Phase 4 recorded two failing pre-fix fixture invariants and both passed after separately approved revisions. All five ordinary Juice Shop routes and 14 retest rules passed on the replay. The push/PR workflow passed local validation. See the [defensive-check report](docs/phase-4-checks.md).

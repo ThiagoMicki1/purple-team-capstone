@@ -6,11 +6,11 @@ Deliver a reproducible defensive security prototype for one self-hosted Node.js/
 
 ## Next Step
 
-Run the authorized Phase 6 clean-checkout reproduction, held-out evaluation and hosted CI checks. Verify frozen inputs before opening the holdouts.
+Review the completed [final evidence package](docs/final-evidence.md). All six phases are complete.
 
 ## Current Phase
 
-Phases 1–5 passed. The owner authorized Phase 6. Both holdouts remain sealed until verification and final evaluation.
+Phases 1–6 passed. Both holdouts were accessed for the authorized final run after the freeze was verified.
 
 ## Phase control
 
@@ -97,7 +97,9 @@ Phases 1–5 passed. The owner authorized Phase 6. Both holdouts remain sealed u
 
 **Exit gate:** The clean run follows the guide and reproduces the required functional checks, benchmark and report. Frozen model results include all metrics supported by the approved evidence. Push and PR CI each pass in the approved repository, or the owner explicitly approves local-only CI evidence as a scope change. All required advisor items are linked to evidence or identified as an unresolved blocker. The final evidence index clearly states any limited, failed, or unmeasurable result. Stop and deliver the final report.
 
-**Status:** in_progress
+**Status:** complete
+
+**Gate evidence:** [Final report and index](docs/final-evidence.md), [verification](evidence/phase-6/verification.txt), [hosted push](https://github.com/ThiagoMicki1/purple-team-capstone/actions/runs/44224463057), and [hosted PR](https://github.com/ThiagoMicki1/purple-team-capstone/actions/runs/44224537848). No advisor rubric or second-person cold-run requirement was provided.
 
 ## Proposed evaluation targets for Phase 1 approval
 
@@ -126,6 +128,7 @@ Phases 1–5 passed. The owner authorized Phase 6. Both holdouts remain sealed u
 | Freeze the shared logistic-regression candidate | It ranked first under the approved macro F1 selection rule. Both learned organizations and the class-prior baseline are retained for final evaluation. |
 | Use recorder-only source fixtures for defensive retests | Both fixture fixes were separately approved. The independent checks exercise separate bindings and HTML text escaping, with ordinary Juice Shop traffic covered by a separate integration check. |
 | Keep Phase 5 policy decisions in the local Compose demo | NGINX forwards ordinary Juice Shop traffic. Inert simulated detector events exercise gate and IDS outcomes, and the frozen model runs in offline monitoring mode. A project-specific volume retains the two finding states and sanitized incident. |
+| Publish the Phase 6 evidence to the owner-approved private repository | Hosted push and PR checks passed. External holdout files are represented by digests and aggregate evidence. |
 
 ## Errors Encountered
 
@@ -137,3 +140,4 @@ Phases 1–5 passed. The owner authorized Phase 6. Both holdouts remain sealed u
 | The reference image did not resolve `node` on PATH. | Used the image's absolute Node entrypoint and repeated the proxy and origin checks. |
 | The initial backup split concentrated every multi-row group in train. | Preserved that output, changed the allocator to consider relative remaining class quotas and reran split and overlap checks. |
 | The first Phase 4 approval lookup used raw bytes, which could vary after a checkout with CRLF conversion. | Digest normalized UTF-8 source. Verified each approved digest against LF and CRLF copies and reran the clean Compose regression. |
+| The Phase 6 clone path used a Windows short name, and the initial logged Python retry lost embedded quotes. | Verified filesystem identity with `Path.samefile()`, confirmed the exact commit and clean checkout, and preserved the failed guard transcript. |
