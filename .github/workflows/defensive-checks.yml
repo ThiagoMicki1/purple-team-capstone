@@ -16,7 +16,28 @@ jobs:
         with:
           persist-credentials: false
       - name: Run Compose checks
-        run: docker compose -f lab/compose.yaml -f lab/compose.checks.yaml run --rm -T checks
+        id: checks
+        working-directory: lab
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          report="$RUNNER_TEMP/defensive.json"
+          status=0
+          timeout 180s docker compose --env-file onboarding.env -p purple-team -f compose.yaml -f compose.checks.yaml -f compose.isolated.yaml run --rm -T checks > "$report" || status=$?
+          jq -es --arg revision "$GITHUB_SHA" --argjson status "$status" '
+            ($status == 0 or $status == 1) and length == 1
+            and .[0].revision == $revision and .[0].passed == ($status == 0)
+          ' "$report" > /dev/null
+          echo "report=$report" >> "$GITHUB_OUTPUT"
+          exit "$status"
       - name: Stop the isolated lab
         if: always()
-        run: docker compose -f lab/compose.yaml -f lab/compose.checks.yaml down
+        working-directory: lab
+        run: docker compose --env-file onboarding.env -p purple-team -f compose.yaml -f compose.checks.yaml -f compose.isolated.yaml down --volumes
+      - name: Publish defensive report
+        if: ${{ !cancelled() && steps.checks.outputs.report != '' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: defensive-${{ github.sha }}
+          path: ${{ steps.checks.outputs.report }}
+          if-no-files-found: error
+          retention-days: 14

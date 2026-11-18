@@ -7,6 +7,7 @@ An offline comparison of separate and shared SQL injection and cross-site script
 - [Defensive checks and fixture review](docs/phase-4-checks.md)
 - [Local protection and incident-response demo](docs/phase-5-protection.md)
 - [Phase decisions, commands and reruns](progress.md)
+- [Purple Team agent onboarding](docs/original-workflow-onboarding.md)
 
 ## Reproduce the local checks
 
