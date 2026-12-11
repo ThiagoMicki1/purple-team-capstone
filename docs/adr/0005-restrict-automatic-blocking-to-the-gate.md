@@ -1,3 +1,0 @@
-# Restrict automatic blocking to covered, high-confidence attacks
-
-During gate mode, only high-confidence detections for supported attack families may block an individual request. After the code fix passes safe retesting, the detector switches to IDS mode; its incident-response workflow may automatically block high-confidence attacks from trained families, while uncovered or uncertain attacks produce an evidence-backed alert and practical next steps for the app owner to decide on further containment. This keeps IDS detection separate from response while limiting automation to known, high-confidence cases.

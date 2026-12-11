@@ -23,8 +23,8 @@ services:
       - ./protection:/demo:ro
       - ./checks:/checks:ro
       - ../scripts/offline_detector.py:/runtime/offline_detector.py:ro
-      - ../evidence/phase-3/default/shared:/bundle:ro
-      - ../evidence/phase-3/frozen.json:/frozen.json:ro
+      - ../models/shared:/bundle:ro
+      - ../models/manifest.json:/frozen.json:ro
       - protection-state:/state
     networks: [edge]
 volumes:
