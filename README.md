@@ -1,44 +1,51 @@
-# Purple Team capstone
+# Purple Team capstone research archive
 
-This project compares separate and shared detectors for SQL injection and cross-site scripting (XSS). The local lab demonstrates defensive checks, a temporary gate, incident monitoring, and verification after a fix. It uses a pinned OWASP Juice Shop image for ordinary traffic and project-owned fixtures for defensive checks.
+This private repository preserves the original study, the reviewed follow-up material, and the paper source. The [professor review repo](https://github.com/ThiagoMicki1/purple-team-capstone-review) contains the runnable capstone and installable workflow. [PurpleTeamWeb Public](https://github.com/ThiagoMicki1/PurpleTeamWeb-Public) is the release for independent app owners.
 
-## Run the lab
+## Paper and research files
 
-Install Docker with Compose and keep loopback port 8080 free. From the repository root, run the defensive checks.
+- [Review-aligned paper](submission/PurpleTeamWeb-Review-Aligned.pdf) and [LaTeX source](submission/paper/review-aligned.tex)
+- [Original evaluation and evidence index](docs/final-evidence.md)
+- [Follow-up studies](docs/follow-up-studies.md) and [secure CI expansion summary](docs/capstone-expansion-submission-summary.md)
+- [Dataset register and access rules](docs/datasets.md)
 
-```sh
-docker compose -f lab/compose.yaml -f lab/compose.checks.yaml run --rm -T checks
-docker compose -f lab/compose.yaml -f lab/compose.checks.yaml down
-```
+The archive includes the previously published redacted evidence and selected later research records. Some follow-up reports still refer to working files held locally. Raw inputs, sealed holdouts, private split records, credentials, and generated local artifacts remain outside Git under the study protocol.
 
-On Windows, run the full lab with PowerShell to exercise the proxy and check that incident state survives a restart. Choose a new report folder for each run.
+This capstone asks whether one machine-learning detector can recognize SQL injection and cross-site scripting (XSS) as accurately as two separate detectors. It also shows how an app team can take a confirmed security finding through review, a defensive test, a fix, and an independent retest.
 
-```powershell
-$reports = Join-Path $env:TEMP ("PurpleTeamLab-" + [guid]::NewGuid().ToString("N"))
-powershell -NoProfile -ExecutionPolicy Bypass -File scripts/verify_lab.ps1 -EvidenceDirectory $reports
-```
+## Start here
 
-The proxy exercise uses controlled simulated decisions. The bundled model runs in an offline monitoring check.
+| I want to… | Go to |
+| --- | --- |
+| Read the results and see what was measured | [Final evaluation and evidence index](docs/final-evidence.md) |
+| Understand the research question, split, and evaluation rules | [Research questions](docs/research-questions.md) and [evaluation protocol](docs/evaluation-protocol.md) |
+| Find a dataset, its source, or its role in the study | [Dataset register](docs/datasets.md) and [dataset audit](docs/dataset-audit.md) |
+| Run the local lab or check the frozen models | [Reproduction guide](docs/reproduce-results.md) |
+| See what the later studies found | [Follow-up studies](docs/follow-up-studies.md) |
+| Install the maintained toolkit on my own app | [PurpleTeamWeb Public](https://github.com/ThiagoMicki1/PurpleTeamWeb-Public) |
 
-## Check the models offline
+## What the project does
 
-Use Python 3.12.4 and install the pinned dependencies. Each smoke check uses benign inputs and verifies the bundle against its contract.
+1. **Compare the detectors.** The study takes the request method, relative target, and body as inputs. It keeps related requests in the same data split, fits models on training data, chooses thresholds on validation data, and freezes the models before scoring the held-out test groups.
+2. **Verify findings separately.** The classifier labels traffic. An independent defensive test checks the app invariant, such as parameter binding or safe rendering. The lab records the reviewed fix and checks that an invalid retest leaves the finding open.
+3. **Demonstrate protection and response.** A local proxy and intrusion detection system (IDS) record decisions. The lab uses controlled simulated decisions to exercise temporary gates, outage handling, and incident state. It uses the frozen model in an offline monitoring check.
 
-```sh
-python -m pip install -r requirements-detector.txt
-python -B scripts/offline_detector.py models/baseline
-python -B scripts/offline_detector.py models/separate
-python -B scripts/offline_detector.py models/shared
-```
+## Main results
 
-- [lab/](lab/) has the Compose services, fixtures, and proxy.
-- [models/](models/) has the three frozen bundles and the manifest the proxy uses to verify the shared model.
-- [scripts/](scripts/) has the offline scorer and PowerShell lab runner.
+| Measure | Two separate models | One shared model |
+| --- | ---: | ---: |
+| Macro F1 on 2,407 public test requests | 0.9916 | 0.9949 |
+| Warm p95 scoring time on the public test | 0.932 ms | 1.353 ms |
+| Bundled model and preprocessing size | 1,079,478 bytes | 1,396,049 bytes |
+| False alerts on 120 ordinary Juice Shop requests | 0 per family | 0 per family |
 
-## Study results
+The shared model scored higher on macro F1. The separate models used less space and ran faster. The Juice Shop sample measures false alerts on ordinary traffic. Positive Juice Shop metrics and real-world blocking readiness remain unmeasured. [Full results, denominators, and uncertainty](docs/final-evidence.md)
 
-On 2,407 held-out requests, macro F1 was **0.9949** for the shared model and **0.9916** for the separate models. The separate models were faster in the public test, with warm p95 scoring of 0.932 ms versus 1.353 ms. Both recorded zero false alerts per family on 120 ordinary Juice Shop requests. That sample supports a benign false-alert measurement. Accuracy on positive Juice Shop traffic remains unmeasured.
+## Where the files live
 
-Training and public testing used the baseline from *Multi-Class Web Attack Dataset*, version 2, by Marija Popović and Pavle Vuletić (CC BY 4.0). [Dataset source](https://data.mendeley.com/datasets/zhzd5j9ffy/2)
+- [docs/](docs/) contains the research narrative, protocol, dataset register, reproduction steps, and [design decisions](docs/adr/).
+- [evidence/](evidence/) contains the phase records, frozen models, aggregate reports, and redacted checks. Use the [evidence index](docs/final-evidence.md#reproducibility-and-evidence-index) to find the relevant file.
+- [lab/](lab/) runs the local defensive checks and proxy demo. [scripts/](scripts/) contains model and verification tools.
+- [task_plan.md](task_plan.md), [progress.md](progress.md), and [AGENTS.md](AGENTS.md) record approvals, decisions, and data access rules.
 
-For setup on your own Docker Compose app, use the maintained [PurpleTeamWeb toolkit](https://github.com/ThiagoMicki1/PurpleTeamWeb-Public).
+The original research here is reproducible at the level of the bundled model checks and local lab. Rebuilding training inputs and rerunning the original evaluations require authorized data access. The dataset register links the sources and explains which evidence is available in the clone.
