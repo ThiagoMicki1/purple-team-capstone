@@ -63,7 +63,7 @@ Phases 1–6 passed. Both holdouts were accessed for the authorized final run af
 
 **Status:** complete
 
-**Gate evidence:** [Validation report](docs/phase-3-validation.md), [frozen manifest](evidence/phase-3/frozen.json), and [rebuild and contract checks](evidence/phase-3/freeze-check.txt). Both learned organizations met the quality and runtime targets. The shared candidate had the higher validation macro F1 and was frozen with both per-family validation cutoffs. Final performance remains pending.
+**Gate evidence:** [Validation report](docs/model-validation.md), [frozen manifest](evidence/phase-3/frozen.json), and [rebuild and contract checks](evidence/phase-3/freeze-check.txt). Both learned organizations met the quality and runtime targets. The shared candidate had the higher validation macro F1 and was frozen with both per-family validation cutoffs. Final performance remains pending.
 
 ### Phase 4: Build the defensive review and retest workflow
 
@@ -75,7 +75,7 @@ Phases 1–6 passed. Both holdouts were accessed for the authorized final run af
 
 **Status:** complete
 
-**Gate evidence:** [Fixture patch review](docs/phase-4-patch-review.md), [clean Compose comparison](evidence/phase-4/compare-check.txt), and [local push/PR workflow verification](evidence/phase-4/workflow-check.txt). Both approved revisions verified, five ordinary-use checks passed, and every invalid retest kept its finding open.
+**Gate evidence:** [Fixture patch review](docs/defensive-patch-review.md), [clean Compose comparison](evidence/phase-4/compare-check.txt), and [local push/PR workflow verification](evidence/phase-4/workflow-check.txt). Both approved revisions verified, five ordinary-use checks passed, and every invalid retest kept its finding open.
 
 ### Phase 5: Integrate local proxy protection and incident response
 
@@ -87,7 +87,7 @@ Phases 1–6 passed. Both holdouts were accessed for the authorized final run af
 
 **Status:** complete
 
-**Gate evidence:** [Policy matrix and operator guide](docs/phase-5-protection.md), [matrix verification](evidence/phase-5/matrix-verification.txt), [proxy restart](evidence/phase-5/restart-command.txt), and [frozen integration report](evidence/phase-5/verify-after.json). All simulated and real integration checks passed.
+**Gate evidence:** [Policy matrix and operator guide](docs/protection-demo.md), [matrix verification](evidence/phase-5/matrix-verification.txt), [proxy restart](evidence/phase-5/restart-command.txt), and [frozen integration report](evidence/phase-5/verify-after.json). All simulated and real integration checks passed.
 
 ### Phase 6: Run the final evaluation and deliver the capstone
 

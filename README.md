@@ -1,47 +1,40 @@
 # Purple Team capstone
 
-This repository contains the research implementation, evaluation evidence, and local defensive lab for the Purple Team capstone. The project compares separate and shared SQL injection and cross-site scripting classifiers and demonstrates a defensive review and monitoring workflow on one pinned Juice Shop profile.
+This capstone asks whether one machine-learning detector can recognize SQL injection and cross-site scripting (XSS) as accurately as two separate detectors. It also shows how an app team can take a confirmed security finding through review, a defensive test, a fix, and an independent retest.
 
-To try the installable kit with the included Express fixture or a reviewed Compose app, start with the [public PurpleTeamWeb quickstart](https://github.com/ThiagoMicki1/PurpleTeamWeb-Public#install-and-verify). It builds the detector locally and works without a GitHub account. To run this repository's standalone reference lab, follow the commands below.
+## Start here
 
-- [Final results and evidence index](docs/final-evidence.md)
-- [Evaluation protocol](docs/evaluation-protocol.md) and [dataset provenance](docs/dataset-audit.md)
-- [Defensive checks and fixture review](docs/phase-4-checks.md)
-- [Local protection and incident-response demo](docs/phase-5-protection.md)
-- [Phase decisions, commands and reruns](progress.md)
+| I want to… | Go to |
+| --- | --- |
+| Read the results and see what was measured | [Final evaluation and evidence index](docs/final-evidence.md) |
+| Understand the research question, split, and evaluation rules | [Research questions](docs/research-questions.md) and [evaluation protocol](docs/evaluation-protocol.md) |
+| Find a dataset, its source, or its role in the study | [Dataset register](docs/datasets.md) and [dataset audit](docs/dataset-audit.md) |
+| Run the local lab or check the frozen models | [Reproduction guide](docs/reproduce-results.md) |
+| See what the later studies found | [Follow-up studies](docs/follow-up-studies.md) |
+| Install the maintained toolkit on my own app | [PurpleTeamWeb Public](https://github.com/ThiagoMicki1/PurpleTeamWeb-Public) |
 
-## Reproduce the local checks
+## What the project does
 
-Use Docker with Compose and a free loopback port 8080. From a clean clone, run the defensive checks or use the full Windows PowerShell runner for both the defensive checks and the protection demo.
+1. **Compare the detectors.** The study takes the request method, relative target, and body as inputs. It keeps related requests in the same data split, fits models on training data, chooses thresholds on validation data, and freezes the models before scoring the held-out test groups.
+2. **Verify findings separately.** The classifier labels traffic. An independent defensive test checks the app invariant, such as parameter binding or safe rendering. The lab records the reviewed fix and checks that an invalid retest leaves the finding open.
+3. **Demonstrate protection and response.** A local proxy and intrusion detection system (IDS) record decisions. The lab uses controlled simulated decisions to exercise temporary gates, outage handling, and incident state. It uses the frozen model in an offline monitoring check.
 
-```powershell
-docker compose -f lab/compose.yaml -f lab/compose.checks.yaml run --rm -T checks
-docker compose -f lab/compose.yaml -f lab/compose.checks.yaml down
-powershell -NoProfile -ExecutionPolicy Bypass -File scripts/verify_lab.ps1 -EvidenceDirectory "$env:TEMP/CapstoneCleanEvidence"
-```
+## Main results
 
-The full runner requires a fresh evidence directory. It creates separate Compose projects and stops their containers on exit. The demo project retains a small state volume for its sanitized incident record. For individual operator commands, use the [Phase 5 guide](docs/phase-5-protection.md).
+| Measure | Two separate models | One shared model |
+| --- | ---: | ---: |
+| Macro F1 on 2,407 public test requests | 0.9916 | 0.9949 |
+| Warm p95 scoring time on the public test | 0.932 ms | 1.353 ms |
+| Bundled model and preprocessing size | 1,079,478 bytes | 1,396,049 bytes |
+| False alerts on 120 ordinary Juice Shop requests | 0 per family | 0 per family |
 
-## Verify the bundled classifiers
+The shared model scored higher on macro F1. The separate models used less space and ran faster. The Juice Shop sample measures false alerts on ordinary traffic. Positive Juice Shop metrics and real-world blocking readiness remain unmeasured. [Full results, denominators, and uncertainty](docs/final-evidence.md)
 
-From the repository root, use Python 3.12.4 and the pinned dependencies. These commands use the checked-in validation report and frozen model bundles. They check the archived digests and cutoffs and run an offline smoke test against each bundle.
+## Where the files live
 
-```sh
-python -m pip install -r requirements-detector.txt
-python -B scripts/evaluate_frozen.py evidence/phase-3/default/validation-report.json --verify-only
-python -B scripts/offline_detector.py evidence/phase-3/default/baseline
-python -B scripts/offline_detector.py evidence/phase-3/default/separate
-python -B scripts/offline_detector.py evidence/phase-3/default/shared
-```
+- [docs/](docs/) contains the research narrative, protocol, dataset register, reproduction steps, and [design decisions](docs/adr/).
+- [evidence/](evidence/) contains the phase records, frozen models, aggregate reports, and redacted checks. Use the [evidence index](docs/final-evidence.md#reproducibility-and-evidence-index) to find the relevant file.
+- [lab/](lab/) runs the local defensive checks and proxy demo. [scripts/](scripts/) contains model and verification tools.
+- [task_plan.md](task_plan.md), [progress.md](progress.md), and [AGENTS.md](AGENTS.md) record approvals, decisions, and data access rules.
 
-## Rebuild with authorized development data
-
-The development exports are staged outside the repository. Follow [the holdout rule](AGENTS.md) for access to the two development exports and the separately authorized final inputs.
-
-```powershell
-python -m pip install -r requirements-detector.txt
-python -B scripts/train_detectors.py "$env:TEMP/CapstoneRebuild"
-python -B scripts/evaluate_frozen.py "$env:TEMP/CapstoneRebuild/validation-report.json" --verify-only
-```
-
-The verify-only command compares the rebuild with the archived configuration, artifacts, cutoffs, and validation-score digests. The [final evidence index](docs/final-evidence.md) contains the aggregate results from the authorized holdout run. The raw dataset, holdout rows, and request bodies are kept outside the repository.
+The original research here is reproducible at the level of the bundled model checks and local lab. Rebuilding training inputs and rerunning the original evaluations require authorized data access. The dataset register links the sources and explains which evidence is available in the clone.

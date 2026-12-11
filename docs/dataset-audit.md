@@ -1,6 +1,6 @@
 # Dataset audit
 
-**Status:** Phase 2 completed. The Mendeley v2 baseline is accepted for the public classifier study. Both holdouts are under the owner-approved procedural seal. No model has been trained.
+This audit records the dataset decision made before training. The study selected the Mendeley v2 baseline. See the [final evidence](final-evidence.md) for the later authorized evaluation and its results.
 
 ## Candidates
 
@@ -18,11 +18,11 @@
 3. Recompute class counts and determine whether labels distinguish SQLi, XSS, and benign examples consistently.
 4. Decide which request fields and derived features exist both in training data and at the runtime proxy. Do not rely on features the proxy cannot observe.
 5. Create reproducible grouped splits by payload template/source so near-duplicates do not cross training and test sets. Reserve final Juice Shop and project-fixture traffic as held-out application evaluation.
-6. Connect attack examples to safe exploit tests and fixed-code retests; dataset labels alone are not the vulnerability oracle.
+6. Verify app findings with independent defensive tests and fixed-code retests. Dataset labels describe traffic.
 
-## Current recommendation
+## Dataset decision
 
-Use the Mendeley v2 baseline for the study. WAMM's reviewed XSS rows left too many labels unresolved using the agreed proxy-observable fields. HttpParamsDataset remains an unused parameter-only fallback requiring approval.
+The study used the Mendeley v2 baseline. WAMM's reviewed XSS rows left too many labels unresolved using the agreed proxy-observable fields. HttpParamsDataset remains an unused parameter-only fallback requiring approval.
 
 ## Phase 2 file and row results
 
