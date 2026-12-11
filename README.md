@@ -44,6 +44,7 @@ The shared model scored higher on macro F1. The separate models used less space 
 ## Where the files live
 
 - [docs/](docs/) contains the research narrative, protocol, dataset register, reproduction steps, and [design decisions](docs/adr/).
+- [Earlier workflow notes](docs/original-workflow-plan.md), [onboarding](docs/original-workflow-onboarding.md), [IDS](docs/original-workflow-ids.md), and [gate guides](docs/original-workflow-gates.md) preserve the first local integration for research history. The current install steps are linked above.
 - [evidence/](evidence/) contains the phase records, frozen models, aggregate reports, and redacted checks. Use the [evidence index](docs/final-evidence.md#reproducibility-and-evidence-index) to find the relevant file.
 - [lab/](lab/) runs the local defensive checks and proxy demo. [scripts/](scripts/) contains model and verification tools.
 - [task_plan.md](task_plan.md), [progress.md](progress.md), and [AGENTS.md](AGENTS.md) record approvals, decisions, and data access rules.
