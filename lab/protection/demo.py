@@ -3,19 +3,19 @@
 import copy
 import fcntl
 import json
+import os
 import socket
 import sys
-from importlib.metadata import version
 from pathlib import Path
 
 from threadpoolctl import threadpool_limits
 
 from checks import finding_state, fixture_checks, ordinary_requests
-from offline_detector import FAMILIES, Detector, sha256
+from offline_detector import FAMILIES
+from runtime import FROZEN_SHA, advance_incident, load_detector, save_json
 
 
 STATE = Path("/state/state.json")
-FROZEN_SHA = "4dccb2db1743236d66ca7e191840c63bf04ad69fe87a1301a1f64443607bc137"
 FINDINGS = {"inventory": ("PT-SQLI-001", "sqli"), "display": ("PT-XSS-001", "xss")}
 RESPONSE = {
     "acknowledge": ("open", "acknowledged", "Operator accepted the simulated alert."),
@@ -42,6 +42,18 @@ def decide(state, route, signal):
     scores = signal["scores"]
     flags = signal["flags"]
     if signal["source"] == "offline_model":
+        if (finding_id == "PT-SQLI-001" and family == "sqli" and flags.get("sqli")
+                and gate
+                and signal.get("eligible") is True
+                and os.environ.get("PURPLE_TEAM_SQLI_LAB_GATE_ENABLED", "0") == "1"):
+            return {**outcome, "forward": False, "alert": True,
+                    "reason": "offline_model_gate_block"}
+        if (finding_id == "PT-XSS-001" and family == "xss" and flags.get("xss")
+                and gate
+                and signal.get("eligible") is True
+                and os.environ.get("PURPLE_TEAM_XSS_LAB_GATE_ENABLED", "0") == "1"):
+            return {**outcome, "forward": False, "alert": True,
+                    "reason": "offline_model_gate_block"}
         return {**outcome, "alert": any(flags.values()), "reason": "offline_model_monitoring"}
     if not any(scores.values()):
         return outcome
@@ -141,7 +153,7 @@ def exercise():
                      "reason": alert["reason"], "fixture_revision": retest["revision"]},
         "history": [],
     }
-    save(state)
+    save_json(STATE, state)
     return {"decisions": tests, "invalid_retests_preserved": 4, "transitioned": sqli_find,
             "second_finding_preserved": xss_find, "ordinary": ordinary,
             "unintended_benign_blocks": 0, "direct_origin_from_edge": "unreachable",
@@ -149,17 +161,7 @@ def exercise():
 
 
 def run_model(state):
-    frozen_path, bundle = Path("/frozen.json"), Path("/bundle")
-    assert sha256(frozen_path) == FROZEN_SHA
-    manifest = json.loads(frozen_path.read_text(encoding="utf-8"))
-    frozen = manifest["candidates"][manifest["selected_organization"]]
-    assert sha256(bundle / "contract.json") == frozen["contract_sha256"]
-    assert sha256(Path("/runtime/offline_detector.py")) == manifest["code_sha256"]["offline_detector.py"]
-    detector = Detector(bundle)
-    assert detector.contract["model_version"] == frozen["model_version"]
-    assert detector.contract["runtime_versions"] == {
-        name: version(name) for name in detector.contract["runtime_versions"]
-    }
+    detector, frozen = load_detector()
     results = []
     for fixture, route, request in (
         ("ordinary_read", "inventory", {"method": "GET", "target": "/products?q=orange", "body": ""}),
@@ -176,12 +178,6 @@ def run_model(state):
             "offline_model_checks": results}
 
 
-def save(state):
-    temporary = STATE.with_suffix(".tmp")
-    temporary.write_text(json.dumps(state, sort_keys=True) + "\n", encoding="utf-8")
-    temporary.replace(STATE)
-
-
 def use_state(command):
     state = json.loads(STATE.read_text(encoding="utf-8"))
     incident = state["incidents"]["PT-INC-001"]
@@ -191,12 +187,8 @@ def use_state(command):
         assert state["findings"]["PT-XSS-001"]["mode"] == "gate"
         assert state["findings"]["PT-XSS-001"]["gate_enabled"] is True
         return {"state": state, **run_model(state)}
-    expected, next_status, note = RESPONSE[command]
-    if incident["status"] != expected:
-        raise ValueError(f"Cannot {command} incident from {incident['status']}")
-    incident["status"] = next_status
-    incident["history"].append({"action": command, "note": note})
-    save(state)
+    advance_incident(incident, command, RESPONSE)
+    save_json(STATE, state)
     return incident
 
 

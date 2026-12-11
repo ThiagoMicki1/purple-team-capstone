@@ -1,0 +1,29 @@
+services:
+  proxy:
+    volumes:
+      - ./phase4/nginx:/etc/nginx/purple-gate:ro
+  app:
+    image: ${PURPLE_TEAM_APP_IMAGE:?set the Phase 4 app image}
+    environment:
+      NODE_ENV: test
+      PURPLE_TEAM_APP_ID: ${PURPLE_TEAM_APP_ID:-capstone-juice-shop}
+      PURPLE_TEAM_ENVIRONMENT: ${PURPLE_TEAM_ENVIRONMENT:-isolated-lab}
+      PURPLE_TEAM_SOURCE_REVISION: ${PURPLE_TEAM_SOURCE_REVISION:?set the Phase 4 source revision}
+      PURPLE_TEAM_APP_IMAGE_ID: ${PURPLE_TEAM_APP_IMAGE_ID:?set the app image ID}
+      PURPLE_TEAM_EVENT_SECRET: ${PURPLE_TEAM_EVENT_SECRET:?set a temporary event signing key}
+    networks: [origin, app-events]
+  detector:
+    command: ["serve"]
+    environment:
+      PURPLE_TEAM_APP_EVENT_SECRET: ${PURPLE_TEAM_EVENT_SECRET:?set a temporary event signing key}
+      PURPLE_TEAM_SOURCE_REVISION: ${PURPLE_TEAM_SOURCE_REVISION:?set the Phase 4 source revision}
+    networks: [edge, app-events]
+  checks:
+    command: ["python", "-B", "/checks/phase4_checks.py"]
+    environment:
+      PURPLE_TEAM_SOURCE_REVISION: ${PURPLE_TEAM_SOURCE_REVISION:?set the Phase 4 source revision}
+    networks: [edge]
+networks:
+  app-events:
+    driver: bridge
+    internal: true

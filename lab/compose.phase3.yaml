@@ -1,0 +1,21 @@
+services:
+  app:
+    image: ${PURPLE_TEAM_APP_IMAGE:?set the Phase 3 app image}
+    environment:
+      PURPLE_TEAM_APP_ID: ${PURPLE_TEAM_APP_ID:-capstone-juice-shop}
+      PURPLE_TEAM_ENVIRONMENT: ${PURPLE_TEAM_ENVIRONMENT:-isolated-lab}
+      PURPLE_TEAM_SOURCE_REVISION: ${PURPLE_TEAM_SOURCE_REVISION:?set the Phase 3 source revision}
+      PURPLE_TEAM_APP_IMAGE_ID: ${PURPLE_TEAM_APP_IMAGE_ID:?set the app image ID}
+      PURPLE_TEAM_EVENT_SECRET: ${PURPLE_TEAM_EVENT_SECRET:?set a temporary event signing key}
+    networks: [origin, app-events]
+  detector:
+    image: purple-team/offline-ids:phase3-csrf-os
+    command: ["serve"]
+    environment:
+      PURPLE_TEAM_APP_EVENT_SECRET: ${PURPLE_TEAM_EVENT_SECRET:?set a temporary event signing key}
+      PURPLE_TEAM_SOURCE_REVISION: ${PURPLE_TEAM_SOURCE_REVISION:?set the Phase 3 source revision}
+    networks: [edge, app-events]
+networks:
+  app-events:
+    driver: bridge
+    internal: true

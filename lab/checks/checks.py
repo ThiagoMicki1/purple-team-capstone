@@ -1,4 +1,4 @@
-"""Run recorder-only defensive checks and ordinary request smoke tests."""
+"""Run defensive recorder checks and ordinary reference-app checks."""
 
 import hashlib
 import http.client
@@ -14,7 +14,7 @@ import inventory_fixture
 
 
 CASES = Path(__file__).parent
-IMAGE_REVISION = "36870cbbdfe7864698e1adf644c7bf772f67ebb7"
+IMAGE_REVISION = os.environ.get("PURPLE_TEAM_SOURCE_REVISION", "36870cbbdfe7864698e1adf644c7bf772f67ebb7")
 
 
 def source_revision(path):
@@ -23,6 +23,7 @@ def source_revision(path):
 
 def finding_state(finding_id, approved_revision, retest):
     if (approved_revision and retest and retest.get("finding_id") == finding_id
+            and retest.get("status", "completed") == "completed"
             and retest.get("revision") == approved_revision and retest.get("passed") is True):
         return "verified"
     return "open"
@@ -43,7 +44,7 @@ def fixture_checks():
          context == "html-text" and output == "Lime &lt; Pear &amp; Plum"),
     ):
         revision = source_revision(CASES / source)
-        retest = {"finding_id": ident, "revision": revision, "passed": passed}
+        retest = {"finding_id": ident, "revision": revision, "status": "completed", "passed": passed}
         state = finding_state(ident, reviewed.get(ident), retest)
         records.append({**retest, "family": family, "affected_input": affected,
                         "source": source, "expected": expected, "state": state,
@@ -59,6 +60,7 @@ def invalid_retests():
             ("valid", "approved", valid, "verified"),
             ("failed", "approved", {**valid, "passed": False}, "open"),
             ("missing", "approved", None, "open"),
+            ("timed_out", "approved", {**valid, "status": "timed_out"}, "open"),
             ("incomplete", "approved", {"finding_id": finding, "passed": True}, "open"),
             ("wrong_revision", "approved", {**valid, "revision": "other"}, "open"),
             ("wrong_finding", "approved", {**valid, "finding_id": "other"}, "open"),
@@ -75,7 +77,8 @@ def fetch(path):
         connection.request("GET", path)
         response = connection.getresponse()
         response.read()
-        return response.status, response.headers.get_content_type()
+        return (response.status, response.headers.get_content_type(),
+                response.headers.get_all("X-Content-Type-Options") == ["nosniff"])
 
 
 def ordinary_requests():
@@ -98,7 +101,7 @@ def ordinary_requests():
         ("reviews", "/rest/products/1/reviews", "application/json"),
     ):
         try:
-            observed = fetch(path)
+            observed = fetch(path)[:2]
         except (OSError, http.client.HTTPException) as error:
             observed = (None, type(error).__name__)
         expected = (200, content_type)
@@ -107,16 +110,32 @@ def ordinary_requests():
     return results
 
 
+def application_checks():
+    results = []
+    for path, content_type in (("/", "text/html"), ("/api/Products", "application/json")):
+        expected = (200, content_type, True)
+        try:
+            observed = fetch(path)
+        except (OSError, http.client.HTTPException) as error:
+            observed = (None, type(error).__name__, False)
+        results.append({"test": "content_type_nosniff", "route": path, "source": "server.ts",
+                        "app_revision": IMAGE_REVISION, "expected": expected, "actual": observed,
+                        "passed": observed == expected})
+    return results
+
+
 if __name__ == "__main__":
     fixtures = fixture_checks()
     invalid = invalid_retests()
     ordinary = ordinary_requests()
+    application = application_checks()
     passed = all(row["state"] == "verified" for row in fixtures) and all(
-        row["passed"] for row in invalid + ordinary
+        row["passed"] for row in invalid + ordinary + application
     )
     print(json.dumps({"revision": os.environ.get("GITHUB_SHA") or "local fixture SHA-256",
                       "python_version": sys.version.split()[0],
                       "app_revision": IMAGE_REVISION, "proxy_blocking": False,
-                      "fixtures": fixtures, "ordinary": ordinary, "retest_rules": invalid,
+                      "fixtures": fixtures, "ordinary": ordinary, "application_checks": application,
+                      "retest_rules": invalid,
                       "passed": passed}, indent=2))
     sys.exit(0 if passed else 1)

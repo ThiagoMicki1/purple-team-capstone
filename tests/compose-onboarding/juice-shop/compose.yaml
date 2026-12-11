@@ -1,0 +1,7 @@
+services:
+  shop:
+    image: purple-team/juice-shop-phase5-sqli-parameterized-search:ab63d9bf0122
+    platform: linux/amd64
+    expose: ["3000"]
+    labels:
+      com.purple-team.http.health: /

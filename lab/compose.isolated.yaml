@@ -1,0 +1,19 @@
+services:
+  app:
+    dns: &local_dns [127.0.0.1]
+  proxy:
+    dns: *local_dns
+    ports: !reset []
+  checks:
+    dns: *local_dns
+networks:
+  origin:
+    driver: bridge
+    driver_opts: &isolated_gateway
+      com.docker.network.bridge.gateway_mode_ipv4: isolated
+    enable_ipv6: false
+  edge:
+    driver: bridge
+    internal: true
+    driver_opts: *isolated_gateway
+    enable_ipv6: false

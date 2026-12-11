@@ -1,0 +1,11 @@
+services:
+  web:
+    image: purple-onboarding-express:local
+    expose: ["3000"]
+    environment:
+      PURPLE_FIXTURE_AUTH_MATERIAL: purple-lab-phase4-auth-material
+    labels:
+      com.purple-team.http.health: /health
+  defensive:
+    image: purple-onboarding-express:local
+    command: ["node", "--test", "health.test.mjs"]

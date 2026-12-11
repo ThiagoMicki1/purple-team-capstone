@@ -16,7 +16,98 @@ jobs:
         with:
           persist-credentials: false
       - name: Run Compose checks
-        run: docker compose -f lab/compose.yaml -f lab/compose.checks.yaml run --rm -T checks
+        id: checks
+        working-directory: lab
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          report="$RUNNER_TEMP/defensive.json"
+          status=0
+          timeout 180s docker compose --env-file onboarding.env -p purple-team -f compose.yaml -f compose.checks.yaml -f compose.isolated.yaml run --rm -T checks > "$report" || status=$?
+          jq -es --arg revision "$GITHUB_SHA" --argjson status "$status" '
+            ($status == 0 or $status == 1) and length == 1
+            and .[0].revision == $revision and .[0].passed == ($status == 0)
+          ' "$report" > /dev/null
+          echo "report=$report" >> "$GITHUB_OUTPUT"
+          exit "$status"
       - name: Stop the isolated lab
         if: always()
-        run: docker compose -f lab/compose.yaml -f lab/compose.checks.yaml down
+        working-directory: lab
+        run: docker compose --env-file onboarding.env -p purple-team -f compose.yaml -f compose.checks.yaml -f compose.isolated.yaml down --volumes
+      - name: Publish defensive report
+        if: ${{ !cancelled() && steps.checks.outputs.report != '' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: defensive-${{ github.sha }}
+          path: ${{ steps.checks.outputs.report }}
+          if-no-files-found: error
+          retention-days: 14
+
+  assessment:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify the tested revision
+        run: test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - name: Install pinned assessment tools
+        run: |
+          python3 -m venv "$RUNNER_TEMP/assessment-venv"
+          "$RUNNER_TEMP/assessment-venv/bin/pip" install --disable-pip-version-check semgrep==1.173.0 detect-secrets==1.5.49
+          echo "$RUNNER_TEMP/assessment-venv/bin" >> "$GITHUB_PATH"
+      - name: Build the assessed images from this revision
+        run: |
+          set -euo pipefail
+          docker build --pull --file tests/compose-onboarding/express/Dockerfile \
+            --tag purple-onboarding-express:local tests/compose-onboarding/express
+          docker build --pull=false --file tests/compose-onboarding/express/Dockerfile.phase2 \
+            --tag purple-onboarding-express:phase2-assessment-reviewed-20261125 tests/compose-onboarding/express
+          docker build --pull --file tests/compose-onboarding/django/Dockerfile \
+            --tag purple-onboarding-django:local tests/compose-onboarding/django
+          docker build --pull=false --file tests/compose-onboarding/django/Dockerfile.phase2 \
+            --tag purple-onboarding-django:assessment-reviewed-20261125 tests/compose-onboarding/django
+      - name: Run assessment and onboarding regressions
+        run: |
+          set -euo pipefail
+          revision="$(git rev-parse HEAD)"
+          test "$revision" = "$GITHUB_SHA"
+          mkdir -p evidence/ci/assessment
+          python3 -B scripts/run_assessment_regressions.py \
+            > evidence/ci/assessment/unit-tests.txt 2>&1
+          express_image_id="$(docker image inspect --format '{{.Id}}' purple-onboarding-express:phase2-assessment-reviewed-20261125)"
+          express_base_id="$(docker image inspect --format '{{.Id}}' purple-onboarding-express:local)"
+          django_image_id="$(docker image inspect --format '{{.Id}}' purple-onboarding-django:assessment-reviewed-20261125)"
+          django_base_id="$(docker image inspect --format '{{.Id}}' purple-onboarding-django:local)"
+          python3 -B scripts/assess_compose.py express \
+            --output evidence/ci/assessment/express.json \
+            --expected-image-id "$express_image_id" --expected-assessment-base-id "$express_base_id"
+          python3 -B scripts/assess_compose.py django \
+            --output evidence/ci/assessment/django.json \
+            --expected-image-id "$django_image_id" --expected-assessment-base-id "$django_base_id"
+          python3 -B scripts/verify_assessment_ci.py --revision "$revision" \
+            --reports evidence/ci/assessment/express.json evidence/ci/assessment/django.json \
+            > evidence/ci/assessment/summary.json
+      - name: Remove CI-only reference images
+        if: always()
+        run: |
+          set -euo pipefail
+          for reference in \
+            purple-onboarding-express:phase2-assessment-reviewed-20261125 \
+            purple-onboarding-express:local \
+            purple-onboarding-django:assessment-reviewed-20261125 \
+            purple-onboarding-django:local; do
+            if docker image inspect "$reference" >/dev/null 2>&1; then
+              docker image rm "$reference"
+            fi
+          done
+      - name: Publish revision-bound assessment reports
+        if: ${{ !cancelled() && hashFiles('evidence/ci/assessment/**') != '' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: assessment-${{ github.sha }}
+          path: evidence/ci/assessment/
+          if-no-files-found: error
+          retention-days: 14

@@ -1,0 +1,34 @@
+services:
+  app:
+    image: purple-team/juice-shop-phase2:${PURPLE_TEAM_SOURCE_REVISION:?set the patched app revision}
+    build:
+      context: ${PURPLE_TEAM_JUICE_SHOP_CONTEXT:?set the disposable pinned checkout path}
+      args:
+        VCS_REF: ${PURPLE_TEAM_SOURCE_REVISION:?set the patched app revision}
+    environment:
+      PURPLE_TEAM_APP_ID: ${PURPLE_TEAM_APP_ID:-capstone-juice-shop}
+      PURPLE_TEAM_ENVIRONMENT: ${PURPLE_TEAM_ENVIRONMENT:-isolated-lab}
+      PURPLE_TEAM_SOURCE_REVISION: ${PURPLE_TEAM_SOURCE_REVISION:?set the patched app revision}
+      PURPLE_TEAM_APP_IMAGE_ID: ${PURPLE_TEAM_APP_IMAGE_ID:?set the built app image ID}
+      PURPLE_TEAM_EVENT_SECRET: ${PURPLE_TEAM_EVENT_SECRET:?set a temporary event signing key}
+    networks: [origin, app-events]
+  detector:
+    command: ["serve-gate-lab"]
+    environment:
+      PURPLE_TEAM_APP_EVENT_SECRET: ${PURPLE_TEAM_EVENT_SECRET:?set a temporary event signing key}
+      PURPLE_TEAM_SOURCE_REVISION: ${PURPLE_TEAM_SOURCE_REVISION:?set the patched app revision}
+      PYTHONPATH: /checks:/runtime
+    volumes:
+      - ./checks:/checks:ro
+      - gate-state:/gate-state
+      - ../evidence/original-workflow/ten-category-phase-2/phase2.json:/retests/phase2.json:ro
+    networks: [edge, app-events]
+  checks:
+    environment:
+      PURPLE_TEAM_SOURCE_REVISION: ${PURPLE_TEAM_SOURCE_REVISION:?set the patched app revision}
+volumes:
+  gate-state:
+networks:
+  app-events:
+    driver: bridge
+    internal: true

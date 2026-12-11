@@ -1,0 +1,42 @@
+services:
+  proxy:
+    depends_on: [dvwa, recorder]
+    networks: [dvwa, edge, gate_control]
+    volumes:
+      - type: bind
+        source: "${DVWA_ACCEPTANCE_DIR:?}/nginx.recorder.conf"
+        target: /etc/nginx/conf.d/default.conf
+        read_only: true
+  recorder:
+    image: "${DVWA_RECORDER_IMAGE:?}"
+    pull_policy: never
+    entrypoint: ["python", "-B", "/acceptance/recorder.py"]
+    command: []
+    environment:
+      PYTHONPATH: /runtime:/checks:/protection
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    read_only: true
+    networks: [gate_control]
+    volumes:
+      - type: bind
+        source: "${DVWA_ACCEPTANCE_DIR:?}/recorder.py"
+        target: /acceptance/recorder.py
+        read_only: true
+      - type: bind
+        source: "${DVWA_CONTROL_DIR:?}"
+        target: /control
+        read_only: true
+      - type: bind
+        source: "${DVWA_CHECKS_DIR:?}"
+        target: /checks
+        read_only: true
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/health', timeout=1).close()"]
+      interval: 1s
+      timeout: 2s
+      retries: 20
+
+networks:
+  gate_control:
+    internal: true

@@ -1,0 +1,17 @@
+**
+!lab/
+!lab/protection/
+!lab/protection/ids.py
+!lab/protection/runtime.py
+!lab/protection/sqli_router_runtime.py
+!evidence/
+!evidence/original-workflow/
+!evidence/original-workflow/ten-category-phase-5/
+!evidence/original-workflow/ten-category-phase-5/phase5-sqli-controlled-benchmark-20261122/
+!evidence/original-workflow/ten-category-phase-5/phase5-sqli-controlled-benchmark-20261122/step2-profile-router-freeze-v2.json
+!evidence/original-workflow/ten-category-phase-5/phase5-sqli-controlled-benchmark-20261122/freeze_profile_router_v2.py
+!evidence/original-workflow/ten-category-phase-5/phase5-sqli-accepted-gate-proof-20261122/
+!evidence/original-workflow/ten-category-phase-5/phase5-sqli-accepted-gate-proof-20261122/candidate-package-v1/
+!evidence/original-workflow/ten-category-phase-5/phase5-sqli-accepted-gate-proof-20261122/candidate-package-v1/contract.json
+!evidence/original-workflow/ten-category-phase-5/phase5-sqli-accepted-gate-proof-20261122/candidate-package-v1/model.joblib
+!evidence/original-workflow/ten-category-phase-5/phase5-sqli-accepted-gate-proof-20261122/candidate-package-v1/vectorizer.joblib

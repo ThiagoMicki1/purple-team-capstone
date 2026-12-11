@@ -1,0 +1,51 @@
+services:
+  db:
+    image: mariadb:11.8.5
+    pull_policy: never
+    environment:
+      MARIADB_DATABASE: catalog
+      MARIADB_PASSWORD: purple-lab-db-password
+      MARIADB_ROOT_PASSWORD: purple-lab-root-password
+      MARIADB_USER: catalog
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    volumes: ["wordpress-db:/var/lib/mysql"]
+
+  web:
+    image: purple-team/local/wordpress-catalog:phase5-sqli-json-profile-20261122
+    pull_policy: never
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      WORDPRESS_DB_HOST: db:3306
+      WORDPRESS_DB_NAME: catalog
+      WORDPRESS_DB_PASSWORD: purple-lab-db-password
+      WORDPRESS_DB_USER: catalog
+    expose: ["80"]
+    labels:
+      com.purple-team.http.health: "/wp-json/catalog/v1/health"
+    volumes: ["wordpress-files:/var/www/html"]
+
+  seed:
+    image: purple-team/local/wordpress-seed:lab
+    pull_policy: never
+    command: ["sh", "/seed.sh"]
+    depends_on:
+      db:
+        condition: service_healthy
+      web:
+        condition: service_started
+    environment:
+      WORDPRESS_DB_HOST: db:3306
+      WORDPRESS_DB_NAME: catalog
+      WORDPRESS_DB_PASSWORD: purple-lab-db-password
+      WORDPRESS_DB_USER: catalog
+    volumes: ["wordpress-files:/var/www/html"]
+
+volumes:
+  wordpress-db: {}
+  wordpress-files: {}

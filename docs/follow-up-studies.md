@@ -12,3 +12,16 @@ These summaries describe work after the original SQLi/XSS study. Each result bel
 | Secure CI and application onboarding | All 24 local comparison cells in the secure CI extension matched their expected outcome. A hosted representative release also passed. The separate ML-versus-rules comparison remains unmeasured because no cohort qualified. |
 
 [Dataset sources and study roles](datasets.md)
+
+## Study plans, protocols, and runbooks
+
+These files explain how the follow-up work was designed and reproduced. Source code is in [scripts/](../scripts/) and the isolated demonstrations are in [lab/](../lab/).
+
+- **Command injection and path traversal:** [extension plan](cmdi-lfi-extension-plan.md), [protocol](cmdi-lfi-extension-protocol.md), and [operator guide](cmdi-lfi-extension-operator-guide.md).
+- **DDoS flow summaries:** [study plan](ddos-flow-blocking-plan.md), [synthetic protocol](ddos-flow-protocol-synthetic-v1.md), [runbook](ddos-flow-followup-runbook.md), and [isolated blocking demo](ddos-flow-blocking-demo.md).
+- **Login abuse:** [study plan](login-abuse-ml-plan.md), [protocol](login-abuse-ml-protocol.md), and [context follow-up](login-abuse-ml-context-protocol.md).
+- **Port scans:** [flow study protocol](port-scan-flow-protocol-v1.md) and [episode study protocol](port-scan-episode-protocol-v1.md), with a runbook for each study.
+- **Secure CI and app onboarding:** [integration plan](secure-ci-integration-plan.md), [onboarding plan](secure-ci-onboarding-plan.md), and the broader [capstone expansion plan](capstone-expansion-plan.md).
+- **Coverage across ten vulnerability categories:** [defensive coverage plan](ten-category-defense-plan.md).
+
+The raw datasets, sealed holdouts, and local run evidence are not included in this repository. Follow the study access rules before attempting any reproduction.

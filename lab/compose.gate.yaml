@@ -1,0 +1,33 @@
+services:
+  proxy:
+    volumes:
+      - ./gate/nginx:/etc/nginx/purple-gate:ro
+      - gate-state:/gate-state:ro
+  detector:
+    command: ["serve-gate-lab"]
+    environment:
+      PYTHONPATH: /checks:/runtime
+    volumes:
+      - ./checks:/checks:ro
+      - gate-state:/gate-state
+      - ../evidence/original-workflow/phase-2/ci-push.json:/retests/push.json:ro
+      - ../evidence/original-workflow/phase-2/ci-pull-request.json:/retests/pr.json:ro
+      - ../evidence/original-workflow/phase-1/defensive.json:/retests/stale.json:ro
+  fixture-release:
+    image: docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177
+    platform: linux/amd64
+    environment:
+      PYTHONPATH: /checks
+    command: ["python", "-B", "/release/fixture_release.py", "${PURPLE_LAB_RELEASE:-previous}"]
+    dns: [127.0.0.1]
+    volumes:
+      - ./checks:/checks:ro
+      - ./gate:/release:ro
+    networks: [edge]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/revision', timeout=1).close()"]
+      interval: 2s
+      timeout: 2s
+      retries: 10
+volumes:
+  gate-state:

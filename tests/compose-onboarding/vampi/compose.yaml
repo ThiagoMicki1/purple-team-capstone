@@ -1,0 +1,21 @@
+services:
+  vampi:
+    image: purple-team/vampi-sqli-safe:f16052dce83f
+    pull_policy: never
+    entrypoint: ["python"]
+    command:
+      - -c
+      - |
+        import flask
+        import runpy
+        run_server = flask.Flask.run
+        def run_without_debug(self, *args, **kwargs):
+            kwargs["debug"] = False
+            return run_server(self, *args, **kwargs)
+        flask.Flask.run = run_without_debug
+        runpy.run_path("app.py", run_name="__main__")
+    environment:
+      vulnerable: "0"
+    expose: ["5000"]
+    labels:
+      com.purple-team.http.health: "/"

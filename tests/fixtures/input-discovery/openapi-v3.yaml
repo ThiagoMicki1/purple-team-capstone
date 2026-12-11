@@ -1,0 +1,70 @@
+openapi: 3.0.3
+paths:
+  /items/{item_id}:
+    parameters:
+      - name: item_id
+        in: path
+        required: true
+        schema: {$ref: '#/components/schemas/Text'}
+    get:
+      responses: {default: {description: ok}}
+  /search:
+    post:
+      parameters:
+        - name: q
+          in: query
+          schema: {$ref: '#/components/schemas/Text'}
+        - name: tags
+          in: query
+          schema: {type: array, items: {type: string}}
+        - name: email
+          in: query
+          schema: {type: string, format: email}
+        - name: Authorization
+          in: header
+          schema: {type: string}
+        - name: session
+          in: cookie
+          schema: {type: string}
+        - $ref: '#/components/parameters/Missing'
+      requestBody:
+        content:
+          application/json:
+            schema: {$ref: '#/components/schemas/Search'}
+          multipart/form-data:
+            schema: {type: object, properties: {file: {type: string}}}
+  /submit:
+    post:
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              properties:
+                sku: {type: string}
+  /private:
+    post:
+      requestBody:
+        x-sensitive: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                note: {type: string}
+  /unscoped:
+    get:
+      parameters:
+        - name: hidden
+          in: query
+          schema: {type: string}
+components:
+  schemas:
+    Text: {type: string, example: DO_NOT_COPY_THIS_VALUE}
+    Search:
+      type: object
+      properties:
+        title: {type: string, example: ALSO_DO_NOT_COPY}
+        credentials: {type: string, writeOnly: true}
+        nested: {type: object, properties: {value: {type: string}}}
+  parameters: {}
