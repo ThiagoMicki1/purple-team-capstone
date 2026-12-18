@@ -32,6 +32,8 @@ The pinned reference app base is Juice Shop source revision `36870cbbdfe7864698e
 
 Reference Compose and proxy configuration hashes: `lab/compose.yaml` `d5bd89c497c4c8a279b3605323b3b09dd5f1b1020f02e1bad872dec6f22d6226`; `lab/compose.ids.yaml` `636f9ad39e1992cf6b31b72481a43c3568db12f4f160aa9601883f09959bd362`; `lab/nginx.ids.conf` `f2e94ca763769d73882871eff2fa7bf60c74043048cddc81b729669ef1314a25`; `lab/Detector.Dockerfile` `04841712e2b02dd9ba8d8682860b821307aadf6ccf9cbd04efff74b20513766e`.
 
+**Archive version note — 2026-12-18.** In the current private-repository handoff, `lab/compose.yaml` still matches the reference hash above. The current `lab/compose.ids.yaml`, `lab/nginx.ids.conf`, and `lab/Detector.Dockerfile` have LF-normalized SHA-256 values `8b74afb20e936444d4589287e22411c2d1d3358094c1d540b10bec8326b376f5`, `12129f5b3789ea69c8e5d3f99e94e94255884f83dd1f8453a66ca80cfd1c37b5`, and `d021b24115ff8d94acb2d358e766e2842c2e832bb178bf375b888b0401516745`. They differ from the historical reference values above. The current files are retained for project continuation. This archive does not establish that they reproduce the earlier prelaunch reference.
+
 The model bundle is available at `evidence/phase-3/default/shared/`. Do not retrain it, change thresholds, or use it for blocking as part of this handoff. If the operator cannot securely obtain these exact artifacts and verify every digest, stop and report that blocker.
 
 ## Reference operating configuration and checks

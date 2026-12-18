@@ -1,0 +1,49 @@
+--- a/vulnerabilities/sqli/source/low.php
++++ b/vulnerabilities/sqli/source/low.php
+@@ -6,9 +6,29 @@
+ 
+ 	switch ($_DVWA['SQLI_DB']) {
+ 		case MYSQL:
+-			// Check database
+-			$query  = "SELECT first_name, last_name FROM users WHERE user_id = '$id';";
+-			$result = mysqli_query($GLOBALS["___mysqli_ston"],  $query ) or die( '<pre>' . ((is_object($GLOBALS["___mysqli_ston"])) ? mysqli_error($GLOBALS["___mysqli_ston"]) : (($___mysqli_res = mysqli_connect_error()) ? $___mysqli_res : false)) . '</pre>' );
++			$connection = $GLOBALS["___mysqli_ston"];
++			$lookupId = filter_var($id, FILTER_VALIDATE_INT, ['options' => ['min_range' => 1]]);
++			if ($lookupId === false) {
++				$html .= '<pre>Enter a valid user ID.</pre>';
++				mysqli_close($connection);
++				break;
++			}
++
++			$stmt = mysqli_prepare($connection, 'SELECT first_name, last_name FROM users WHERE user_id = ?;');
++			if ($stmt === false) {
++				$html .= '<pre>Lookup unavailable.</pre>';
++				mysqli_close($connection);
++				break;
++			}
++
++			if (!mysqli_stmt_bind_param($stmt, 'i', $lookupId) ||
++				!mysqli_stmt_execute($stmt) ||
++				($result = mysqli_stmt_get_result($stmt)) === false) {
++				$html .= '<pre>Lookup unavailable.</pre>';
++				mysqli_stmt_close($stmt);
++				mysqli_close($connection);
++				break;
++			}
+ 
+ 			// Get results
+ 			while( $row = mysqli_fetch_assoc( $result ) ) {
+@@ -17,10 +37,11 @@
+ 				$last  = $row["last_name"];
+ 
+ 				// Feedback for end user
+-				$html .= "<pre>ID: {$id}<br />First name: {$first}<br />Surname: {$last}</pre>";
++				$html .= "<pre>ID: {$lookupId}<br />First name: {$first}<br />Surname: {$last}</pre>";
+ 			}
+ 
+-			mysqli_close($GLOBALS["___mysqli_ston"]);
++			mysqli_stmt_close($stmt);
++			mysqli_close($connection);
+ 			break;
+ 		case SQLITE:
+ 			global $sqlite_db_connection;

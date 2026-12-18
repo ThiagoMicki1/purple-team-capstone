@@ -439,3 +439,11 @@ Rechecked the archived validation hashes and cutoffs, ran all three bundled mode
 - The supplied 14-page Final v3 PDF remains a different version. Its exact matching editable source was not located. The separate reviewed source package does not rebuild Final v3.
 - Added a repository wipe/restart checklist and ignore rules for Python caches and generated build output. Kept obvious draft and internal-review alternatives out of the archive.
 - Protected raw data, holdouts, split-membership records, and unreviewed evidence directories were not inspected or copied. Exact reproduction of all published metrics still requires an approved route to the protected inputs.
+
+## 2026-12-18 — Follow-up archive completeness correction
+
+- A follow-up path comparison found 18 additional source, Compose configuration, and phase-guide files in the original checkout that were absent from the private GitHub worktree. This corrects the earlier handoff audit, which had missed those paths.
+- Added the missing phase 3–5 guides and lab configurations, including files mounted directly by the Compose lab. Excluded Python caches and generated output.
+- This follow-up was limited to ordinary documentation and source/configuration paths. No protected inputs, holdouts, raw source data, private split or audit artifacts, or staging directories were opened, hashed, copied, or reconstructed. No model development or evaluation was performed.
+- After clearing an incomplete Git configuration inherited by the local test shell, all 158 unit tests passed. Compose configuration parsing passed for the defensive checks, IDS plus gate, and Phase 4 overlays. Phase 4 used temporary values for configuration parsing only; no services were started.
+- The restored current IDS overlay, proxy configuration, and detector build file differ from hashes in the historical Phase 4 handoff record. The current files are preserved and their hashes documented, without claiming they reproduce that earlier reference.

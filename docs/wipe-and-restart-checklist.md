@@ -2,6 +2,8 @@
 
 This checklist covers files preserved in the private GitHub repository. It does not transfer protected research data.
 
+The original `School/Capstone` checkout on this laptop is older and has local changes. Use the latest private GitHub `main` as the canonical software and documentation handoff.
+
 ## Before wiping the current computer
 
 1. Confirm the private repository is accessible from the new computer account. The repo remains private.
