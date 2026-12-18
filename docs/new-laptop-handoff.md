@@ -23,7 +23,13 @@ Some run logs and evidence paths in the progress history refer to files from the
 
 ## Data and evaluation boundary
 
-Raw datasets, request bodies, sealed holdouts, row-level split membership, private audit artifacts, credentials, and generated local outputs are intentionally kept outside Git. Follow `AGENTS.md` before using any external data. The saved aggregate results can be reviewed from a clone, and the frozen models can be verified. Recomputing the original final holdout scores requires separately authorized access to the exact evaluation inputs. Do not copy protected data from an old machine into this repository or a general backup.
+The post-evaluation staging archive includes raw source data, training and validation inputs, holdouts, row-level split membership, and private audit artifacts. Its files are visible to every collaborator with access to this private repository. From a clean clone, restore the exact staging layout to %LOCALAPPDATA%/CapstonePhase2Staging with this command. The script validates archive and reconstructed file hashes and refuses to write into a non-empty destination.
+
+~~~powershell
+python -B scripts/restore_phase2_staging_archive.py
+~~~
+
+The original holdouts were archived after Phase 6 and are now exposed to repository collaborators. Use the saved metrics for historical claims. Do not tune against these holdouts or present them as fresh confirmatory data. Future confirmatory work requires a new independent holdout and an approved protocol. Credentials and generated local outputs remain outside Git.
 
 The old laptop also had local drafts and generated folders. This handoff preserves selected runbooks and project notes, but it does not include unreviewed evidence directories, per-machine environment overrides, caches, temporary outputs, or the professor's sample project folder.
 

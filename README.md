@@ -13,10 +13,11 @@ This private repository preserves the original study, later research, the suppli
 - [Original evaluation and evidence index](docs/final-evidence.md)
 - [Follow-up studies](docs/follow-up-studies.md) and [secure CI expansion summary](docs/capstone-expansion-submission-summary.md)
 - [Dataset register and access rules](docs/datasets.md)
+- [Post-evaluation Phase 2 data archive and restore guide](research-data/phase2-staging-post-evaluation/README.md)
 
 Final v3 is the submitted paper version, and its PDF is archived as provided. The original matching Overleaf project was not found. An editable LaTeX reconstruction from that PDF is included under submission/final-v3-reconstructed. It contains the text, figure, tables, and references, but it is not the original source and does not promise identical layout. The separate reviewed source package under submission/final includes its own TeX, bibliography, and rendered PDF. It does not rebuild Final v3. The coverage map identifies the supporting evidence and reproduction limits for both.
 
-Raw inputs, sealed holdout rows, private split and audit artifacts, credentials, and generated local run payloads remain outside Git under the study protocol. The archive includes aggregate results and redacted summaries where available.
+After Phase 6, the owner authorized a post-evaluation archive of the Phase 2 staging snapshot under [research-data/phase2-staging-post-evaluation](research-data/phase2-staging-post-evaluation/README.md). It contains raw and derived data, public-test inputs, the app evaluation input, and split and audit records. Every collaborator with access to this private repository can read them. Treat the holdouts as exposed and do not use them for model tuning or a new confirmatory evaluation. The archive stores large databases in verified lossless XZ form. Credentials and generated local run payloads remain outside Git.
 
 This capstone asks whether one machine-learning detector can recognize SQL injection and cross-site scripting (XSS) as accurately as two separate detectors. It also shows how an app team can take a confirmed security finding through review, a defensive test, a fix, and an independent retest.
 
@@ -58,4 +59,4 @@ The shared model scored higher on macro F1. The separate models used less space 
 - [lab/](lab/) runs the local defensive checks and proxy demo. [scripts/](scripts/) contains model and verification tools.
 - [task_plan.md](task_plan.md), [progress.md](progress.md), and [AGENTS.md](AGENTS.md) record approvals, decisions, and data access rules.
 
-A clean clone can verify the bundled model checks and run the local lab. Rebuilding the training inputs and recomputing the original evaluation metrics require authorized data access and are not possible from this repository alone. See the [reproduction guide](docs/reproduce-results.md) and [coverage map](docs/paper-coverage-map.md).
+A clean clone can verify the bundled model checks, restore the original Phase 2 staging inputs, and run the local lab. The archive makes the core study inputs available for historical reproduction with frozen artifacts. It exposes the test and split files, so they must not be used for model tuning or new confirmatory claims. Raw inputs for some follow-up studies and historical local run payloads remain outside Git. See the [reproduction guide](docs/reproduce-results.md), [coverage map](docs/paper-coverage-map.md), and [follow-up study limits](docs/follow-up-studies.md).

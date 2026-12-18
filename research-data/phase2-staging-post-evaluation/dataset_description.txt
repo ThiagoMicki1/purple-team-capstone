@@ -1,0 +1,75 @@
+All datasets consist of the following features separated by comma in the following order:
+
+method                           # HTTP request method (GET, POST)
+url                              # full URL string including path and query parameters
+payload                          # HTTP request body (empty for GET requests)
+
+# General meta-features
+req_is_post                      # indicator of POST method (1) vs. GET method (0)
+url_len                          # total length of the URL in characters
+body_len                         # total length of the request body in characters
+url_param_count                  # number of query parameters in the URL
+url_max_param_len                # length of the longest parameter in the URL
+url_avg_param_len                # average length of parameters in the URL
+body_param_count                 # number of parameters in the request body
+body_max_param_len               # length of the longest parameter in the body
+body_avg_param_len               # average length of parameters in the body
+url_path_depth                   # path depth (number of forward slashes / in the path)
+url_domain_count                 # number of dots in the domain
+url_encoding_count               # number of occurrences of the % sign in the URL
+body_encoding_count              # number of occurrences of the % sign in the body
+url_double_encoded               # indicator of double encoding (%25)
+
+# XSS features
+url_has_script_tag               # presence of <script in the URL path or parameters
+body_has_script_tag              # presence of <script in the request body
+url_has_javascript_proto         # presence of javascript: pseudo-protocol in the URL
+body_has_javascript_proto        # presence of javascript: pseudo-protocol in the body
+url_has_special_chars            # presence of characters < > " ' ` in the URL
+body_has_special_chars           # presence of characters < > " ' ` in the body
+url_has_cookie_access            # presence of document.cookie in the URL
+body_has_cookie_access           # presence of document.cookie in the body
+url_has_event_handlers           # JS event handlers (onload=, onerror=...) in the URL
+body_has_event_handlers          # JS event handlers in the body
+url_has_html_tags                # HTML tags (<iframe>, <img>...) in the URL
+body_has_html_tags               # HTML tags in the body
+url_xss_score                    # cumulative XSS score for the URL (sum of indicators)
+body_xss_score                   # cumulative XSS score for the request body
+
+# SQLi features
+url_has_sql_keywords             # SQL keywords (select, union, where...) in the URL
+body_has_sql_keywords            # SQL keywords in the request body
+url_has_sql_comments             # SQL comments (--, /*, #) in the URL
+body_has_sql_comments            # SQL comments in the request body
+url_has_quote_injection          # quote injection (', ") in the URL
+body_has_quote_injection         # quote injection in the request body
+url_has_sql_functions            # SQL functions (sleep(), concat(), version()...) in the URL
+body_has_sql_functions           # SQL functions in the request body
+
+# CMDi features
+url_has_shell_operators          # shell operators (|, ||, &&, $()) in the URL
+body_has_shell_operators         # shell operators in the request body
+url_has_shell_commands           # system commands (whoami, cat, dir, ping...) in the URL
+body_has_shell_commands          # system commands in the request body
+url_has_exec_wrappers            # shell wrapper functions (system(), exec()...) in the URL
+body_has_exec_wrappers           # shell wrapper functions in the body
+
+# LFI / Path Traversal features
+url_directory_traversal_count    # number of traversal patterns (../, ..\) in the URL
+body_directory_traversal_count   # number of traversal patterns in the body
+url_has_sensitive_files          # sensitive system files (/etc/passwd, win.ini...) in the URL
+body_has_sensitive_files         # sensitive system files in the request body
+url_has_null_byte                # presence of null byte (%00, \x00) in the URL
+body_has_null_byte               # presence of null byte in the body
+
+# SSRF features
+url_has_url_scheme               # presence of protocol schemes (http://, file://...) in the URL
+body_has_url_scheme              # presence of protocol schemes in the body
+url_has_internal_ip              # internal and cloud IPs (192.168.x.x, 169.254.x.x) in the URL
+body_has_internal_ip             # internal and cloud IP addresses in the request body
+url_has_localhost                # localhost patterns (127.0.0.1, localhost, ::1...) in the URL
+body_has_localhost               # localhost patterns in the body
+url_has_port_in_param            # port detection within a URL parameter
+body_has_port_in_param           # port detection within a body parameter
+
+label                            # class: 0 (Normal), 1 (XSS), 2 (SQLi), 3 (CMDi), 4 (LFI), 5 (SSRF)

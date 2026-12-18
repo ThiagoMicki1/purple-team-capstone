@@ -42,7 +42,7 @@ The study used the Mendeley v2 baseline. WAMM's reviewed XSS rows left too many 
 
 The backup had zero cross-label exact conflicts after projection and no fields exceeded the approved caps. Reviewed 30 retained rows per class using redacted syntax and context summaries. Request shapes were consistent with 30 benign, 23 SQLi and 26 XSS labels. Excluded the other 7 SQLi and 4 XSS sample rows because the projection lacked sufficient evidence to confirm their labels. For WAMM, the same review supported 29 benign, 28 SQLi, and 5 XSS labels with conservative evidence criteria. Agreement is a sample-based assessment of request labels. Markup alone is insufficient to establish XSS label agreement. The privacy screen is a conservative pattern screen and can miss context-dependent identifiers. Both candidates lack original case IDs in their usable schemas, so grouping uses the approved normalized fingerprint and near-duplicate check.
 
-Commands and redacted outputs are recorded in the [Phase 2 log](../progress.md#phase-2-execution--2026-11-17). Raw files and row-level holdout membership remain in local staging outside the repository under the [holdout access rule](../AGENTS.md).
+Commands and redacted outputs are recorded in the [Phase 2 log](../progress.md#phase-2-execution--2026-11-17). The original Phase 2 source and row-level input files were archived after evaluation in [the private post-evaluation archive](../research-data/phase2-staging-post-evaluation/README.md). The holdouts are now exposed to repository collaborators. See the [current access rule](../AGENTS.md).
 
 ## Sources
 

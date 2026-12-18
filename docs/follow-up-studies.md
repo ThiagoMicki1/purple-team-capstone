@@ -24,4 +24,4 @@ These files explain how the follow-up work was designed and reproduced. Source c
 - **Secure CI and app onboarding:** [integration plan](secure-ci-integration-plan.md), [onboarding plan](secure-ci-onboarding-plan.md), and the broader [capstone expansion plan](capstone-expansion-plan.md).
 - **Coverage across ten vulnerability categories:** [defensive coverage plan](ten-category-defense-plan.md).
 
-The raw datasets, sealed holdouts, and local run evidence are not included in this repository. Follow the study access rules before attempting any reproduction.
+The raw datasets and holdouts for follow-up studies remain outside this repository, along with some local run evidence. The post-evaluation Phase 2 staging archive covers the original SQLi/XSS study only. Follow the study-specific access rules before attempting follow-up reproduction.
