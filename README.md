@@ -18,6 +18,7 @@ This capstone asks whether one machine-learning detector can recognize SQL injec
 | I want to… | Go to |
 | --- | --- |
 | Read the results and see what was measured | [Final evaluation and evidence index](docs/final-evidence.md) |
+| Continue on a new laptop | [New laptop handoff](docs/new-laptop-handoff.md) |
 | Understand the research question, split, and evaluation rules | [Research questions](docs/research-questions.md) and [evaluation protocol](docs/evaluation-protocol.md) |
 | Find a dataset, its source, or its role in the study | [Dataset register](docs/datasets.md) and [dataset audit](docs/dataset-audit.md) |
 | Run the local lab or check the frozen models | [Reproduction guide](docs/reproduce-results.md) |
