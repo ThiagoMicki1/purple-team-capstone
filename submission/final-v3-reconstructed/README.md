@@ -6,4 +6,6 @@ The original Final v3 Overleaf source was not available in the project files. Th
 
 Build with Tectonic from this directory using `tectonic -X compile main.tex`, or compile with a TeX distribution that includes IEEEtran, `tabularx`, `booktabs`, `array`, `amsmath`, and `hyperref`.
 
+The generated 14-page PDF from this source is archived at [`build/main.pdf`](build/main.pdf). The submitted PDF remains separately available at [`../PurpleTeamWeb-Finalv3.pdf`](../PurpleTeamWeb-Finalv3.pdf).
+
 Before publication, review references [4] and [16]. The PDF cites the `purple-team-capstone-final` repository slug, which differs from the current private repository slug `purple-team-capstone`. The reconstruction preserves the PDF citation text.
