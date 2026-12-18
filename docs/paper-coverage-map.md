@@ -1,0 +1,51 @@
+# Final v3 paper coverage and reproduction map
+
+This map pairs the supplied paper export with the code, protocols, and evidence preserved in this private repository. It separates results that can be rerun from results that are available only as reported aggregates.
+
+## Canonical paper file
+
+| Item | Repository file | Identity |
+| --- | --- | --- |
+| Supplied Final v3 export | [PurpleTeamWeb-Finalv3.pdf](../submission/PurpleTeamWeb-Finalv3.pdf) | 14 pages, 175,785 bytes, SHA-256 05274BBAEA499770A2DB001DBA38D800227C6D154B8C167E39AE4E9773FC3C86 |
+
+The matching editable source for this export was not provided. The files submission/paper/main.tex, submission/paper/review-aligned.tex, and the older tracked PDFs are different manuscript variants. The archived PDF is the authoritative copy of Final v3. The paper’s figures, tables, wording, and reference list can be read from that PDF, but this repository cannot rebuild that exact export from its tracked LaTeX source.
+
+## Section-to-artifact map
+
+| Paper section | Supporting material in this repository | Coverage |
+| --- | --- | --- |
+| I. Introduction and II. Background and Related Work | [Research questions](research-questions.md), [references](../submission/paper/references.bib), the paper PDF | The contribution and cited prior work are present. The source for the exact Final v3 export is absent. |
+| III. Proposed Workflow | [New-laptop handoff](new-laptop-handoff.md), [onboarding plan](secure-ci-onboarding-plan.md), [secure CI integration plan](secure-ci-integration-plan.md), [protection demo](protection-demo.md), [coverage matrix](ten-category-coverage-matrix.md), [lab](../lab/), [secure CI template](../templates/secure-ci/) | The workflow description, runnable local example, and operator boundaries are in the clone. |
+| IV. DevSecOps Decisions and Toolchain | [secure CI template](../templates/secure-ci/), [onboarding script](../scripts/secure_ci_onboard.py), [security policy](../scripts/security_assessment_rules.yml), [defensive checks](defensive-checks.md), [integration plan](secure-ci-integration-plan.md) | Implementation, configuration, checks, and decision documentation are present. Hosted run evidence is linked where available. |
+| V-A. RQ1 method, integrated versus manual handoffs | [Expansion protocol](capstone-expansion-protocol.md), [redacted 24-cell aggregate](../evidence/capstone-expansion/results-table.md), [matrix summary](../evidence/capstone-expansion/phase-3/remaining-trials-20261204/matrix-verification.json), [runner correction summary](../evidence/capstone-expansion/phase-3/remaining-trials-20261204/trial-runner-correction.json) | All 24 expected and observed outcomes are represented in the aggregate. Detailed per-cell run payloads and approval records are not in the repository. |
+| V-B. RQ2 method, real finding closure | [Redacted dependency-closure summary](paper-evidence/dependency-closure-summary.md), [submission summary](capstone-expansion-submission-summary.md), [monitor implementation](../scripts/sbom_monitor.py), [monitor tests](../tests/test_sbom_monitor.py) | The lifecycle outcome and its limits are recorded. The complete local approval and staging payloads are not archived. |
+| V-C. RQ3 model data, freeze, and evaluation method | [Evaluation protocol](evaluation-protocol.md), [dataset register](datasets.md), [dataset audit](dataset-audit.md), [freeze manifest](../evidence/phase-3/frozen.json), [reproduction guide](reproduce-results.md) | Protocol, source provenance, frozen artifacts, and clone-level checks are present. Original row-level inputs and split membership are excluded. |
+| V-D. End-to-end application integration | [Defensive-check guide](defensive-checks.md), [Express fixture](../tests/compose-onboarding/express/), [Django fixture](../tests/compose-onboarding/django/), [Juice Shop profile](../tests/compose-onboarding/juice-shop/), [VAmPI profile](../tests/compose-onboarding/vampi/) | Application fixtures and local verification instructions are present. Published positive accuracy on every application is not established. |
+| VI-A. RQ1 results | [Redacted comparison table](../evidence/capstone-expansion/results-table.md), [matrix summary](../evidence/capstone-expansion/phase-3/remaining-trials-20261204/matrix-verification.json) | The aggregate records 24 complete cells, 0 partial cells, and 0 unrun cells. The additional 12 trials passed the saved verifier. The original detailed per-cell records remain outside the archive. |
+| VI-B. RQ2 result | [Redacted dependency-closure summary](paper-evidence/dependency-closure-summary.md) | A real Express advisory closure and idempotent re-verification are summarized. The synthetic replay is distinguished from the real finding. |
+| VI-C. RQ3 results | [Final evidence](final-evidence.md), [machine-readable metrics](../evidence/phase-6/final-metrics.json), [rebuilt validation record](../evidence/phase-6/rebuilt-validation.json), [frozen models](../evidence/phase-3/default/) | The paper’s original SQLi/XSS metrics, denominators, uncertainty, model identities, and bundle checks are documented. The exact test rows and split membership are not included. |
+| VII. Workflow and model coverage | [Follow-up study summary](follow-up-studies.md), [CMDi/path-traversal protocol](cmdi-lfi-extension-protocol.md), [DDoS results](ddos-flow-blocking-results.md), [login-abuse results](login-abuse-ml-results.md), [port-scan flow results](port-scan-flow-results.md), [port-scan episode results](port-scan-episode-results.md), [coverage matrix](ten-category-coverage-matrix.md) | Study protocols, code, aggregate results, and known limits are included. Public source data are linked from the dataset register. Raw captures and private run payloads are not in the clone. |
+| VIII. Evidence Trace for the Eight Steps | [Onboarding plan](secure-ci-onboarding-plan.md), [integration plan](secure-ci-integration-plan.md), [reproduction guide](reproduce-results.md), [secure CI template](../templates/secure-ci/), [lab](../lab/) | The evidence path for the workflow can be followed from documentation and code. This map does not claim that every historical local run file is archived. |
+| IX. Discussion and threats to validity | [Final evidence and limitations](final-evidence.md), [follow-up summaries](follow-up-studies.md), [port-scan episode disposition](port-scan-episode-results.md), [dataset register](datasets.md) | Supported claims and study-specific limitations are documented alongside the results. |
+| X. Conclusion and references | [Final v3 PDF](../submission/PurpleTeamWeb-Finalv3.pdf), [earlier LaTeX sources](../submission/paper/), [reference list](../submission/paper/references.bib) | The paper and prior source files are archived. Only the Final v3 PDF matches the supplied export. |
+
+## RQ3 data-readiness outcome
+
+The secure-CI expansion’s ML-versus-rules comparison remains held and unmeasured. No candidate passed the combined rights, independent-label, support, field-mapping, and separation requirements. No cohort was scored. The available summary is in [capstone expansion status](capstone-expansion-submission-summary.md). Detailed historical candidate-audit payloads are not archived in this repository.
+
+## What a fresh clone can reproduce
+
+The [new-laptop handoff](new-laptop-handoff.md) and [reproduction guide](reproduce-results.md) provide the setup path. From a clean clone, a researcher can:
+
+- Run the documented local Compose defensive checks and protection demo.
+- Verify the saved frozen-model hashes and thresholds, then run offline smoke checks against the bundled model artifacts.
+- Inspect the aggregate metrics, validation records, protocols, source register, and redacted result summaries.
+- Run the included scripts and regression tests against newly authorized inputs.
+
+The clone cannot recompute the exact original paper metrics from its files alone. The original dataset rows, captured reference-app request rows, private split membership, and protected evaluation inputs are not stored here. The dataset register links source releases and records their roles. The archived score tables and evidence are the reproducible review record for the already completed evaluations. Do not infer or reconstruct protected split membership from the summaries.
+
+The RQ1 archive contains all 24 aggregate case outcomes and a verifier summary for the 12 additional trials. Full per-cell execution payloads and approval artifacts are absent. The RQ2 closure summary preserves outcome-level evidence without copying private approval or staging records. Follow-up studies have differing reproduction limits, recorded in their individual result documents.
+
+## Paper-source and reference note
+
+The supplied PDF’s references [4] and [16] point to the GitHub slug purple-team-capstone-final. This archive is purple-team-capstone. The project README also points to the separate review repository and public app-owner kit. Confirm the intended citation target with the professor before publication. The PDF was preserved exactly as supplied because its matching editable source was not available.

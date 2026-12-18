@@ -422,3 +422,12 @@ Add a dated entry per execution phase. Link the commands, results, artifacts, an
 The review package gives the original evaluation, dataset provenance, and reproduction commands separate entry points. It also summarizes the later command injection, path traversal, DDoS, login abuse, port-scan, and secure CI studies with their evidence limits. The archived phase records and model identities remain usable at their original paths and commits.
 
 Rechecked the archived validation hashes and cutoffs, ran all three bundled model smoke checks, and reran the isolated Compose checks and protection demo. No holdouts, raw source files, private split artifacts, or staging directories were accessed for this review.
+
+## 2026-12-18 — Archive Final v3 paper and evidence coverage
+
+- Archived the supplied 14-page PurpleTeamWeb-Finalv3.pdf in submission/. SHA-256 is 05274BBAEA499770A2DB001DBA38D800227C6D154B8C167E39AE4E9773FC3C86. The matching editable source was not supplied. The tracked TeX files and older PDFs are prior variants.
+- Added a section-to-artifact map, clean-clone reproduction boundaries, and an outcome-level redacted summary of the Express dependency closure.
+- Added the redacted RQ1 aggregate table, a summary verifier, and a runner-correction summary. The earlier progress entry stating 12 of 24 cells were complete is historical. The later redacted aggregate and verifier record 24 complete, 0 partial, and 0 unrun, including 12 additional passed trials. Detailed per-cell run payloads and approval artifacts remain outside this archive.
+- Updated the expansion summary to remove references to files absent from this repository and to distinguish the reported aggregate outcomes from missing detailed run payloads.
+- This archive review used only the named redacted aggregate and lifecycle evidence records. No holdout, raw source data, private split or audit artifact, or protected staging directory was accessed. No model was developed or evaluated in this packaging work.
+- Only the private purple-team-capstone repository is being updated. The public repositories remain unchanged.

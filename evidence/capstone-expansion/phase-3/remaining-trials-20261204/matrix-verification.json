@@ -1,0 +1,20 @@
+{
+  "schema_version": "paper-workflow-comparison-summary/v1",
+  "verified_at_recorded": "2026-12-04T19:47:33.710506-03:00",
+  "passed": true,
+  "planned_cells": 24,
+  "initial_cells_documented_in_aggregate_table": 12,
+  "additional_trials_verified": 12,
+  "additional_trials_passed": 12,
+  "additional_trials_held": 0,
+  "completed_cells": 24,
+  "partial_cells": 0,
+  "unrun_cells": 0,
+  "holdout_accessed": false,
+  "additional_trial_timing_boundary": "same start boundary for all 12 new manual and integrated cells, after request/release/archive/image preflight and before stage entry/manual Compose generation/load",
+  "source_records": {
+    "aggregate_results_table_sha256": "2B42423B322D2B444B8D8FC0BB13AE74222BEEDB876D5EB9F008D51362EE74E0",
+    "additional_trial_verifier_sha256": "591DBBF30A1CDB4D5B76D96CCE46A96277F5DAC919FFBA3102A5F24BED155BB6"
+  },
+  "archive_note": "This redacted summary records 12 initial aggregate cells plus 12 additional verified trials, for 24 complete cells. Individual per-cell run payloads and approval artifacts are not included in this repository."
+}

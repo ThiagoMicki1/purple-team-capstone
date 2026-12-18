@@ -1,15 +1,19 @@
 # Purple Team capstone research archive
 
-This private repository preserves the original study, the reviewed follow-up material, and the paper source. The [professor review repo](https://github.com/ThiagoMicki1/purple-team-capstone-review) contains the runnable capstone and installable workflow. [PurpleTeamWeb Public](https://github.com/ThiagoMicki1/PurpleTeamWeb-Public) is the release for independent app owners.
+This private repository preserves the original study, later research, the supplied Final v3 paper export, and earlier paper-source files. The [professor review repo](https://github.com/ThiagoMicki1/purple-team-capstone-review) contains the runnable capstone and installable workflow. [PurpleTeamWeb Public](https://github.com/ThiagoMicki1/PurpleTeamWeb-Public) is the release for independent app owners.
 
 ## Paper and research files
 
-- [Review-aligned paper](submission/PurpleTeamWeb-Review-Aligned.pdf) and [LaTeX source](submission/paper/review-aligned.tex)
+- [Final v3 paper PDF](submission/PurpleTeamWeb-Finalv3.pdf)
+- [Paper-to-repository coverage and reproduction limits](docs/paper-coverage-map.md)
+- [Earlier paper export](submission/PurpleTeamWeb-Review-Aligned.pdf), [LaTeX source](submission/paper/review-aligned.tex), and [main source variant](submission/paper/main.tex)
 - [Original evaluation and evidence index](docs/final-evidence.md)
 - [Follow-up studies](docs/follow-up-studies.md) and [secure CI expansion summary](docs/capstone-expansion-submission-summary.md)
 - [Dataset register and access rules](docs/datasets.md)
 
-The archive includes the previously published redacted evidence and selected later research records. Some follow-up reports still refer to working files held locally. Raw inputs, sealed holdouts, private split records, credentials, and generated local artifacts remain outside Git under the study protocol.
+The Final v3 PDF is archived as supplied. Its matching editable source was not provided. The tracked LaTeX files and earlier PDFs are prior manuscript variants and do not reproduce that exact export. The coverage map identifies which supporting code and evidence are present in this repository.
+
+Raw inputs, sealed holdout rows, private split and audit artifacts, credentials, and generated local run payloads remain outside Git under the study protocol. The archive includes aggregate results and redacted summaries where available.
 
 This capstone asks whether one machine-learning detector can recognize SQL injection and cross-site scripting (XSS) as accurately as two separate detectors. It also shows how an app team can take a confirmed security finding through review, a defensive test, a fix, and an independent retest.
 
@@ -17,6 +21,7 @@ This capstone asks whether one machine-learning detector can recognize SQL injec
 
 | I want to… | Go to |
 | --- | --- |
+| Read the paper and check what backs its claims | [Final v3 PDF](submission/PurpleTeamWeb-Finalv3.pdf) and [coverage map](docs/paper-coverage-map.md) |
 | Read the results and see what was measured | [Final evaluation and evidence index](docs/final-evidence.md) |
 | Continue on a new laptop | [New laptop handoff](docs/new-laptop-handoff.md) |
 | Understand the research question, split, and evaluation rules | [Research questions](docs/research-questions.md) and [evaluation protocol](docs/evaluation-protocol.md) |
@@ -46,8 +51,8 @@ The shared model scored higher on macro F1. The separate models used less space 
 
 - [docs/](docs/) contains the research narrative, protocol, dataset register, reproduction steps, and [design decisions](docs/adr/).
 - [Earlier workflow notes](docs/original-workflow-plan.md), [onboarding](docs/original-workflow-onboarding.md), [IDS](docs/original-workflow-ids.md), and [gate guides](docs/original-workflow-gates.md) preserve the first local integration for research history. The current install steps are linked above.
-- [evidence/](evidence/) contains the phase records, frozen models, aggregate reports, and redacted checks. Use the [evidence index](docs/final-evidence.md#reproducibility-and-evidence-index) to find the relevant file.
+- [evidence/](evidence/) contains the phase records, frozen models, aggregate reports, and redacted checks. Use the [evidence index](docs/final-evidence.md#reproducibility-and-evidence-index) and [paper coverage map](docs/paper-coverage-map.md) to find the relevant file.
 - [lab/](lab/) runs the local defensive checks and proxy demo. [scripts/](scripts/) contains model and verification tools.
 - [task_plan.md](task_plan.md), [progress.md](progress.md), and [AGENTS.md](AGENTS.md) record approvals, decisions, and data access rules.
 
-The original research here is reproducible at the level of the bundled model checks and local lab. Rebuilding training inputs and rerunning the original evaluations require authorized data access. The dataset register links the sources and explains which evidence is available in the clone.
+A clean clone can verify the bundled model checks and run the local lab. Rebuilding the training inputs and recomputing the original evaluation metrics require authorized data access and are not possible from this repository alone. See the [reproduction guide](docs/reproduce-results.md) and [coverage map](docs/paper-coverage-map.md).

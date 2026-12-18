@@ -1,0 +1,11 @@
+{
+  "schema_version": "paper-comparison-runner-correction-summary/v1",
+  "passed": true,
+  "affected_integrated_trials": 4,
+  "diagnosis": "A temporary runner assertion expected no Compose resources immediately after stage, although the approved app and database should remain available for retest.",
+  "correction": "The harness now expects those live resources after stage and checks for zero resources only after teardown.",
+  "attempt_01_state_impact": "Each affected attempt stopped before monitoring evidence. All four teardowns were clean and no finding state changed.",
+  "final_attempts": "The corrected attempt-02 runs passed for all four affected cases.",
+  "target_application_or_shared_runner_changed": false,
+  "holdout_accessed": false
+}
