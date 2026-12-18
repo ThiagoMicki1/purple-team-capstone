@@ -3,3 +3,4 @@ evidence/phase-6/** -text
 requirements-detector.txt text eol=lf
 scripts/offline_detector.py text eol=lf
 scripts/train_detectors.py text eol=lf
+research-data/phase2-staging-post-evaluation/** -text
