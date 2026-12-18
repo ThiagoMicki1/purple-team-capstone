@@ -75,8 +75,8 @@ jobs:
           revision="$(git rev-parse HEAD)"
           test "$revision" = "$GITHUB_SHA"
           mkdir -p evidence/ci/assessment
-          python3 -B scripts/run_assessment_regressions.py \
-            > evidence/ci/assessment/unit-tests.txt 2>&1
+          python3 -B scripts/run_assessment_regressions.py 2>&1 \
+            | tee evidence/ci/assessment/unit-tests.txt
           express_image_id="$(docker image inspect --format '{{.Id}}' purple-onboarding-express:phase2-assessment-reviewed-20261125)"
           express_base_id="$(docker image inspect --format '{{.Id}}' purple-onboarding-express:local)"
           django_image_id="$(docker image inspect --format '{{.Id}}' purple-onboarding-django:assessment-reviewed-20261125)"
