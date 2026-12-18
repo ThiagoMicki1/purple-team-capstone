@@ -56,7 +56,8 @@ jobs:
       - name: Install pinned assessment tools
         run: |
           python3 -m venv "$RUNNER_TEMP/assessment-venv"
-          "$RUNNER_TEMP/assessment-venv/bin/pip" install --disable-pip-version-check semgrep==1.173.0 detect-secrets==1.5.0
+          "$RUNNER_TEMP/assessment-venv/bin/pip" install --disable-pip-version-check \
+            -r requirements-detector.txt semgrep==1.173.0 detect-secrets==1.5.0
           echo "$RUNNER_TEMP/assessment-venv/bin" >> "$GITHUB_PATH"
       - name: Build the assessed images from this revision
         run: |
@@ -75,19 +76,19 @@ jobs:
           revision="$(git rev-parse HEAD)"
           test "$revision" = "$GITHUB_SHA"
           mkdir -p evidence/ci/assessment
-          python3 -B scripts/run_assessment_regressions.py 2>&1 \
+          "$RUNNER_TEMP/assessment-venv/bin/python" -B scripts/run_assessment_regressions.py 2>&1 \
             | tee evidence/ci/assessment/unit-tests.txt
           express_image_id="$(docker image inspect --format '{{.Id}}' purple-onboarding-express:phase2-assessment-reviewed-20261125)"
           express_base_id="$(docker image inspect --format '{{.Id}}' purple-onboarding-express:local)"
           django_image_id="$(docker image inspect --format '{{.Id}}' purple-onboarding-django:assessment-reviewed-20261125)"
           django_base_id="$(docker image inspect --format '{{.Id}}' purple-onboarding-django:local)"
-          python3 -B scripts/assess_compose.py express \
+          "$RUNNER_TEMP/assessment-venv/bin/python" -B scripts/assess_compose.py express \
             --output evidence/ci/assessment/express.json \
             --expected-image-id "$express_image_id" --expected-assessment-base-id "$express_base_id"
-          python3 -B scripts/assess_compose.py django \
+          "$RUNNER_TEMP/assessment-venv/bin/python" -B scripts/assess_compose.py django \
             --output evidence/ci/assessment/django.json \
             --expected-image-id "$django_image_id" --expected-assessment-base-id "$django_base_id"
-          python3 -B scripts/verify_assessment_ci.py --revision "$revision" \
+          "$RUNNER_TEMP/assessment-venv/bin/python" -B scripts/verify_assessment_ci.py --revision "$revision" \
             --reports evidence/ci/assessment/express.json evidence/ci/assessment/django.json \
             > evidence/ci/assessment/summary.json
       - name: Remove CI-only reference images
