@@ -1,0 +1,284 @@
+\documentclass[journal]{IEEEtran}
+\usepackage{amsmath,booktabs,tabularx,array,xurl}
+\usepackage[hidelinks]{hyperref}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\project}{PurpleTeamWeb}
+\title{PurpleTeamWeb: An Agent-Assisted Security Team Workflow for App Owners}
+\author{Thiago Micki}
+\begin{document}
+\maketitle
+\begin{abstract}
+PurpleTeamWeb gives app owners one coordinated, agent-assisted workflow for security-team tasks spanning application assessment, blue-team response, and release verification. An owner points a coding agent to a compatible Docker Compose app. The agent guides isolated setup, app tests, secure CI, finding review, selected monitoring, temporary gates, release checks, and independent retesting. The owner defines scope, reviews changes, and approves live routing, gates, and deployment. This paper evaluates a bounded subset: a 24-cell handoff comparison, one SBOM-based dependency-advisory closure on the Express profile, two recorder fixtures for SQL injection and cross-site scripting (XSS) defensive invariants, and an offline comparison of shared and separate request classifiers. All 24 handoff cells matched expected decisions. On the public unseen-group test of 2,407 SQL injection, XSS, and benign requests, the shared model achieved macro F1 of 0.9949, compared with 0.9916 for the separate pair. The grouped-bootstrap interval excluded zero for the SQL injection F1 difference and included zero for XSS. Both learned candidates raised zero alerts per family on 120 benign Juice Shop requests across five flows and 24 sessions. This capture provides no positive-traffic recall or blocking evidence. A separate policy matrix matched 24 simulated outcomes. A synthetic flow study reached F1 of 1.0000 on 1,050 generated windows; this score does not establish live-network generalization or mitigation. The evaluation leaves owner comprehension and full-application coverage unmeasured.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Web application security, coding agents, DevSecOps, intrusion detection, purple teaming, software supply chain.
+\end{IEEEkeywords}
+
+\section{Introduction}
+\IEEEPARstart{A}{ builder} can ask a coding agent to add sign-in, search, and saved records to a web application. The agent can edit several files and run a successful demonstration before the builder has learned how those features enforce security. Being able to open one's own records demonstrates ordinary use. It leaves a question about whether a different account can read the same records. A working search box leaves questions about which field reaches a data-access operation and whether the application treats it as data. A fluent explanation from the same agent that wrote the code cannot settle either question on its own.
+
+Research gives reason to take that gap seriously. Pearce \emph{et al.} identified security weaknesses in code generated for selected tasks \cite{pearce}. Perry \emph{et al.} found that access to an AI assistant could accompany weaker security outcomes and higher confidence in the studied setting \cite{perry}. Those studies concern the tools and tasks under evaluation. This capstone applies a design implication to agentic development: when an agent can choose files, edit code, and act on a test result, an owner needs explicit review points and evidence that can be checked independently of what the agent says.
+
+The intended user is an app owner or small product team without dedicated security engineering staff. The intended experience is direct: provide the app checkout to a coding agent and get a guided, app-specific path through assessment, defensive checks, monitoring, response, secure release, and retesting. In this sense, PurpleTeamWeb coordinates work normally divided among application security, blue-team operations, and release verification. The owner still supplies application context, chooses scope, reviews each proposed change, and approves operational actions. The public kit targets compatible Docker Compose applications and documents the limits of each supported check. It does not claim to provide every function of a staffed security organization.
+
+\project{} connects app inspection to an owner-reviewed scope, application tests, secure CI, finding review, selected live monitoring, temporary controls, release evaluation, and independent retesting. Its records bind decisions to a revision, finding, test, or artifact; an agent's explanation alone is not evidence. The current public toolkit describes this broader product workflow, while the evaluation in this paper covers a smaller set of recorded handoffs, fixtures, dependency evidence, classifier tests, and simulated policy cases \cite{publickit,capstone}. The study includes no user study, no broad deployment across owner applications, and no positive-traffic Juice Shop evaluation.
+
+\textbf{The central question is: How can a small app-owning team use a coding agent to coordinate app-specific security work from initial scope through verified remediation while preserving owner control?} We address it through three bounded research questions. \textbf{RQ1 asks whether integrated and manual handoffs match the expected decisions in the recorded Express-Django comparison.} \textbf{RQ2 asks what evidence supports closure of one real dependency finding and what evidence supports the two defensive fixture checks.} \textbf{RQ3 compares shared and separate SQL injection and XSS classifiers on a public unseen-group test, then asks what the benign Juice Shop capture and synthetic flow study can support beyond that test.} These questions use different evaluation units and are reported separately. The workflow comparison supports decision consistency in its recorded cases, not reduced effort. Whether builders with limited security experience interpret the evidence more accurately remains open for a user study.
+
+The contribution is an owner-guided workflow that brings app-specific assessment, defense, response, and release verification into one coding-agent-assisted process, together with an evaluation that keeps evidence types separate. The public repositories describe the installable workflow and its reference lab \cite{publickit,capstone}. This paper reports a finite comparison of handoff decisions, one dependency-finding closure, two recorder-fixture invariants, an offline SQL injection and XSS model comparison, a benign-only reference-app capture, and a synthetic flow study. A classifier score describes a traffic label; a fixture assertion checks a defensive invariant; a simulated policy decision tests response logic. None alone establishes that a live application is secure or that the workflow substitutes for a full security team. The accompanying review record identifies the revision and evidence source for each result.
+
+\section{Background and Related Work}
+\subsection{Red-team and blue-team automation}
+Red-team work examines how a system's security controls might fail. Blue-team work includes prevention, detection, response, and recovery. Pinto Neto \emph{et al.} survey automation across both roles and identify context, explainability, and integration as recurring challenges \cite{pinto}. This capstone uses \emph{purple teaming} to describe how evidence moves between those roles. The red-team side contributes a scoped question about a weakness and an expected defensive assertion. The blue-team side reviews the observation, prepares or evaluates the remediation, verifies the replacement, and monitors recurrence. In a small project, one owner and a coding assistant may coordinate both functions. The separation is between responsibilities and evidence.
+
+Deng \emph{et al.} organize PentestGPT into interacting modules intended to reduce context loss during penetration testing \cite{pentestgpt}. Singer \emph{et al.} separate planning and task execution in Incalmo and evaluate the system in emulated enterprise networks \cite{incalmo}. Both studies motivate recording what was attempted, what remains to be done, and which artifacts carry context. PurpleTeamWeb applies that design principle to reviewable finding records. Its evaluation reports handoff decisions, defensive assertions, and release evidence as separate outcomes.
+
+Gioacchini \emph{et al.} use milestones in AutoPenBench to identify where a vulnerability-testing agent progresses or stalls. Their evaluated human-assisted architecture completed more tasks than the autonomous version \cite{autopenbench}. In this project, a scanner match, a reviewed finding, an approved change, and a passing retest are separate states. A status at one state gives the owner a way to ask what evidence is still missing. AutoPenBench measures task completion for vulnerability testing. The capstone records handoff decisions, defensive checks, and classifier outcomes under separate evidence rules.
+
+\subsection{Finding vulnerabilities and detecting suspicious traffic}
+Abdulghaffar \emph{et al.} combine reports from OWASP ZAP and Arachni and compare the resulting vulnerability lists across web applications \cite{scanners}. The union and intersection produced different precision and recall trade-offs, and performance varied by application. This finding informs the project's treatment of a scanner match as a lead requiring context. A source warning can identify code worth reviewing. A behavioral assertion can confirm that a protection decision fails under the stated conditions. Duplicate or agreeing tool alerts can help prioritize a lead, while closure still depends on the exact finding and independent evidence.
+
+Pan \emph{et al.} use application execution traces for learning-based detection of web attacks \cite{panweb}. A runtime trace observes application behavior that may be absent from a request-text input. PurpleTeamWeb uses bounded HTTP inputs and, for DDoS, trusted flow summaries. It records application policy events separately when they are available. A classifier alert can indicate that the observed input resembles a labeled attack family. A policy event can report that the app denied an operation. A behavioral retest can verify that the denial and ordinary-use result hold on the approved replacement. These are complementary signals with different evaluation units.
+
+\subsection{Blue-team response and the remediation handoff}
+Ayzenshteyn \emph{et al.} study proactive defense against LLM agents through controlled deception experiments \cite{cloak}. Their work measures how a defensive intervention affects an adversary in the evaluated environments. PurpleTeamWeb measures different blue-team outcomes: whether a release is held, whether a scoped finding stays open when evidence is incomplete, and whether independent retesting supports resolution. The papers provide useful comparisons for how to measure defensive outcomes. Neither the testing benchmarks nor those defensive experiments provide a comparable denominator for the capstone's detector F1 scores or finding-closure results.
+
+\subsection{Secure CI and artifact identity}
+NIST's Secure Software Development Framework recommends integrating security practices into the software lifecycle \cite{ssdf}. Shahin \emph{et al.} place automated build, test, and deployment in the wider delivery process \cite{shahin}. In PurpleTeamWeb, the blue-team response continues through CI after the owner approves a fix. A release candidate can pass an application check and still be held by dependency policy. The record preserves the source revision, artifact inventory, and scanner decision so the owner can see why.
+
+Torres-Arias \emph{et al.} use cryptographically verifiable metadata in in-toto to connect steps in a software supply chain \cite{intoto}. This capstone adopts the general principle of tying decisions to provenance and artifact identity. A SHA-256 match binds preserved bytes to the recorded release under the workflow's trust assumptions. An independently signed attestation would answer an additional provenance question. The current lock and evidence records let the verifier reject a mismatch between an approved image and the one submitted for staging. An independent retest then addresses what the application actually does.
+
+\section{PurpleTeamWeb Workflow}\label{sec:workflow}
+\project{} is an installable toolkit and owner-guided runbook for carrying an app-specific security decision from first inspection to a verified fix. The owner keeps the app checkout separate, points the coding agent to it, and supplies the Compose file, image or build instructions, health route, disposable settings, and existing defensive tests. The agent inspects the setup and prepares a scoped plan and proposed changes for review. After approval, the workflow can run the app in an isolated lab, configure app tests and secure CI, review candidate findings, prepare selected monitoring, stage an eligible release, and independently retest a fix. This coordinates security-team responsibilities around the owner's application; scope and consequential actions remain owner-approved \cite{publickit,capstone}.
+
+\begin{figure}[t]
+\centering
+\setlength{\fboxsep}{6pt}
+\fbox{\begin{minipage}{.88\columnwidth}\centering
+\textbf{Point the agent at your app}\\
+Inspect a compatible Compose app in an isolated lab\\
+$\downarrow$\\
+Approve the setup plan and secure CI\\[3pt]
+\textbf{Handle a finding}\\
+Confirm it with source evidence and app tests\\
+$\downarrow$\\
+Pilot selected monitoring; approve a temporary gate\\
+$\downarrow$\\
+Stage the fix, independently retest, retire its gate
+\end{minipage}}
+\caption{The app-owner workflow coordinates assessment, defense, response, and release verification. Scope, changes, live routing, gates, and deployment require owner review; each transition uses evidence tied to the app, finding, or artifact.}
+\label{fig:flow}
+\end{figure}
+
+\subsection{Onboarding establishes a bounded scope}
+Onboarding begins with the app checkout and deployment description. The owner supplies the Compose file, image or build instructions, disposable settings and data, health path, relevant routes, existing defensive test command, and expected normal behavior. Read-only inspection identifies services, ports, health checks, workflows, dependencies, and candidate inputs. The installer then presents an install plan with its digest, exact file scope, diff, checks, and gaps. The owner approves that plan before changes are applied; verification and rollback are part of the same setup. A route or source match is a lead for review, not a confirmed vulnerability. Current instructions target Docker Compose v2 and Docker Engine 28 or later with Linux containers; detector images build for Linux x86-64 \cite{publickit,capstone}.
+
+A proposed change identifies its target repository and revision, required files and permissions, expected checks, and rollback. For secure CI, the workflow can wire the app's tests, source and secret scans, isolated Compose validation, and an aggregate pull-request check; the owner decides which branch rules to require. A repeat installation is designed to avoid duplicate changes. Compatibility remains bounded to applications whose Compose layout and evidence sources fit the install plan; the repositories do not establish support for every application or deployment \cite{publickit,capstone}.
+
+The project contains distinct product and evaluation scopes. The current public toolkit targets compatible Docker Compose apps and describes app-specific setup, CI, selected live monitoring, temporary gates, staging, and retesting. The research profile used a pinned local Node.js and Express deployment behind one reverse proxy; a separate handoff comparison covered Express and Django fixtures. Evidence from those profiles illustrates workflow steps but does not establish model performance across frameworks or independent customer applications.
+
+\subsection{Finding review ties a claim to a test}
+A lead may come from a source rule, dependency advisory, application event, or classifier alert. The next question is what that observation establishes. A scanner identifies a component and an advisory match. A classifier estimates whether an input resembles a labeled traffic family. A defensive assertion checks whether a specific application condition holds. The workflow should keep those outcomes separate until evidence connects them to the same finding and revision.
+
+The owner and reviewer select an assertion that covers both the intended security condition and ordinary behavior. For example, a parameter-binding fixture checks that user input is passed separately from query text. An HTML text fixture checks that untrusted text is encoded for that context. These recorder fixtures do not establish that a live SQL injection or cross-site scripting exploit occurred in the reference application. They verify their own recorded invariants. The public support matrix also distinguishes lab-only checks from live profiles: SQL injection, XSS, command injection, and path traversal scoring applies to one approved query field on an exact GET path, with one detector per path \cite{publickit,capstone}.
+
+A reviewed change moves through CI and release evaluation before the owner approves a candidate artifact for staging. The record should bind the source revision, image identity, applicable scan result, and test result. If a policy check fails, a source test passes but the release can still remain held. Independent retesting evaluates the approved replacement with any temporary control disabled. Closure should affect only the finding for which the required evidence was collected.
+
+\subsection{Monitoring and temporary response}
+The HTTP classifiers consume only the bounded request fields named by their runtime contract. A score is meaningful only when the application supplies the expected representation; other traffic passes through without scoring. The live DDoS gate limits requests to one approved path only while an owner-approved gate and fresh signed flow alert are present. The bundled collector has a narrower deployment requirement: a native Linux Docker host and dedicated IPv4 ingress, or a trusted external flow feed. Upstream network saturation still requires provider-level protection. The separate DDoS experiment consumes generated flow windows and is distinct from request-text classification \cite{publickit,capstone}.
+
+The product runbook starts monitoring in a pilot before a gate can block. Each gate requires a confirmed finding, signed verifier results, a separate owner approval, an outage choice, and a short expiry; after a fix, an independent retest runs with the gate suspended before that specific gate is retired. The evaluation reported here does not establish live model-driven blocking: its 24 policy decisions used simulated outcomes, the Juice Shop capture contained only benign traffic, and the DDoS score study used generated windows. A single proxy is also an availability dependency \cite{publickit,capstone}.
+
+\subsection{First-pass and recurring work}
+The first pass reviews the application and establishes its baseline, configuration, and evidence sources. A later code change can rerun the approved CI checks. A dependency advisory or model alert can start a finding review without a new code change. The owner still decides whether to modify the app, accept a release candidate, or enable a temporary control. The workflow records what evidence was available for that decision and what remains unresolved.
+
+\section{Evidence Sources and Decision Boundaries}\label{sec:devsecops}
+Secure development practice places checks throughout the delivery process \cite{ssdf,shahin}. For this project, the important question is what each check can support. Table~\ref{tab:evidence-scope} keeps evidence with different units and purposes separate.
+
+\begin{table*}[t]
+\centering
+\caption{Recorded evidence classes and the claims they support.}
+\label{tab:evidence-scope}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{.20\textwidth}YY@{}}
+\toprule
+Evidence class & Recorded outcome & Supported interpretation\\
+\midrule
+Express-Django handoff comparison & 24 complete comparison cells; all expected decisions matched & Decision consistency in the recorded cases; no efficiency or user-comprehension estimate.\\
+Dependency advisory closure & One Express SBOM finding was deduplicated, retested on an approved replacement, and closed after a fresh zero-match scan & A traced closure for one recorded dependency finding; not a general vulnerability-remediation rate.\\
+Defensive fixtures & Two recorder invariants failed before the reviewed patches and passed after; five ordinary-use checks and 14 retest-state assertions passed & The named fixture invariants and controls; not exploit confirmation or full-application security.\\
+Public request test & 2,407 unseen-group rows with benign, SQL injection, and XSS labels & Frozen classifier performance on this benchmark and grouping procedure.\\
+Juice Shop capture & 120 benign requests across five flows and 24 sessions; zero alerts per family for both learned candidates & False-alert observations and scoring time on this capture; no positive-traffic detection metric.\\
+Policy matrix & 24 simulated decisions matched; five benign cases forwarded with no blocks; four invalid retests preserved state & Policy behavior under the tested simulated inputs; not live model-driven blocking.\\
+Synthetic flow study & 1,050 generated windows from positive and benign episode groups & Model-versus-rule behavior on the generated cohort; not live-network detection or mitigation.\\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+An artifact digest helps connect a tested file or image to its record. It does not by itself establish who authorized the artifact or whether it behaves securely. The supply-chain work in in-toto describes verifiable metadata across build steps \cite{intoto}; this project uses the narrower evidence of recorded revisions, image identities, inventories, scan outcomes, and tests. A complete provenance claim would also need to state who created and verified each record and under which trust assumptions.
+
+The workflow comparison and the model evaluation answer different questions. The former asks whether a finite set of integrated and manual handoffs produced expected dispositions. The latter measures traffic labels on a grouped public test. A dependency advisory connects a component inventory to a replacement scan. The fixture checks assess two application-facing defensive invariants. The simulated matrix evaluates response rules given a supplied decision. These outcomes should not be combined into one coverage score.
+
+The public repositories provide the installable workflow, reference lab, and aggregate classifier summary \cite{publickit,capstone}. The result-specific records for the handoff comparison, dependency closure, freeze order, and synthetic flow study are identified in the accompanying Review Record. A passing run shows that a recorded workflow completed for that revision and setup; it does not establish that every owner's branch protection is configured or that every resulting image is eligible for production release.
+
+\section{Evaluation Method}\label{sec:eval}
+This paper reports a retrospective review of existing redacted records. It does not train a new model, select a new threshold, acquire data, or score either original holdout. We separate the workflow comparison, the dependency case, the defensive fixtures, the HTTP classifier study, and the synthetic flow study because they have different inputs and outcomes.
+
+\subsection{Workflow comparison and dependency case}
+The redacted comparison summary for this study reports 24 completed Express-Django handoff cells, no partial or unrun cells, and a match between every observed and expected decision. It describes integrated and manual handoffs. The detailed per-cell table is not included in the submission package, so this paper reports only the aggregate decision result. It does not report operator action counts, time savings, or measured user effort.
+
+The dependency case arose from an SBOM scan of the Express profile and concerned CVE-2025-60876. The record deduplicated three observations into one finding. An owner-approved replacement passed an independent application retest and a fresh scan with no remaining matches; a repeated closure check preserved the result. This process trace supports one closure path. It does not estimate how often dependency findings can be resolved or confirm an application-layer exploit.
+
+\subsection{Defensive fixtures and simulated policy}
+The original capstone used two project-owned recorder fixtures. The SQL injection fixture checks that the input value is bound separately from fixed query text. The XSS fixture checks HTML text-context escaping. Each failed its independent recorder assertion before the reviewed fixture patch and passed afterward. Five ordinary-use checks and 14 retest-state assertions passed in the recorded rerun. These are fixture-level invariants, not tests of a live exploit against Juice Shop. The public evaluation summary reports these checks and counts at aggregate level \cite{publickit}.
+
+The local protection matrix supplied inert detector outcomes and simulated eligibility. It exercised 24 policy decisions, including five benign cases that forwarded without blocks and four invalid retests that preserved state. The run also checked two frozen-model fixtures in monitoring mode. The model output was not treated as live blocking evidence. The matrix tests the proxy policy conditional on its supplied inputs, not the accuracy of the detector on positive application traffic. The public evaluation summary reports the simulated policy and restart-persistence totals \cite{publickit}.
+
+\subsection{SQL injection and XSS data and models}
+The HTTP experiment used the baseline portion of the Multi-Class Web Attack Dataset v2, published on Mendeley Data \cite{dataset}. The redacted audit retained 10,303 benign, 3,155 SQL injection, and 2,587 XSS samples after screening. It used method, relative target, and body fields. Exact duplicates and reviewed label conflicts were removed, and related templates were grouped before splitting. The declared split was approximately 70/15/15 by whole group with seed 1729. The public unseen-group test contains 2,407 rows: 1,546 benign rows in 1,351 groups, 473 SQL injection rows in 473 groups, and 388 XSS rows in 385 groups. The public repository reports the aggregate test and benign-capture counts \cite{publickit}.
+
+The separate organization fits one binary logistic model per family. The shared organization fits one multiclass logistic model. Both use the same train-fitted character TF-IDF representation with 3-5 character grams and a 50,000-feature cap. The input fields are bounded to 32 UTF-8 bytes for method, 2,048 for relative target, and 8,192 for body. The class-prior candidate predicts from training prevalence and serves as a feature-free reference. Model selection and threshold choice use training and validation only.
+
+Validation selected separate SQL injection and XSS cutoffs of 0.177587 and 0.274858, and shared cutoffs of 0.207082 and 0.237805, respectively. Thresholds had to meet the pilot requirements of at least 95\% precision, at least 70\% recall, no more than 1\% benign false alerts, warm p95 scoring time at most 20 ms, and bundle size at most 50 MiB. The selected shared model had the higher validation macro F1. The final comparison keeps the two learned candidates and the class-prior reference under their frozen thresholds.
+
+\subsection{Freeze, uncertainty, and runtime}
+The Phase 3 manifest records model files, preprocessing, runtime contract, configuration, validation scores, and thresholds. Its recorded SHA-256 is \texttt{4dccb2db\allowbreak{}1743236d\allowbreak{}66ca7e19\allowbreak{}1840c63b\allowbreak{}f04ad69f\allowbreak{}e87a1301\allowbreak{}a1f64443\allowbreak{}607bc137}; the selected shared bundle version is \texttt{v1-17914f353edfc958}. The freeze timestamp is 2026-11-18 02:12:33.676 UTC. The Phase 6 evaluation transcript reports that frozen artifacts, cutoffs, and rebuilt validation scores passed verification before the transcript records the authorized evaluation-input reads at 02:38:22.990 UTC and 02:38:22.992 UTC. The evaluated code revision is \texttt{9fa3ecb1\allowbreak{}740d55ae\allowbreak{}2101fab5\allowbreak{}1d7bf13a\allowbreak{}b397338e}. The accompanying Review Record identifies the redacted provenance record for this sequence.
+
+For each family, precision is \(\mathrm{TP}/(\mathrm{TP}+\mathrm{FP})\), recall is \(\mathrm{TP}/(\mathrm{TP}+\mathrm{FN})\), and F1 is their harmonic mean. Benign false-alert rate uses benign rows only. A prediction on the other attack family remains a false positive in the family confusion matrix and is also shown separately. Macro F1 is the arithmetic mean of SQL injection and XSS F1. Paired uncertainty uses 2,000 resamples of related groups. The interval for a difference describes the frozen candidate pair on the observed grouped test, not performance on a new dataset.
+
+The Windows 11 benchmark host used an Intel Core i5-11400H, Python 3.12.4, one worker, and one native thread per library. Public and validation timings used 200 warm-up and 1,000 timed single-request calls, including feature extraction and both family scores. The app capture used 200 development warm-up calls followed by one timed score per captured request. These are local scoring measurements, not end-to-end response latency. Bundle size includes model files, the runtime contract, and fitted preprocessing.
+
+\subsection{Supplementary synthetic flow study}
+The separate DDoS comparison used a controlled synthetic cohort because the source audit did not establish reuse terms and independent episode support for a public-flow study. The second frozen attempt evaluated 1,050 windows from 150 disjoint episode groups: 30 positive groups and 120 benign groups. Positive scenarios were distributed SYN, distributed UDP, and low-rate multi-vector traffic; benign scenarios were ordinary activity, flash crowds, and maintenance surges. Complete episode groups stayed within one partition.
+
+A logistic model used scaled summary features for a fixed ten-second window. The comparator used packet rate alone. Both validation cutoffs were selected under the same maximum 1\% benign-window false-alert budget. The reported test outcomes describe this generated cohort. No public packet capture or live network was used, and the model result does not measure upstream capacity or mitigation.
+
+\section{Results}\label{sec:results}
+\subsection{RQ1: Workflow decisions}
+The checked-in summary reports that all 24 completed comparison cells produced the expected decision. This supports a finite correctness result for the integrated and manual handoffs in the recorded Express-Django comparison. Because the detailed results table is absent from the selected revision, the report does not support action-count, process-time, or usability claims. Table~\ref{tab:workflow} summarizes only the outcomes available in the checked-in sources.
+
+\begin{table}[t]
+\caption{Workflow and defensive-check outcomes. Each row has a distinct evidence unit.}
+\label{tab:workflow}
+\centering
+\begin{tabularx}{\columnwidth}{@{}p{.34\columnwidth}Y@{}}
+\toprule
+Evidence & Recorded result\\
+\midrule
+Handoff comparison & 24 complete cells; every expected decision matched.\\
+Dependency finding & Three scans deduplicated to one CVE-2025-60876 finding; the approved replacement passed an independent app retest and a fresh zero-match scan.\\
+SQL injection fixture & Pre-patch recorder assertion failed; post-patch parameter-binding invariant passed.\\
+XSS fixture & Pre-patch recorder assertion failed; post-patch text-escaping invariant passed.\\
+Ordinary and retest checks & Five ordinary checks and 14 retest-state assertions passed.\\
+Simulated policy matrix & 24 simulated outcomes matched; five benign cases forwarded without blocks; four invalid retests preserved state.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The dependency case gives a concrete audit path from repeated component observations to a tested replacement and closure. It remains one case. The fixture results are narrower still: they verify two recorder assertions and their ordinary controls. The simulated matrix tests whether the proxy applies its configured policy when given each scripted decision. None of these results measures how often production findings are correct or whether a learned model blocks malicious traffic.
+
+\subsection{RQ3: Public SQL injection and XSS comparison}
+Table~\ref{tab:models} reports every family confusion matrix and separates benign from other-family false positives. Shared macro F1 is 0.9949, compared with 0.9916 for the separate pair. These are point estimates on this dataset's unseen groups. The grouped paired bootstrap estimates a shared-minus-separate SQL injection F1 difference of +0.0052 with a 95\% interval from +0.0011 to +0.0102. For XSS, the difference is +0.0013 with an interval from -0.0027 to +0.0055. The XSS interval includes zero. The intervals do not establish an overall ranking on a new source population.
+
+\begin{table*}[t]
+\caption{Frozen candidates on the public unseen-group test. Precision and recall are percentages. The benign and other-family false-positive counts are shown separately; benign FPR uses 1,546 benign rows.}
+\label{tab:models}
+\centering
+\footnotesize
+\begin{tabular}{@{}lllrrrl@{}}
+\toprule
+Candidate & Family & TP/FP/FN/TN & Precision & Recall & F1 & Benign/other FP\\
+\midrule
+Class prior & SQLi & 473/1,934/0/0 & 19.65 & 100.00 & 0.3285 & 1,546/388\\
+Class prior & XSS & 388/2,019/0/0 & 16.12 & 100.00 & 0.2776 & 1,546/473\\
+Separate & SQLi & 469/7/4/1,927 & 98.53 & 99.15 & 0.9884 & 1/6\\
+Separate & XSS & 384/0/4/2,019 & 100.00 & 98.97 & 0.9948 & 0/0\\
+Shared & SQLi & 469/2/4/1,932 & 99.58 & 99.15 & 0.9936 & 0/2\\
+Shared & XSS & 386/1/2/2,018 & 99.74 & 99.48 & 0.9961 & 0/1\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+The separate SQL injection model correctly identified 469 of 473 positive rows, with one benign false alert and six XSS rows assigned to SQL injection. The shared SQL injection model found the same 469 positives, produced no benign false alert, and assigned two XSS rows to SQL injection. For XSS, the separate model identified 384 of 388 positive rows with no false positives. The shared model identified 386, with one SQL injection row assigned to XSS. A zero benign count for a family therefore does not imply zero cross-family errors.
+
+The class-prior reference flagged every row as positive for each family. Its precision was 19.65\% for SQL injection and 16.12\% for XSS, with a 100\% benign false-alert rate for both. It missed the quality pilot despite its 100\% recall. The separate and shared candidates met the measured validation and public-test quality criteria. The reference-app result remains independent from this public benchmark.
+
+\subsection{Juice Shop benign capture and resource tradeoffs}
+The pinned Juice Shop capture contained 120 benign requests across five flows and 24 sessions. Each learned candidate produced zero false alerts for SQL injection and zero for XSS, which is 0/120 per family on this capture. The class-prior baseline flagged all 120 requests for each family. Since the capture contains no positive traffic, precision, recall, and F1 for positive Juice Shop traffic are unavailable. The zero-event bootstrap describes this finite sample and cannot bound false alerts on unseen routes or request types. Blocking readiness on Juice Shop remains unestablished.
+
+The separate pair was faster and smaller on the public test: p95 scoring latency was 0.932 ms and bundle size was 1,079,478 bytes. The shared model had p95 of 1.353 ms and bundle size of 1,396,049 bytes. On the captured app inputs, separate and shared p95 scoring times were 0.603 ms and 1.087 ms, respectively. Both learned bundles were well below the recorded 50 MiB limit and both p95 values were below 20 ms. The shared candidate had the higher macro F1 point estimate on the public test; the separate pair used less time and storage. The runtime figures include feature extraction and both family scores, but exclude model loading and network time.
+
+\subsection{Separate synthetic flow result}
+On the second synthetic test, the logistic model classified all 150 positive windows and produced no alerts in 900 benign windows. Its window precision, recall, and F1 were each 100.00\%; it detected all 30 positive episodes. The fixed packet-rate rule detected 58 positive windows, missed 92, and produced three alerts in benign windows. Its window recall was 38.67\% and it detected 14 of 30 positive episodes. The model's scorer p95 was 0.175 ms; the rule's was 0.013 ms. These are measurements on generated summaries, not measurements of a live network.
+
+The report gives 95\% Wilson intervals of 97.50\% to 100\% for the model's positive-window recall, 88.65\% to 100\% for positive-episode recall, and 0\% to 0.425\% for its benign-window false-alert rate. The episode-group bootstrap was constant at the observed perfect model score, which reflects the generated sample and does not remove the limited scenario coverage. The fixed rule's three benign alerts all occurred in flash-crowd windows. The synthetic result therefore supports a comparison between two frozen methods on these scenarios, not a general claim that the model detects DDoS or protects a production link.
+
+\section{How Evidence Maps to Coverage}\label{sec:portfolio}
+The project contains several ways to observe a security condition. They are not interchangeable. The original request models classify SQL injection and XSS labels in bounded request fields. The Juice Shop holdout samples ordinary application traffic. Recorder fixtures check specific defensive invariants. The local policy matrix supplies simulated decisions. The separate DDoS model consumes generated time-window summaries. Table~\ref{tab:evidence-scope} names the unit and limit for each path.
+
+The project coverage matrix distinguishes application-policy events, model-based intrusion detection, and temporary enforcement. A policy denial can support a statement about that tested application condition. It cannot be counted as a successful SQL injection classifier prediction. A model alert can support a traffic-family prediction under its input profile. It does not show whether the application executed or denied an operation. The matrix includes both verified and partial states, so this paper makes no claim that ten classifier families were validated.
+
+The original public request study remains the only confirmatory SQL injection and XSS model comparison in this submission. The post-review summary reports that a separate command-injection and path-traversal model-versus-rules study was held and unmeasured because its data candidates did not pass reuse, label, group-support, and source-separation checks. Therefore this paper reports no command-injection or path-traversal classifier F1. The current product supports selected route profiles for these categories, but that support is not an accuracy result for the held study.
+
+The DDoS study is also separate from the HTTP request benchmark. It uses generated flow windows and compares a logistic model with a fixed packet-rate rule. The model's perfect score on the second frozen attempt is likely optimistic because the feature distributions are scenario-conditioned. The evidence supports the recorded detector behavior on those synthetic scenarios and the local recorder demonstration. It does not establish packet-capture accuracy, real traffic generalization, flood handling, or network mitigation. The live product gate additionally requires a pilot and a current signed alert; that operational workflow is documented separately from the synthetic score \cite{publickit,capstone}.
+
+\section{Evidence Trace}\label{sec:evidence-trace}
+Table~\ref{tab:trace} identifies which aggregate statements are summarized in the public repositories and which detailed checks remain in the author's redacted project records. The public source revisions are pinned in the Reproducibility section. Protected request bodies, holdout files, and split-membership data are not part of this package.
+
+\begin{table*}[t]
+\caption{Project records for the reported workflow and model outcomes.}
+\label{tab:trace}
+\centering
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{.22\textwidth}YY@{}}
+\toprule
+Claim group & Record & Evidence supported\\
+\midrule
+Handoff comparison and dependency closure & Redacted author-held summary; see Review Record & Aggregate completion and matched decisions; one dependency closure with fresh scan and retest.\\
+Fixture retests & Public aggregate in \nolinkurl{docs/evaluation.md}; detailed redacted records in Review Record & Two test-app checks, five ordinary routes, and 14 retest rules.\\
+Simulated response policy & Public aggregate in \nolinkurl{docs/evaluation.md}; detailed redacted records in Review Record & 24 simulated policy outcomes, benign forwarding, invalid-retest handling, and restart persistence.\\
+SQL injection and XSS metrics & Public aggregate in \nolinkurl{docs/evaluation.md}; detailed redacted records in Review Record & Test supports, family confusion counts, paired intervals, runtime, bundle size, and benign app results.\\
+Freeze and evaluation order & Redacted freeze manifest and evaluation transcript; see Review Record & Frozen configuration, model and preprocessing digests, verification before recorded evaluation access.\\
+Synthetic DDoS comparison & Redacted generated-cohort report; see Review Record & Frozen generated cohort, model-versus-rule scores, intervals, and limitations.\\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+The product and evaluation artifacts are separate, pinned repositories. The app-owner kit is at \texttt{76af54182408e4ed9b80a9306727af4425e2bb0e}; the capstone review checkout and reference lab are at \texttt{124e00b4624ce060258364abea325cb57bb9e437} \cite{publickit,capstone}. The model metrics in this paper refer to the frozen Phase 6 evaluation code revision \texttt{9fa3ecb1740d55ae2101fab51d7bf13ab397338e}; the current public repositories describe and package the product workflow, but do not change that evaluation's scope. The detailed redacted provenance records remain in the accompanying Review Record and project evidence. The TeX source, bibliography, and PDF are a separate submission package, with file hashes recorded in \texttt{Review-Record.md}.
+
+\section{Discussion}
+The results support a limited but useful claim: selected security decisions can be tied to records that identify the application, input, test, artifact, or policy case involved. The 24-cell comparison reports expected handoff decisions. The dependency trace connects one inventory finding to an approved replacement and its retest. Two recorder fixtures show that specific parameter-binding and text-escaping assertions can be evaluated independently. The model study compares shared and separate classifiers under a common representation and split. Each result has its own scope and denominator.
+
+The model comparison exposes a practical tradeoff. The shared classifier had the higher public macro F1 point estimate and a positive SQL injection F1 difference whose grouped interval excluded zero. Its XSS interval included zero. The separate pair had lower public p95 latency and a smaller bundle. The app capture showed zero alerts for both learned approaches on 120 benign requests, but it cannot resolve their positive-traffic performance or establish safe blocking. An owner choosing an operating mode would need positive evidence from the target application and a separate policy review.
+
+The fixture and simulator results answer different questions from the classifier scores. A fixture assertion directly checks a specific defense expression, while a model score assigns a traffic label. A simulated decision checks what the response policy does when it receives an eligible or ineligible score. The policy matrix does not show that a positive request was detected on a real application. The project should retain this separation in any dashboard or operator report so a simulated block cannot be mistaken for measured prevention.
+
+The workflow is intended for owners who need clear reasons for approval, hold, and retest decisions. This study does not measure whether an owner understood those reasons, completed a task faster, or made better security decisions. The handoff summary reports matched outcomes but does not include an auditable action-count or timing table at the submission revision. A user study would be needed to test comprehension, effort, and the effect of an agent's explanation.
+
+\subsection{Threats to validity}
+The handoff comparison covers a finite set of Express and Django cases. Its available summary reports the aggregate match count but not the full table at this revision. The dependency closure is one case. The recorder fixtures are project-owned records, not an exploit confirmation against the live reference application. These results do not estimate vulnerability prevalence, scanner precision, or operational remediation rates.
+
+The public classifier test contains one dataset lineage and groups that the audit recognized. Grouping related templates reduces a known leakage path, but it cannot remove every source artifact or guarantee independence from all future requests. The bootstrap resamples existing groups after model selection. It describes uncertainty for this frozen candidate pair and cohort. It does not estimate variation across datasets or training runs. The app sample contains 120 benign requests from five flows and 24 sessions. Zero observed alerts are 0/120 per family on this capture; unseen route and traffic types may behave differently.
+
+The synthetic flow cohort contains generated scenarios with 30 positive and 120 benign episode groups. Its scenario-conditioned features may make classification easier than live traffic. The result says nothing about upstream capacity, packet loss, a public network, or an operational mitigation service. The simulator's route-level policy evidence is separate from that synthetic score.
+
+The application profile and test harness are bounded to reviewed local Compose environments. Other proxy layouts, network paths, runtime versions, request parsers, and deployment controls may change what the detector can see. The study includes no user evaluation, no positive Juice Shop capture, no broad production traffic, and no claim of general application security. These are limits on the evidence, not tasks completed by the present evaluation.
+
+\subsection{Reproducibility and evidence}
+The app-owner kit is pinned to public revision \texttt{76af5418\allowbreak{}2408e4ed\allowbreak{}9b80a930\allowbreak{}6727af44\allowbreak{}25e2bb0e}; the capstone review checkout is pinned to \texttt{124e00b4\allowbreak{}624ce060\allowbreak{}258364ab\allowbreak{}ea325cb5\allowbreak{}7bb9e437}. The Phase 6 metrics refer to evaluated code revision \texttt{9fa3ecb1\allowbreak{}740d55ae\allowbreak{}2101fab5\allowbreak{}1d7bf13a\allowbreak{}b397338e}; the original request-model manifest was frozen at 2026-11-18 02:12:33.676 UTC with SHA-256 \texttt{4dccb2db\allowbreak{}1743236d\allowbreak{}66ca7e19\allowbreak{}1840c63b\allowbreak{}f04ad69f\allowbreak{}e87a1301\allowbreak{}a1f64443\allowbreak{}607bc137}. The redacted evaluation transcript records frozen files, cutoffs, and rebuilt validation scores verified before the authorized evaluation-input reads. No retuning or scoring was performed during manuscript preparation.
+
+The public evaluation summary provides the main classifier scores, benign reference-app count, and local exercise totals. The accompanying Review Record identifies redacted records for the detailed supports, confusion counts, thresholds, runtime conditions, freeze order, workflow comparison, dependency closure, and synthetic flow study. This separation lets a reviewer inspect the source code and public summary while keeping protected request bodies, holdouts, and split membership outside the published repositories.
+
+\section{Conclusion}
+PurpleTeamWeb is designed so an app owner can point a coding agent to a compatible application and follow one coordinated path through assessment, defensive checks, monitoring, temporary response, secure release, and independent retesting. The two public repositories document that workflow and its current support limits. The evaluation includes a 24-cell handoff comparison, one dependency-finding closure, two defensive recorder fixtures, an SQL injection and XSS model comparison, a benign-only Juice Shop capture, simulated policy outcomes, and a separate synthetic flow study. The shared HTTP model led on the public macro F1 point estimate; the separate pair was faster and smaller. Zero alerts on 120 benign app requests provide no positive-traffic detection or blocking evidence. The evidence supports only the recorded cases and inputs; owner comprehension, full-application coverage, and deployment outcomes remain unmeasured.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}
+
+
+
+
+
+
+
+

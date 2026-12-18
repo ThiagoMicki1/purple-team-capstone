@@ -1,17 +1,19 @@
 # Purple Team capstone research archive
 
-This private repository preserves the original study, later research, the supplied Final v3 paper export, and earlier paper-source files. The [professor review repo](https://github.com/ThiagoMicki1/purple-team-capstone-review) contains the runnable capstone and installable workflow. [PurpleTeamWeb Public](https://github.com/ThiagoMicki1/PurpleTeamWeb-Public) is the release for independent app owners.
+This private repository preserves the original study, later research, the supplied Final v3 PDF, and a separate reviewed manuscript source package. The [professor review repo](https://github.com/ThiagoMicki1/purple-team-capstone-review) contains the runnable capstone and installable workflow. [PurpleTeamWeb Public](https://github.com/ThiagoMicki1/PurpleTeamWeb-Public) is the release for independent app owners.
 
 ## Paper and research files
 
 - [Final v3 paper PDF](submission/PurpleTeamWeb-Finalv3.pdf)
 - [Paper-to-repository coverage and reproduction limits](docs/paper-coverage-map.md)
+- [Reviewed manuscript source package and rendered PDF](submission/final/README.md)
+- [New-computer and laptop-wipe checklist](docs/wipe-and-restart-checklist.md)
 - [Earlier paper export](submission/PurpleTeamWeb-Review-Aligned.pdf), [LaTeX source](submission/paper/review-aligned.tex), and [main source variant](submission/paper/main.tex)
 - [Original evaluation and evidence index](docs/final-evidence.md)
 - [Follow-up studies](docs/follow-up-studies.md) and [secure CI expansion summary](docs/capstone-expansion-submission-summary.md)
 - [Dataset register and access rules](docs/datasets.md)
 
-The Final v3 PDF is archived as supplied. Its matching editable source was not provided. The tracked LaTeX files and earlier PDFs are prior manuscript variants and do not reproduce that exact export. The coverage map identifies which supporting code and evidence are present in this repository.
+The supplied Final v3 PDF is archived as provided. Its exact matching editable source was not found. The separate reviewed source package under submission/final includes its own TeX, bibliography, and rendered PDF. It does not rebuild Final v3. The coverage map identifies the supporting evidence and reproduction limits for both.
 
 Raw inputs, sealed holdout rows, private split and audit artifacts, credentials, and generated local run payloads remain outside Git under the study protocol. The archive includes aggregate results and redacted summaries where available.
 

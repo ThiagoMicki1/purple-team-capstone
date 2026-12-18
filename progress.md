@@ -431,3 +431,11 @@ Rechecked the archived validation hashes and cutoffs, ran all three bundled mode
 - Updated the expansion summary to remove references to files absent from this repository and to distinguish the reported aggregate outcomes from missing detailed run payloads.
 - This archive review used only the named redacted aggregate and lifecycle evidence records. No holdout, raw source data, private split or audit artifact, or protected staging directory was accessed. No model was developed or evaluated in this packaging work.
 - Only the private purple-team-capstone repository is being updated. The public repositories remain unchanged.
+
+## 2026-12-18 — Complete private-repository handoff audit
+
+- Audited the original checkout only in the ordinary documentation, source, lab, test, template, and submission paths. Most current code and documentation already matched the private GitHub checkout after line-ending normalization. Added the two missing DVWA SQLi/XSS assertion scripts.
+- Added the reviewed manuscript source package from its editable-source archive, including its exact TeX and bibliography hashes, rendered 9-page PDF, source archive, and historical review record. A clean Tectonic 0.17.0 build succeeded and produced matching extracted text. The rebuilt PDF binary hash differs from the archived PDF, so both the archived output and build source are retained.
+- The supplied 14-page Final v3 PDF remains a different version. Its exact matching editable source was not located. The separate reviewed source package does not rebuild Final v3.
+- Added a repository wipe/restart checklist and ignore rules for Python caches and generated build output. Kept obvious draft and internal-review alternatives out of the archive.
+- Protected raw data, holdouts, split-membership records, and unreviewed evidence directories were not inspected or copied. Exact reproduction of all published metrics still requires an approved route to the protected inputs.
