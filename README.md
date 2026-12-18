@@ -4,7 +4,8 @@ This private repository preserves the original study, later research, the suppli
 
 ## Paper and research files
 
-- [Final v3 paper PDF](submission/PurpleTeamWeb-Finalv3.pdf)
+- [Submitted Final v3 paper PDF](submission/PurpleTeamWeb-Finalv3.pdf)
+- [Editable LaTeX reconstruction of submitted Final v3](submission/final-v3-reconstructed/main.tex) and [provenance/build notes](submission/final-v3-reconstructed/README.md)
 - [Paper-to-repository coverage and reproduction limits](docs/paper-coverage-map.md)
 - [Reviewed manuscript source package and rendered PDF](submission/final/README.md)
 - [New-computer and laptop-wipe checklist](docs/wipe-and-restart-checklist.md)
@@ -13,7 +14,7 @@ This private repository preserves the original study, later research, the suppli
 - [Follow-up studies](docs/follow-up-studies.md) and [secure CI expansion summary](docs/capstone-expansion-submission-summary.md)
 - [Dataset register and access rules](docs/datasets.md)
 
-The supplied Final v3 PDF is archived as provided. Its exact matching editable source was not found. The separate reviewed source package under submission/final includes its own TeX, bibliography, and rendered PDF. It does not rebuild Final v3. The coverage map identifies the supporting evidence and reproduction limits for both.
+Final v3 is the submitted paper version, and its PDF is archived as provided. The original matching Overleaf project was not found. An editable LaTeX reconstruction from that PDF is included under submission/final-v3-reconstructed. It contains the text, figure, tables, and references, but it is not the original source and does not promise identical layout. The separate reviewed source package under submission/final includes its own TeX, bibliography, and rendered PDF. It does not rebuild Final v3. The coverage map identifies the supporting evidence and reproduction limits for both.
 
 Raw inputs, sealed holdout rows, private split and audit artifacts, credentials, and generated local run payloads remain outside Git under the study protocol. The archive includes aggregate results and redacted summaries where available.
 

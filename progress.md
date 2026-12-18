@@ -447,3 +447,10 @@ Rechecked the archived validation hashes and cutoffs, ran all three bundled mode
 - This follow-up was limited to ordinary documentation and source/configuration paths. No protected inputs, holdouts, raw source data, private split or audit artifacts, or staging directories were opened, hashed, copied, or reconstructed. No model development or evaluation was performed.
 - After clearing an incomplete Git configuration inherited by the local test shell, all 158 unit tests passed. Compose configuration parsing passed for the defensive checks, IDS plus gate, and Phase 4 overlays. Phase 4 used temporary values for configuration parsing only; no services were started.
 - The restored current IDS overlay, proxy configuration, and detector build file differ from hashes in the historical Phase 4 handoff record. The current files are preserved and their hashes documented, without claiming they reproduce that earlier reference.
+
+## 2026-12-18 — Submitted Final v3 LaTeX reconstruction
+
+- Reconstructed editable LaTeX for the submitted 14-page Final v3 from the archived PDF. The source includes the manuscript text, inline workflow figure, five tables, AI-assistance disclosure, and inline bibliography. It builds to 14 pages with Tectonic; layout differs from the submitted PDF and the build emits minor underfull-box and environment fontconfig warnings.
+- The original V3 Overleaf project remains unavailable. The earlier Overleaf archive corresponds to the Draft. The new source and build limitations are documented in `submission/final-v3-reconstructed/README.md`; the root README and paper coverage map now link to it.
+- Preserved the PDF’s citation text. References [4] and [16] retain the historical `purple-team-capstone-final` slug, which should be reviewed before publication.
+- This was manuscript and documentation packaging only. No holdouts, raw inputs, private split/audit records, protected staging paths, or experimental evaluation artifacts were accessed, copied, or changed. No experiments or model development were performed. The public repositories remain unchanged.

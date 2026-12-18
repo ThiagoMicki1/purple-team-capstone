@@ -6,11 +6,12 @@ This map pairs the supplied paper export with the code, protocols, and evidence 
 
 | Item | Repository file | Identity |
 | --- | --- | --- |
-| Supplied Final v3 export | [PurpleTeamWeb-Finalv3.pdf](../submission/PurpleTeamWeb-Finalv3.pdf) | 14 pages, 175,785 bytes, SHA-256 05274BBAEA499770A2DB001DBA38D800227C6D154B8C167E39AE4E9773FC3C86 |
+| Submitted Final v3 export | [PurpleTeamWeb-Finalv3.pdf](../submission/PurpleTeamWeb-Finalv3.pdf) | 14 pages, 175,785 bytes, SHA-256 05274BBAEA499770A2DB001DBA38D800227C6D154B8C167E39AE4E9773FC3C86 |
+| Editable LaTeX reconstruction | [main.tex](../submission/final-v3-reconstructed/main.tex), [provenance and build notes](../submission/final-v3-reconstructed/README.md) | Reconstructed from the submitted PDF. It includes its text, figure, tables, and bibliography in one TeX file. It is not the original Overleaf project. |
 | Separate reviewed submission export | [PurpleTeamWeb-Submission.pdf](../submission/final/PurpleTeamWeb-Submission.pdf) | 9 pages, 99,256 bytes, SHA-256 4CCA14BB7E5E6B72CF14B735E63086264BA51A119F1B351FF1B1B68FF502E643 |
 | Source for the reviewed submission export | [TeX source](../submission/final/PurpleTeamWeb-Paper.tex), [bibliography](../submission/final/references.bib), [build README](../submission/final/README.md), [source archive](../submission/final/PurpleTeamWeb-Editable-Source.zip), [review record](../submission/final/Review-Record.md) | TeX SHA-256 817FAD5D00BB4CBC5DD727C2A3A8B4912611BD81189F1CE89E750EC196A30150, bibliography SHA-256 9CF9B2320FEAACE0344EA2530FE800AB7A2B86F3F1F7BFDF8B803DB0951C1DC9 |
 
-The exact editable source for the supplied 14-page Final v3 export was not found. A separate reviewed source package is preserved under submission/final. Its title differs and it builds a separate 9-page PDF. It must not be treated as the source for Final v3. The files submission/paper/main.tex and submission/paper/review-aligned.tex are additional manuscript variants.
+The original editable source for the submitted 14-page Final v3 export was not found. The new file under submission/final-v3-reconstructed is an editable reconstruction from the PDF, with formatting and page breaks that may differ. A separate reviewed source package is preserved under submission/final. Its title differs and it builds a separate 9-page PDF. It must not be treated as the source for Final v3. The files submission/paper/main.tex and submission/paper/review-aligned.tex are additional manuscript variants.
 
 ## Section-to-artifact map
 
@@ -29,7 +30,7 @@ The exact editable source for the supplied 14-page Final v3 export was not found
 | VII. Workflow and model coverage | [Follow-up study summary](follow-up-studies.md), [CMDi/path-traversal protocol](cmdi-lfi-extension-protocol.md), [DDoS results](ddos-flow-blocking-results.md), [login-abuse results](login-abuse-ml-results.md), [port-scan flow results](port-scan-flow-results.md), [port-scan episode results](port-scan-episode-results.md), [coverage matrix](ten-category-coverage-matrix.md) | Study protocols, code, aggregate results, and known limits are included. Public source data are linked from the dataset register. Raw captures and private run payloads are not in the clone. |
 | VIII. Evidence Trace for the Eight Steps | [Onboarding plan](secure-ci-onboarding-plan.md), [integration plan](secure-ci-integration-plan.md), [reproduction guide](reproduce-results.md), [secure CI template](../templates/secure-ci/), [lab](../lab/) | The evidence path for the workflow can be followed from documentation and code. This map does not claim that every historical local run file is archived. |
 | IX. Discussion and threats to validity | [Final evidence and limitations](final-evidence.md), [follow-up summaries](follow-up-studies.md), [port-scan episode disposition](port-scan-episode-results.md), [dataset register](datasets.md) | Supported claims and study-specific limitations are documented alongside the results. |
-| X. Conclusion and references | [Final v3 PDF](../submission/PurpleTeamWeb-Finalv3.pdf), [earlier LaTeX sources](../submission/paper/), [reference list](../submission/paper/references.bib) | The paper and prior source files are archived. Only the Final v3 PDF matches the supplied export. |
+| X. Conclusion and references | [Final v3 PDF](../submission/PurpleTeamWeb-Finalv3.pdf), [reconstructed LaTeX](../submission/final-v3-reconstructed/main.tex), [earlier LaTeX sources](../submission/paper/), [reference list](../submission/paper/references.bib) | The PDF is the submitted version. The reconstruction is editable, while the original V3 Overleaf source remains unavailable. |
 
 ## RQ3 data-readiness outcome
 
