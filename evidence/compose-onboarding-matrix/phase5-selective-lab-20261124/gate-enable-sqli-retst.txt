@@ -1,0 +1,1 @@
+{"time": "2026-11-25T04:30:01.175630+00:00", "action": "enable", "app_id": "shop-6f48204867209c48", "environment": "isolated-lab", "route": "/purple-fixtures/inventory", "category": "sqli", "rule_version": "fixture-gate-v1", "finding_id": "PT-SQLI-001", "previous": "manual", "mode": "active", "approval": "owner-approved-phase-4-lab"}

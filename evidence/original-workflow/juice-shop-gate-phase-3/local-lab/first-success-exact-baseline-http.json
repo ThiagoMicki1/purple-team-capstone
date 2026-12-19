@@ -1,0 +1,25 @@
+﻿{
+    "stage":  "baseline",
+    "expected_statuses":  [
+                              200,
+                              200,
+                              200
+                          ],
+    "actual":  {
+                   "storefront":  {
+                                      "status":  200,
+                                      "media_type":  "text/html",
+                                      "response_sha256":  "1c40061dcfd594d53e03ed3d26c3d79c259cd351d0a02d0cdfd25d65aabb78d6"
+                                  },
+                   "catalog":  {
+                                   "status":  200,
+                                   "media_type":  "application/json",
+                                   "response_sha256":  "58de0fee18a466f6c56e3fd44aa24a2223ddec863de557eb00aae0bcd044af1a"
+                               },
+                   "search":  {
+                                  "status":  200,
+                                  "media_type":  "application/json",
+                                  "response_sha256":  "5c7e1c2eced2fa120d82688db97bf21a0678bef3360c2a84c43a63681b321792"
+                              }
+               }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": "capstone-django-stage-attempt/v1",
+  "attempt": 1,
+  "status": "failed_before_compose",
+  "expected": "Stage the exact eligible image using the release record named by the approved promotion request.",
+  "actual": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Thiago Micki\\\\School\\\\Capstone\\\\evidence\\\\capstone-expansion\\\\phase-2\\\\django-20261204-09\\\\candidate.oci.tar'",
+  "diagnosis": "Stage CLI derives candidate.oci.tar next to --record. The workspace evidence copy was passed; the exact request stores the archive beside the original artifact release record under LocalAppData.",
+  "release_record_used": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-2\\django-20261204-09\\release-record.json",
+  "expected_release_record_path": "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\django-django-20261204-09\\release-record.json",
+  "cleanup": {
+    "containers": 0,
+    "volumes": 0,
+    "networks": 0
+  },
+  "next_action": "Retry once with the request-bound external release record path, after rechecking its digest and adjacent archive digest."
+}

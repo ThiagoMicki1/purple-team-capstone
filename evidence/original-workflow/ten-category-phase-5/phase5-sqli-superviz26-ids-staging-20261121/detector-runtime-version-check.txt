@@ -1,0 +1,2 @@
+Command: docker run --rm --pull=never --network none --entrypoint python purple-team/offline-ids-phase5-score-input:244fafd667a43063be9a981ea3bfb7aa1a973a68 -B -c importlib.metadata versions
+{'joblib': '1.5.3', 'numpy': '2.4.2', 'scikit-learn': '1.8.0'}

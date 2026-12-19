@@ -1,0 +1,14 @@
+Resolved config: web waits for db health, no published app or database ports, project-scoped db-data on an isolated lab.
+Startup: docker compose --env-file .purple-team/lab.env -p purple-inventory-db-proof-31960 -f .purple-team/compose.json up -d --wait purple-proxy
+Observed healthy PostgreSQL and local volume purple-inventory-db-proof-31960_db-data.
+Probe: docker compose <lab> run --rm --no-deps -T --entrypoint python purple-probe - 200
+GET /health through proxy: expected 200, actual 200, expected JSON status.
+Stop only lab PostgreSQL: docker compose <lab> stop db
+Probe: docker compose <lab> run --rm --no-deps -T --entrypoint python purple-probe - 503
+GET /health through proxy: expected 503, actual 503, expected JSON status.
+Restart only lab PostgreSQL: docker compose <lab> up -d --wait db
+Probe: docker compose <lab> run --rm --no-deps -T --entrypoint python purple-probe - 200
+GET /health through proxy: expected 200, actual 200, expected JSON status.
+The same Django container returned 200 / 503 / 200 as the database stopped and recovered.
+Cleanup: docker compose <lab> down --volumes
+Zero project containers, networks, or volumes after teardown.

@@ -1,0 +1,11 @@
+$ git -c "user.name=Purple Team Local Verification" -c user.email=local-proof@example.invalid commit -m "Add verified Purple Team hosted CI"
+[purple-team/local-onboarding a0c519b] Add verified Purple Team hosted CI
+ 7 files changed, 986 insertions(+), 1 deletion(-)
+ create mode 100644 .github/workflows/purple-team-compose.yml
+ create mode 100644 .purple-team/compose.json
+ create mode 100644 .purple-team/lab.env
+ create mode 100644 .purple-team/nginx.conf
+ create mode 100644 .purple-team/onboard.py
+ create mode 100644 .purple-team/onboarding.json
+
+[exit_code=0]

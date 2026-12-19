@@ -1,0 +1,49 @@
+Baseline: docker compose -p purple-phase5-handoff-3440 --env-file lab/onboarding.env -f lab/compose.yaml -f lab/compose.checks.yaml -f lab/compose.isolated.yaml up -d --wait proxy
+Direct origin unreachable from edge (DNS)
+Direct origin unreachable from edge (address)
+Proxy reaches the origin through the existing health route: HTTP 200
+IDS: docker compose -p purple-phase5-handoff-3440 --env-file lab/onboarding.env -f lab/compose.yaml -f lab/compose.checks.yaml -f lab/compose.isolated.yaml -f lab/compose.ids.yaml up -d --wait proxy detector
+#1 [internal] load local bake definitions
+#1 reading from stdin 647B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Detector.Dockerfile
+#2 transferring dockerfile: 406B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177
+#3 DONE 0.3s
+
+#4 [1/3] FROM docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177
+#4 resolve docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 46B done
+#5 DONE 0.0s
+
+#6 [2/3] COPY requirements-detector.txt /tmp/requirements-detector.txt
+#6 CACHED
+
+#7 [3/3] RUN python -m pip install --disable-pip-version-check --no-cache-dir -r /tmp/requirements-detector.txt
+#7 CACHED
+
+#8 exporting to image
+#8 exporting layers done
+#8 exporting manifest sha256:a64bab396a987f838b9e4d1873c184ff72f25f76e53efc956463009ecc2049c6 0.0s done
+#8 exporting config sha256:85923e3919fedf434d0ecda344088ae3b35e93b00e4d635bef49d31d38549418 0.0s done
+#8 exporting attestation manifest sha256:e7bba20d6583553a9960a96279194a1b068a9544e7bfd8ee2fa96da6a1725485 0.0s done
+#8 exporting manifest list sha256:9cac697ec5360bbd2233623bd5c78ca3547559103591081d84ade6364223e0e1
+#8 exporting manifest list sha256:9cac697ec5360bbd2233623bd5c78ca3547559103591081d84ade6364223e0e1 0.0s done
+#8 naming to docker.io/library/purple-phase5-handoff-3440-detector:latest done
+#8 unpacking to docker.io/library/purple-phase5-handoff-3440-detector:latest 0.0s done
+#8 DONE 0.1s
+
+#9 resolving provenance for metadata file
+#9 DONE 0.0s
+The ordinary search produced one frozen-model monitoring decision.
+Fault: docker compose <ids files> stop detector
+Detector outage retained HTTP 200 and emitted the forwarded health alert.
+Rollback: docker compose <baseline files> up -d --wait proxy
+Restore: docker compose <ids files> up -d --wait proxy detector
+Identical HTTP 200 and body fingerprint in all five states. Baseline rollback 2.783s, return to IDS 5.005s. All 25 assertions passed after restoration.

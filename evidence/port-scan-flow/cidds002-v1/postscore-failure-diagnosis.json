@@ -1,0 +1,14 @@
+{
+  "cause": "The post-score stdout summary requested a stale support-field name; metrics now expose benign_source_hour_groups.",
+  "exception": "KeyError: benign_episode_groups",
+  "final_results_sha256": "a920b2d335fd767c5d67459f76633e4ded367d2b026297cddf41b61dd0a264e2",
+  "frozen_expected_source_sha256": "2d9659b63abbdf21fec49fe96288ca2d4a626c23cb9cb6c7df5b8a5e88e540a9",
+  "frozen_scoring_source": "frozen-scoring-source.py",
+  "frozen_scoring_source_sha256": "2d9659b63abbdf21fec49fe96288ca2d4a626c23cb9cb6c7df5b8a5e88e540a9",
+  "interpretation": "The exception happened after final-results.json and the scored_once marker were written. It did not alter model scores, predictions, or metrics.",
+  "rerun_performed": false,
+  "scoring_complete": true,
+  "status": "scored_once; metrics and final-results persisted; console summary failed after writes",
+  "test_access_status": "scored_once",
+  "test_feature_sha256": "fecc1dd1414bf4f537c58e90eac35b25080eb189b5a5751932f09a5b49f5c522"
+}

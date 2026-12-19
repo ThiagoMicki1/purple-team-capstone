@@ -1,0 +1,2 @@
+{"event":"monitoring_health_alert","route":"/rest/products/search","model_version":null,"classification":[],"disposition":"forwarded","reason":"unavailable"}
+{"event":"monitoring_health_alert","route":"/rest/products/search","model_version":null,"classification":[],"disposition":"forwarded","reason":"timeout"}

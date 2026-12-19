@@ -1,0 +1,31 @@
+{
+  "checked_at_utc": "2026-12-04T22:13:20.543460+00:00",
+  "images": {
+    "django_patched": {
+      "docker_image_id": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+      "expected_manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+      "image_reference": "purple-onboarding-django:release-f34a82c0caa9",
+      "load_output": "Loaded image: purple-onboarding-django:release-f34a82c0caa9",
+      "loaded": true,
+      "matches": true
+    },
+    "express_comparison": {
+      "docker_image_id": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+      "expected_manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+      "image_reference": "purple-onboarding-express:release-cd8e42b5a3d2",
+      "load_output": "Loaded image: purple-onboarding-express:release-cd8e42b5a3d2",
+      "loaded": true,
+      "matches": true
+    },
+    "express_replacement": {
+      "docker_image_id": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+      "expected_manifest_digest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+      "image_reference": "purple-onboarding-express:release-81245882d012",
+      "load_output": "Loaded image: purple-onboarding-express:release-81245882d012",
+      "loaded": true,
+      "matches": true
+    }
+  },
+  "passed": true,
+  "schema_version": "capstone-comparison-image-load-verification/v1"
+}

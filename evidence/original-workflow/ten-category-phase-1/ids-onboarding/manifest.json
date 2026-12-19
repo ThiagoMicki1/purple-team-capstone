@@ -1,0 +1,139 @@
+{
+  "app_id": "web-202b72279fcc2154",
+  "catalog_contains": [],
+  "catalog_route": null,
+  "compose": "compose.yaml",
+  "compose_sha256": "202b72279fcc21547610fa319651582a59a3466149d84050eb0ef83ba7577313",
+  "coverage": {
+    "categories": {
+      "broken_access_control": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "credential_stuffing": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "csrf": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "os_command_injection": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "path_traversal": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "sqli": {
+        "check": null,
+        "enforcement": "monitor_only",
+        "missing_prerequisites": [
+          "payload-bearing signal",
+          "independent category-specific app check"
+        ],
+        "routes": [
+          "/health"
+        ],
+        "signal": "GET fixed path only; query and body omitted",
+        "status": "configured"
+      },
+      "ssrf": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "unsafe_deserialization": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "unsafe_file_uploads": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "xss": {
+        "check": null,
+        "enforcement": "monitor_only",
+        "missing_prerequisites": [
+          "payload-bearing signal",
+          "independent category-specific app check"
+        ],
+        "routes": [
+          "/health"
+        ],
+        "signal": "GET fixed path only; query and body omitted",
+        "status": "configured"
+      }
+    },
+    "telemetry_redaction": "No query, body, headers, credentials, cookies, or client address are mirrored."
+  },
+  "defensive_service": "defensive",
+  "environment": "isolated-lab",
+  "health": "/health",
+  "ids": {
+    "routes": [
+      "/health"
+    ],
+    "test_route": "/health"
+  },
+  "live_status": "unknown",
+  "next_action": "Review the isolated result. Confirm status before any live action.",
+  "port": 3000,
+  "service": "web"
+}

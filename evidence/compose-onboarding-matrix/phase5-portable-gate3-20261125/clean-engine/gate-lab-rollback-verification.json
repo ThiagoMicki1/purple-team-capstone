@@ -1,0 +1,8 @@
+{
+  "rollback_command": "python -B .purple-team/onboard.py rollback",
+  "rollback_result": "{\r\n  \"removed\": [\r\n    \".github/workflows/purple-team-compose.yml\",\r\n    \".purple-team/compose.ids.json\",\r\n    \".purple-team/compose.json\",\r\n    \".purple-team/input_profiles.py\",\r\n    \".purple-team/install-record.json\",\r\n    \".purple-team/juice-shop-profile-inputs.json\",\r\n    \".purple-team/juice-shop-socket-probe.cjs\",\r\n    \".purple-team/lab.env\",\r\n    \".purple-team/nginx.conf\",\r\n    \".purple-team/nginx.ids.conf\",\r\n    \".purple-team/onboard.py\",\r\n    \".purple-team/onboarding.json\"\r\n  ],\r\n  \"retained_preexisting\": []\r\n}",
+  "installer_files_removed": 12,
+  "git_status_clean": true,
+  "test_overlay_preserved_outside_checkout": "test-overlays",
+  "no_app_stack_resources_after_compose_down": true
+}

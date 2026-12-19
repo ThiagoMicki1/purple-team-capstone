@@ -1,0 +1,6 @@
+FROM python:3.12-alpine3.24@sha256:a61cbd76a882645de7f91423329fe43a67eed60d7da24f9e5331414bb3618b20
+RUN apk upgrade --no-cache && apk add --no-cache --repository=https://dl-cdn.alpinelinux.org/alpine/edge/main sqlite-libs=3.54.1-r0
+WORKDIR /app
+RUN pip install --no-cache-dir Django==5.2.20 psycopg2-binary==2.9.10
+COPY app.py ./
+CMD ["python", "app.py"]

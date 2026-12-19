@@ -1,0 +1,559 @@
+{
+  "source": "aziz-abibulaiev/web-attack-detector release v1.0.0",
+  "repository_commit": "b0cc45b33b640dc061aaeda5a47751f678e7c26c",
+  "release_archive_sha256_publisher": "9126e43da413bee16cb543a8d0b9187819d312303f83c83e57d8bda3b1ecfd86",
+  "release_archive_downloaded_or_opened": false,
+  "captured_request_rows_scored": false,
+  "training_or_tuning_performed": false,
+  "total_rows_publisher_metadata": {
+    "benign": 10908,
+    "attack": 10228
+  },
+  "per_app_family_counts_published": false,
+  "qualification_review": {
+    "repo_code_license": "MIT; applies to code, not expressly to the corpus",
+    "corpus_reuse_license": "not stated on the release or in the repository corpus notice",
+    "article_license": "CC BY 4.0 for the article; not evidence of a corpus data license",
+    "privacy_screening": "no corpus-level privacy-screen evidence found in the public README, paper, or manifests",
+    "label_semantics": "app/family/tool are campaign metadata; labels indicate campaign provenance, not that every request contains a content-visible SQLi",
+    "known_source_overlap": "ffuf SQLi campaigns use SecLists; the frozen Superviz development source lineage includes SecLists",
+    "held_out_app_status": "VAmPI was previously used for synthetic model comparisons; crAPI has no SQLi campaign manifest at this pinned release",
+    "row_level_input_compatibility": "not verified because the corpus archive was not opened; publisher describes full HTTP requests, while Superviz requires the app-decoded VAmPI username",
+    "disposition": "INELIGIBLE_FOR_FINAL_EVALUATION"
+  },
+  "published_vampi_support": {
+    "sqli_campaign_manifest_count": 4,
+    "benign_campaign_manifest_count": 4,
+    "app_specific_class_counts": "not published in the README; no corpus rows were opened to derive them",
+    "custom_tool_unique_sqli_payloads_in_paper_evasion_probe": 105,
+    "custom_tool_count_note": "separate probe count, not a count for the complete corpus"
+  },
+  "closest_other_sources": [
+    {
+      "source": "WAMM DS-Augmented-v2",
+      "reuse": "CC BY 4.0",
+      "audited_eligible_rows": {
+        "sqli": 89665,
+        "benign": 42457
+      },
+      "blockers": [
+        "no row-level app identity",
+        "no source/template groups for a whole-app split",
+        "benign sites are reported only in aggregate"
+      ]
+    },
+    {
+      "source": "Mendeley Normal & Malicious SQLi v1",
+      "reuse": "CC BY 4.0",
+      "audited_rows": {
+        "sqli": 38307,
+        "benign": 25865
+      },
+      "blockers": [
+        "no per-example app attribution",
+        "no independent source/template groups",
+        "exact overlaps with approved development exports"
+      ]
+    },
+    {
+      "source": "OWASP Hunting v1.0.2 VAmPI-compatible subset",
+      "reuse": "MIT",
+      "normalized_unique_sqli_before_overlap": 69,
+      "benign_controls": 0,
+      "blockers": [
+        "below 120 positives",
+        "no benign controls",
+        "attack intent only, no app-observed labels"
+      ]
+    },
+    {
+      "source": "Enriched CICIDS2017 Web Attacks, Zenodo 22730225",
+      "reuse": "no license shown on the record",
+      "profile": "DVWA/XAMPP; 78 statistical flow features",
+      "blockers": [
+        "incompatible with method/target/body and decoded scalar inputs",
+        "no confirmed request-level SQLi row counts"
+      ]
+    }
+  ],
+  "manifest_summary": {
+    "sqli_campaign_manifests_by_app": {
+      "vampi": 4,
+      "crapi": 0
+    },
+    "benign_manifests_by_app": {
+      "vampi": 4
+    },
+    "sqli_campaign_tools": [
+      "custom",
+      "ffuf",
+      "sqlmap"
+    ]
+  },
+  "manifests": [
+    {
+      "file": "benign_crapi_06.json",
+      "sha256": "963156b55e32339989c682c55889c85bb9de67ede00fa24194f61d4ab319c186",
+      "app": "crapi",
+      "attack_family": null,
+      "attack_tool": null,
+      "label": "benign"
+    },
+    {
+      "file": "benign_crapi_07.json",
+      "sha256": "6c9f1d910b103ea447749cd50ff756c79036fa004fe8a045f2b1c89e669ce606",
+      "app": "crapi",
+      "attack_family": null,
+      "attack_tool": null,
+      "label": "benign"
+    },
+    {
+      "file": "benign_vampi_00.json",
+      "sha256": "8b451f0cd0bb15723b63d122cbcc804932a98ce4af88243a9a024b3dccedbde1",
+      "app": "vampi",
+      "attack_family": null,
+      "attack_tool": null,
+      "label": "benign"
+    },
+    {
+      "file": "benign_vampi_01.json",
+      "sha256": "d3534b922b0d7ae4c949ca51198389a4ca5dc944dda5e6f3cc36e859b4d51176",
+      "app": "vampi",
+      "attack_family": null,
+      "attack_tool": null,
+      "label": "benign"
+    },
+    {
+      "file": "benign_vampi_02.json",
+      "sha256": "9d827000756e2b7746c192566e581afbd09844e66a58973ba396a1bda43b981c",
+      "app": "vampi",
+      "attack_family": null,
+      "attack_tool": null,
+      "label": "benign"
+    },
+    {
+      "file": "benign_vampi_03.json",
+      "sha256": "7d3553a78648a4c813164cfc4551cc66d70235a9ecce622e203b4dc9953c8c7a",
+      "app": "vampi",
+      "attack_family": null,
+      "attack_tool": null,
+      "label": "benign"
+    },
+    {
+      "file": "bizlogic_crapi.json",
+      "sha256": "e8dd6a0b96f53e9e216dab3a025db09d090b09c25b3d7cc54a9b8e012c51a7e6",
+      "app": "crapi",
+      "attack_family": "business_logic_abuse",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "bola_crapi.json",
+      "sha256": "96e6cbf1aaee07d86971f9e315916f3f2ba7f7053f1335f7eab4e11f06cba1b4",
+      "app": "crapi",
+      "attack_family": "bola_idor",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "bruteforce_0.json",
+      "sha256": "ab5e8e42d19bf55caf997e9edc727d1d380d768759f78dc1c0e74b5cb65d4765",
+      "app": "vampi",
+      "attack_family": "brute_force",
+      "attack_tool": "hydra",
+      "label": "attack"
+    },
+    {
+      "file": "bruteforce_1.json",
+      "sha256": "e31af3242786364ddfe65a4afe1b7e5260c5dbf4ffb0e6706a165c2fcc35c509",
+      "app": "vampi",
+      "attack_family": "brute_force",
+      "attack_tool": "hydra",
+      "label": "attack"
+    },
+    {
+      "file": "bruteforce_2.json",
+      "sha256": "747b911c055357240a8bcb6fbcbca2ccd67538229551bf1b899cce1d41d16dd8",
+      "app": "vampi",
+      "attack_family": "brute_force",
+      "attack_tool": "hydra",
+      "label": "attack"
+    },
+    {
+      "file": "bruteforce_3.json",
+      "sha256": "6a333ea813b5f0607e528a8941ce75ffb3f2c2f03cad75a26b46d94ce269c508",
+      "app": "vampi",
+      "attack_family": "brute_force",
+      "attack_tool": "hydra",
+      "label": "attack"
+    },
+    {
+      "file": "bruteforce_4.json",
+      "sha256": "e7be6e983074532515b375fca930eaf8fe611aa36b8a94b483f6818975a6cbe4",
+      "app": "vampi",
+      "attack_family": "brute_force",
+      "attack_tool": "hydra",
+      "label": "attack"
+    },
+    {
+      "file": "bruteforce_5.json",
+      "sha256": "2f8958c3d38113a7d11a7fd09100a24cba73e56db818741f83cfd10c846b0f09",
+      "app": "vampi",
+      "attack_family": "brute_force",
+      "attack_tool": "hydra",
+      "label": "attack"
+    },
+    {
+      "file": "bruteforce_6.json",
+      "sha256": "a4a806214f64f18d0f85ac261364d885520367efc07c4167fa647a696918396f",
+      "app": "vampi",
+      "attack_family": "brute_force",
+      "attack_tool": "hydra",
+      "label": "attack"
+    },
+    {
+      "file": "bruteforce_7.json",
+      "sha256": "ce821551015e581b104fc62e86031694f443bc2967cef00326c6014141f48570",
+      "app": "vampi",
+      "attack_family": "brute_force",
+      "attack_tool": "hydra",
+      "label": "attack"
+    },
+    {
+      "file": "bruteforce_8.json",
+      "sha256": "8dc695282dc58c50f66f24c3b384ffbe30b2bbec271c300b20e23fdaec31c0d1",
+      "app": "vampi",
+      "attack_family": "brute_force",
+      "attack_tool": "hydra",
+      "label": "attack"
+    },
+    {
+      "file": "bruteforce_9.json",
+      "sha256": "39810f0d57d75ed8a5258e0151f218fbf1d5994ed96e17f3e07f7754c10ed5ea",
+      "app": "vampi",
+      "attack_family": "brute_force",
+      "attack_tool": "hydra",
+      "label": "attack"
+    },
+    {
+      "file": "cmd_vampi_custom.json",
+      "sha256": "f47e5f2d75bf7e6c9cc3a80d016c124c00cc4b724b7a40188a34238871ce5bc4",
+      "app": "vampi",
+      "attack_family": "cmd_injection",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "cmd_vampi_ffuf.json",
+      "sha256": "571b9d9d3cb76cfcac7046d381e25998806cfd34a4ac2b7e8916553ab0442b40",
+      "app": "vampi",
+      "attack_family": "cmd_injection",
+      "attack_tool": "ffuf",
+      "label": "attack"
+    },
+    {
+      "file": "credstuff_0.json",
+      "sha256": "fbbb5d4c7d6e830854294b20b690667ffd6f3520ac5dc1bf47c4d4324fca1ad4",
+      "app": "vampi",
+      "attack_family": "cred_stuffing",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "credstuff_1.json",
+      "sha256": "f0aac11d3dae1be85cb74761a21fc2d4b422f6a55f311e74de56a90e26844432",
+      "app": "vampi",
+      "attack_family": "cred_stuffing",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "credstuff_2.json",
+      "sha256": "997def718f8075dabdb7b8825c641486ba7f6f38541030b537734055b2ffc620",
+      "app": "vampi",
+      "attack_family": "cred_stuffing",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "credstuff_3.json",
+      "sha256": "911b326a776816cf3bb04a916d0be204df562bfc9b26b468d2735de72a33c0a6",
+      "app": "vampi",
+      "attack_family": "cred_stuffing",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "credstuff_4.json",
+      "sha256": "89508f8bbdaa1cf56534d3d518e790e6b8747d727c23ab90ebbd6534c8f2233c",
+      "app": "vampi",
+      "attack_family": "cred_stuffing",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "credstuff_5.json",
+      "sha256": "f54dab7561abb2ca2dc1bec1c790206f1b31c5c5c45a3f9d5d0db01528aa2ba2",
+      "app": "vampi",
+      "attack_family": "cred_stuffing",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "credstuff_6.json",
+      "sha256": "058186b8d016fa79d059c9f503448a41d2faae1828261bdb80d3b483642e14ba",
+      "app": "vampi",
+      "attack_family": "cred_stuffing",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "credstuff_7.json",
+      "sha256": "0c77e41eceac48c0e29a29c956ba7392017b0489189fdb435c2550b28d3990c0",
+      "app": "vampi",
+      "attack_family": "cred_stuffing",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "credstuff_8.json",
+      "sha256": "22b51522312dc17bcebafe8e07068c2d39b78b6f7011948d3a29789b829569cb",
+      "app": "vampi",
+      "attack_family": "cred_stuffing",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "credstuff_9.json",
+      "sha256": "4ecdabc460b81980f80e3a7abdc3b83c2de67f2a8d7fb2907da694cbdcd27087",
+      "app": "vampi",
+      "attack_family": "cred_stuffing",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "massassign_crapi.json",
+      "sha256": "86c8085fe2a8c3833d0bfc6a188b3eb52a31ba938e316b7116a93b285ef413b4",
+      "app": "crapi",
+      "attack_family": "mass_assignment",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "nosql_vampi_custom.json",
+      "sha256": "4e1239cc984876a2f3a08949492894bbce2f7491da1cd5a20938042f96c48376",
+      "app": "vampi",
+      "attack_family": "nosql_injection",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "nosql_vampi_ffuf.json",
+      "sha256": "6ea307c83bfcfc69b60953965a95614c778c2d58216dd7beb333db6831eeebce",
+      "app": "vampi",
+      "attack_family": "nosql_injection",
+      "attack_tool": "ffuf",
+      "label": "attack"
+    },
+    {
+      "file": "pt_vampi_custom.json",
+      "sha256": "263b5b5d213774193ef8d861ec441c4bd7690a4e7975681fc9df02947173a544",
+      "app": "vampi",
+      "attack_family": "path_traversal",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "pt_vampi_ffuf.json",
+      "sha256": "99a0046b21775ddbc8b88390c23aba07991107af8145b95c76048584abfcf155",
+      "app": "vampi",
+      "attack_family": "path_traversal",
+      "attack_tool": "ffuf",
+      "label": "attack"
+    },
+    {
+      "file": "resource_0.json",
+      "sha256": "1f3716b2e4fc3f6bdaac2ac48a0ede53afcb3fd9efc64f7ffbfbd952cdd79240",
+      "app": "vampi",
+      "attack_family": "resource_exhaustion",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "resource_1.json",
+      "sha256": "83cf57cf8bfbd0e53564200dfc8d8a4f70226f4afc9c93cfc3ea5b2202cc9e21",
+      "app": "vampi",
+      "attack_family": "resource_exhaustion",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "resource_2.json",
+      "sha256": "5b405fad78702575f0b28a7914a93ec06e97fc0d89793b95f7d6341ef433f4e5",
+      "app": "vampi",
+      "attack_family": "resource_exhaustion",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "resource_3.json",
+      "sha256": "cb019f7fe024ec402e221cccbb69d3fec80e91a8ddaf8e403925a899c84e43cf",
+      "app": "vampi",
+      "attack_family": "resource_exhaustion",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "resource_4.json",
+      "sha256": "979ca00ceda2f09a62db0e2fde96661fa88705e4832d8a7bfe329ce5b544d898",
+      "app": "vampi",
+      "attack_family": "resource_exhaustion",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "resource_5.json",
+      "sha256": "f2ef798da8e15a41c8810a2f32ff0eb04dce465d2db18cb92accab11c500fcc3",
+      "app": "vampi",
+      "attack_family": "resource_exhaustion",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "resource_6.json",
+      "sha256": "0b7ea9ccca918396336737ab8453b99e3dec70ca40f22e54dfc31f7b55d22cbc",
+      "app": "vampi",
+      "attack_family": "resource_exhaustion",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "resource_7.json",
+      "sha256": "7867fbb2e69c64dff0522b1eef2eff901a822899a132c293c90033921bca613f",
+      "app": "vampi",
+      "attack_family": "resource_exhaustion",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "resource_8.json",
+      "sha256": "dd6cd607e001e2ed2b2c82eac0fb25ac3151cb61c39fa443cd31febed72de4e5",
+      "app": "vampi",
+      "attack_family": "resource_exhaustion",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "resource_9.json",
+      "sha256": "c47b0f27fba80653736b86a69692f12f062cd97bd31ad294ee7f82ad9829b1a4",
+      "app": "vampi",
+      "attack_family": "resource_exhaustion",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "scan_vampi_custom.json",
+      "sha256": "7d9712834d2748db28527b7fcadebc9a3bd28251a9102516759b0392535a3b3a",
+      "app": "vampi",
+      "attack_family": "scan",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "scan_vampi_ffuf.json",
+      "sha256": "e467ba56aa813b649bfc2b98617a51a91a1061743bde2168410f6e0e04f4c457",
+      "app": "vampi",
+      "attack_family": "scan",
+      "attack_tool": "ffuf",
+      "label": "attack"
+    },
+    {
+      "file": "sqli_vampi_custom.json",
+      "sha256": "e571cf9a5ac6a78687db5b3fda6fa6868f7f78ba2d1c346d646524d3876643d9",
+      "app": "vampi",
+      "attack_family": "sqli",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "sqli_vampi_ffuf_books.json",
+      "sha256": "c23bdef79bf54eb799bbc3b8982ab3acea96d49edaa396551e425e26a92d4a44",
+      "app": "vampi",
+      "attack_family": "sqli",
+      "attack_tool": "ffuf",
+      "label": "attack"
+    },
+    {
+      "file": "sqli_vampi_ffuf_users.json",
+      "sha256": "38974de79b2c48b29a22c269940ad1d75ef54a159fd40077b845cf7aae9b2fc2",
+      "app": "vampi",
+      "attack_family": "sqli",
+      "attack_tool": "ffuf",
+      "label": "attack"
+    },
+    {
+      "file": "sqli_vampi_sqlmap.json",
+      "sha256": "4677429e69badb160a879605b2fe30d75d39c2bd68a636506910f3bf5aecfa21",
+      "app": "vampi",
+      "attack_family": "sqli",
+      "attack_tool": "sqlmap",
+      "label": "attack"
+    },
+    {
+      "file": "ssrf_vampi_custom.json",
+      "sha256": "745409a2cae121fb404a7a512067a0eb9f21984eb13043ac8c75ec6b23282889",
+      "app": "vampi",
+      "attack_family": "ssrf",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "ssrf_vampi_ffuf.json",
+      "sha256": "3bf24b968f04e33e2b0fdadb73e257ae786c25e42f8c67ab66eb4ec58103c279",
+      "app": "vampi",
+      "attack_family": "ssrf",
+      "attack_tool": "ffuf",
+      "label": "attack"
+    },
+    {
+      "file": "ssti_vampi_custom.json",
+      "sha256": "9c3f3bf45aaaf9e7ed3d55128e404b6bda6bd64b3a62826e520c5e48cdd4765b",
+      "app": "vampi",
+      "attack_family": "ssti",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "ssti_vampi_ffuf_books.json",
+      "sha256": "720e5af5eb30e32a19e49c033909fdd72e34c0c509411914be847635f01706cc",
+      "app": "vampi",
+      "attack_family": "ssti",
+      "attack_tool": "ffuf",
+      "label": "attack"
+    },
+    {
+      "file": "ssti_vampi_ffuf_users.json",
+      "sha256": "d48cd8b13cc68bd06040b4bb592a5891307948141df5f23e36f1adac5f7ae325",
+      "app": "vampi",
+      "attack_family": "ssti",
+      "attack_tool": "ffuf",
+      "label": "attack"
+    },
+    {
+      "file": "xss_vampi_custom.json",
+      "sha256": "61f94dcc83928f92df478364a96fd3d02ad0748f743502fea78b33775c849c2a",
+      "app": "vampi",
+      "attack_family": "xss",
+      "attack_tool": "custom",
+      "label": "attack"
+    },
+    {
+      "file": "xss_vampi_ffuf.json",
+      "sha256": "81a628e00eb97d033db6801a3c9abdca557ac53dacadc9be6fbdc2d2b3cf3750",
+      "app": "vampi",
+      "attack_family": "xss",
+      "attack_tool": "ffuf",
+      "label": "attack"
+    }
+  ]
+}

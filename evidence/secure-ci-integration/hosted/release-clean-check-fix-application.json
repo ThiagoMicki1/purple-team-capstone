@@ -1,0 +1,15 @@
+{
+  "schema_version": "secure-ci-source-patch-application/v1",
+  "approved": true,
+  "approval": "user approved exact patch and hosted retry",
+  "patch": "evidence/secure-ci-integration/hosted/release-clean-check-fix.patch",
+  "patch_sha256": "54024092ecfc00ebd9b257d21b261459daa030917284b0dce339db28a40997b1",
+  "paths": [
+    "templates/secure-ci/.github/workflows/security-release.yml",
+    "tests/test_secure_ci_policy.py"
+  ],
+  "local_tests": "python -B -m unittest tests.test_secure_ci_policy",
+  "local_test_exit": 0,
+  "local_test_output": "evidence/secure-ci-integration/hosted/release-clean-check-fix-applied-test.txt",
+  "status": "applied_local_hosted_pr_pending"
+}

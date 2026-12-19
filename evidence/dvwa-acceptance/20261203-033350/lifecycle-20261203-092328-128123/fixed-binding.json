@@ -1,0 +1,15 @@
+{
+  "finding_id": "DVWA-SQLI-001",
+  "revision": "aa6c6c623ed300d30af3adc51d9f35fa334da394",
+  "image_id": "sha256:a556f2863c7660c58c9b89d8e50622d9d278fb333f1a792fd385eb96b4a8f606",
+  "passed": true,
+  "blocking_disabled": true,
+  "binding": {
+    "assertion_passed": true,
+    "ordinary_lookups": 2,
+    "database_api_path": "prepared_statement",
+    "statement_text_varied": false,
+    "separately_bound_parameters_per_lookup": 1,
+    "positive_control_passed": true
+  }
+}

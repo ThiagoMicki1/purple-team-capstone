@@ -1,0 +1,30 @@
+$ python -B .purple-team/onboard.py check
+{
+  "blocking_enabled": false,
+  "blocking_readiness": "not_assessed",
+  "ci": "workflow_installed",
+  "ci_checkout_verified": false,
+  "compose_sha256": "2b90e9dd608efed84d2fcc59c324c8e40c8209d018b9248b102d51770097fade",
+  "defensive_checks": "not_provided",
+  "expected_image_id": "sha256:788157544c22130b190f19319838e33c29316f31502cc46dc200e8b2f32628f6",
+  "health": "/health",
+  "http_status": 200,
+  "image_id_verified": true,
+  "isolated_bridges": [
+    "origin",
+    "edge"
+  ],
+  "isolated_startup": true,
+  "live_status": "prelaunch",
+  "monitoring_mode": "not_enabled",
+  "monitoring_readiness": "not_assessed",
+  "passed": true,
+  "port": 8080,
+  "proxy_access": true,
+  "revision": "1b0fa76132a48c2ecbfb3d29b17d07f5c712e249",
+  "running_image_id": "sha256:788157544c22130b190f19319838e33c29316f31502cc46dc200e8b2f32628f6",
+  "service": "web",
+  "teardown": true
+}
+
+[exit_code=0]

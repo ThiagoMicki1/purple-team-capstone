@@ -1,0 +1,33 @@
+docker.exe :  Container phase2-django-87bbb87e-purple-proxy-1 Stopping 
+At C:\Users\Thiago Micki\School\Capstone\evidence\compose-onboarding-matrix\phase2-discovery-verified-20261125\run_phas
+e2_discovery_verified.ps1:209 char:40
++ ... nupOutput = & docker @composeArgs down --volumes --remove-orphans 2>& ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Container phas...oxy-1 Stopping :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Container phase2-django-87bbb87e-purple-proxy-1 Stopped 
+ Container phase2-django-87bbb87e-purple-proxy-1 Removing 
+ Container phase2-django-87bbb87e-purple-proxy-1 Removed 
+ Container phase2-django-87bbb87e-web-1 Stopping 
+ Container phase2-django-87bbb87e-detector-1 Stopping 
+ Container phase2-django-87bbb87e-web-1 Stopped 
+ Container phase2-django-87bbb87e-web-1 Removing 
+ Container phase2-django-87bbb87e-web-1 Removed 
+ Container phase2-django-87bbb87e-db-1 Stopping 
+ Container phase2-django-87bbb87e-detector-1 Stopped 
+ Container phase2-django-87bbb87e-detector-1 Removing 
+ Container phase2-django-87bbb87e-detector-1 Removed 
+ Container phase2-django-87bbb87e-db-1 Stopped 
+ Container phase2-django-87bbb87e-db-1 Removing 
+ Container phase2-django-87bbb87e-db-1 Removed 
+ Network phase2-django-87bbb87e_edge Removing 
+ Volume phase2-django-87bbb87e_ids-state Removing 
+ Network phase2-django-87bbb87e_origin Removing 
+ Network phase2-django-87bbb87e_app-events Removing 
+ Volume phase2-django-87bbb87e_pgdata Removing 
+ Volume phase2-django-87bbb87e_ids-state Removed 
+ Volume phase2-django-87bbb87e_pgdata Removed 
+ Network phase2-django-87bbb87e_edge Removed 
+ Network phase2-django-87bbb87e_origin Removed 
+ Network phase2-django-87bbb87e_app-events Removed 

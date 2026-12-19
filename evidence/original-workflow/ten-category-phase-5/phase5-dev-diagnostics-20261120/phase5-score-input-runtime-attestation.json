@@ -1,0 +1,90 @@
+{
+    "source_revision":  "57ffbd0982e2f8d7583bccbbe690446b1d2c911c",
+    "app_image":  "purple-team/juice-shop-phase5-sqli-xss:57ffbd0982e2f8d7583bccbbe690446b1d2c911c",
+    "app_image_id":  "sha256:f34f94e810c61d6b96330832101795174c038093123617c49aae81be3a208daf",
+    "detector_image":  "purple-team/offline-ids-phase5-score-input:244fafd667a43063be9a981ea3bfb7aa1a973a68",
+    "gate_enabled":  false,
+    "host_ports":  false,
+    "event_count":  4,
+    "raw_markers_in_detector_log":  false,
+    "raw_markers_in_incident_state":  false,
+    "model_output_is_smoke_only":  true,
+    "events":  [
+                   {
+                       "probe_case":  "sqli_ordinary_control",
+                       "signal_profile":  "sqli_search",
+                       "signal_category":  "sqli",
+                       "event":  "decision",
+                       "categories":  [
+
+                                      ],
+                       "model_version":  "v1-17914f353edfc958",
+                       "scores":  {
+                                      "sqli":  0.047169680120181065,
+                                      "xss":  0.04204515066776826
+                                  },
+                       "enforcement_outcome":  "monitor_only",
+                       "source_revision":  "57ffbd0982e2f8d7583bccbbe690446b1d2c911c",
+                       "correlation_id":  "1cf03522312e45088ddd00d515e4b923",
+                       "route":  "/rest/products/search",
+                       "raw_target_recorded":  false
+                   },
+                   {
+                       "probe_case":  "sqli_inert_false_condition",
+                       "signal_profile":  "sqli_search",
+                       "signal_category":  "sqli",
+                       "event":  "detector_alert",
+                       "categories":  [
+                                          "sqli"
+                                      ],
+                       "model_version":  "v1-17914f353edfc958",
+                       "scores":  {
+                                      "sqli":  0.26171021997217236,
+                                      "xss":  0.09116521543410391
+                                  },
+                       "enforcement_outcome":  "monitor_only",
+                       "source_revision":  "57ffbd0982e2f8d7583bccbbe690446b1d2c911c",
+                       "correlation_id":  "bf5ada2bd77d4f258df7fb25fd9e25d9",
+                       "route":  "/rest/products/search",
+                       "raw_target_recorded":  false
+                   },
+                   {
+                       "probe_case":  "xss_ordinary_control",
+                       "signal_profile":  "xss_search",
+                       "signal_category":  "xss",
+                       "event":  "decision",
+                       "categories":  [
+
+                                      ],
+                       "model_version":  "v1-17914f353edfc958",
+                       "scores":  {
+                                      "sqli":  0.11448071301194206,
+                                      "xss":  0.03955172385061218
+                                  },
+                       "enforcement_outcome":  "monitor_only",
+                       "source_revision":  "57ffbd0982e2f8d7583bccbbe690446b1d2c911c",
+                       "correlation_id":  "476a32b4f5ab49b4884e4a17fe2f5d8b",
+                       "route":  "/#/search",
+                       "raw_target_recorded":  false
+                   },
+                   {
+                       "probe_case":  "xss_inert_markup_probe",
+                       "signal_profile":  "xss_search",
+                       "signal_category":  "xss",
+                       "event":  "detector_alert",
+                       "categories":  [
+                                          "xss"
+                                      ],
+                       "model_version":  "v1-17914f353edfc958",
+                       "scores":  {
+                                      "sqli":  0.0025293202091180808,
+                                      "xss":  0.9862643718324972
+                                  },
+                       "enforcement_outcome":  "monitor_only",
+                       "source_revision":  "57ffbd0982e2f8d7583bccbbe690446b1d2c911c",
+                       "correlation_id":  "3aa1d121963248cfb1d32d38e03d8bc8",
+                       "route":  "/#/search",
+                       "raw_target_recorded":  false
+                   }
+               ]
+}

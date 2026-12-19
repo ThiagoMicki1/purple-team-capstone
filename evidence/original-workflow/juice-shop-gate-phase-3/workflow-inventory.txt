@@ -1,0 +1,13 @@
+﻿CI/CD Pipeline	disabled_manually	423121825
+CodeQL Scan	disabled_manually	423121828
+Juice Shop Purple Team CI	active	423272116
+Let me lint:fix that for you	disabled_manually	423121829
+Lock Threads	disabled_manually	423121832
+Purple Team Compose	active	423272118
+Automatic Rebase	disabled_manually	423121834
+Release Pipeline	disabled_manually	423121836
+Close stale issues and PR	disabled_manually	423121837
+Update challenges in Companion Guide	disabled_manually	423121838
+Update challenges on owasp-juice.shop	disabled_manually	423121840
+Update news on owasp-juice.shop	disabled_manually	423121841
+ZAP Baseline Scan	disabled_manually	423121842

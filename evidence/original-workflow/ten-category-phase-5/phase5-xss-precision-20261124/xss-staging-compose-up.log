@@ -1,0 +1,91 @@
+ Image purple-team/offline-ids:xss-precision-20261124 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 734B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 312B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/purple-team/offline-ids:v1-17914f353edfc958
+#3 DONE 0.1s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 22.82kB 0.0s done
+#5 DONE 0.0s
+
+#6 [1/5] FROM docker.io/purple-team/offline-ids:v1-17914f353edfc958@sha256:444d5a13e9713bb8885cd6933d6b8c8e03ec23154bcb7da201999d5798093b29
+#6 resolve docker.io/purple-team/offline-ids:v1-17914f353edfc958@sha256:444d5a13e9713bb8885cd6933d6b8c8e03ec23154bcb7da201999d5798093b29 0.0s done
+#6 CACHED
+
+#7 [2/5] COPY lab/protection/ids.py /protection/ids.py
+#7 DONE 0.0s
+
+#8 [3/5] COPY lab/protection/gate.py /protection/gate.py
+#8 DONE 0.0s
+
+#9 [4/5] COPY lab/protection/demo.py /protection/demo.py
+#9 DONE 0.0s
+
+#10 [5/5] COPY lab/protection/xss_candidate_runtime.py /protection/xss_candidate_runtime.py
+#10 DONE 0.0s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 0.2s done
+#11 exporting manifest sha256:d71f696ae4c28a7f4009544d472316adecdfd13277bad38b684e82c096aa89f1 0.0s done
+#11 exporting config sha256:e66e7b5ebbc8a1cd9b4526f276f3c05185b08064c23741d3c9a9db0e31abb49f 0.0s done
+#11 exporting attestation manifest sha256:8f6cc3fd62608d266c14ba036264928b3b039cafb2b77b200c730689e9b0ca24 0.0s done
+#11 exporting manifest list sha256:1a7e49ecb79dc567f6c9b989c8d356d2c1f94790e7f8461517222e9334e8092d 0.0s done
+#11 naming to docker.io/purple-team/offline-ids:xss-precision-20261124
+#11 naming to docker.io/purple-team/offline-ids:xss-precision-20261124 done
+#11 unpacking to docker.io/purple-team/offline-ids:xss-precision-20261124 0.1s done
+#11 DONE 0.4s
+
+#12 resolving provenance for metadata file
+#12 DONE 0.0s
+ Image purple-team/offline-ids:xss-precision-20261124 Built 
+ Network capstone-p5-xss-precision-20261124_xss-offline Creating 
+ Volume capstone-p5-xss-precision-20261124_ids-state Creating 
+ Network capstone-p5-xss-precision-20261124_origin Creating 
+ Network capstone-p5-xss-precision-20261124_app-events Creating 
+ Network capstone-p5-xss-precision-20261124_edge Creating 
+ Network capstone-p5-xss-precision-20261124_app-events Creating 
+ Network capstone-p5-xss-precision-20261124_xss-offline Creating 
+ Volume capstone-p5-xss-precision-20261124_gate-state Creating 
+ Volume capstone-p5-xss-precision-20261124_gate-state Creating 
+ Volume capstone-p5-xss-precision-20261124_ids-state Creating 
+ Network capstone-p5-xss-precision-20261124_origin Creating 
+ Network capstone-p5-xss-precision-20261124_edge Creating 
+ Volume capstone-p5-xss-precision-20261124_gate-state Created 
+ Volume capstone-p5-xss-precision-20261124_gate-state Created 
+ Volume capstone-p5-xss-precision-20261124_ids-state Created 
+ Volume capstone-p5-xss-precision-20261124_ids-state Created 
+ Network capstone-p5-xss-precision-20261124_app-events Created 
+ Network capstone-p5-xss-precision-20261124_app-events Created 
+ Network capstone-p5-xss-precision-20261124_origin Created 
+ Network capstone-p5-xss-precision-20261124_origin Created 
+ Container capstone-p5-xss-precision-20261124-app-1 Creating 
+ Network capstone-p5-xss-precision-20261124_edge Created 
+ Network capstone-p5-xss-precision-20261124_edge Created 
+ Container capstone-p5-xss-precision-20261124-fixture-release-1 Creating 
+ Network capstone-p5-xss-precision-20261124_xss-offline Created 
+ Network capstone-p5-xss-precision-20261124_xss-offline Created 
+ Container capstone-p5-xss-precision-20261124-detector-1 Creating 
+ Container capstone-p5-xss-precision-20261124-app-1 Created 
+ Container capstone-p5-xss-precision-20261124-proxy-1 Creating 
+ Container capstone-p5-xss-precision-20261124-fixture-release-1 Created 
+ Container capstone-p5-xss-precision-20261124-detector-1 Created 
+ Container capstone-p5-xss-precision-20261124-proxy-1 Created 
+ Container capstone-p5-xss-precision-20261124-app-1 Starting 
+ Container capstone-p5-xss-precision-20261124-detector-1 Starting 
+ Container capstone-p5-xss-precision-20261124-fixture-release-1 Starting 
+ Container capstone-p5-xss-precision-20261124-app-1 Started 
+ Container capstone-p5-xss-precision-20261124-proxy-1 Starting 
+ Container capstone-p5-xss-precision-20261124-detector-1 Started 
+ Container capstone-p5-xss-precision-20261124-fixture-release-1 Started 
+ Container capstone-p5-xss-precision-20261124-proxy-1 Started 

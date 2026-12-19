@@ -1,0 +1,10 @@
+ Container capstone-clamav-upload-1f98d24-checks-run-a849a876ae9f Creating 
+ Container capstone-clamav-upload-1f98d24-checks-run-a849a876ae9f Created 
+Traceback (most recent call last):
+  File "/evidence/clamav-upload-e2e.py", line 135, in <module>
+    main()
+  File "/evidence/clamav-upload-e2e.py", line 111, in main
+    "route_eicar_variant": detected_variant or "jpeg_scan_data_fallback",
+                           ^^^^^^^^^^^^^^^^
+NameError: name 'detected_variant' is not defined
+System.Management.Automation.RemoteException

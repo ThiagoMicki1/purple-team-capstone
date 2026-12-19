@@ -1,0 +1,1 @@
+Initial redacted assertion expected a service literally named gate. The overlay config instead adds gate behavior to detector/proxy and fixture-release; no services were started.

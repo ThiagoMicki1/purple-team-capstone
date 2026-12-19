@@ -1,0 +1,10 @@
+Phase 3 workspace cache cleanup review — 2026-11-25
+
+Docker Compose cleanup, app rollback, scratch checkout removal, and temporary assessment-image cleanup passed; see lab-compose-cleanup.json and operator/cleanup-verification.json.
+
+These Python bytecode cache directories remained present at the end of the run:
+- lab/checks/__pycache__
+- lab/protection/__pycache__
+- scripts/__pycache__
+
+A path-checked PowerShell removal command for only these three exact __pycache__ directories was rejected by the automatic command review before execution. No alternate deletion command was attempted. A follow-up read-only check confirmed all three directories still exist. No app source, configuration, detector artifact, or dataset was targeted.

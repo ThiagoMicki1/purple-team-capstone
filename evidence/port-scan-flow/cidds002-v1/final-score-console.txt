@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\scripts\portscan_flow_study.py", line 636, in <module>
+    main()
+  File "C:\Users\Thiago Micki\School\Capstone\scripts\portscan_flow_study.py", line 632, in main
+    score_test(args.archive, args.stage, args.evidence)
+  File "C:\Users\Thiago Micki\School\Capstone\scripts\portscan_flow_study.py", line 566, in score_test
+    "test_benign_groups": model_metrics["support"]["benign_episode_groups"]}, sort_keys=True))
+                          ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'benign_episode_groups'

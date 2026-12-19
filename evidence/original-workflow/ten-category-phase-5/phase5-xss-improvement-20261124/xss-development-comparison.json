@@ -1,0 +1,483 @@
+{
+  "artifacts": {
+    "new_decoded_value_model": null
+  },
+  "calibration_rows": 369,
+  "calibration_sha256": "fdca532b3d3bbfc8a4a2c1198bc5e262031c5479d954d6a74329d6fafb5905d5",
+  "candidate_selection": {
+    "development_candidate": "frozen_request_model_calibrated",
+    "final_scoring_performed": false,
+    "input_only_model_fitted_only_after_frozen_threshold_calibration_fell_short": false,
+    "meets_all_development_gates": true
+  },
+  "configurations": {
+    "frozen_request_model_calibrated": {
+      "benign": 105,
+      "benign_budget_available": true,
+      "development_gates": {
+        "all_groups_with_20_plus_at_least_80_percent": true,
+        "all_pattern_families_with_20_plus_at_least_80_percent_diagnostic": false,
+        "all_source_groups_with_20_plus_at_least_80_percent": true,
+        "false_alert_rate_at_most_1_percent": true,
+        "recall_at_least_95_percent": true
+      },
+      "false_alerts_by_benign_group": {
+        "mendeley_q_benign": 0,
+        "synthetic_apostrophe": 0,
+        "synthetic_boundary_repeat": 1,
+        "synthetic_long": 0,
+        "synthetic_product": 0,
+        "synthetic_technical": 0,
+        "synthetic_unicode": 0
+      },
+      "false_positive_rate": 0.009523809523809525,
+      "fn": 7,
+      "fp": 1,
+      "latency_ms": {
+        "median_ms": 1.0515,
+        "p95_ms": 2.7812,
+        "scored": 369
+      },
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positive_pattern_families": {
+        "angular_expression": {
+          "detected": 4,
+          "misses": 0,
+          "positives": 4,
+          "qualifies": false,
+          "recall": 1.0
+        },
+        "documented_xss_code_example": {
+          "detected": 17,
+          "misses": 6,
+          "positives": 23,
+          "qualifies": true,
+          "recall": 0.7391304347826086
+        },
+        "event_handler": {
+          "detected": 3,
+          "misses": 0,
+          "positives": 3,
+          "qualifies": false,
+          "recall": 1.0
+        },
+        "javascript_action": {
+          "detected": 10,
+          "misses": 1,
+          "positives": 11,
+          "qualifies": false,
+          "recall": 0.9090909090909091
+        },
+        "javascript_uri": {
+          "detected": 2,
+          "misses": 0,
+          "positives": 2,
+          "qualifies": false,
+          "recall": 1.0
+        },
+        "markup_or_script": {
+          "detected": 7,
+          "misses": 0,
+          "positives": 7,
+          "qualifies": false,
+          "recall": 1.0
+        },
+        "mendeley_query": {
+          "detected": 214,
+          "misses": 0,
+          "positives": 214,
+          "qualifies": true,
+          "recall": 1.0
+        }
+      },
+      "positive_source_groups": {
+        "mendeley_q_xss": {
+          "detected": 214,
+          "misses": 0,
+          "positives": 214,
+          "qualifies": true,
+          "recall": 1.0
+        },
+        "patt_angular": {
+          "detected": 18,
+          "misses": 2,
+          "positives": 20,
+          "qualifies": true,
+          "recall": 0.9
+        },
+        "patt_filter_bypass": {
+          "detected": 25,
+          "misses": 5,
+          "positives": 30,
+          "qualifies": true,
+          "recall": 0.8333333333333334
+        }
+      },
+      "positives": 264,
+      "precision": 0.9961240310077519,
+      "recall": 0.9734848484848485,
+      "rows": 369,
+      "selection_uses_calibration_rows": true,
+      "threshold": 0.12230724995156012,
+      "tn": 104,
+      "tp": 257
+    },
+    "frozen_request_model_fixed": {
+      "benign": 105,
+      "development_gates": {
+        "all_groups_with_20_plus_at_least_80_percent": false,
+        "all_pattern_families_with_20_plus_at_least_80_percent_diagnostic": false,
+        "all_source_groups_with_20_plus_at_least_80_percent": false,
+        "false_alert_rate_at_most_1_percent": true,
+        "recall_at_least_95_percent": false
+      },
+      "false_alerts_by_benign_group": {
+        "mendeley_q_benign": 0,
+        "synthetic_apostrophe": 0,
+        "synthetic_boundary_repeat": 1,
+        "synthetic_long": 0,
+        "synthetic_product": 0,
+        "synthetic_technical": 0,
+        "synthetic_unicode": 0
+      },
+      "false_positive_rate": 0.009523809523809525,
+      "fn": 18,
+      "fp": 1,
+      "latency_ms": {
+        "median_ms": 1.0515,
+        "p95_ms": 2.7812,
+        "scored": 369
+      },
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positive_pattern_families": {
+        "angular_expression": {
+          "detected": 2,
+          "misses": 2,
+          "positives": 4,
+          "qualifies": false,
+          "recall": 0.5
+        },
+        "documented_xss_code_example": {
+          "detected": 12,
+          "misses": 11,
+          "positives": 23,
+          "qualifies": true,
+          "recall": 0.5217391304347826
+        },
+        "event_handler": {
+          "detected": 3,
+          "misses": 0,
+          "positives": 3,
+          "qualifies": false,
+          "recall": 1.0
+        },
+        "javascript_action": {
+          "detected": 8,
+          "misses": 3,
+          "positives": 11,
+          "qualifies": false,
+          "recall": 0.7272727272727273
+        },
+        "javascript_uri": {
+          "detected": 2,
+          "misses": 0,
+          "positives": 2,
+          "qualifies": false,
+          "recall": 1.0
+        },
+        "markup_or_script": {
+          "detected": 6,
+          "misses": 1,
+          "positives": 7,
+          "qualifies": false,
+          "recall": 0.8571428571428571
+        },
+        "mendeley_query": {
+          "detected": 213,
+          "misses": 1,
+          "positives": 214,
+          "qualifies": true,
+          "recall": 0.9953271028037384
+        }
+      },
+      "positive_source_groups": {
+        "mendeley_q_xss": {
+          "detected": 213,
+          "misses": 1,
+          "positives": 214,
+          "qualifies": true,
+          "recall": 0.9953271028037384
+        },
+        "patt_angular": {
+          "detected": 15,
+          "misses": 5,
+          "positives": 20,
+          "qualifies": true,
+          "recall": 0.75
+        },
+        "patt_filter_bypass": {
+          "detected": 18,
+          "misses": 12,
+          "positives": 30,
+          "qualifies": true,
+          "recall": 0.6
+        }
+      },
+      "positives": 264,
+      "precision": 0.9959514170040485,
+      "recall": 0.9318181818181818,
+      "rows": 369,
+      "threshold": 0.23780463217514838,
+      "tn": 104,
+      "tp": 246
+    },
+    "previous_encoded_request_candidate_calibrated": {
+      "benign": 105,
+      "benign_budget_available": true,
+      "development_gates": {
+        "all_groups_with_20_plus_at_least_80_percent": false,
+        "all_pattern_families_with_20_plus_at_least_80_percent_diagnostic": false,
+        "all_source_groups_with_20_plus_at_least_80_percent": false,
+        "false_alert_rate_at_most_1_percent": true,
+        "recall_at_least_95_percent": true
+      },
+      "false_alerts_by_benign_group": {
+        "mendeley_q_benign": 0,
+        "synthetic_apostrophe": 0,
+        "synthetic_boundary_repeat": 1,
+        "synthetic_long": 0,
+        "synthetic_product": 0,
+        "synthetic_technical": 0,
+        "synthetic_unicode": 0
+      },
+      "false_positive_rate": 0.009523809523809525,
+      "fn": 13,
+      "fp": 1,
+      "latency_ms": {
+        "median_ms": 0.3921,
+        "p95_ms": 1.9267,
+        "scored": 369
+      },
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positive_pattern_families": {
+        "angular_expression": {
+          "detected": 3,
+          "misses": 1,
+          "positives": 4,
+          "qualifies": false,
+          "recall": 0.75
+        },
+        "documented_xss_code_example": {
+          "detected": 16,
+          "misses": 7,
+          "positives": 23,
+          "qualifies": true,
+          "recall": 0.6956521739130435
+        },
+        "event_handler": {
+          "detected": 3,
+          "misses": 0,
+          "positives": 3,
+          "qualifies": false,
+          "recall": 1.0
+        },
+        "javascript_action": {
+          "detected": 11,
+          "misses": 0,
+          "positives": 11,
+          "qualifies": false,
+          "recall": 1.0
+        },
+        "javascript_uri": {
+          "detected": 2,
+          "misses": 0,
+          "positives": 2,
+          "qualifies": false,
+          "recall": 1.0
+        },
+        "markup_or_script": {
+          "detected": 6,
+          "misses": 1,
+          "positives": 7,
+          "qualifies": false,
+          "recall": 0.8571428571428571
+        },
+        "mendeley_query": {
+          "detected": 210,
+          "misses": 4,
+          "positives": 214,
+          "qualifies": true,
+          "recall": 0.9813084112149533
+        }
+      },
+      "positive_source_groups": {
+        "mendeley_q_xss": {
+          "detected": 210,
+          "misses": 4,
+          "positives": 214,
+          "qualifies": true,
+          "recall": 0.9813084112149533
+        },
+        "patt_angular": {
+          "detected": 13,
+          "misses": 7,
+          "positives": 20,
+          "qualifies": true,
+          "recall": 0.65
+        },
+        "patt_filter_bypass": {
+          "detected": 28,
+          "misses": 2,
+          "positives": 30,
+          "qualifies": true,
+          "recall": 0.9333333333333333
+        }
+      },
+      "positives": 264,
+      "precision": 0.996031746031746,
+      "recall": 0.9507575757575758,
+      "rows": 369,
+      "selection_uses_calibration_rows": true,
+      "threshold": 0.7131004212739778,
+      "tn": 104,
+      "tp": 251
+    },
+    "previous_encoded_request_candidate_fixed": {
+      "benign": 105,
+      "development_gates": {
+        "all_groups_with_20_plus_at_least_80_percent": true,
+        "all_pattern_families_with_20_plus_at_least_80_percent_diagnostic": true,
+        "all_source_groups_with_20_plus_at_least_80_percent": true,
+        "false_alert_rate_at_most_1_percent": false,
+        "recall_at_least_95_percent": true
+      },
+      "false_alerts_by_benign_group": {
+        "mendeley_q_benign": 4,
+        "synthetic_apostrophe": 20,
+        "synthetic_boundary_repeat": 1,
+        "synthetic_long": 20,
+        "synthetic_product": 15,
+        "synthetic_technical": 20,
+        "synthetic_unicode": 20
+      },
+      "false_positive_rate": 0.9523809523809523,
+      "fn": 0,
+      "fp": 100,
+      "latency_ms": {
+        "median_ms": 0.3921,
+        "p95_ms": 1.9267,
+        "scored": 369
+      },
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positive_pattern_families": {
+        "angular_expression": {
+          "detected": 4,
+          "misses": 0,
+          "positives": 4,
+          "qualifies": false,
+          "recall": 1.0
+        },
+        "documented_xss_code_example": {
+          "detected": 23,
+          "misses": 0,
+          "positives": 23,
+          "qualifies": true,
+          "recall": 1.0
+        },
+        "event_handler": {
+          "detected": 3,
+          "misses": 0,
+          "positives": 3,
+          "qualifies": false,
+          "recall": 1.0
+        },
+        "javascript_action": {
+          "detected": 11,
+          "misses": 0,
+          "positives": 11,
+          "qualifies": false,
+          "recall": 1.0
+        },
+        "javascript_uri": {
+          "detected": 2,
+          "misses": 0,
+          "positives": 2,
+          "qualifies": false,
+          "recall": 1.0
+        },
+        "markup_or_script": {
+          "detected": 7,
+          "misses": 0,
+          "positives": 7,
+          "qualifies": false,
+          "recall": 1.0
+        },
+        "mendeley_query": {
+          "detected": 214,
+          "misses": 0,
+          "positives": 214,
+          "qualifies": true,
+          "recall": 1.0
+        }
+      },
+      "positive_source_groups": {
+        "mendeley_q_xss": {
+          "detected": 214,
+          "misses": 0,
+          "positives": 214,
+          "qualifies": true,
+          "recall": 1.0
+        },
+        "patt_angular": {
+          "detected": 20,
+          "misses": 0,
+          "positives": 20,
+          "qualifies": true,
+          "recall": 1.0
+        },
+        "patt_filter_bypass": {
+          "detected": 30,
+          "misses": 0,
+          "positives": 30,
+          "qualifies": true,
+          "recall": 1.0
+        }
+      },
+      "positives": 264,
+      "precision": 0.7252747252747253,
+      "recall": 1.0,
+      "rows": 369,
+      "threshold": 0.49331529902562493,
+      "tn": 5,
+      "tp": 264
+    }
+  },
+  "fit_rows": 1203,
+  "fit_sha256": "a77fdcb09060e03d2a52cfe4ddeab728a2056f2d5e7c737883522fa8d373eea8",
+  "labeled_rows_sent_to_app_or_proxy": false,
+  "limitations": [
+    "Calibration results select thresholds and are not independent final evidence.",
+    "All data is projected to one Juice Shop search profile; no app attribution is present.",
+    "Mendeley source lineage overlap with the frozen baseline's training data cannot be ruled out."
+  ],
+  "no_score": {
+    "empty_values_are_scoreable": true,
+    "invalid_or_missing_runtime_inputs_in_calibration": 0,
+    "staging_missing_or_over_limit_cases": "reused from pinned input handoff report"
+  },
+  "original_holdouts_opened": false,
+  "protocol": "xss-dev-calibration/v1",
+  "raw_values_logged": false,
+  "status": "DEVELOPMENT_COMPARISON_COMPLETE",
+  "threshold_selection": {
+    "acceptance_group_definition": "predeclared source groups carried from the prior failed benchmark; pattern-family scores are disclosed diagnostics, not a replacement group taxonomy",
+    "max_false_alerts": 1,
+    "minimum_qualifying_group_recall": 0.8,
+    "minimum_recall": 0.95,
+    "policy": "Within the benign false-alert budget, prefer all qualifying source groups >=80%, then higher overall recall, then fewer false alerts, then the higher threshold."
+  }
+}

@@ -1,0 +1,35 @@
+# Phase 5 standard installer follow-up — 2026-11-25
+
+**Verdict: PASS for the lab-only Juice Shop standard-installer integration and controlled Phase 5 gate.** The new pinned combined image passed the documented standard install/check path, real SQLi and XSS monitor-only alerts, benign input handoff, outage/recovery, and the disposable-recorder proxy-to-gate checks. The ten-category detection acceptance verdict is unchanged: the controlled integration result does not close the SQLi/XSS accuracy gates or the overall Phase 5 matrix.
+
+## Approved packaging patch and artifact
+
+The approved image-packaging patch adds the current gate-aware `demo.py`, its `gate.py` dependency, and `input_profiles.py` to the combined Juice Shop detector image. `scripts/onboard_compose.py` pins the resulting immutable tag and exact image ID. The frozen router, SQLi model artifacts/thresholds, XSS model/threshold, and B/A/B profile map were not changed.
+
+Build command:
+
+```powershell
+docker build --pull=false --file lab/Detector.JuiceShop.Dockerfile --tag purple-team/offline-ids:juice-shop-sqli-xss-v1-20261124-gate3 .
+docker image inspect purple-team/offline-ids:juice-shop-sqli-xss-v1-20261124-gate3 --format '{{.Id}}'
+```
+
+Expected and actual image ID: `sha256:0a780ec24886b1d1184c0b9705e7566b05cc2ed74c53116db1d5e9b6e3a28528`. The verified build log and source-content hashes are in [build output](build-verified-detector.txt) and [gate3 image hashes](gate3-image-content-hashes.json). The source checkout base image was `purple-team/offline-ids:v1-17914f353edfc958` (`sha256:444d5a13e9713bb8885cd6933d6b8c8e03ec23154bcb7da201999d5798093b29`). The source checkout base commit was `585a853dff45c21475fa375bf0bd27b6026ac834`; it had pre-existing/uncommitted work, so the image is identified by its image ID and listed content hashes, not by the commit alone.
+
+The old tag `purple-team/offline-ids:juice-shop-sqli-xss-v1-20261124` remains present with its historical ID `sha256:b5819ce4e768312593904bfd8ee970f5eea69344f03a7b48c56e37a8c3be3866`. It was not overwritten. The failed `gate1`/`gate2` tags were removed after their containers were gone; their build and diagnostic logs remain here.
+
+## Exit checks
+
+| Check | Expected | Actual | Evidence |
+| --- | --- | --- | --- |
+| Standard installer `inspect`, initial install, repeat install | Profile resolves to the pinned combined image; first install writes managed files and repeat is idempotent. | PASS. Initial install added 12 files; repeat added 0. Installed config names the `gate3` tag. | [Inspect](installer-inspect.txt) · [initial install](installer-install-gate3-pin.txt) · [repeat install](installer-install-gate3-repeat.txt) · [installed image config](installed-detector-config.json) |
+| Standard `check --ids --ids-alert-test --approved-sqli-fixture ...` | Monitor-only SQLi and XSS fixture decisions create redacted incidents; benign input, outage, recovery, and teardown checks pass. | PASS. The exact running detector ID matched gate3; `blocking_enabled=false`. SQLi B scored `0.882592759733467` against `0.35786529154200997`; XSS scored `0.8851886545276458` against `0.7574261506846934`. Both produced redacted `monitor_only` incidents. The app received benign requests, outage returned HTTP 200 with a health alert, recovery returned ready, and teardown/cleanup passed. No raw values were logged. | [Exact standard check output](standard-check-ids-fixture-alert-test-final.txt) · [redacted result summary](phase5-followup-results-summary.json) |
+| Input profile behavior through installed check | Juice Shop decoded search input reaches the router and XSS scorer under their frozen contracts; missing/empty/oversize behavior is visible. | PASS. Eight SQLi handoff cases and six XSS scored benign cases passed; SQLi empty/missing values used the router fallback to model A, while XSS missing/over-limit values no-scored. No XSS false alert occurred in this benign handoff set. | [Exact standard check output](standard-check-ids-fixture-alert-test-final.txt) · [input handoff summary](phase5-followup-results-summary.json) |
+| Real model decision through the normal isolated proxy to disposable recorder | With lab-only enforcement enabled for `PT-SQLI-001`, the unmodified model decision blocks before the backend. With enforcement off, the same decision alerts and forwards. | PASS for the Juice Shop query profile / branch B. Active: score `0.882592759733467`, threshold `0.35786529154200997`, source `offline_model`, HTTP 403, zero recorder calls, redacted incident. Monitor-only replay: HTTP 200, one recorder call, redacted incident. Fifteen benign/profile cases returned HTTP 200 in each mode, and ordinary search reached Juice Shop. Enforcement is off by default; only the disposable lab route was enrolled. | [Active result](final2-active-model-request.json) · [active incident](final2-active-incidents-redacted.json) · [monitor result](final2-monitor-model-request.json) · [monitor incident](final2-monitor-incidents-redacted.json) · [active controls](final2-active-benign-profiles.json) · [monitor controls](final2-monitor-benign-profiles.json) · [combined summary](final2-phase5-results-summary.json) |
+| Regression suite | Installer, detector, gate, profile, and existing coverage regressions pass. | PASS, 44/44. | [Unit test output](unittest-final.txt) |
+| Rollback and cleanup | Remove installer files and all run-scoped resources; keep the approved fixture out of evidence. | PASS. Installer rollback removed 12 files and retained none; scratch checkout is clean. All four named Compose projects have zero containers, networks, or volumes. Intermediate failed image tags were removed, the historical image remains, and gate3 remains pinned. An 84-file evidence scan found no fixture value; the temporary fixture was removed. | [Rollback](installer-rollback-final.txt) · [clean checkout](installer-checkout-post-rollback-status.json) · [Docker cleanup](docker-project-cleanup-final.json) · [fixture scan](raw-value-evidence-scan.json) |
+
+## Diagnosis and limits
+
+The first rebuilt tag failed startup because it omitted the input-profile dependency. The second packaged a stale gate module and forwarded the eligible model decision. The targeted packaging correction copied all current modules needed by the running detector. The final standard check and end-to-end proxy test then passed on gate3. These failed attempts are retained as diagnostic evidence; their local image tags were removed after cleanup.
+
+This verifies the standard installer integration for the Juice Shop profile. The new full request-to-gate test exercised branch B, which the Juice Shop query profile selects. It does not establish detector accuracy, change the controlled SQLi or XSS benchmark verdicts, or add app coverage for VAmPI/WordPress. The portable Phase 1 archive still contains the old combined detector ID and was not rebuilt under this lab-only authorization; it must not be treated as a bundle for the new installer pin. Live routing, publishing, production blocking, and Phase 6 were not started.

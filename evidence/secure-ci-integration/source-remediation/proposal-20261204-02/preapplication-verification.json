@@ -1,0 +1,32 @@
+{
+  "schema_version": "source-remediation-verification/v1",
+  "run_id": "proposal-20261204-02",
+  "proposal_revision": "80a1b339145c24e8f495e9e41173e75d07accee3",
+  "changed_paths": [
+    "Dockerfile",
+    "package.json",
+    "package-lock.json"
+  ],
+  "source_diff_only": true,
+  "workspace_patch_applied": false,
+  "express_routes_changed": false,
+  "local_ci": {
+    "unit": "passed",
+    "semgrep": "passed",
+    "secrets": "failed",
+    "compose": "passed",
+    "required": "failed"
+  },
+  "aggregate_exit_code": 1,
+  "secret_scan_finding": {
+    "path": "Dockerfile",
+    "line": 1,
+    "type": "Hex High Entropy String",
+    "manual_classification": "public OCI base-image digest, confirmed against the official Node image manifest",
+    "scanner_disposition": "blocked because the current allow rule recognizes only release-tool checksums"
+  },
+  "release_scan": "not run because the required aggregate failed",
+  "artifact_path": "not produced",
+  "staging": "not performed",
+  "holdout_access": "none"
+}

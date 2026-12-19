@@ -1,0 +1,30 @@
+{
+  "schema_version": "capstone-django-approved-stage-runtime-verification/v1",
+  "started_at_utc": "2026-12-04T20:34:53.5510189Z",
+  "elapsed_ms": 682,
+  "project": "secure-staging",
+  "app_container_id": "b1235b6f30fb",
+  "db_container_id": "0702b0aaad3f",
+  "expected_manifest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "running_image_id": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "running_image_reference": "purple-onboarding-django:release-f34a82c0caa9",
+  "image_identity_matches": true,
+  "app_health_status": "healthy",
+  "db_health_status": "healthy",
+  "app_port_bindings": "{}",
+  "db_port_bindings": "{}",
+  "no_published_ports": true,
+  "internal_network": true,
+  "health_exit_code": 0,
+  "health_output": "{\"body\": {\"postgres_ready\": true}, \"status\": 200}",
+  "pt_bac_script_sha256": "a39b2c2fa988ba7bfd968d50a0e483909e86b6c4d0891a4b7a67435001a7ab40",
+  "pt_bac_exit_code": 0,
+  "pt_bac_output": "Forbidden: /rest/basket/other\nForbidden: /rest/basket/own\n{\"finding_id\": \"PT-BAC-001\", \"operation\": \"basket.read\", \"passed\": true, \"results\": {\"alice_other\": 403, \"alice_own\": 200, \"bob_other\": 403, \"bob_own\": 200}, \"route\": \"/rest/basket/:id\"}",
+  "test_execution": "docker exec in staged app container",
+  "operator_actions": [
+    "Inspect the staged app and PostgreSQL container identities, health, port bindings, and project network.",
+    "Query the staged application healthz route and confirm PostgreSQL readiness.",
+    "Run an independent Django Client PT-BAC-001 retest for Alice and Bob using fixture-derived tokens."
+  ],
+  "result": "passed"
+}

@@ -1,0 +1,173 @@
+{
+  "schema_version": "secure-ci-hosted-runs/v1",
+  "repository": "ThiagoMicki1/capstone-secure-ci-integration-20261204",
+  "seed_main_revision": "a20d961d03ff0d7e44d688a8aadaa7b9bd564853",
+  "pr1": {
+    "number": 1,
+    "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/pull/1",
+    "draft": true,
+    "merged": false,
+    "head": "0990f5a9e300ec44e1d70ed092a09ee9312d91ca",
+    "tested_revision": "cd3e09f0e340d7e9c69da7e9abf993ed5fa62a54",
+    "run_id": 47292017371,
+    "run_url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47292017371",
+    "event": "pull_request",
+    "conclusion": "success",
+    "jobs": [
+      {
+        "name": "unit",
+        "conclusion": "success"
+      },
+      {
+        "name": "compose",
+        "conclusion": "success"
+      },
+      {
+        "name": "secrets",
+        "conclusion": "success"
+      },
+      {
+        "name": "semgrep",
+        "conclusion": "success"
+      },
+      {
+        "name": "required",
+        "conclusion": "success"
+      }
+    ],
+    "artifacts": [
+      {
+        "name": "security-ci-unit-cd3e09f0e340d7e9c69da7e9abf993ed5fa62a54",
+        "id": 15820356831,
+        "size_in_bytes": 392,
+        "created_at": "2026-12-04T07:47:30Z",
+        "report": "evidence\\secure-ci-integration\\hosted\\pr-1-patched\\security-ci-unit-cd3e09f0e340d7e9c69da7e9abf993ed5fa62a54\\unit.json",
+        "report_sha256": "7ddd168d6c54fbca38fb553e68d7ec357ecf4feb55a57b38cd66c7bb78f348d8",
+        "result": "passed",
+        "revision": "cd3e09f0e340d7e9c69da7e9abf993ed5fa62a54",
+        "pull_request_head": "0990f5a9e300ec44e1d70ed092a09ee9312d91ca"
+      },
+      {
+        "name": "security-ci-secrets-cd3e09f0e340d7e9c69da7e9abf993ed5fa62a54",
+        "id": 15820326868,
+        "size_in_bytes": 539,
+        "created_at": "2026-12-04T07:47:23Z",
+        "report": "evidence\\secure-ci-integration\\hosted\\pr-1-patched\\security-ci-secrets-cd3e09f0e340d7e9c69da7e9abf993ed5fa62a54\\secrets.json",
+        "report_sha256": "c1960706fdc5a14709fb1cbd878beb3fc1f5dd54aba7ecec77f0ba8f1e8a2c64",
+        "result": "passed",
+        "revision": "cd3e09f0e340d7e9c69da7e9abf993ed5fa62a54",
+        "pull_request_head": "0990f5a9e300ec44e1d70ed092a09ee9312d91ca"
+      },
+      {
+        "name": "security-ci-semgrep-cd3e09f0e340d7e9c69da7e9abf993ed5fa62a54",
+        "id": 15820182573,
+        "size_in_bytes": 447,
+        "created_at": "2026-12-04T07:47:35Z",
+        "report": "evidence\\secure-ci-integration\\hosted\\pr-1-patched\\security-ci-semgrep-cd3e09f0e340d7e9c69da7e9abf993ed5fa62a54\\semgrep.json",
+        "report_sha256": "d7c600986a420b971fb48b7aa447d9ffe172f252541642eb9c99ab5d0bbf6dfa",
+        "result": "passed",
+        "revision": "cd3e09f0e340d7e9c69da7e9abf993ed5fa62a54",
+        "pull_request_head": "0990f5a9e300ec44e1d70ed092a09ee9312d91ca"
+      },
+      {
+        "name": "security-ci-compose-cd3e09f0e340d7e9c69da7e9abf993ed5fa62a54",
+        "id": 15819434495,
+        "size_in_bytes": 395,
+        "created_at": "2026-12-04T07:47:27Z",
+        "report": "evidence\\secure-ci-integration\\hosted\\pr-1-patched\\security-ci-compose-cd3e09f0e340d7e9c69da7e9abf993ed5fa62a54\\compose.json",
+        "report_sha256": "6e20249908aba6f1963c85e77d737faf9165cf47d8ea4c4695b12f6a6cb163b7",
+        "result": "passed",
+        "revision": "cd3e09f0e340d7e9c69da7e9abf993ed5fa62a54",
+        "pull_request_head": "0990f5a9e300ec44e1d70ed092a09ee9312d91ca"
+      }
+    ]
+  },
+  "pr2": {
+    "number": 2,
+    "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/pull/2",
+    "draft": true,
+    "merged": false,
+    "head": "d4862c1d18b545e8b84347eaffaafd3b0cd29191",
+    "tested_revision": "2bb103c3601b5704299e077c288a47e46a7d4df3",
+    "run_id": 47292833201,
+    "run_url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47292833201",
+    "event": "pull_request",
+    "conclusion": "failure",
+    "expected_negative": "unit failure due intentionally changed health assertion",
+    "jobs": [
+      {
+        "name": "unit",
+        "conclusion": "failure"
+      },
+      {
+        "name": "compose",
+        "conclusion": "success"
+      },
+      {
+        "name": "secrets",
+        "conclusion": "success"
+      },
+      {
+        "name": "semgrep",
+        "conclusion": "success"
+      },
+      {
+        "name": "required",
+        "conclusion": "failure"
+      }
+    ],
+    "artifacts": [
+      {
+        "name": "security-ci-secrets-2bb103c3601b5704299e077c288a47e46a7d4df3",
+        "id": 15821110480,
+        "size_in_bytes": 541,
+        "created_at": "2026-12-04T07:53:22Z",
+        "report": "evidence\\secure-ci-integration\\hosted\\pr-2-patched\\security-ci-secrets-2bb103c3601b5704299e077c288a47e46a7d4df3\\secrets.json",
+        "report_sha256": "c112321d177b044589567e7e3b43ef6a91c9499f1c23f38ab43ea624eb2f813e",
+        "result": "passed",
+        "revision": "2bb103c3601b5704299e077c288a47e46a7d4df3",
+        "pull_request_head": "d4862c1d18b545e8b84347eaffaafd3b0cd29191"
+      },
+      {
+        "name": "security-ci-compose-2bb103c3601b5704299e077c288a47e46a7d4df3",
+        "id": 15820169168,
+        "size_in_bytes": 396,
+        "created_at": "2026-12-04T07:53:22Z",
+        "report": "evidence\\secure-ci-integration\\hosted\\pr-2-patched\\security-ci-compose-2bb103c3601b5704299e077c288a47e46a7d4df3\\compose.json",
+        "report_sha256": "428841e8b8ad778899fe2d6e3dc88ec21a36f420eb7b9209a931402e6e95e913",
+        "result": "passed",
+        "revision": "2bb103c3601b5704299e077c288a47e46a7d4df3",
+        "pull_request_head": "d4862c1d18b545e8b84347eaffaafd3b0cd29191"
+      },
+      {
+        "name": "security-ci-semgrep-2bb103c3601b5704299e077c288a47e46a7d4df3",
+        "id": 15820099506,
+        "size_in_bytes": 448,
+        "created_at": "2026-12-04T07:53:40Z",
+        "report": "evidence\\secure-ci-integration\\hosted\\pr-2-patched\\security-ci-semgrep-2bb103c3601b5704299e077c288a47e46a7d4df3\\semgrep.json",
+        "report_sha256": "04a7f5aa19f94cebe5eef736b40d3edc55cee9cf91360f58b72c6d5e9de53144",
+        "result": "passed",
+        "revision": "2bb103c3601b5704299e077c288a47e46a7d4df3",
+        "pull_request_head": "d4862c1d18b545e8b84347eaffaafd3b0cd29191"
+      },
+      {
+        "name": "security-ci-unit-2bb103c3601b5704299e077c288a47e46a7d4df3",
+        "id": 15820069582,
+        "size_in_bytes": 393,
+        "created_at": "2026-12-04T07:53:29Z",
+        "report": "evidence\\secure-ci-integration\\hosted\\pr-2-patched\\security-ci-unit-2bb103c3601b5704299e077c288a47e46a7d4df3\\unit.json",
+        "report_sha256": "264638fec79fc51cdd6f4dd4e9925c44ca9f37d390b21067057dda9a4848daa7",
+        "result": "failed",
+        "revision": "2bb103c3601b5704299e077c288a47e46a7d4df3",
+        "pull_request_head": "d4862c1d18b545e8b84347eaffaafd3b0cd29191"
+      }
+    ]
+  },
+  "restrictions": {
+    "merged": false,
+    "trusted_release_run": "not authorized or run",
+    "repository_settings_changed": false,
+    "holdout_access": "none"
+  },
+  "snapshot_status": "historical snapshot; superseded by hosted/current-runs-audit.json"
+}

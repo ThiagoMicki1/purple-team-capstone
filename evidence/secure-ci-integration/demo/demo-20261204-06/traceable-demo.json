@@ -1,0 +1,262 @@
+{
+  "schema_version": "secure-ci-traceable-demo/v1",
+  "run_id": "demo-20261204-06",
+  "status": "local_flow_complete_hosted_ci_passed_release_held",
+  "recorded_at_utc": "2026-12-04T09:25:00Z",
+  "note": "Post-stage addendum to verification.json, which records onboarding/release-time state. This file joins later approved staging, retest, gate, monitoring, cleanup and current hosted results without rewriting the original run record.",
+  "onboarding": {
+    "entry": "normal repository onboarding",
+    "base_revision": "4516e3a3789bd4527184dd2815b323e7e3825d79",
+    "proposal_digest": "1555536313069db92360db91d38c26c4912147ec1327fc7eb3432f0c4f718961",
+    "approved_paths": [
+      ".github/workflows/security-ci.yml",
+      ".github/workflows/security-release.yml",
+      "ci/compose.ci.yaml",
+      "ci/secure_release.py",
+      "ci/security_ci.py",
+      "ci/security-policy.json",
+      "ci/semgrep.yml"
+    ],
+    "simulated_fixture_owner_approval": true,
+    "installed_files": 7,
+    "reapply_files": 0,
+    "installed_revision": "cda5defb4b6bc6efe2da92c156fff2b526c788de",
+    "evidence": "demo/demo-20261204-06/install-record.json"
+  },
+  "source_remediation": {
+    "approved_three_file_diff": "source-remediation/proposal-20261204-02/source-remediation.diff",
+    "approved_three_file_diff_sha256": "939362f2ec1172207e48049ab66996bd9ea5dd15009f89461a9fcea8a11c3d93",
+    "followup_dockerfile_patch": "source-remediation/proposal-20261204-02/dockerfile-refresh.patch",
+    "followup_dockerfile_patch_sha256": "c59c2fc5b99658df27803f1072690c3b47818089401f45ca7e9a60e84004492d",
+    "dockerfile_sha256": "45310377dbe50b35da01cfa59e574877f279e84887e59cd2d341714dcbc442fe",
+    "package_json_sha256": "ce05f01206862f986487457b9bfd80b08b97813f4893dc921b9f800e0743ba18",
+    "package_lock_sha256": "9663d07b5b52ffbc0f3e5482de88fc86e834639355fe7b63a45e02fdd239bcc6",
+    "express_version": "5.3.0",
+    "routes_unchanged": true,
+    "base_refresh_diagnostic": {
+      "health_test": "passed",
+      "grype_severity_counts": {
+        "Medium": 3
+      },
+      "build": "passed",
+      "grype_report": "evidence\\secure-ci-integration\\source-remediation\\proposal-20261204-02\\patched-image-diagnostic-grype.json",
+      "dockerfile_patch_check": "git apply --check passed"
+    }
+  },
+  "local_ci": {
+    "unit": "passed",
+    "semgrep": "passed",
+    "secrets": "passed",
+    "compose": "passed",
+    "required": "passed",
+    "release_decision": "eligible",
+    "severity_counts": {
+      "Critical": 0,
+      "High": 0,
+      "Low": 0,
+      "Medium": 3,
+      "Negligible": 0,
+      "Unknown": 0
+    },
+    "release_record_sha256": "0fec455d64d70d8a99dcc694ba4ef764ca37d4045183e3d6ac913251d0da2e6a"
+  },
+  "exact_release": {
+    "repository_id": "local:capstone-secure-ci-demo-20261204-06",
+    "source_revision": "cda5defb4b6bc6efe2da92c156fff2b526c788de",
+    "release_digest": "18ce41dd382bd3f22bcae3407bb898eb32abf8faf0653f8edc229b4671fc14fb",
+    "image_manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+    "image_config_digest": "sha256:8d26e5befd83b8ee15dd15fc7ddb2d25e82e8f7b63e8b337628a50aa37b39d96",
+    "archive_sha256": "3dbf4507250f27398c898d6892ac591a5540ee2ced1348a0ce84df99254e45b9",
+    "local_archive": "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\demo-20261204-06\\candidate.oci.tar",
+    "approval": "explicit user approval recorded",
+    "approval_record": "demo/demo-20261204-06/promotion-approval.json"
+  },
+  "staging": {
+    "environment": "secure-staging",
+    "state_at_verification": "running",
+    "expected_manifest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+    "running_manifest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+    "health_check": "passed",
+    "defensive_test": "passed",
+    "staging_record_sha256": "3f1f191fa775ac409dedf0d8d5defb71094462e643f7274677bd53b2493a65ea",
+    "evidence": "demo/demo-20261204-06/staging/staging-record.json"
+  },
+  "finding_retest": {
+    "finding": "PT-BAC-001",
+    "route": "/rest/basket/:id",
+    "operation": "basket.read",
+    "results": {
+      "alice_own": 200,
+      "alice_other": 403,
+      "bob_own": 200,
+      "bob_other": 403
+    },
+    "passed": true,
+    "report_sha256": "d4d7404b08985d2811d784abcfd1066837817f3ef5c4576997412ff678399faa",
+    "test_script_sha256": "a2f8e9c7bbadcec443e141ba0fae72242367a71edf9daca52b0de6b9feb95abe",
+    "image_identity_verified": true,
+    "image_manifest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+    "index": "demo/demo-20261204-06/pt-bac-001-retest.index.json"
+  },
+  "gate_retirement": {
+    "finding": "PT-BAC-001",
+    "approval": "explicit user approval recorded",
+    "activation_approval": "demo/demo-20261204-06/secure-ci-retirement/gate-activation-approval.json",
+    "trusted_path": "secure-ci",
+    "patch_sha256": "b7f465f7d38f1d2a1692b4635213748ff0a4e41e272390110f50ccdb20c6d5fc",
+    "focused_test": "passed",
+    "test_output": "demo/demo-20261204-06/secure-ci-retirement/gate-patch-test.txt",
+    "before": "IDS",
+    "active": "active",
+    "after": "retired/IDS",
+    "only_changed_finding": "PT-BAC-001",
+    "scope_audit": "demo/demo-20261204-06/secure-ci-retirement/gate-state-scope-audit.json"
+  },
+  "monitoring": {
+    "response_status": 403,
+    "ids_status": 204,
+    "incident_count": 1,
+    "incident_id": "0917d2af32c7479488f17a9ebfada427",
+    "finding": "PT-BAC-001",
+    "gate_mode": "ids",
+    "redaction_audit": "passed",
+    "unsafe_fields_present": false,
+    "evidence": "demo/demo-20261204-06/secure-ci-retirement/ids-incident-redaction-audit.json"
+  },
+  "cleanup": {
+    "result": "passed",
+    "remaining_containers": [],
+    "remaining_staging_networks": [],
+    "gate_state_retained": true,
+    "incident_retained": true,
+    "evidence": "demo/demo-20261204-06/secure-ci-retirement/cleanup-record.json"
+  },
+  "hosted": {
+    "repository": "ThiagoMicki1/capstone-secure-ci-integration-20261204",
+    "current_run_audit": "hosted/current-runs-audit.json",
+    "positive_pr": {
+      "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/pull/1",
+      "head": "3e5fb8af2c97e35bb7f12dd7c2a895e651cf51be",
+      "tested_revision": "7b632317f5663c5dc89409bfd47833ec9e20207d",
+      "run_id": 47299211521,
+      "run_url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47299211521",
+      "result": "passed",
+      "jobs": [
+        {
+          "conclusion": "success",
+          "name": "unit"
+        },
+        {
+          "conclusion": "success",
+          "name": "compose"
+        },
+        {
+          "conclusion": "success",
+          "name": "secrets"
+        },
+        {
+          "conclusion": "success",
+          "name": "semgrep"
+        },
+        {
+          "conclusion": "success",
+          "name": "required"
+        }
+      ]
+    },
+    "negative_control_pr": {
+      "number": 2,
+      "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/pull/2",
+      "state": "OPEN",
+      "draft": true,
+      "head": "d4862c1d18b545e8b84347eaffaafd3b0cd29191",
+      "run_id": 47292833201,
+      "run_url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47292833201",
+      "expected": "intentional unit assertion and required aggregate failure"
+    },
+    "trusted_release_run": {
+      "id": 47305778056,
+      "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47305778056",
+      "event": "push",
+      "commit": "cd61626b35f8e2cc76b132954da53496f9746a06",
+      "conclusion": "failure",
+      "decision": "held",
+      "release_digest": "f3fbf95437ce2aeab8a11270fc95520ff86bc7f232b8efd962ae686d9c0c15cb",
+      "build": "failed",
+      "image_test": "failed",
+      "grype_database": "unavailable",
+      "oci_image_produced": false,
+      "artifact_id": 15824904413,
+      "artifact_sha256": "sha256:16e8795759bf7c2cf264ee4fd20eb4cc4cab5320d508f4e8905a4e8a3ea99b4d",
+      "diagnostics": {
+        "grype_db_status": {
+          "failure_class": "database_metadata_unavailable",
+          "exit_code": 1
+        },
+        "docker_build": {
+          "exit_code": 1,
+          "build_step": null,
+          "failure_class": "build_failed"
+        }
+      },
+      "evidence": "hosted/trusted-release-run-03.json",
+      "prior_build_failures": 2
+    },
+    "merged": true,
+    "hosted_seed_pre_remediation_fixture": false,
+    "source_patch_pr": {
+      "number": 3,
+      "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/pull/3",
+      "state": "MERGED",
+      "commit": "0c51743fb6453f04ef7066e1123588d004181d6c",
+      "files": [
+        "Dockerfile",
+        "package.json",
+        "package-lock.json"
+      ]
+    },
+    "ci_pr": {
+      "number": 1,
+      "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/pull/1",
+      "state": "MERGED",
+      "commit": "8fcf49c06517ae4632693abf2a64460fa8197344",
+      "fresh_check_run": 47299211521,
+      "fresh_check_result": "success",
+      "main_push_run": 47299367201,
+      "main_push_result": "success",
+      "latest_main_push_run": 47305778336,
+      "latest_main_push_commit": "cd61626b35f8e2cc76b132954da53496f9746a06",
+      "latest_main_push_result": "success"
+    },
+    "workflow_fix_pr": {
+      "number": 4,
+      "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/pull/4",
+      "state": "MERGED",
+      "commit": "90e822d690ad82c8b08590652ef9dd1f9457f524",
+      "run_id": 47303004092,
+      "run_result": "success"
+    },
+    "diagnostic_patch_pr": {
+      "number": 5,
+      "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/pull/5",
+      "state": "MERGED",
+      "head": "b29bc1b7520adff0148927a4feb11740aedef542",
+      "commit": "cd61626b35f8e2cc76b132954da53496f9746a06",
+      "changed_files": [
+        "ci/secure_release.py"
+      ],
+      "pr_run_ids": [
+        47305597124,
+        47305605268
+      ],
+      "both_pr_runs": "passed"
+    },
+    "fixture_source_identity": "hosted/fixture-source-identity.json",
+    "local_build_reproduction": "hosted/local-build-reproduction.json",
+    "hosted_staging": "not performed: the trusted release produced no OCI image and no eligible release",
+    "repository_settings_changed": false,
+    "production_deployment": false,
+    "registry_push": false
+  },
+  "holdout_access": "none"
+}

@@ -1,0 +1,11 @@
+Attempted read-only scorer invocation without an explicit detector module path:
+docker run --rm --network none --read-only --tmpfs /tmp --mount <eval JSONL>:/eval/phase5-sqli-xss-eval-v1.jsonl:ro --mount <scorer>:/evidence/score_phase5_eval.py:ro --workdir /protection --entrypoint python sha256:e0537cf92a25197c96456f4c6ffee0579889ed3ac67de670fd10dd544dffce83 -B /evidence/score_phase5_eval.py
+
+Expected: import the detector runtime and score the frozen rows.
+Actual: exit 1 before scoring.
+Traceback (most recent call last):
+  File "/evidence/score_phase5_eval.py", line 8, in <module>
+    import runtime
+ModuleNotFoundError: No module named 'runtime'
+
+Diagnosis: the image exposes the runtime under /runtime and /protection; the mounted script was invoked from /evidence. Corrected rerun supplied PYTHONPATH=/runtime:/protection and passed with output identical to the first frozen score report.

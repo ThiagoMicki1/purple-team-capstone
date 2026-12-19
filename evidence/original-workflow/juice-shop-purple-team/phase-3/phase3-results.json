@@ -1,0 +1,102 @@
+{
+    "phase":  3,
+    "target":  "OWASP Juice Shop Purple Team",
+    "start_revision":  "cd62d99b6e7502126d145a02b72b4d154e6b3bf3",
+    "tested_revision":  "9df9ee38fbd97ac6fb8bbfda9f13388d9a5abff4",
+    "running_image":  {
+                          "tag":  "juice-shop-purple-team:phase2-9df9ee38",
+                          "expected_image_id":  "sha256:6fa80d5d31a3802d0182371ed6daac407555159577c29d23986dc623ca90472d",
+                          "actual_running_image_id":  "sha256:6fa80d5d31a3802d0182371ed6daac407555159577c29d23986dc623ca90472d",
+                          "revision_label":  "9df9ee38fbd97ac6fb8bbfda9f13388d9a5abff4",
+                          "host_verified":  true
+                      },
+    "source_findings":  [
+                            {
+                                "finding_id":  "JS-LOGIN-SQLI-001",
+                                "label":  "source finding",
+                                "boundary":  "routes/login.ts -\u003e models.sequelize.query",
+                                "evidence":  "phase2/defensive-retest.json"
+                            },
+                            {
+                                "finding_id":  "JS-SEARCH-XSS-001",
+                                "label":  "source finding",
+                                "boundary":  "Angular search result rendering",
+                                "evidence":  "phase2/defensive-retest.json"
+                            }
+                        ],
+    "defensive_regression_results":  [
+                                         {
+                                             "finding_id":  "JS-LOGIN-SQLI-001",
+                                             "label":  "defensive regression result",
+                                             "before_exit_code":  1,
+                                             "after_exit_code":  0,
+                                             "result":  "1 passing; SQL uses $email and $password, bind object contains email and existing password hash, ordinary unauthenticated result remains 401"
+                                         },
+                                         {
+                                             "finding_id":  "JS-SEARCH-XSS-001",
+                                             "label":  "defensive regression result",
+                                             "before_exit_code":  1,
+                                             "after_exit_code":  0,
+                                             "result":  "25 of 25 passed; inert markup is displayed as text and the query bypass is not called"
+                                         }
+                                     ],
+    "simulated_detector_decisions":  {
+                                         "pr_pass_control":  "simulated_pr_pass backed by local Phase 2 regression evidence",
+                                         "pr_pass_left_login_gate_active":  true,
+                                         "after_pr_both_gates_active":  true,
+                                         "after_retest_login_mode":  "retired (IDS)",
+                                         "login_finding_moves_to_ids":  true,
+                                         "search_finding_remains_gated":  true,
+                                         "alert_source":  "controlled_lab",
+                                         "ids_alert_incident_id":  "beb9db97e7304c798b0d9806f77ae716"
+                                     },
+    "proxy_http_results":  {
+                               "ordinary_root":  200,
+                               "before_retest_login_gate":  403,
+                               "before_retest_search_gate":  403,
+                               "after_retest_login_forwarded_to_app":  401,
+                               "after_retest_search_eligible_gate":  403,
+                               "after_retest_search_benign":  200
+                           },
+    "incidents":  {
+                      "count":  3,
+                      "saved":  "ids-incidents.json",
+                      "ids_alert":  {
+                                        "evidence":  {
+                                                         "classification":  [
+                                                                                "sqli"
+                                                                            ],
+                                                         "disposition":  "forwarded",
+                                                         "event":  "detector_alert",
+                                                         "finding_id":  "JS-LOGIN-SQLI-001",
+                                                         "model_version":  "v1-17914f353edfc958",
+                                                         "reason":  "simulated_ids_alert",
+                                                         "route":  "/rest/user/login",
+                                                         "source":  "controlled_lab"
+                                                     },
+                                        "history":  [
+
+                                                    ],
+                                        "id":  "beb9db97e7304c798b0d9806f77ae716",
+                                        "status":  "open"
+                                    }
+                  },
+    "cleanup":  {
+                    "command":  "docker compose down --volumes --remove-orphans",
+                    "project":  "juice-shop-phase3-20261118",
+                    "containers_remaining":  [
+
+                                             ],
+                    "networks_remaining":  [
+
+                                           ],
+                    "volumes_remaining":  [
+
+                                          ],
+                    "successful":  true
+                },
+    "hosted_ci":  {
+                      "github_actions_enabled":  false,
+                      "hosted_pr_run":  "not performed; separate approval required by task instructions"
+                  }
+}

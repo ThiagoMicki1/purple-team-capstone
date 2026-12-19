@@ -1,0 +1,62 @@
+{
+  "advisory_id": "CVE-2025-60876",
+  "changed_findings": [
+    "DEP-c06e147b6f64f7b72639"
+  ],
+  "closure": {
+    "path": "closure.json",
+    "sha256": "a31e7a8b93bf978f247e5b051c2e6519720fbff51dbb8501648d542833a65c8c"
+  },
+  "expected": "fresh pinned Grype scan and exact-image independent retest close only the intended isolated finding",
+  "finding_id": "DEP-c06e147b6f64f7b72639",
+  "finding_state_after_sha256": "4dfce14d292b241f40dc3c2796a993933f0f90bb765e9fff4946a32f33cd626d",
+  "finding_state_before_sha256": "18ade0bb2f3014c33c76992d81cbd1004be8935daa4d93c2493e7c4b445cb2b6",
+  "finding_status_after": "closed",
+  "observed": {
+    "advisory_id": "CVE-2025-60876",
+    "closed_at_utc": "2026-12-04T22:32:28.582294+00:00",
+    "finding_id": "DEP-c06e147b6f64f7b72639",
+    "output": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-manual-passing-retest-20261204-01\\attempt-01\\closure.json",
+    "pt_bac_001_retest": {
+      "finding_id": "PT-BAC-001",
+      "image_manifest_digest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+      "passed": true,
+      "project": "capstone-express-manual-passing-retest-20261204-01",
+      "results": {
+        "alice_other": 403,
+        "alice_own": 200,
+        "bob_other": 403,
+        "bob_own": 200
+      }
+    },
+    "replacement_deployment_id": "2400b10917cb1e8fa57edf608ca365c90d5590ce1beeaaeb9a5575b97f67daeb",
+    "replacement_image_manifest_digest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+    "replacement_release_digest": "77c9fa96769d87f8279a61e9d723a48be641c5eaa12eebd84d65778dcfaf0269",
+    "replacement_scan_id": "0c8fa13321ec4d59be70cd1c0e4c7df5",
+    "result": "closed",
+    "retest_sha256": "322f389d49542ab89574839a1a26121c341dc781546af671a9a627ed1a31fbc8",
+    "scan_output": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-manual-passing-retest-20261204-01\\attempt-01\\replacement-grype-scan.json",
+    "schema_version": "capstone-sbom-closure/v1"
+  },
+  "passed": true,
+  "scan": {
+    "database": {
+      "age_hours": 16.175,
+      "built_at_utc": "2026-12-04T06:21:49+00:00",
+      "schema": 6,
+      "valid": true,
+      "version": "v6.1.10"
+    },
+    "match_count": 0,
+    "path": "replacement-grype-scan.json",
+    "scanner": {
+      "expected_version": "0.121.3",
+      "name": "Grype",
+      "version": "0.121.3"
+    },
+    "sha256": "55659f672581fd8f7cb2ab779b4a7f566337f81698d21e98b1979705b4a315ab",
+    "source": "grype",
+    "target_advisory_absent": true
+  },
+  "schema_version": "capstone-passing-retest-compose-trial/v1"
+}

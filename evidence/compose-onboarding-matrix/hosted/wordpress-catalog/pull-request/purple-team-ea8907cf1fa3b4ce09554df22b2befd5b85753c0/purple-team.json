@@ -1,0 +1,69 @@
+{
+  "blocking_enabled": false,
+  "blocking_readiness": "not_assessed",
+  "catalog_response": {
+    "expected_contains": [
+      "purple-team-sample",
+      "Purple Team Sample Catalog",
+      "Notebook",
+      "Desk Lamp",
+      "Water Bottle"
+    ],
+    "http_status": 200,
+    "matched_contains": [
+      "purple-team-sample",
+      "Purple Team Sample Catalog",
+      "Notebook",
+      "Desk Lamp",
+      "Water Bottle"
+    ],
+    "passed": true,
+    "response_sha256": "03cbb90f95e129ce3d41eca54c7aa690d559ae5fe94a9a7f5fb029b0c2cb3dc6",
+    "route": "/wp-json/wp/v2/posts?slug=purple-team-sample"
+  },
+  "ci": "workflow_installed",
+  "ci_checkout_verified": true,
+  "cleanup": {
+    "containers_remaining": [],
+    "expected_volumes": [
+      "purple-9f937f1676f7_wordpress-db",
+      "purple-9f937f1676f7_wordpress-files"
+    ],
+    "networks_remaining": [],
+    "passed": true,
+    "project": "purple-9f937f1676f7",
+    "volumes_before_teardown": [
+      "purple-9f937f1676f7_wordpress-db",
+      "purple-9f937f1676f7_wordpress-files"
+    ],
+    "volumes_remaining": []
+  },
+  "compose_sha256": "383ec9371bb929381715bd03d375f544899a3a9ce575c71966f687aac5ae2a83",
+  "defensive_checks": "passed",
+  "defensive_image": {
+    "expected_image_id": "sha256:536b5134075f2e11854435e024df9560b12514206a18ddd93270508cf967aeff",
+    "image": "purple-team/local/wordpress-seed:lab",
+    "image_id": "sha256:536b5134075f2e11854435e024df9560b12514206a18ddd93270508cf967aeff",
+    "image_id_verified": true,
+    "service": "seed"
+  },
+  "expected_image_id": "sha256:9cca8365f176312e0d99b1869d675d8cd61ec2ca694203ce20059cc60fa14fe3",
+  "health": "/wp-json/catalog/v1/health",
+  "http_status": 200,
+  "image_id_verified": true,
+  "isolated_bridges": [
+    "origin",
+    "edge"
+  ],
+  "isolated_startup": true,
+  "live_status": "prelaunch",
+  "monitoring_mode": "not_enabled",
+  "monitoring_readiness": "not_assessed",
+  "passed": true,
+  "port": 80,
+  "proxy_access": true,
+  "revision": "ea8907cf1fa3b4ce09554df22b2befd5b85753c0",
+  "running_image_id": "sha256:9cca8365f176312e0d99b1869d675d8cd61ec2ca694203ce20059cc60fa14fe3",
+  "service": "web",
+  "teardown": true
+}

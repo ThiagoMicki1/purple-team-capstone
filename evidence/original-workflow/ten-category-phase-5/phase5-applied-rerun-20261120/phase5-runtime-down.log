@@ -1,0 +1,17 @@
+Command: docker compose --project-name capstone-p5-sqli-xss-57ffbd0 -f lab/compose.yaml -f lab/compose.ids.yaml -f lab/compose.phase4.yaml -f lab/compose.isolated.yaml -f lab/compose.checks.yaml -f evidence/original-workflow/ten-category-phase-5/phase5-applied-rerun-20261120/phase5-runtime-compose-overlay.yaml down --volumes --remove-orphans
+ Container capstone-p5-sqli-xss-57ffbd0-detector-1 Stopping 
+ Container capstone-p5-sqli-xss-57ffbd0-app-1 Stopping 
+ Container capstone-p5-sqli-xss-57ffbd0-app-1 Stopped 
+ Container capstone-p5-sqli-xss-57ffbd0-app-1 Removing 
+ Container capstone-p5-sqli-xss-57ffbd0-app-1 Removed 
+ Container capstone-p5-sqli-xss-57ffbd0-detector-1 Stopped 
+ Container capstone-p5-sqli-xss-57ffbd0-detector-1 Removing 
+ Container capstone-p5-sqli-xss-57ffbd0-detector-1 Removed 
+ Network capstone-p5-sqli-xss-57ffbd0_edge Removing 
+ Network capstone-p5-sqli-xss-57ffbd0_app-events Removing 
+ Volume capstone-p5-sqli-xss-57ffbd0_ids-state Removing 
+ Network capstone-p5-sqli-xss-57ffbd0_origin Removing 
+ Volume capstone-p5-sqli-xss-57ffbd0_ids-state Removed 
+ Network capstone-p5-sqli-xss-57ffbd0_edge Removed 
+ Network capstone-p5-sqli-xss-57ffbd0_app-events Removed 
+ Network capstone-p5-sqli-xss-57ffbd0_origin Removed 

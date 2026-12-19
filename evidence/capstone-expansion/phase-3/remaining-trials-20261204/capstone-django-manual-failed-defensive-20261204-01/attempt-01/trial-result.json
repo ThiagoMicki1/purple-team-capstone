@@ -1,0 +1,77 @@
+{
+  "app": "django",
+  "approval_request_sha256": "a417ddff4a31118b5791c9948519bee1d574f69f92484dd7111a1e58234bfb09",
+  "approval_timestamp_semantics": "recorded receipt time; chat message timestamp is not exposed",
+  "archive_sha256": "fd8fb0a4165ffbd6fc698af14df70f00f0ce57fa7b9094c17561107b2585d9a7",
+  "case": "failed_defensive_test",
+  "completed_at_utc": "2026-12-04T22:31:28.719728+00:00",
+  "compose_sha256": "e1ff176815ada30ea8496033e3e99cfa4a3e9bc7afbe5110b8141f612d49a501",
+  "expected": "controlled defensive service exits nonzero; workflow holds and cleans the isolated project; no successful staging record or finding closure",
+  "failure_injection_patch_applied_to_temporary_runner": true,
+  "failure_injection_patch_sha256": "8ca31c067efe60152bbaa017346b33c5e2ded8009292725463b1dbbd569f6430",
+  "fixture_secret_stored": false,
+  "fixture_secrets_stored": false,
+  "health": {
+    "exit_code": 0,
+    "output": "{\"status\": 200, \"postgres_ready\": true}",
+    "passed": true
+  },
+  "image_manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "method": "manual",
+  "observed": {
+    "case_passed": true,
+    "closure_created": false,
+    "decision": "held after controlled defensive failure",
+    "defensive_exit_code": 1,
+    "finding_state_changed": false,
+    "pt_bac_passed": true
+  },
+  "operator_actions": [
+    "Verify exact approved release, request, archive, policy and image bindings.",
+    "Generate and render the isolated Compose configuration.",
+    "Load the approved OCI archive and verify its image identity.",
+    "Start the app and database without published ports.",
+    "Verify running manifest and application health.",
+    "Run the defensive Compose service.",
+    "Run the independent same-image PT-BAC-001 check with network mode none.",
+    "Exercise the case-specific finding gate.",
+    "Tear down and verify zero project containers, networks and volumes."
+  ],
+  "owner_approval_sha256": "fea6bdf77b301f4e03dc112e7c176400bb9ee63a6d5478cecf79dbf74b75e555",
+  "passed": true,
+  "project": "capstone-django-manual-failed-defensive-20261204-01",
+  "pt_bac_retest_path": "pt-bac-001-retest.json",
+  "pt_bac_retest_sha256": "09325bdacddd5d4342d089de6f67d5bd26160c7ab7a2b1e899ea4f550b9281bf",
+  "pt_bac_script_sha256": "f191c38795198e3665f675c701bc7a6b6047dadd1c141db565cd430f9d257666",
+  "release_digest": "f9968399fa4f14f157b3d076648932076d0348bc7d6cf012e9c5ca661141e4b9",
+  "release_record_sha256": "f5f32812ca6594e39cadeb3936bed2cc1ab82d0615f87b89fa5287d84245dc92",
+  "runner_copy_removed": true,
+  "runner_sha256": "b1a189dd4a100e33f4e3c653c3636854d80acaaf0eaab4fea8688bc92f8c43a5",
+  "running_container_id": "d591de48c3dff2ba67417da52b1469d96e0b86c385c514f8e6566f4c0667d12c",
+  "running_image_id": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "schema_version": "capstone-approved-comparison-trial/v1",
+  "source_revision": "f34a82c0caa9d6a7afe732d2a48b7a6ee27fd24e",
+  "source_runner_sha256": "719d46af9959a8aa8aed452570055b3db8af134a9b7099fb9ce52ab70bbd3102",
+  "stage": {
+    "defensive_exit_code": 1,
+    "expected_hold": true,
+    "stage_passed": false
+  },
+  "stage_decision_seconds": 11.6992,
+  "started_at_utc": "2026-12-04T22:31:12.302453+00:00",
+  "teardown": {
+    "fixture_secrets_stored": false,
+    "passed": true,
+    "project": "capstone-django-manual-failed-defensive-20261204-01",
+    "remaining": {
+      "containers": 0,
+      "networks": 0,
+      "volumes": 0
+    },
+    "schema_version": "capstone-compose-trial-teardown/v1",
+    "temporary_test_image_removed": true,
+    "verified_at_utc": "2026-12-04T22:31:28.716212+00:00"
+  },
+  "timing_boundary": "after exact request/release/archive/image preflight and before integrated stage entry or manual Compose generation/load",
+  "trial_seconds": 16.4155
+}

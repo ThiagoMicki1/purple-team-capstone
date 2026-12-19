@@ -1,0 +1,13 @@
+{
+  "engine_container": "purple-team-phase1-rebuilt-clean-dind-20261124",
+  "image_count": 10,
+  "app_containers_remaining": [],
+  "volumes_remaining": [],
+  "default_networks": [
+    "bridge",
+    "host",
+    "none"
+  ],
+  "unexpected_networks": [],
+  "passed": true
+}

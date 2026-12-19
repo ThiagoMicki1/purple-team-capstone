@@ -1,0 +1,47 @@
+docker :  Network phase2-express-1d2406f3_edge Creating 
+At C:\Users\Thiago Micki\School\Capstone\evidence\compose-onboarding-matrix\phase2-discovery-verified-20261125\run_phas
+e2_discovery_verified.ps1:134 char:17
++                 docker @composeArgs up -d
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Network phase2..._edge Creating :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Volume phase2-express-1d2406f3_ids-state Creating 
+ Network phase2-express-1d2406f3_app-events Creating 
+ Volume phase2-express-1d2406f3_ids-state Creating 
+ Network phase2-express-1d2406f3_app-events Creating 
+ Network phase2-express-1d2406f3_origin Creating 
+ Network phase2-express-1d2406f3_edge Creating 
+ Network phase2-express-1d2406f3_origin Creating 
+ Volume phase2-express-1d2406f3_ids-state Created 
+ Volume phase2-express-1d2406f3_ids-state Created 
+ Network phase2-express-1d2406f3_origin Created 
+ Network phase2-express-1d2406f3_origin Created 
+ Container phase2-express-1d2406f3-defensive-1 Creating 
+ Network phase2-express-1d2406f3_app-events Created 
+ Network phase2-express-1d2406f3_app-events Created 
+ Container phase2-express-1d2406f3-web-1 Creating 
+ Network phase2-express-1d2406f3_edge Created 
+ Network phase2-express-1d2406f3_edge Created 
+ Container phase2-express-1d2406f3-configured-input-profile-probe-1 Creating 
+ Container phase2-express-1d2406f3-purple-probe-1 Creating 
+ Container phase2-express-1d2406f3-detector-1 Creating 
+ Container phase2-express-1d2406f3-defensive-1 Created 
+ Container phase2-express-1d2406f3-web-1 Created 
+ Container phase2-express-1d2406f3-configured-input-profile-probe-1 Created 
+ Container phase2-express-1d2406f3-purple-probe-1 Created 
+ Container phase2-express-1d2406f3-detector-1 Created 
+ Container phase2-express-1d2406f3-purple-proxy-1 Creating 
+ Container phase2-express-1d2406f3-purple-proxy-1 Created 
+ Container phase2-express-1d2406f3-configured-input-profile-probe-1 Starting 
+ Container phase2-express-1d2406f3-detector-1 Starting 
+ Container phase2-express-1d2406f3-defensive-1 Starting 
+ Container phase2-express-1d2406f3-purple-probe-1 Starting 
+ Container phase2-express-1d2406f3-web-1 Starting 
+ Container phase2-express-1d2406f3-configured-input-profile-probe-1 Started 
+ Container phase2-express-1d2406f3-detector-1 Started 
+ Container phase2-express-1d2406f3-defensive-1 Started 
+ Container phase2-express-1d2406f3-purple-probe-1 Started 
+ Container phase2-express-1d2406f3-web-1 Started 
+ Container phase2-express-1d2406f3-purple-proxy-1 Starting 
+ Container phase2-express-1d2406f3-purple-proxy-1 Started 

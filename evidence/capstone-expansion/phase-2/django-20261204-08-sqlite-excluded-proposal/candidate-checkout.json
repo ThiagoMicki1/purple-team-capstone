@@ -1,0 +1,11 @@
+{
+  "source_checkout": "C:\\Users\\THIAGO~1\\AppData\\Local\\Temp\\capstone-secure-ci-django-django-20261204-02",
+  "candidate_checkout": "C:\\Users\\THIAGO~1\\AppData\\Local\\Temp\\capstone-secure-ci-django-sqlite-excluded-20261204-01",
+  "source_base_revision": "f3bc3caa7f2206dfba4e718aa66089e88a6bb179",
+  "candidate_revision": "5a19beb3ce11e61eefb21c5fc72d52842238a9de",
+  "candidate_status": "clean",
+  "changed_files": [
+    "Dockerfile"
+  ],
+  "dockerfile_sha256": "7a4186f9856c70dc64d519d1493263d94d3e4a268af6caa3fe46997dfc139be5"
+}

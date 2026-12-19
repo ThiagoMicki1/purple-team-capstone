@@ -1,0 +1,6 @@
+test_django_fixture_proposal_round_trips_only_its_approved_ci_files (tests.test_secure_ci_onboard.SecureCIOnboardingTests.test_django_fixture_proposal_round_trips_only_its_approved_ci_files) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.623s
+
+OK

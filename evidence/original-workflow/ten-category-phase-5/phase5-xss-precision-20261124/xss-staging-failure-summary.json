@@ -1,0 +1,5 @@
+{
+  "status": "FAIL",
+  "stage": "isolated_xss_staging",
+  "detail": "See console exception; no raw fixture values recorded."
+}

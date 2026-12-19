@@ -1,0 +1,17 @@
+{
+  "sha256": "db2bbdebd27c6a3a56e5c84d56629e37c54662f7c76ac285b96e8011a1f4cfff",
+  "apps": [
+    "nextjs-catalog",
+    "aspnet-catalog",
+    "fastapi-catalog",
+    "flask-catalog",
+    "springboot-catalog",
+    "wordpress-catalog"
+  ],
+  "identical": true,
+  "contents_read_only": true,
+  "checkout_persist_credentials": false,
+  "secret_references": false,
+  "production_credentials_referenced": false,
+  "push_and_pull_request_triggers": true
+}

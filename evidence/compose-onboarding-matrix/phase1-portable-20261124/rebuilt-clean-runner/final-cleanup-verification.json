@@ -1,0 +1,59 @@
+{
+  "recorded_utc": "2026-11-24T22:37:57.8697607Z",
+  "final_bundle_directory": "C:\\Users\\Thiago Micki\\School\\Purple Team Artifacts\\purple-team-phase1-portable-20261124-rebuilt",
+  "archive_sha256": "08761653cebce29514881a584ba29115a2d6f22838bfaf520b4949e9ee493b11",
+  "archive_bytes": 1198976000,
+  "fixture_sha256": "121f22f1fcc3a900b13f3ef18927f04362856094729901eafc7429fd3aebfdfc",
+  "docker_context": "default",
+  "phase1_containers_remaining": [],
+  "phase1_volumes_remaining": [],
+  "phase1_networks_remaining": [],
+  "temporary_support_images_remaining": [],
+  "prior_temp_paths": [
+    {
+      "name": "purple-team-phase1-fresh-runner-20261124",
+      "exists": false
+    },
+    {
+      "name": "purple-team-phase1-fresh-runner2-20261124",
+      "exists": false
+    },
+    {
+      "name": "purple-team-phase1-fresh-runner3-20261124",
+      "exists": false
+    },
+    {
+      "name": "purple-team-phase1-portable-20261124-bundle-final",
+      "exists": false
+    },
+    {
+      "name": "purple-team-phase1-portable-20261124-bundle",
+      "exists": false
+    },
+    {
+      "name": "purple-team-phase1-portable-20261124-clean-bundle",
+      "exists": false
+    },
+    {
+      "name": "capstone-superviz26-sqli-monitor-fixture-20261121-v2.json",
+      "exists": false
+    }
+  ],
+  "runner_scratch_checkouts": [
+    {
+      "name": "scratch",
+      "retained": true
+    },
+    {
+      "name": "scratch-retry",
+      "retained": true
+    },
+    {
+      "name": "scratch-final",
+      "retained": true
+    }
+  ],
+  "active_profile_resources_remaining": false,
+  "scratch_disposition": "Three inert local runner checkout directories remain under evidence. Recursive deletion was rejected before execution by the local command policy (blocked by policy); command logs and final evidence are retained.",
+  "cleanup_passed": true
+}

@@ -1,0 +1,5 @@
+{
+  "exit_code": 1,
+  "command": "apk del .python-rundeps sqlite-libs; import Django and psycopg2; probe sqlite3",
+  "source": "disposable container only"
+}

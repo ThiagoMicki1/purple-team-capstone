@@ -1,0 +1,258 @@
+{
+  "authorized_development_exports": {
+    "app_ids_present": false,
+    "group_overlap": false,
+    "runtime_input_fields": [
+      "method",
+      "target",
+      "body"
+    ],
+    "sha256": {
+      "train-inputs.jsonl": "34ecdde8fc9153419e1414377bce6408f0c124b7433feba8d317c5c14acdc88b",
+      "validation-inputs.jsonl": "94b734e18cf9dd608cf9defbc117f5180e369bbcb57ba5e097383c68fc565bfc"
+    },
+    "train_labels": {
+      "benign": 7211,
+      "sqli": 2208,
+      "xss": 1811
+    },
+    "train_rows": 11230,
+    "validation_labels": {
+      "benign": 1546,
+      "sqli": 474,
+      "xss": 388
+    },
+    "validation_rows": 2408
+  },
+  "crs_historical_evaluation_opened": false,
+  "final_set_scored": false,
+  "httpparams": {
+    "component_file_rights_verified": false,
+    "component_provenance": [
+      "CSIC2010",
+      "sqlmap",
+      "xssya",
+      "Vega Scanner",
+      "FuzzDB"
+    ],
+    "cross_label_exact_conflict_values": 0,
+    "families": {
+      "cmdi": {
+        "distinct_exact_values": 89,
+        "largest_template_group": 6,
+        "near_duplicate_template_groups": 80,
+        "template_groups_at_least_20": 0
+      },
+      "norm": {
+        "distinct_exact_values": 19304,
+        "largest_template_group": 4085,
+        "near_duplicate_template_groups": 15218,
+        "template_groups_at_least_20": 1
+      },
+      "path-traversal": {
+        "distinct_exact_values": 290,
+        "largest_template_group": 2,
+        "near_duplicate_template_groups": 281,
+        "template_groups_at_least_20": 0
+      },
+      "sqli": {
+        "distinct_exact_values": 10852,
+        "largest_template_group": 644,
+        "near_duplicate_template_groups": 8422,
+        "template_groups_at_least_20": 5
+      },
+      "xss": {
+        "distinct_exact_values": 532,
+        "largest_template_group": 12,
+        "near_duplicate_template_groups": 408,
+        "template_groups_at_least_20": 0
+      }
+    },
+    "pii_screen_matches": {
+      "aws_key_like": 0,
+      "email_like": 1788,
+      "ipv4_like": 7,
+      "jwt_like": 0,
+      "long_digit_run": 1722,
+      "pem_private_key": 0
+    },
+    "projected_exact_overlap_with_authorized_development_exports": {
+      "norm:train_exact": 80,
+      "norm:validation_exact": 31,
+      "sqli:train_exact": 36,
+      "sqli:validation_exact": 6,
+      "xss:train_exact": 2
+    },
+    "published_files": {
+      "payload_test.csv": {
+        "distinct_exact_payloads": 10355,
+        "label_counts": {
+          "anom": 3921,
+          "norm": 6434
+        },
+        "near_duplicate_template_groups": 8338,
+        "rows": 10355,
+        "sha256": "d8015e256ce4499c8ac7a8be8dd25de6487cf018601edf1a03a408a2c8f0e39d"
+      },
+      "payload_test_lexical.csv": {
+        "distinct_exact_payloads": 1106,
+        "label_counts": {
+          "anom": 106,
+          "norm": 1000
+        },
+        "near_duplicate_template_groups": 1103,
+        "rows": 1106,
+        "sha256": "77b28531840028fd34bfb790640977767d98879e8abd0ee7497b1e8d6d91c56a"
+      },
+      "payload_train.csv": {
+        "distinct_exact_payloads": 20712,
+        "label_counts": {
+          "anom": 7842,
+          "norm": 12870
+        },
+        "near_duplicate_template_groups": 16587,
+        "rows": 20712,
+        "sha256": "dfa6e59c87b2bafc485c9cb14d37e3f86607d180e5a22e7c46dae6d3d1dd6a16"
+      }
+    },
+    "raw_values_printed": false,
+    "repository_claimed_license": "MIT",
+    "source_train_test_exact_overlap": 0,
+    "source_train_test_template_overlap": 516
+  },
+  "original_holdouts_opened": false,
+  "raw_values_printed": false,
+  "scope": "offline aggregate source audit; no training or final evaluation",
+  "training_performed": false,
+  "wcp_legitimate": {
+    "archive_downloaded_or_inspected": false,
+    "official_project_claim": "1,040,242 requests from 185 sites; Apache-2.0",
+    "reason": "1.2 GB archive; no route-specific input/app-label compatibility is established by metadata."
+  },
+  "wcp_malicious": {
+    "archive_bytes": 452537,
+    "archive_sha256": "131314e5c13b07ec686e6b16b8010008063d977b5ff8eb552819c138c00b7b2b",
+    "entries": [
+      "Malicious/cmdexe.json",
+      "Malicious/log4shell.json",
+      "Malicious/shellshock.json",
+      "Malicious/sqli.json",
+      "Malicious/traversal.json",
+      "Malicious/xss.json",
+      "Malicious/xxe.json"
+    ],
+    "mendeley_parent_source_overlap_possible": true,
+    "per_file": {
+      "cmdexe": {
+        "distinct_normalized_strings": 2476,
+        "pii_screen_matches": {
+          "aws_key_like": 0,
+          "email_like": 0,
+          "ipv4_like": 2,
+          "jwt_like": 0,
+          "long_digit_run": 0,
+          "pem_private_key": 0
+        },
+        "string_leaves_including_metadata": 29616,
+        "template_groups": 2370
+      },
+      "log4shell": {
+        "distinct_normalized_strings": 234,
+        "pii_screen_matches": {
+          "aws_key_like": 0,
+          "email_like": 0,
+          "ipv4_like": 0,
+          "jwt_like": 0,
+          "long_digit_run": 0,
+          "pem_private_key": 0
+        },
+        "string_leaves_including_metadata": 2640,
+        "template_groups": 230
+      },
+      "shellshock": {
+        "distinct_normalized_strings": 62,
+        "pii_screen_matches": {
+          "aws_key_like": 0,
+          "email_like": 0,
+          "ipv4_like": 0,
+          "jwt_like": 0,
+          "long_digit_run": 0,
+          "pem_private_key": 0
+        },
+        "string_leaves_including_metadata": 576,
+        "template_groups": 58
+      },
+      "sqli": {
+        "distinct_normalized_strings": 918,
+        "pii_screen_matches": {
+          "aws_key_like": 0,
+          "email_like": 0,
+          "ipv4_like": 0,
+          "jwt_like": 0,
+          "long_digit_run": 0,
+          "pem_private_key": 0
+        },
+        "string_leaves_including_metadata": 10992,
+        "template_groups": 800
+      },
+      "traversal": {
+        "distinct_normalized_strings": 24252,
+        "pii_screen_matches": {
+          "aws_key_like": 0,
+          "email_like": 0,
+          "ipv4_like": 0,
+          "jwt_like": 0,
+          "long_digit_run": 0,
+          "pem_private_key": 0
+        },
+        "string_leaves_including_metadata": 339768,
+        "template_groups": 22658
+      },
+      "xss": {
+        "distinct_normalized_strings": 41758,
+        "pii_screen_matches": {
+          "aws_key_like": 0,
+          "email_like": 0,
+          "ipv4_like": 4,
+          "jwt_like": 0,
+          "long_digit_run": 6,
+          "pem_private_key": 0
+        },
+        "string_leaves_including_metadata": 502656,
+        "template_groups": 24750
+      },
+      "xxe": {
+        "distinct_normalized_strings": 84,
+        "pii_screen_matches": {
+          "aws_key_like": 0,
+          "email_like": 0,
+          "ipv4_like": 4,
+          "jwt_like": 0,
+          "long_digit_run": 0,
+          "pem_private_key": 0
+        },
+        "string_leaves_including_metadata": 840,
+        "template_groups": 80
+      }
+    },
+    "per_payload_provenance_or_license": false,
+    "projected_exact_overlap_with_authorized_development_exports": {
+      "cmdexe:train_exact": 3702,
+      "cmdexe:validation_exact": 2468,
+      "log4shell:train_exact": 330,
+      "log4shell:validation_exact": 220,
+      "shellshock:train_exact": 72,
+      "shellshock:validation_exact": 48,
+      "sqli:train_exact": 1374,
+      "sqli:validation_exact": 916,
+      "traversal:train_exact": 42471,
+      "traversal:validation_exact": 28314,
+      "xss:train_exact": 62832,
+      "xss:validation_exact": 41888,
+      "xxe:train_exact": 105,
+      "xxe:validation_exact": 70
+    },
+    "raw_values_printed": false,
+    "source_claim": "Mixed upstream copyrights, mostly MIT; source list includes SecLists and other repositories."
+  }
+}

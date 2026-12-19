@@ -1,0 +1,74 @@
+{
+  "audited_on": "2026-11-19",
+  "scope": "Phase 4 SSRF, unsafe file uploads, and credential stuffing/login abuse model readiness",
+  "audit_level": "Public metadata and existing redacted audit only; no new raw dataset was downloaded or opened.",
+  "deployed_detector_input": {
+    "method": "GET",
+    "target": "one of five fixed allowlisted paths",
+    "body": "empty",
+    "excluded": ["query parameters", "request bodies", "headers", "cookies", "credentials", "client addresses", "uploaded file bytes", "outbound destinations", "login outcomes and sequences"]
+  },
+  "candidates": [
+    {
+      "name": "Multi-Class Web Attack Dataset baseline",
+      "source": "https://data.mendeley.com/datasets/zhzd5j9ffy/2",
+      "version": 2,
+      "doi": "10.17632/zhzd5j9ffy.2",
+      "license": "CC BY 4.0",
+      "publisher_schema": ["method", "URL", "payload", "56 derived features", "class label"],
+      "publisher_labels": ["Normal", "XSS", "SQLi", "command injection", "local file inclusion", "SSRF"],
+      "existing_redacted_audit": "Version 2 archive SHA-256 d3b3509555924de6e1d37522806f2debd97ea6659e8254a95ad98d19c28a24d6; redacted SSRF support count unavailable; raw file not reopened.",
+      "runtime_match": false,
+      "runtime_gap": "A labeled request URL or payload is not the fixed allowlisted target and empty body scored by the deployed detector; it also does not represent the outbound destination selected by the app.",
+      "readiness": "blocked_for_model_development"
+    },
+    {
+      "name": "WordPress Web Attack Audit Log Dataset (ModSec-WP)",
+      "source": "https://zenodo.org/records/21872151",
+      "version": 2,
+      "doi": "10.5281/zenodo.21872151",
+      "landing_page_license": "No license value was shown in the reviewed landing-page metadata.",
+      "publisher_schema": "26 transaction, request, response, and ModSecurity fields; suggested model fields include user agent, request method, URL, body, response status, response body, and label.",
+      "publisher_labels": "SQLi, XSS, file inclusion (LFI/RFI/path traversal), RCE (including malicious upload), brute force, and normal. Version 2 reports 108,883 total transactions; the displayed class counts are Version 1 counts, and Version 2 adds 60 file-inclusion rows.",
+      "publisher_limitations": "Publisher reports repeated/near-identical requests and advises deduplication or group-aware splitting. Records include request/response bodies and network metadata; publisher states client identifiers were anonymized.",
+      "audit_level": "Metadata only. Dataset file was not downloaded; checksum, exact version-2 per-class support, privacy, and duplicate structure were not independently audited.",
+      "runtime_match": false,
+      "runtime_gap": "The deployed detector excludes user agent, request body, response fields, and client identity, and scores only fixed GET routes with an empty body. The dataset's brute-force label does not establish credential-stuffing sequences; RCE including malicious upload is not a file-upload policy outcome.",
+      "readiness": "blocked_for_model_development"
+    },
+    {
+      "name": "Malicious File Upload Test Corpus",
+      "source": "https://github.com/gromhacks/File-Uploads",
+      "license_claim": "Repository identifies an MIT license.",
+      "publisher_schema": "File-level exploit, diagnostic, and fixture entries evaluated against vulnerable testbed stacks.",
+      "publisher_inventory": "Repository metadata reports 186 manifest files, 18 categories, and 33 testbed stacks; its documentation warns that testbed fidelity is sink-specific.",
+      "audit_level": "Repository metadata only. No payloads were downloaded, opened, or executed.",
+      "runtime_match": false,
+      "runtime_gap": "A file-exploit test corpus is not labeled fixed-route GET traffic and does not provide benign/attack request examples for the deployed model input.",
+      "readiness": "rejected_for_model_development; possible source of test ideas only after a separate safety review"
+    },
+    {
+      "name": "Credential stuffing/login-abuse public sequences",
+      "audit_level": "Metadata search only; no public app-matched, labeled sequence dataset with approved provenance and suitable privacy characteristics was established in this review.",
+      "runtime_match": false,
+      "runtime_gap": "Login bodies, account identifiers, outcomes, client identities, and temporal sequences are excluded from the deployed detector input. The existing fixed GET model cannot classify login abuse.",
+      "readiness": "blocked_for_model_development; use a trusted app event and a bounded rule for staging verification"
+    }
+  ],
+  "category_verdicts": {
+    "ssrf": "No model candidate matches the deployed signal. Verify outbound policy at the app boundary and use a fixed trusted policy event.",
+    "unsafe_file_uploads": "No model candidate matches the deployed signal. Verify the upload policy at the file boundary; do not treat file malware or webshell corpora as request-model data.",
+    "credential_stuffing_login_abuse": "No model candidate matches the deployed signal. Use synthetic login outcomes and a rate/event policy; do not collect passwords or reuse personal credential datasets."
+  },
+  "training_started": false,
+  "split_freeze": {
+    "status": "not_frozen",
+    "reason": "No candidate provides approved labels and fields matching the deployed detector input; no new model is proposed for these app-boundary categories.",
+    "before_future_training": "Reassess after the detector input contract changes; independently audit provenance, class support, privacy, duplicates, and group separation, then freeze fresh grouped train/validation/test manifests before fitting."
+  },
+  "holdout_and_staging_access": {
+    "original_capstone_holdouts_accessed": false,
+    "CapstonePhase2Staging_enumerated_or_opened": false,
+    "raw_capstone_source_data_or_private_split_artifacts_accessed": false
+  }
+}

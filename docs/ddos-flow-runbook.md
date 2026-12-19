@@ -1,6 +1,6 @@
 # DDoS flow-summary lab runbook
 
-This is a local synthetic study. Cohorts are created outside the repository under `%LOCALAPPDATA%`; their labels and feature distributions are generated for this controlled lab. Never put raw rows, test seeds, packet captures, addresses, or unrelated protected login artifacts in the repository. The first final result and its runtime startup failure are preserved separately; see [the packaging follow-up](ddos-flow-runtime-followup.md).
+This is a local synthetic study. Cohorts were created under `%LOCALAPPDATA%`; their labels and feature distributions are generated for this controlled lab. The final cohorts and test seeds were added to the private repository only after evaluation as a historical archive. They are exposed to repository collaborators and must not be used for tuning or a new confirmatory score. Do not add unrelated protected login artifacts. The first final result and its runtime startup failure are preserved separately; see [the packaging follow-up](ddos-flow-runtime-followup.md) and [archive guide](../research-data/follow-up-archive/README.md).
 
 ## Prepare, freeze, and score once
 
@@ -14,7 +14,7 @@ python -B scripts/train_ddos_flow.py $staging evidence/ddos-flow-blocking/frozen
 python -B scripts/evaluate_ddos_flow.py $staging evidence/ddos-flow-blocking/frozen-attempt-02
 ```
 
-Preparation creates the new cohort once and refuses to overwrite an existing run. It prints training/validation support only; test rows and seed remain outside the repository. Training reads only train and validation inputs plus redacted seal metadata. The evaluator verifies the model, configuration, feature code, monitor code, policy, protocol, dependencies, and split digests, writes `pretest-freeze-verification.json`, then opens and scores the test once. It refuses a second final result. Do not tune from `final-results.json` or rerun it as a confirmatory test.
+Preparation creates the new cohort once and refuses to overwrite an existing run. During the evaluation, preparation printed training/validation support only and kept test rows and the seed outside the repository. Training read only train and validation inputs plus redacted seal metadata. The evaluator verified the model, configuration, feature code, monitor code, policy, protocol, dependencies, and split digests, wrote `pretest-freeze-verification.json`, then opened and scored the test once. It refuses a second final result. The later archive does not authorize tuning from `final-results.json` or rerunning the exposed test as confirmatory evidence.
 
 The result is controlled-lab evidence. A passing result may proceed to the monitor-only demonstration. It is not evidence of real-network DDoS accuracy or mitigation capacity.
 

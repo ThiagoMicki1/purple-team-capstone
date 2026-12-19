@@ -1,0 +1,42 @@
+Dedicated isolated project applies a temporary detector command override: ["serve-inert"].
+#1 [internal] load local bake definitions
+#1 reading from stdin 645B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Detector.Dockerfile
+#2 transferring dockerfile: 406B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177
+#3 DONE 0.0s
+
+#4 [1/3] FROM docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177
+#4 resolve docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 46B done
+#5 DONE 0.0s
+
+#6 [2/3] COPY requirements-detector.txt /tmp/requirements-detector.txt
+#6 CACHED
+
+#7 [3/3] RUN python -m pip install --disable-pip-version-check --no-cache-dir -r /tmp/requirements-detector.txt
+#7 CACHED
+
+#8 exporting to image
+#8 exporting layers done
+#8 exporting manifest sha256:4e3f0812f55b7e2b0de7d055512fb0b031ac9734257f4c7e3b9bc635d3e395fb 0.0s done
+#8 exporting config sha256:738697ba135a99dc9efded3de0454fd0cab38b9925dd14b185d944a8e435ed88 0.0s done
+#8 exporting attestation manifest sha256:a442bf06e7cfd0d95223c6c38aa420c06783b082b974cecd92a79097537f81e8 0.0s done
+#8 exporting manifest list sha256:c566b851f7462ecaa7b4fa1707c809d748a4ebee86e92955bc70d969337b6fa2 0.0s done
+#8 naming to docker.io/library/purple-phase3-inert-21344-detector:latest done
+#8 unpacking to docker.io/library/purple-phase3-inert-21344-detector:latest 0.0s done
+#8 DONE 0.1s
+
+#9 resolving provenance for metadata file
+#9 DONE 0.0s
+Expected invalid premature close rejected.
+Search HTTP 200; inert sqli alert for fixed search route persisted on restart.
+Lifecycle states: open, acknowledged, investigated, documented, closed.
+No query, body, authorization, or cookie marker in either service log or persisted incident state.

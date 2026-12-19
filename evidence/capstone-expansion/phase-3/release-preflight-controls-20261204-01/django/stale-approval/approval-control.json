@@ -1,0 +1,12 @@
+{
+  "schema_version": "secure-ci-promotion-approval/v1",
+  "decision": "approve",
+  "approved_by": "Negative-control fixture only; no owner approval",
+  "approved_at_utc": "2026-12-04T19:13:22.9979974+00:00",
+  "repository_id": "local:capstone-secure-ci-django-django-20261204-02",
+  "source_revision": "5a19beb3ce11e61eefb21c5fc72d52842238a9de",
+  "release_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+  "image_manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "simulation": false,
+  "control_only": true
+}

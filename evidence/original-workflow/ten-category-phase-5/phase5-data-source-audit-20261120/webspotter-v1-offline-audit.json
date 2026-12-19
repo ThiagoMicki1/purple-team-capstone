@@ -1,0 +1,349 @@
+{
+  "archive": {
+    "archive_bytes": 44332532,
+    "archive_sha256": "3fd5abe46b438b600aff99e54bf361a032fc272286258a1a549c4bb3f3f9c68b",
+    "license": "MIT for archive/repository; upstream corpus rights not stated per dataset",
+    "version": "v1.0",
+    "zenodo_record_id": 16978409
+  },
+  "cross_file_exact_projected_overlaps": [
+    {
+      "a": "CSIC/train.jsonl",
+      "b": "FPAD/train.jsonl",
+      "exact_projected_input_overlap": 9805
+    },
+    {
+      "a": "CSIC/train.jsonl",
+      "b": "FPAD/test.jsonl",
+      "exact_projected_input_overlap": 4185
+    },
+    {
+      "a": "CSIC/train.jsonl",
+      "b": "CVE/train.jsonl",
+      "exact_projected_input_overlap": 9811
+    },
+    {
+      "a": "CSIC/test.jsonl",
+      "b": "FPAD/train.jsonl",
+      "exact_projected_input_overlap": 3235
+    },
+    {
+      "a": "CSIC/test.jsonl",
+      "b": "FPAD/test.jsonl",
+      "exact_projected_input_overlap": 1403
+    },
+    {
+      "a": "CSIC/test.jsonl",
+      "b": "CVE/train.jsonl",
+      "exact_projected_input_overlap": 3237
+    },
+    {
+      "a": "FPAD/train.jsonl",
+      "b": "CVE/train.jsonl",
+      "exact_projected_input_overlap": 37778
+    },
+    {
+      "a": "PKDD/train.jsonl",
+      "b": "PKDD/test.jsonl",
+      "exact_projected_input_overlap": 62
+    }
+  ],
+  "files": {
+    "CSIC/test.jsonl": {
+      "class_counts": {
+        "0": 4641,
+        "1": 3935
+      },
+      "distinct_hosts_count": 1,
+      "distinct_paths_count": 417,
+      "duplicate_rows_within_file": 0,
+      "empty_body_after_projection": 4464,
+      "empty_target_after_projection": 0,
+      "json_parse_failures": 0,
+      "limited_privacy_screen_rows_flagged": {
+        "auth_value": 3098
+      },
+      "over_bound_pre_projection": {
+        "body": 0,
+        "method": 0,
+        "target": 0
+      },
+      "paths_mapped_to_multiple_labels": 6,
+      "paths_with_one_label_only": 411,
+      "projected_unique_inputs": 8576,
+      "row_sha256": "e1c17b72566092c4eddeeb4ef0f5c5985e379ffbb0935f6e5fd9feff7bc69dae",
+      "rows": 8576,
+      "type_counts": {}
+    },
+    "CSIC/train.jsonl": {
+      "class_counts": {
+        "0": 13999,
+        "1": 11702
+      },
+      "distinct_hosts_count": 2,
+      "distinct_paths_count": 1232,
+      "duplicate_rows_within_file": 0,
+      "empty_body_after_projection": 13493,
+      "empty_target_after_projection": 0,
+      "json_parse_failures": 0,
+      "limited_privacy_screen_rows_flagged": {
+        "auth_value": 9426
+      },
+      "over_bound_pre_projection": {
+        "body": 0,
+        "method": 0,
+        "target": 0
+      },
+      "paths_mapped_to_multiple_labels": 8,
+      "paths_with_one_label_only": 1224,
+      "projected_unique_inputs": 25701,
+      "row_sha256": "6aa2425c8e1a6852bdb1df45e0952ecfb3f4afef3b03576e0aeb0be2d6f28f3e",
+      "rows": 25701,
+      "type_counts": {}
+    },
+    "CVE/test.jsonl": {
+      "class_counts": {
+        "1": 2184,
+        "2": 500,
+        "3": 1497,
+        "4": 5067
+      },
+      "distinct_hosts_count": 1,
+      "distinct_paths_count": 1237,
+      "duplicate_rows_within_file": 0,
+      "empty_body_after_projection": 4246,
+      "empty_target_after_projection": 0,
+      "json_parse_failures": 0,
+      "limited_privacy_screen_rows_flagged": {
+        "auth_value": 2322,
+        "email": 2027
+      },
+      "over_bound_pre_projection": {
+        "body": 0,
+        "method": 0,
+        "target": 0
+      },
+      "paths_mapped_to_multiple_labels": 42,
+      "paths_with_one_label_only": 1195,
+      "projected_unique_inputs": 9248,
+      "row_sha256": "446082f560fb26718aa5259b04ac6aff01cf6cb7c8a697f37911e0fcb05243ab",
+      "rows": 9248,
+      "type_counts": {}
+    },
+    "CVE/train.jsonl": {
+      "class_counts": {
+        "0": 13048,
+        "1": 5514,
+        "2": 2231,
+        "3": 13901,
+        "4": 7755
+      },
+      "distinct_hosts_count": 5,
+      "distinct_paths_count": 6099,
+      "duplicate_rows_within_file": 1,
+      "empty_body_after_projection": 21845,
+      "empty_target_after_projection": 0,
+      "json_parse_failures": 0,
+      "limited_privacy_screen_rows_flagged": {
+        "auth_value": 17225,
+        "email": 10071
+      },
+      "over_bound_pre_projection": {
+        "body": 0,
+        "method": 0,
+        "target": 25
+      },
+      "paths_mapped_to_multiple_labels": 25,
+      "paths_with_one_label_only": 6074,
+      "projected_unique_inputs": 42448,
+      "row_sha256": "2deeb23fbcabd0fc5b71158a6a882c2b89a61024abf1f7fd9ea57c69163ed753",
+      "rows": 42449,
+      "type_counts": {}
+    },
+    "FPAD-OOD/test.jsonl": {
+      "class_counts": {
+        "1": 4254,
+        "2": 1402,
+        "3": 8032,
+        "4": 7492
+      },
+      "distinct_hosts_count": 5,
+      "distinct_paths_count": 3893,
+      "duplicate_rows_within_file": 0,
+      "empty_body_after_projection": 11029,
+      "empty_target_after_projection": 0,
+      "json_parse_failures": 0,
+      "limited_privacy_screen_rows_flagged": {
+        "auth_value": 9727,
+        "email": 8366
+      },
+      "over_bound_pre_projection": {
+        "body": 0,
+        "method": 0,
+        "target": 0
+      },
+      "paths_mapped_to_multiple_labels": 8,
+      "paths_with_one_label_only": 3885,
+      "projected_unique_inputs": 21180,
+      "row_sha256": "d690b3650e2d65a740402ae36618bb3982f27c24f785b5304fd344c5bed4c32f",
+      "rows": 21180,
+      "type_counts": {}
+    },
+    "FPAD/test.jsonl": {
+      "class_counts": {
+        "0": 5588,
+        "1": 2113,
+        "2": 848,
+        "3": 5544,
+        "4": 2104
+      },
+      "distinct_hosts_count": 4,
+      "distinct_paths_count": 2567,
+      "duplicate_rows_within_file": 0,
+      "empty_body_after_projection": 8290,
+      "empty_target_after_projection": 0,
+      "json_parse_failures": 0,
+      "limited_privacy_screen_rows_flagged": {
+        "auth_value": 6991,
+        "email": 3891
+      },
+      "over_bound_pre_projection": {
+        "body": 0,
+        "method": 0,
+        "target": 11
+      },
+      "paths_mapped_to_multiple_labels": 9,
+      "paths_with_one_label_only": 2558,
+      "projected_unique_inputs": 16197,
+      "row_sha256": "674cffc945c44d0858cae4a55db658dc7f38bc64e2d9f3f4ade64da2c0e1fc61",
+      "rows": 16197,
+      "type_counts": {}
+    },
+    "FPAD/train.jsonl": {
+      "class_counts": {
+        "0": 13040,
+        "1": 4794,
+        "2": 1965,
+        "3": 12889,
+        "4": 5091
+      },
+      "distinct_hosts_count": 5,
+      "distinct_paths_count": 5346,
+      "duplicate_rows_within_file": 1,
+      "empty_body_after_projection": 19421,
+      "empty_target_after_projection": 0,
+      "json_parse_failures": 0,
+      "limited_privacy_screen_rows_flagged": {
+        "auth_value": 16244,
+        "email": 9046
+      },
+      "over_bound_pre_projection": {
+        "body": 0,
+        "method": 0,
+        "target": 25
+      },
+      "paths_mapped_to_multiple_labels": 9,
+      "paths_with_one_label_only": 5337,
+      "projected_unique_inputs": 37778,
+      "row_sha256": "e450fd0a0de45e5ce29053b82573e703be5e30cf8e29f02a770fa27f60fef908",
+      "rows": 37779,
+      "type_counts": {}
+    },
+    "PKDD/test.jsonl": {
+      "class_counts": {
+        "0": 6983,
+        "1": 465,
+        "2": 468,
+        "3": 455,
+        "4": 436,
+        "5": 480,
+        "6": 384,
+        "7": 353
+      },
+      "distinct_hosts_count": 1,
+      "distinct_paths_count": 9822,
+      "duplicate_rows_within_file": 201,
+      "empty_body_after_projection": 8133,
+      "empty_target_after_projection": 0,
+      "json_parse_failures": 0,
+      "limited_privacy_screen_rows_flagged": {
+        "email": 9604
+      },
+      "over_bound_pre_projection": {
+        "body": 0,
+        "method": 0,
+        "target": 0
+      },
+      "paths_mapped_to_multiple_labels": 0,
+      "paths_with_one_label_only": 9822,
+      "projected_unique_inputs": 9823,
+      "row_sha256": "b2a9a4cda4dff600bd9012b21fceedadd1821937329a98321142698b65a6bf2c",
+      "rows": 10024,
+      "type_counts": {
+        "LdapInjection": 480,
+        "OsCommanding": 436,
+        "PathTransversal": 455,
+        "SSI": 384,
+        "SqlInjection": 465,
+        "Valid": 6983,
+        "XPathInjection": 468,
+        "XSS": 353
+      }
+    },
+    "PKDD/train.jsonl": {
+      "class_counts": {
+        "0": 28023,
+        "1": 1809,
+        "2": 1811,
+        "3": 1840,
+        "4": 1866,
+        "5": 1799,
+        "6": 1472,
+        "7": 1472
+      },
+      "distinct_hosts_count": 1,
+      "distinct_paths_count": 38972,
+      "duplicate_rows_within_file": 1118,
+      "empty_body_after_projection": 32709,
+      "empty_target_after_projection": 0,
+      "json_parse_failures": 0,
+      "limited_privacy_screen_rows_flagged": {
+        "auth_value": 4,
+        "email": 38547
+      },
+      "over_bound_pre_projection": {
+        "body": 0,
+        "method": 0,
+        "target": 0
+      },
+      "paths_mapped_to_multiple_labels": 1,
+      "paths_with_one_label_only": 38971,
+      "projected_unique_inputs": 38974,
+      "row_sha256": "2257b2f22cf91b06220d2b28e0f2f90ec1876a7546d80a3c5d1e929019107f86",
+      "rows": 40092,
+      "type_counts": {
+        "LdapInjection": 1799,
+        "OsCommanding": 1866,
+        "PathTransversal": 1840,
+        "SSI": 1472,
+        "SqlInjection": 1809,
+        "Valid": 28023,
+        "XPathInjection": 1811,
+        "XSS": 1472
+      }
+    }
+  },
+  "projection": {
+    "body_utf8_max": 8192,
+    "fields": [
+      "method",
+      "target",
+      "body"
+    ],
+    "method_utf8_max": 32,
+    "target_policy": "URL host/fragment removed; path and query retained",
+    "target_utf8_max": 2048
+  },
+  "raw_request_values_emitted": false,
+  "scoring_or_training_performed": false
+}

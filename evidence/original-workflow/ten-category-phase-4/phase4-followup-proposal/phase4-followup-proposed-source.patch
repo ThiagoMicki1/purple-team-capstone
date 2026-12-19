@@ -1,0 +1,609 @@
+diff --git a/lib/clamavScanner.ts b/lib/clamavScanner.ts
+new file mode 100644
+index 0000000..94a42a0
+--- /dev/null
++++ b/lib/clamavScanner.ts
+@@ -0,0 +1,47 @@
++import { createConnection } from 'node:net'
++
++export type ScanResult = 'clean' | 'deny' | 'unavailable'
++
++export function createClamAvScanner (host?: string, port = 3310) {
++  return (buffer: Buffer): Promise<ScanResult> => {
++    if (!host) return Promise.resolve('unavailable')
++
++    return new Promise((resolve) => {
++      const socket = createConnection({ host, port })
++      let response = ''
++      let settled = false
++      const timer = setTimeout(() => finish('unavailable'), 5000)
++      const finish = (result: ScanResult) => {
++        if (settled) return
++        settled = true
++        clearTimeout(timer)
++        socket.destroy()
++        resolve(result)
++      }
++
++      socket.on('connect', () => {
++        socket.write('zINSTREAM\0')
++        for (let offset = 0; offset < buffer.length; offset += 32768) {
++          const chunk = buffer.subarray(offset, offset + 32768)
++          const frame = Buffer.allocUnsafe(4)
++          frame.writeUInt32BE(chunk.length)
++          socket.write(frame)
++          socket.write(chunk)
++        }
++        socket.end(Buffer.alloc(4))
++      })
++      socket.on('data', (chunk) => {
++        response += chunk.toString('utf8')
++        if (response.length > 1024) return finish('unavailable')
++        const end = response.indexOf('\0')
++        if (end === -1) return
++        const result = response.slice(0, end)
++        if (result === 'stream: OK') finish('clean')
++        else if (result.startsWith('stream: ') && result.endsWith(' FOUND')) finish('deny')
++        else finish('unavailable')
++      })
++      socket.on('end', () => finish('unavailable'))
++      socket.on('error', () => finish('unavailable'))
++    })
++  }
++}
+diff --git a/lib/loginAbusePolicy.ts b/lib/loginAbusePolicy.ts
+new file mode 100644
+index 0000000..0eaf470
+--- /dev/null
++++ b/lib/loginAbusePolicy.ts
+@@ -0,0 +1,30 @@
++import { createHmac, randomBytes } from 'node:crypto'
++import { rateLimit } from 'express-rate-limit'
++import { reportPolicyDenial } from './purpleTeamEvents'
++
++const keySecret = process.env.PURPLE_TEAM_EVENT_SECRET && process.env.PURPLE_TEAM_EVENT_SECRET.length >= 32
++  ? process.env.PURPLE_TEAM_EVENT_SECRET
++  : randomBytes(32)
++
++export function loginAccountRateLimitKey (email: unknown) {
++  if (typeof email !== 'string') return undefined
++  const normalized = email.trim().toLowerCase()
++  if (normalized.length === 0 || normalized.length > 320) return undefined
++  return createHmac('sha256', keySecret).update('login-account:' + normalized).digest('hex')
++}
++
++export function loginAccountRateLimit () {
++  return rateLimit({
++    windowMs: 5 * 60 * 1000,
++    max: 10,
++    skipSuccessfulRequests: true,
++    standardHeaders: true,
++    legacyHeaders: false,
++    skip: req => loginAccountRateLimitKey(req.body?.email) === undefined,
++    keyGenerator: req => loginAccountRateLimitKey(req.body?.email) as string,
++    handler: async (_req, res) => {
++      await reportPolicyDenial('PT-LOGIN-RATE-001').catch(() => false)
++      return res.status(429).json({ error: 'Too many failed login attempts' })
++    }
++  })
++}
+diff --git a/lib/profileImageUrlPolicy.ts b/lib/profileImageUrlPolicy.ts
+index 1d9905a..21910f1 100644
+--- a/lib/profileImageUrlPolicy.ts
++++ b/lib/profileImageUrlPolicy.ts
+@@ -1,7 +1,71 @@
++import { lookup as resolveHost } from 'node:dns/promises'
++import https from 'node:https'
++import { BlockList, isIP } from 'node:net'
++import { Readable } from 'node:stream'
+ import fileType from 'file-type'
+ 
+ const MAX_IMAGE_BYTES = 200000
+ const ALLOWED_HOST = 'cataas.com'
++const blockedIPv4 = new BlockList()
++const blockedIPv6 = new BlockList()
++const publicIPv6 = new BlockList()
++
++for (const [network, prefix] of [
++  ['0.0.0.0', 8], ['10.0.0.0', 8], ['100.64.0.0', 10], ['127.0.0.0', 8],
++  ['169.254.0.0', 16], ['172.16.0.0', 12], ['192.0.0.0', 24], ['192.0.2.0', 24],
++  ['192.88.99.0', 24], ['192.168.0.0', 16], ['198.18.0.0', 15], ['198.51.100.0', 24],
++  ['203.0.113.0', 24], ['224.0.0.0', 4], ['240.0.0.0', 4]
++] as const) blockedIPv4.addSubnet(network, prefix, 'ipv4')
++
++publicIPv6.addSubnet('2000::', 3, 'ipv6')
++for (const [network, prefix] of [
++  ['2001::', 23], ['2001:db8::', 32], ['2002::', 16], ['3fff::', 20]
++] as const) blockedIPv6.addSubnet(network, prefix, 'ipv6')
++for (const [network, prefix] of [
++  ['::', 128], ['::1', 128], ['::ffff:0:0', 96], ['64:ff9b::', 96], ['100::', 64],
++  ['fc00::', 7], ['fe80::', 10], ['ff00::', 8]
++] as const) blockedIPv6.addSubnet(network, prefix, 'ipv6')
++
++export type ProfileImageAddress = { address: string, family: number }
++export type ProfileImageResolver = (hostname: string) => Promise<ProfileImageAddress[]>
++export type ProfileImageTransport = (url: URL, address: ProfileImageAddress, signal: AbortSignal) => Promise<Response>
++
++function isPublicAddress (address: string) {
++  const family = isIP(address)
++  if (family === 4) return !blockedIPv4.check(address, 'ipv4')
++  return family === 6 && publicIPv6.check(address, 'ipv6') && !blockedIPv6.check(address, 'ipv6')
++}
++
++async function resolvePublicHost (hostname: string) {
++  const addresses = await resolveHost(hostname, { all: true, verbatim: true })
++  if (addresses.length === 0 || addresses.some(({ address }) => !isPublicAddress(address))) {
++    throw new Error('Profile image destination is not permitted')
++  }
++  return addresses
++}
++
++export function pinnedLookup (address: ProfileImageAddress): NonNullable<https.RequestOptions['lookup']> {
++  return (_hostname, options, callback) => {
++    const resolved = { address: address.address, family: address.family }
++    if (options.all === true) callback(null, [resolved])
++    else callback(null, resolved.address, resolved.family)
++  }
++}
++
++function fetchPinnedImage (url: URL, address: ProfileImageAddress, signal: AbortSignal) {
++  return new Promise<Response>((resolve, reject) => {
++    const request = https.get(url, {
++      signal,
++      lookup: pinnedLookup(address)
++    }, (response) => {
++      const length = response.headers['content-length']
++      const headers = length === undefined ? undefined : { 'content-length': Array.isArray(length) ? length.join(',') : length }
++      const body = [204, 205, 304].includes(response.statusCode ?? 0) ? null : Readable.toWeb(response) as ReadableStream<Uint8Array>
++      resolve(new Response(body, { status: response.statusCode ?? 502, headers }))
++    })
++    request.once('error', reject)
++  })
++}
+ 
+ export function approvedProfileImageUrl (input: unknown) {
+   if (typeof input !== 'string') return undefined
+@@ -16,9 +80,21 @@ export function approvedProfileImageUrl (input: unknown) {
+   }
+ }
+ 
+-export async function fetchProfileImage (url: URL, transport: typeof fetch = fetch) {
++export async function fetchProfileImage (
++  url: URL,
++  transport: ProfileImageTransport = fetchPinnedImage,
++  resolver: ProfileImageResolver = resolvePublicHost
++) {
+   if (approvedProfileImageUrl(url.href) === undefined) throw new Error('Profile image destination is not permitted')
+-  const response = await transport(url, { redirect: 'manual', signal: AbortSignal.timeout(3000) })
++  const signal = AbortSignal.timeout(3000)
++  const addresses = await Promise.race([
++    resolver(url.hostname),
++    new Promise<never>((_resolve, reject) => signal.addEventListener('abort', () => reject(signal.reason), { once: true }))
++  ])
++  if (addresses.length === 0 || addresses.some(({ address }) => !isPublicAddress(address))) {
++    throw new Error('Profile image destination is not permitted')
++  }
++  const response = await transport(url, addresses[0], signal)
+   const length = response.headers.get('content-length')
+   if (!response.ok || !response.body || response.redirected || (length !== null && Number(length) > MAX_IMAGE_BYTES)) {
+     throw new Error('Remote image response rejected')
+@@ -49,4 +125,4 @@ export async function fetchProfileImage (url: URL, transport: typeof fetch = fet
+     throw new Error('Remote response is not a supported image')
+   }
+   return { buffer, ext: detected.ext }
+-}
+\ No newline at end of file
++}
+diff --git a/lib/uploadPolicy.ts b/lib/uploadPolicy.ts
+index c1e2b80..dfcbfef 100644
+--- a/lib/uploadPolicy.ts
++++ b/lib/uploadPolicy.ts
+@@ -5,6 +5,13 @@ import { reportPolicyDenial } from './purpleTeamEvents'
+ 
+ type UploadFinding = 'PT-UPLOAD-001' | 'PT-UPLOAD-002'
+ type ScanResult = 'clean' | 'deny' | 'unavailable'
++const PNG_END = Buffer.from('0000000049454e44ae426082', 'hex')
++
++// Some scanners stop at the image terminator and ignore bytes appended after it.
++function hasExactImageEnd (buffer: Buffer, mime: string) {
++  if (mime === 'image/jpeg') return buffer.length >= 2 && buffer[buffer.length - 2] === 0xff && buffer[buffer.length - 1] === 0xd9
++  return mime === 'image/png' && buffer.length >= PNG_END.length && buffer.subarray(-PNG_END.length).equals(PNG_END)
++}
+ 
+ export async function inspectSafeImage (req: Request, findingId: UploadFinding) {
+   const buffer = req.file?.buffer
+@@ -15,7 +22,7 @@ export async function inspectSafeImage (req: Request, findingId: UploadFinding)
+     detected = undefined
+   }
+ 
+-  if (buffer === undefined || detected === undefined || !['image/jpeg', 'image/png'].includes(detected.mime)) {
++  if (buffer === undefined || detected === undefined || !['image/jpeg', 'image/png'].includes(detected.mime) || !hasExactImageEnd(buffer, detected.mime)) {
+     await reportPolicyDenial(findingId).catch(() => false)
+     return { ok: false as const, status: 415 as const }
+   }
+diff --git a/routes/profileImageUrlUpload.ts b/routes/profileImageUrlUpload.ts
+index 0686cd4..ef03098 100644
+--- a/routes/profileImageUrlUpload.ts
++++ b/routes/profileImageUrlUpload.ts
+@@ -12,7 +12,7 @@ import * as security from '../lib/insecurity'
+ import { UserModel } from '../models/user'
+ import { isSameOriginRequest } from '../lib/requestOrigin'
+ import { reportPolicyDenial } from '../lib/purpleTeamEvents'
+-import { approvedProfileImageUrl, fetchProfileImage } from '../lib/profileImageUrlPolicy'
++import { approvedProfileImageUrl, fetchProfileImage, type ProfileImageResolver, type ProfileImageTransport } from '../lib/profileImageUrlPolicy'
+ 
+ export function profileImageUrlUpload () {
+   return async (req: Request, res: Response, next: NextFunction) => {
+@@ -35,8 +35,9 @@ export function profileImageUrlUpload () {
+ 
+       let image
+       try {
+-        const transport = (req.app.locals.profileImageTransport as typeof fetch | undefined) ?? fetch
+-        image = await fetchProfileImage(url, transport)
++        const transport = req.app.locals.profileImageTransport as ProfileImageTransport | undefined
++        const resolver = req.app.locals.profileImageResolver as ProfileImageResolver | undefined
++        image = await fetchProfileImage(url, transport, resolver)
+       } catch {
+         await reportPolicyDenial('PT-SSRF-001').catch(() => false)
+         return res.status(502).json({ error: 'Profile image could not be fetched' })
+@@ -58,4 +59,4 @@ export function profileImageUrlUpload () {
+     res.location(process.env.BASE_PATH + '/profile')
+     res.redirect(process.env.BASE_PATH + '/profile')
+   }
+-}
+\ No newline at end of file
++}
+diff --git a/server.ts b/server.ts
+index cc3a897..c49b998 100644
+--- a/server.ts
++++ b/server.ts
+@@ -31,6 +31,8 @@ import securityTxt from 'express-security.txt'
+ import { rateLimit } from 'express-rate-limit'
+ import { getStream } from 'file-stream-rotator'
+ import { reportPolicyDenial } from './lib/purpleTeamEvents'
++import { createClamAvScanner } from './lib/clamavScanner'
++import { loginAccountRateLimit } from './lib/loginAbusePolicy'
+ import type { Request, Response, NextFunction } from 'express'
+ 
+ import { sequelize } from './models'
+@@ -128,9 +130,11 @@ import { continueCode, continueCodeFindIt, continueCodeFixIt } from './routes/co
+ import { ensureFileIsPassed, handleZipFileUpload, checkUploadSize, checkFileType, handleXmlUpload, handleYamlUpload } from './routes/fileUpload'
+ 
+ const app = express()
++app.locals.uploadScanner = createClamAvScanner(process.env.CLAMAV_HOST)
+ if (process.env.NODE_ENV === 'test') {
+   const testImage = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+/n9sAAAAASUVORK5CYII=', 'base64')
+   app.locals.uploadScanner = async () => 'clean'
++  app.locals.profileImageResolver = async () => [{ address: '93.184.216.34', family: 4 }]
+   app.locals.profileImageTransport = async () => new Response(Uint8Array.from(testImage), { status: 200, headers: { 'content-type': 'image/png' } })
+ }
+ const server = new http.Server(app)
+@@ -608,7 +612,7 @@ restoreOverwrittenFilesWithOriginals().then(() => {
+   }
+ 
+   /* Custom Restful API */
+-  app.post('/rest/user/login', rateLimit({
++  app.post('/rest/user/login', loginAccountRateLimit(), rateLimit({
+     windowMs: 5 * 60 * 1000,
+     max: 20,
+     skipSuccessfulRequests: true,
+diff --git a/test/server/clamavScannerSpec.ts b/test/server/clamavScannerSpec.ts
+new file mode 100644
+index 0000000..2051cdd
+--- /dev/null
++++ b/test/server/clamavScannerSpec.ts
+@@ -0,0 +1,80 @@
++import chai from 'chai'
++import { createServer, type AddressInfo } from 'node:net'
++import { createClamAvScanner } from '../../lib/clamavScanner'
++
++const expect = chai.expect
++
++function fakeClamd (reply: string) {
++  let scanned = Buffer.alloc(0)
++  const server = createServer((socket) => {
++    let pending = Buffer.alloc(0)
++    let commandRead = false
++    socket.on('data', (chunk) => {
++      pending = Buffer.concat([pending, chunk])
++      if (!commandRead) {
++        const end = pending.indexOf(0)
++        if (end === -1) return
++        expect(pending.subarray(0, end).toString()).to.equal('zINSTREAM')
++        pending = pending.subarray(end + 1)
++        commandRead = true
++      }
++      while (pending.length >= 4) {
++        const size = pending.readUInt32BE(0)
++        if (pending.length < size + 4) return
++        pending = pending.subarray(4)
++        if (size === 0) {
++          socket.end(reply + '\0')
++          return
++        }
++        scanned = Buffer.concat([scanned, pending.subarray(0, size)])
++        pending = pending.subarray(size)
++      }
++    })
++  })
++
++  return new Promise<{ port: number, scanned: () => Buffer, close: () => Promise<void> }>((resolve) => {
++    server.listen(0, '127.0.0.1', () => {
++      const port = (server.address() as AddressInfo).port
++      resolve({
++        port,
++        scanned: () => scanned,
++        close: () => new Promise((done, reject) => server.close(error => error ? reject(error) : done()))
++      })
++    })
++  })
++}
++
++describe('clamavScanner', () => {
++  it('streams bounded chunks and returns clean only for an exact OK response', async () => {
++    const clamd = await fakeClamd('stream: OK')
++    const fixture = Buffer.alloc(70000, 0x41)
++    try {
++      expect(await createClamAvScanner('127.0.0.1', clamd.port)(fixture)).to.equal('clean')
++      expect(clamd.scanned()).to.deep.equal(fixture)
++    } finally {
++      await clamd.close()
++    }
++  })
++
++  it('denies a scanner-detected inert test signature', async () => {
++    const clamd = await fakeClamd('stream: Eicar-Test-Signature FOUND')
++    const eicar = Buffer.from('X5O!P%@AP[4\\PZX54(P^)7CC)7}$EICAR-STANDARD-ANTIVIRUS-TEST-FILE!$H+H*')
++    try {
++      expect(await createClamAvScanner('127.0.0.1', clamd.port)(eicar)).to.equal('deny')
++      expect(clamd.scanned()).to.deep.equal(eicar)
++    } finally {
++      await clamd.close()
++    }
++  })
++
++  it('fails closed for missing, unreachable, and unknown scanner responses', async () => {
++    expect(await createClamAvScanner()(Buffer.from('fixture'))).to.equal('unavailable')
++    expect(await createClamAvScanner('127.0.0.1', 1)(Buffer.from('fixture'))).to.equal('unavailable')
++    const clamd = await fakeClamd('stream: UNKNOWN')
++    try {
++      expect(await createClamAvScanner('127.0.0.1', clamd.port)(Buffer.from('fixture'))).to.equal('unavailable')
++    } finally {
++      await clamd.close()
++    }
++  })
++})
+diff --git a/test/server/loginAbusePolicySpec.ts b/test/server/loginAbusePolicySpec.ts
+new file mode 100644
+index 0000000..9ab01d4
+--- /dev/null
++++ b/test/server/loginAbusePolicySpec.ts
+@@ -0,0 +1,71 @@
++import chai from 'chai'
++import express from 'express'
++import { type AddressInfo } from 'node:net'
++import { loginAccountRateLimit, loginAccountRateLimitKey } from '../../lib/loginAbusePolicy'
++
++const expect = chai.expect
++
++async function startLoginFixture () {
++  const app = express()
++  app.use(express.json())
++  app.use((req, _res, next) => {
++    Object.defineProperty(req, 'ip', { value: req.get('x-test-source') ?? '127.0.0.1' })
++    next()
++  })
++  app.post('/login', loginAccountRateLimit(), (req, res) => {
++    return res.sendStatus(req.body.password === 'valid' ? 200 : 401)
++  })
++  const server = app.listen(0, '127.0.0.1')
++  await new Promise<void>(resolve => server.once('listening', resolve))
++  const port = (server.address() as AddressInfo).port
++  return {
++    post: (email: string, password: string, source: string) => fetch(`http://127.0.0.1:${port}/login`, {
++      method: 'POST',
++      headers: { 'content-type': 'application/json', 'x-test-source': source },
++      body: JSON.stringify({ email, password })
++    }),
++    close: () => new Promise<void>((resolve, reject) => server.close(error => error ? reject(error) : resolve()))
++  }
++}
++
++describe('loginAbusePolicy', () => {
++  it('uses a normalized pseudonymous account key', () => {
++    const key = loginAccountRateLimitKey(' Alice@Example.test ')
++    expect(key).to.be.a('string')
++    expect(key).to.equal(loginAccountRateLimitKey('alice@example.test'))
++    expect(key).not.to.include('alice@example.test')
++    expect(loginAccountRateLimitKey('  ')).to.equal(undefined)
++    expect(loginAccountRateLimitKey('a'.repeat(321))).to.equal(undefined)
++  })
++
++  it('limits failed attempts to one account across different client sources', async () => {
++    const originalSecret = process.env.PURPLE_TEAM_EVENT_SECRET
++    delete process.env.PURPLE_TEAM_EVENT_SECRET
++    const fixture = await startLoginFixture()
++    try {
++      for (let index = 0; index < 10; index++) {
++        expect((await fixture.post('victim@example.test', 'wrong', `source-${index}`)).status).to.equal(401)
++      }
++      expect((await fixture.post('other@example.test', 'wrong', 'other-source')).status).to.equal(401)
++      const limited = await fixture.post('victim@example.test', 'wrong', 'source-11')
++      expect(limited.status).to.equal(429)
++      expect(await limited.json()).to.deep.equal({ error: 'Too many failed login attempts' })
++    } finally {
++      await fixture.close()
++      if (originalSecret === undefined) delete process.env.PURPLE_TEAM_EVENT_SECRET
++      else process.env.PURPLE_TEAM_EVENT_SECRET = originalSecret
++    }
++  })
++
++  it('does not spend the failure budget on successful logins', async () => {
++    const fixture = await startLoginFixture()
++    try {
++      for (let index = 0; index < 12; index++) {
++        expect((await fixture.post('user@example.test', 'valid', `source-${index}`)).status).to.equal(200)
++      }
++      expect((await fixture.post('user@example.test', 'wrong', 'next-source')).status).to.equal(401)
++    } finally {
++      await fixture.close()
++    }
++  })
++})
+diff --git a/test/server/profileImageUrlPolicySpec.ts b/test/server/profileImageUrlPolicySpec.ts
+index b459917..08a5bde 100644
+--- a/test/server/profileImageUrlPolicySpec.ts
++++ b/test/server/profileImageUrlPolicySpec.ts
+@@ -4,10 +4,12 @@
+  */
+ 
+ import chai from 'chai'
+-import { approvedProfileImageUrl, fetchProfileImage } from '../../lib/profileImageUrlPolicy'
++import { approvedProfileImageUrl, fetchProfileImage, pinnedLookup, type ProfileImageAddress, type ProfileImageResolver, type ProfileImageTransport } from '../../lib/profileImageUrlPolicy'
+ 
+ const expect = chai.expect
+ const png = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+/n9sAAAAASUVORK5CYII=', 'base64')
++const publicAddress: ProfileImageAddress = { address: '93.184.216.34', family: 4 }
++const resolvePublicAddress: ProfileImageResolver = async () => [publicAddress]
+ 
+ async function rejects (promise: Promise<unknown>) {
+   try {
+@@ -21,10 +23,10 @@ async function rejects (promise: Promise<unknown>) {
+ describe('profileImageUrlPolicy', () => {
+   it('permits only HTTPS on the fixed image host before transport', async () => {
+     let calls = 0
+-    const transport = (async () => {
++    const transport: ProfileImageTransport = async () => {
+       calls++
+       return new Response(png)
+-    }) as typeof fetch
++    }
+     expect(approvedProfileImageUrl('https://cataas.com/cats/image.png')).to.not.equal(undefined)
+     for (const value of [
+       'http://cataas.com/image.png',
+@@ -34,31 +36,86 @@ describe('profileImageUrlPolicy', () => {
+       'http://127.0.0.1:3000/',
+       'file:///etc/passwd'
+     ]) {
+-      await rejects(fetchProfileImage(new URL(value), transport))
++      await rejects(fetchProfileImage(new URL(value), transport, resolvePublicAddress))
+     }
+     expect(calls).to.equal(0)
+   })
+ 
+-  it('uses manual redirects and a timeout, then sniffs image bytes', async () => {
+-    let options: RequestInit | undefined
+-    const transport = (async (_url: URL | RequestInfo, init?: RequestInit) => {
+-      options = init
++  it('passes the validated destination and timeout signal, then sniffs image bytes', async () => {
++    let requestedAddress: ProfileImageAddress | undefined
++    const transport: ProfileImageTransport = async (requestedUrl, address, signal) => {
++      expect(requestedUrl.hostname).to.equal('cataas.com')
++      requestedAddress = address
++      expect(signal).to.be.instanceOf(AbortSignal)
+       return new Response(png, { status: 200, headers: { 'content-type': 'text/plain' } })
+-    }) as typeof fetch
+-    const result = await fetchProfileImage(new URL('https://cataas.com/image.png'), transport)
++    }
++    const result = await fetchProfileImage(new URL('https://cataas.com/image.png'), transport, resolvePublicAddress)
+     expect(result.ext).to.equal('png')
+     expect(result.buffer).to.deep.equal(png)
+-    expect(options?.redirect).to.equal('manual')
+-    expect(options?.signal).to.be.instanceOf(AbortSignal)
++    expect(requestedAddress).to.deep.equal(publicAddress)
++  })
++
++  it('pins the HTTP lookup result to the validated address', () => {
++    const lookup = pinnedLookup(publicAddress)
++    let result: string | undefined
++    lookup('cataas.com', {}, (error, address) => {
++      if (error) throw error
++      result = typeof address === 'string' ? address : address[0].address
++    })
++    expect(result).to.equal(publicAddress.address)
+   })
+ 
+   it('rejects redirects, oversized bodies and non-image responses', async () => {
+-    const redirected = (async () => new Response(null, { status: 302, headers: { location: 'http://127.0.0.1/' } })) as typeof fetch
+-    const oversized = (async () => new Response(new Uint8Array(200001))) as typeof fetch
+-    const text = (async () => new Response('not an image')) as typeof fetch
++    const transport: ProfileImageTransport = async () => new Response(null, { status: 302, headers: { location: 'http://127.0.0.1/' } })
++    const oversized: ProfileImageTransport = async () => new Response(new Uint8Array(200001))
++    const text: ProfileImageTransport = async () => new Response('not an image')
+     const url = new URL('https://cataas.com/image.png')
+-    await rejects(fetchProfileImage(url, redirected))
+-    await rejects(fetchProfileImage(url, oversized))
+-    await rejects(fetchProfileImage(url, text))
++    await rejects(fetchProfileImage(url, transport, resolvePublicAddress))
++    await rejects(fetchProfileImage(url, oversized, resolvePublicAddress))
++    await rejects(fetchProfileImage(url, text, resolvePublicAddress))
++  })
++
++  it('rejects private, reserved, mapped, mixed, and empty DNS results before transport', async () => {
++    let calls = 0
++    const transport: ProfileImageTransport = async () => {
++      calls++
++      return new Response(png)
++    }
++    for (const address of [
++      '127.0.0.1', '10.1.2.3', '169.254.1.2', '192.0.2.8', '198.18.0.1',
++      '224.0.0.1', '::1', 'fc00::1', 'fe80::1', '::ffff:8.8.8.8', '2001:db8::1'
++    ]) {
++      const family = address.includes(':') ? 6 : 4
++      const resolver: ProfileImageResolver = async () => [{ address, family }]
++      await rejects(fetchProfileImage(new URL('https://cataas.com/image.png'), transport, resolver))
++    }
++    const mixed: ProfileImageResolver = async () => [publicAddress, { address: '127.0.0.1', family: 4 }]
++    const empty: ProfileImageResolver = async () => []
++    await rejects(fetchProfileImage(new URL('https://cataas.com/image.png'), transport, mixed))
++    await rejects(fetchProfileImage(new URL('https://cataas.com/image.png'), transport, empty))
++    expect(calls).to.equal(0)
++  })
++
++  it('rejects DNS errors without calling transport', async () => {
++    let calls = 0
++    const transport: ProfileImageTransport = async () => {
++      calls++
++      return new Response(png)
++    }
++    const resolver: ProfileImageResolver = async () => { throw new Error('DNS unavailable') }
++    await rejects(fetchProfileImage(new URL('https://cataas.com/image.png'), transport, resolver))
++    expect(calls).to.equal(0)
++  })
++
++  it('times out a stalled DNS lookup before transport', async function () {
++    this.timeout(4500)
++    let calls = 0
++    const transport: ProfileImageTransport = async () => {
++      calls++
++      return new Response(png)
++    }
++    const resolver: ProfileImageResolver = () => new Promise(() => {})
++    await rejects(fetchProfileImage(new URL('https://cataas.com/image.png'), transport, resolver))
++    expect(calls).to.equal(0)
+   })
+-})
+\ No newline at end of file
++})
+diff --git a/test/server/uploadPolicySpec.ts b/test/server/uploadPolicySpec.ts
+index 26dfdec..d43cf15 100644
+--- a/test/server/uploadPolicySpec.ts
++++ b/test/server/uploadPolicySpec.ts
+@@ -36,6 +36,17 @@ describe('uploadPolicy', () => {
+     expect(calls).to.equal(0)
+   })
+ 
++  it('rejects bytes appended after an image terminator before scanning', async () => {
++    let calls = 0
++    const req = upload(async () => {
++      calls++
++      return 'clean'
++    })
++    req.file!.buffer = Buffer.concat([png, Buffer.from('X5O!P%@AP[4\\PZX54(P^)7CC)7}$EICAR-STANDARD-ANTIVIRUS-TEST-FILE!$H+H*')])
++    expect(await inspectSafeImage(req, 'PT-UPLOAD-001')).to.deep.equal({ ok: false, status: 415 })
++    expect(calls).to.equal(0)
++  })
++
+   it('fails closed when the scanner denies, is unavailable, throws, or is missing', async () => {
+     expect(await inspectSafeImage(upload(async () => 'deny'), 'PT-UPLOAD-001')).to.deep.equal({ ok: false, status: 422 })
+     expect(await inspectSafeImage(upload(async () => 'unavailable'), 'PT-UPLOAD-001')).to.deep.equal({ ok: false, status: 503 })

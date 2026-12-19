@@ -1,0 +1,411 @@
+{
+  "commands": [
+    {
+      "argv": [
+        "docker",
+        "ps",
+        "-aq",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-integrated-failed-defensive-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0596,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "network",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-integrated-failed-defensive-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0556,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "volume",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-integrated-failed-defensive-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0553,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "load",
+        "--input",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-integrated-failed-defensive-20261204-01\\attempt-01\\candidate.oci.tar"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-integrated-failed-defensive-20261204-01-0x19um9v",
+      "elapsed_seconds": 3.3087,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "Loaded image: purple-onboarding-express:release-cd8e42b5a3d2\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "inspect",
+        "--format",
+        "{{.Id}}",
+        "purple-onboarding-express:release-cd8e42b5a3d2"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-integrated-failed-defensive-20261204-01-0x19um9v",
+      "elapsed_seconds": 0.1342,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-integrated-failed-defensive-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-integrated-failed-defensive-20261204-01\\attempt-01\\staging.compose.yaml",
+        "config",
+        "--format",
+        "json"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-integrated-failed-defensive-20261204-01-0x19um9v",
+      "elapsed_seconds": 0.279,
+      "exit_code": 0,
+      "output_retained": false,
+      "reason": "resolved Compose config contains ephemeral fixture secrets"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-integrated-failed-defensive-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-integrated-failed-defensive-20261204-01\\attempt-01\\staging.compose.yaml",
+        "config",
+        "--quiet"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-integrated-failed-defensive-20261204-01-0x19um9v",
+      "elapsed_seconds": 0.1487,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-integrated-failed-defensive-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-integrated-failed-defensive-20261204-01\\attempt-01\\staging.compose.yaml",
+        "ps",
+        "-q"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-integrated-failed-defensive-20261204-01-0x19um9v",
+      "elapsed_seconds": 0.147,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-integrated-failed-defensive-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-integrated-failed-defensive-20261204-01\\attempt-01\\staging.compose.yaml",
+        "up",
+        "-d",
+        "--wait",
+        "app"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-integrated-failed-defensive-20261204-01-0x19um9v",
+      "elapsed_seconds": 3.1306,
+      "exit_code": 0,
+      "stderr_tail": " Network capstone-express-integrated-failed-defensive-20261204-01_staging Creating \n Network capstone-express-integrated-failed-defensive-20261204-01_staging Creating \n Network capstone-express-integrated-failed-defensive-20261204-01_staging Created \n Network capstone-express-integrated-failed-defensive-20261204-01_staging Created \n Container capstone-express-integrated-failed-defensive-20261204-01-app-1 Creating \n Container capstone-express-integrated-failed-defensive-20261204-01-app-1 Created \n Container capstone-express-integrated-failed-defensive-20261204-01-app-1 Starting \n Container capstone-express-integrated-failed-defensive-20261204-01-app-1 Started \n Container capstone-express-integrated-failed-defensive-20261204-01-app-1 Waiting \n Container capstone-express-integrated-failed-defensive-20261204-01-app-1 Healthy \n",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-integrated-failed-defensive-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-integrated-failed-defensive-20261204-01\\attempt-01\\staging.compose.yaml",
+        "ps",
+        "-q",
+        "app"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-integrated-failed-defensive-20261204-01-0x19um9v",
+      "elapsed_seconds": 0.1417,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "d91f48e940d2e4fbbe61e406b21c1fc220d87a160137e902a5af0eeb9c0dc9ff\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "container",
+        "inspect",
+        "--format",
+        "{{.Image}}",
+        "d91f48e940d2e4fbbe61e406b21c1fc220d87a160137e902a5af0eeb9c0dc9ff"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-integrated-failed-defensive-20261204-01-0x19um9v",
+      "elapsed_seconds": 0.0555,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-integrated-failed-defensive-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-integrated-failed-defensive-20261204-01\\attempt-01\\staging.compose.yaml",
+        "exec",
+        "-T",
+        "app",
+        "node",
+        "-e",
+        "fetch('http://127.0.0.1:3000/health').then(async r => { if (!r.ok || !(await r.json()).ready) process.exit(1); }).catch(() => process.exit(1))"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-integrated-failed-defensive-20261204-01-0x19um9v",
+      "elapsed_seconds": 0.2696,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-integrated-failed-defensive-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-integrated-failed-defensive-20261204-01\\attempt-01\\staging.compose.yaml",
+        "run",
+        "--rm",
+        "-T",
+        "--no-deps",
+        "defensive"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-integrated-failed-defensive-20261204-01-0x19um9v",
+      "elapsed_seconds": 0.5385,
+      "exit_code": 1,
+      "stderr_tail": " Container capstone-express-integrated-failed-defensive-20261204-01-defensive-run-cd8ea815aad3 Creating \n Container capstone-express-integrated-failed-defensive-20261204-01-defensive-run-cd8ea815aad3 Created \n\n",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "run",
+        "--rm",
+        "--network",
+        "none",
+        "-i",
+        "--env",
+        "PURPLE_FIXTURE_AUTH_MATERIAL",
+        "--entrypoint",
+        "node",
+        "purple-onboarding-express:release-cd8e42b5a3d2",
+        "--input-type=module",
+        "-"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.5965,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\"finding_id\":\"PT-BAC-001\",\"route\":\"/rest/basket/:id\",\"operation\":\"basket.read\",\"test_identity\":\"synthetic principals Alice and Bob\",\"results\":{\"alice_own\":200,\"alice_other\":403,\"bob_own\":200,\"bob_other\":403},\"passed\":true}\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-integrated-failed-defensive-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-integrated-failed-defensive-20261204-01\\attempt-01\\staging.compose.yaml",
+        "down",
+        "--volumes",
+        "--remove-orphans"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-integrated-failed-defensive-20261204-01-0x19um9v",
+      "elapsed_seconds": 3.5449,
+      "exit_code": 0,
+      "stderr_tail": " Container capstone-express-integrated-failed-defensive-20261204-01-app-1 Stopping \n Container capstone-express-integrated-failed-defensive-20261204-01-app-1 Stopped \n Container capstone-express-integrated-failed-defensive-20261204-01-app-1 Removing \n Container capstone-express-integrated-failed-defensive-20261204-01-app-1 Removed \n Network capstone-express-integrated-failed-defensive-20261204-01_staging Removing \n Network capstone-express-integrated-failed-defensive-20261204-01_staging Removed \n",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-integrated-failed-defensive-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-integrated-failed-defensive-20261204-01\\attempt-01\\staging.compose.yaml",
+        "ps",
+        "-q"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-integrated-failed-defensive-20261204-01-0x19um9v",
+      "elapsed_seconds": 0.1367,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "ps",
+        "-aq",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-integrated-failed-defensive-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0497,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "network",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-integrated-failed-defensive-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0496,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "volume",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-integrated-failed-defensive-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.05,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "inspect",
+        "--format",
+        "{{.Id}}",
+        "purple-onboarding-express:release-cd8e42b5a3d2"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0699,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "rm",
+        "purple-onboarding-express:release-cd8e42b5a3d2"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0638,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "Untagged: purple-onboarding-express:release-cd8e42b5a3d2\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "inspect",
+        "--format",
+        "{{.Id}}",
+        "purple-onboarding-express:release-cd8e42b5a3d2"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0859,
+      "exit_code": 1,
+      "stderr_tail": "Error response from daemon: No such image: purple-onboarding-express:release-cd8e42b5a3d2\n",
+      "stdout_tail": "\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "ps",
+        "-aq",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-integrated-failed-defensive-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0871,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "network",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-integrated-failed-defensive-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0819,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "volume",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-integrated-failed-defensive-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0828,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    }
+  ],
+  "schema_version": "capstone-trial-command-log/v1",
+  "secrets_redacted": true
+}

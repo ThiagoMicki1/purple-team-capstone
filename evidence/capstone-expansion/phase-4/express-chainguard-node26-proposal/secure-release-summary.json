@@ -1,0 +1,9 @@
+{
+  "exit_code": 1,
+  "started_utc": "2026-12-04T19:04:34.3938486+00:00",
+  "finished_utc": "2026-12-04T19:04:50.9483725+00:00",
+  "elapsed_seconds": 16.555,
+  "candidate_revision": "fdec81b28624119c68803df47c0bebfa04f8b3a9",
+  "artifact_path": "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\express-chainguard-node26-20261204-01",
+  "checkout_clean_after_run": true
+}

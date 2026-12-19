@@ -1,0 +1,17 @@
+{
+  "schema_version": "capstone-release-preflight-control/v1",
+  "app": "Django",
+  "method": "shared secure_release.stage guard used by both handoffs",
+  "case": "stale-approval",
+  "expected": "approval does not match the release record",
+  "observed": "approval does not match the release record",
+  "exit_code": 1,
+  "operator_actions": 1,
+  "elapsed_seconds": 0.194,
+  "control_approval_path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\release-preflight-controls-20261204-01\\django\\stale-approval\\approval-control.json",
+  "control_approval_is_owner_approval": false,
+  "compose_or_container_started": false,
+  "stage_output_created": false,
+  "result": "PASS fail-closed preflight",
+  "transcript": "{\"reason\": \"approval does not match the release record\", \"result\": \"failed\"}"
+}

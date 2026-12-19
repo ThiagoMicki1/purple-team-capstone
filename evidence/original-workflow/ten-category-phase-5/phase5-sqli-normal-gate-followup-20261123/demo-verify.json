@@ -1,0 +1,82 @@
+{
+  "state": {
+    "findings": {
+      "PT-SQLI-001": {
+        "family": "sqli",
+        "gate_enabled": false,
+        "ids_response": true,
+        "mode": "ids",
+        "revision": "fd6fe9a28129bfe255944d0c5eb7099def6050c1e9ecd02e0fd8def1acbf09cb"
+      },
+      "PT-XSS-001": {
+        "family": "xss",
+        "gate_enabled": true,
+        "ids_response": false,
+        "mode": "gate"
+      }
+    },
+    "incidents": {
+      "PT-INC-001": {
+        "evidence": {
+          "detector_source": "simulated",
+          "fixture_revision": "fd6fe9a28129bfe255944d0c5eb7099def6050c1e9ecd02e0fd8def1acbf09cb",
+          "reason": "monitoring",
+          "test": "ids_default_after_retest"
+        },
+        "family": "sqli",
+        "finding_id": "PT-SQLI-001",
+        "history": [],
+        "id": "PT-INC-001",
+        "status": "open"
+      }
+    }
+  },
+  "contract_sha256": "a739015d32e2e500f523de4e9118e6c6527fc459d1445a7e47222d34c9117246",
+  "frozen_sha256": "4dccb2db1743236d66ca7e191840c63bf04ad69fe87a1301a1f64443607bc137",
+  "offline_model_checks": [
+    {
+      "fixture": "ordinary_read",
+      "model": {
+        "contract_version": 1,
+        "model_version": "v1-17914f353edfc958",
+        "scores": {
+          "sqli": 0.04852573747850998,
+          "xss": 0.06368588805250433
+        },
+        "flags": {
+          "sqli": false,
+          "xss": false
+        }
+      },
+      "decision": {
+        "forward": true,
+        "alert": false,
+        "finding_id": "PT-SQLI-001",
+        "reason": "offline_model_monitoring",
+        "source": "offline_model"
+      }
+    },
+    {
+      "fixture": "ordinary_note",
+      "model": {
+        "contract_version": 1,
+        "model_version": "v1-17914f353edfc958",
+        "scores": {
+          "sqli": 0.15460545556115846,
+          "xss": 0.04405273098976723
+        },
+        "flags": {
+          "sqli": false,
+          "xss": false
+        }
+      },
+      "decision": {
+        "forward": true,
+        "alert": false,
+        "finding_id": "PT-XSS-001",
+        "reason": "offline_model_monitoring",
+        "source": "offline_model"
+      }
+    }
+  ]
+}

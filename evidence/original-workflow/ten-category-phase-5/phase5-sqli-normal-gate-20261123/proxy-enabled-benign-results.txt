@@ -1,0 +1,1 @@
+{'statuses': [('/purple-fixtures/inventory', 200), ('/revision', 200)]}

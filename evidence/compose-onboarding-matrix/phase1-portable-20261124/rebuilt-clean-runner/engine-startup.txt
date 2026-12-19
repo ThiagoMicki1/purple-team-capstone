@@ -1,0 +1,14 @@
+state=running
+engine=29.10.0 overlayfs
+loaded_image_count=10
+image_rows:
+purple-team/offline-ids:sqli-profile-router-v2-20261124 731c3da16331
+purple-team/offline-ids:juice-shop-sqli-xss-v1-20261124 b5819ce4e768
+purple-team/local/wordpress-catalog:phase5-sqli-json-profile-20261122 86c6c5f08956
+purple-team/vampi-sqli-safe:f16052dce83f 02969bf9de18
+purple-team/juice-shop-phase5-sqli-parameterized-search:ab63d9bf0122 bc25927bf367
+purple-team/offline-ids:v1-17914f353edfc958 444d5a13e971
+purple-team/local/wordpress-seed:lab b1af92432bf5
+purple-team/local/python-pinned:05a994d2344e 05a994d2344e
+purple-team/local/nginx-pinned:0dcc88822d45 0dcc88822d45
+mariadb:11.8.5 345fa26d595e

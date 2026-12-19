@@ -1,0 +1,53 @@
+{
+  "acceptance": {
+    "maximum_false_alerts": 1,
+    "minimum_detections": 114,
+    "minimum_group_recall": 0.8,
+    "minimum_group_size": 20
+  },
+  "candidate": "profile-router-sqli-v2",
+  "candidate_freeze_sha256": "96153eb4570091d8ca8de05e0c721dc35770ecdd91ecafd6e16f9e2d895beac5",
+  "final_counts": {
+    "benign": 100,
+    "benign_by_source": {
+      "WAMM_DS_Augmented_v2": 80,
+      "synthetic_benign_v2": 20
+    },
+    "by_profile": {
+      "juice_shop_query": {
+        "benign": 34,
+        "positives": 40
+      },
+      "vampi_username_path": {
+        "benign": 33,
+        "positives": 40
+      },
+      "wordpress_json_title": {
+        "benign": 33,
+        "positives": 40
+      }
+    },
+    "positive_by_family": {
+      "time": 100,
+      "union": 20
+    },
+    "positives": 120,
+    "total": 220
+  },
+  "final_manifest_sha256": "60f3d441a383eb7ea344676f83e01cf3e03153e5323b70722e8c62edee7f14c5",
+  "original_capstone_holdouts_or_private_splits_opened": false,
+  "previous_failed_final_rows_reused": false,
+  "raw_values_serialized": false,
+  "scorer_expected_sha256": "9faeb368f9ea6b9c6aec6f94f289a336db05a3b63ff398d835e96b34c04deb6c",
+  "scores_opened": false,
+  "selected_model_by_profile": {
+    "juice_shop_query": "B",
+    "vampi_username_path": "A",
+    "wordpress_json_title": "B"
+  },
+  "status": "PREOPEN_ATTESTED_BEFORE_MODEL_SCORING",
+  "thresholds": {
+    "A": 0.20708153611682614,
+    "B": 0.35786529154200997
+  }
+}

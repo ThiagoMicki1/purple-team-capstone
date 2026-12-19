@@ -1,0 +1,27 @@
+{
+  "created_at_utc": "2026-12-04T07:05:59.5728526Z",
+  "demo_run_id": "demo-20261204-04",
+  "checks": {
+    "proposal_scope_matches_approval": true,
+    "install_record_matches_scope": true,
+    "installed_file_hashes_match_record": true,
+    "fixture_approval_is_simulated": true,
+    "reapply_wrote_zero": true,
+    "local_ci_all_passed": true,
+    "release_checkout_clean": true,
+    "release_digest_recomputes": true,
+    "archive_present": true,
+    "archive_hash_matches": true,
+    "held_image_not_promoted": true,
+    "secret_report_redacted": true,
+    "demo_json_valid": true,
+    "no_source_patch": true,
+    "demo_script_parses": true
+  },
+  "parsed_demo_json_files": 12,
+  "result": "passed",
+  "diagnostic": "Initial audit assertions were corrected: parsed JSON uses object properties, and the canonical release digest check now runs from the demo checkout.",
+  "evidence": "phase-local fixture only; hosted actions and gate activation remain pending",
+  "holdout_access": "none",
+  "demo_script_sha256": "444465bd100aaf46a51314b3fa80596247e8f64b813b2c2d6fe42c94e41e4252"
+}

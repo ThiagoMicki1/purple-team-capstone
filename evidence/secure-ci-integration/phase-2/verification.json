@@ -1,0 +1,17 @@
+{
+  "phase": "phase-2",
+  "result": "passed_local",
+  "secure_ci_policy_suite": {
+    "exit_code": 0,
+    "output": "secure-ci-tests.txt",
+    "tests": 28
+  },
+  "existing_onboarding_suite": {
+    "exit_code": 0,
+    "output": "onboarding-tests.txt",
+    "diagnostic": "runner injected GIT_CONFIG_COUNT=10 with an empty GIT_CONFIG_VALUE_0; no app or Docker was involved in the setup failures",
+    "tests": 31,
+    "environment": "GIT_CONFIG_COUNT=0 for this child process only"
+  },
+  "holdout_access": "none"
+}

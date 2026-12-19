@@ -1,0 +1,59 @@
+{
+  "advisory_database": {
+    "built_at_utc": "2026-12-03T06:27:31+00:00",
+    "max_age_hours": 168,
+    "schema": null,
+    "version": null
+  },
+  "checks": {
+    "build": "passed",
+    "compose": "passed",
+    "image_test": "passed",
+    "secrets": "passed",
+    "semgrep": "passed"
+  },
+  "created_at_utc": "2026-12-03T22:40:00.934001+00:00",
+  "decision": "eligible",
+  "evidence": {
+    "database_status": {
+      "path": "grype-db-status.json",
+      "sha256": "3b2128adf4379762c74a6177b9c446b73494abdebc2e3afb161e2d1cd4492e9e"
+    },
+    "grype_scan": {
+      "path": "grype.json",
+      "sha256": "82b56a106096fe5bf1a5376a416ffaada1f43a228b5ce109fe9c337fec7b4e86"
+    },
+    "sbom": {
+      "format": "CycloneDX JSON",
+      "path": "candidate.cdx.json",
+      "sha256": "6f7c999e4d0563f6b819e1feee7358462359db64ee60d911ee3863f6682220bc"
+    }
+  },
+  "hold_reasons": [],
+  "image": {
+    "archive_sha256": "e63b5af40f67371c9a7e0844348437f6eb878f933385e9e2062c9900c0b3efff",
+    "config_digest": "sha256:43ac2f50d4645315f4d442b17b2ccc168cc5211eda503423117156f519eab752",
+    "manifest_digest": "sha256:1b4588eae5c69b277561340922a8771ef44a2fbb28c463ffc421498912271d3f",
+    "media_type": "application/vnd.oci.image.manifest.v1+json",
+    "platform": "linux/amd64",
+    "reference": "purple-onboarding-express:release-e1ecc03e52df"
+  },
+  "policy_sha256": "811245d1429b7aaa2ca4e8479790d9e985cd72a1b5d687eb8b6ea0fb135a5375",
+  "policy_version": "secure-ci/v1",
+  "release_digest": "2125c72a7638ebd226de0f5ae406435254336696d2efb3ea2f744e97bba1b741",
+  "repository_id": "local:secure-ci-approved-express-2cv2_o04",
+  "schema_version": "secure-ci-release/v1",
+  "severity_counts": {
+    "Critical": 0,
+    "High": 0,
+    "Low": 0,
+    "Medium": 3,
+    "Negligible": 0,
+    "Unknown": 0
+  },
+  "source_revision": "e1ecc03e52df957a7b1d6c5cb59525ecaeb34cb9",
+  "tools": {
+    "grype": "0.121.3",
+    "syft": "1.57.2"
+  }
+}

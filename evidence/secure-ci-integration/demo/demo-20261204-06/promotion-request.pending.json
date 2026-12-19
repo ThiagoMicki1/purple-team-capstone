@@ -1,0 +1,15 @@
+{
+  "schema_version": "secure-ci-promotion-request/v1",
+  "decision": "pending_owner_approval",
+  "repository_id": "local:capstone-secure-ci-demo-20261204-06",
+  "source_revision": "cda5defb4b6bc6efe2da92c156fff2b526c788de",
+  "release_digest": "18ce41dd382bd3f22bcae3407bb898eb32abf8faf0653f8edc229b4671fc14fb",
+  "release_record_sha256": "0fec455d64d70d8a99dcc694ba4ef764ca37d4045183e3d6ac913251d0da2e6a",
+  "image_manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+  "image_config_digest": "sha256:8d26e5befd83b8ee15dd15fc7ddb2d25e82e8f7b63e8b337628a50aa37b39d96",
+  "archive_sha256": "3dbf4507250f27398c898d6892ac591a5540ee2ced1348a0ce84df99254e45b9",
+  "artifact_path": "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\demo-20261204-06\\candidate.oci.tar",
+  "release_record_path": "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\demo-20261204-06\\release-record.json",
+  "approval_scope": "Stage this exact OCI archive in isolated local Compose, verify the running manifest identity, health, and independent PT-BAC-001 owner/other-owner test, then tear the project down.",
+  "hosted_actions": "not run; named disposable GitHub repository and remote-action approval are pending"
+}

@@ -1,0 +1,17 @@
+{
+  "verdict": "PASS",
+  "project": "capstone-p5-controlled-dvwa-sqli-20261123",
+  "checks": {
+    "no_project_containers_remain": true,
+    "no_project_networks_remain": true,
+    "no_project_volumes_remain": true,
+    "fixture_retained_outside_repo": true
+  },
+  "remaining_project_resources": {
+    "containers": [],
+    "networks": [],
+    "volumes": []
+  },
+  "fixture_sha256": "d77d2b3508d872b875171fee22bea0a06ed7f298bafcaf7fb446a878c072fda1",
+  "raw_values_emitted": false
+}

@@ -1,0 +1,29 @@
+secrets	Scan and write a redacted report	﻿2026-12-04T07:23:15.0944588Z ##[group]Run python3 ci/security_ci.py secrets --output "$RUNNER_TEMP/secrets.json"
+secrets	Scan and write a redacted report	2026-12-04T07:23:15.0945105Z ^[[36;1mpython3 ci/security_ci.py secrets --output "$RUNNER_TEMP/secrets.json"^[[0m
+secrets	Scan and write a redacted report	2026-12-04T07:23:15.0985521Z shell: /usr/bin/bash -e {0}
+secrets	Scan and write a redacted report	2026-12-04T07:23:15.0985743Z env:
+secrets	Scan and write a redacted report	2026-12-04T07:23:15.0986133Z   PULL_REQUEST_HEAD_SHA: 49e8a6b95eac9b209a570aac3412a8c90f97ce5c
+secrets	Scan and write a redacted report	2026-12-04T07:23:15.0986429Z ##[endgroup]
+secrets	Scan and write a redacted report	2026-12-04T07:23:15.7975826Z {"check": "secrets", "report": "/home/runner/work/_temp/secrets.json", "result": "failed"}
+secrets	Scan and write a redacted report	2026-12-04T07:23:15.8048686Z ##[error]Process completed with exit code 1.
+unit	Run the existing isolated fixture test	﻿2026-12-04T07:23:10.6682298Z ##[group]Run python3 ci/security_ci.py unit --output "$RUNNER_TEMP/unit.json"
+unit	Run the existing isolated fixture test	2026-12-04T07:23:10.6684901Z ^[[36;1mpython3 ci/security_ci.py unit --output "$RUNNER_TEMP/unit.json"^[[0m
+unit	Run the existing isolated fixture test	2026-12-04T07:23:10.6733124Z shell: /usr/bin/bash -e {0}
+unit	Run the existing isolated fixture test	2026-12-04T07:23:10.6734322Z env:
+unit	Run the existing isolated fixture test	2026-12-04T07:23:10.6735582Z   PULL_REQUEST_HEAD_SHA: 49e8a6b95eac9b209a570aac3412a8c90f97ce5c
+unit	Run the existing isolated fixture test	2026-12-04T07:23:10.6737390Z ##[endgroup]
+unit	Run the existing isolated fixture test	2026-12-04T07:23:21.5242165Z {"check": "unit", "report": "/home/runner/work/_temp/unit.json", "result": "failed"}
+unit	Run the existing isolated fixture test	2026-12-04T07:23:21.5325286Z ##[error]Process completed with exit code 1.
+required	Reject missing, skipped, canceled, or failed required checks	﻿2026-12-04T07:23:33.1023964Z ##[group]Run test "$UNIT_RESULT" = success
+required	Reject missing, skipped, canceled, or failed required checks	2026-12-04T07:23:33.1024667Z ^[[36;1mtest "$UNIT_RESULT" = success^[[0m
+required	Reject missing, skipped, canceled, or failed required checks	2026-12-04T07:23:33.1025198Z ^[[36;1mtest "$SEMGREP_RESULT" = success^[[0m
+required	Reject missing, skipped, canceled, or failed required checks	2026-12-04T07:23:33.1025714Z ^[[36;1mtest "$SECRETS_RESULT" = success^[[0m
+required	Reject missing, skipped, canceled, or failed required checks	2026-12-04T07:23:33.1026362Z ^[[36;1mtest "$COMPOSE_RESULT" = success^[[0m
+required	Reject missing, skipped, canceled, or failed required checks	2026-12-04T07:23:35.4810618Z shell: /usr/bin/bash -e {0}
+required	Reject missing, skipped, canceled, or failed required checks	2026-12-04T07:23:35.4811833Z env:
+required	Reject missing, skipped, canceled, or failed required checks	2026-12-04T07:23:35.4812335Z   UNIT_RESULT: failure
+required	Reject missing, skipped, canceled, or failed required checks	2026-12-04T07:23:35.4812861Z   SEMGREP_RESULT: success
+required	Reject missing, skipped, canceled, or failed required checks	2026-12-04T07:23:35.4813441Z   SECRETS_RESULT: failure
+required	Reject missing, skipped, canceled, or failed required checks	2026-12-04T07:23:35.4813970Z   COMPOSE_RESULT: success
+required	Reject missing, skipped, canceled, or failed required checks	2026-12-04T07:23:35.4814490Z ##[endgroup]
+required	Reject missing, skipped, canceled, or failed required checks	2026-12-04T07:23:35.4997327Z ##[error]Process completed with exit code 1.

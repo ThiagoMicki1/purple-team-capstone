@@ -1,0 +1,34 @@
+{
+  "schema_version": "capstone-express-replacement-promotion-request/v1",
+  "status": "pending_owner_approval",
+  "action": "stage_exact_local_image_for_dependency_finding_closure",
+  "repository_id": "local:capstone-secure-ci-demo-20261204-06",
+  "source_revision": "81245882d0120db5ecc377635f430bd65ca35dea",
+  "release_digest": "77c9fa96769d87f8279a61e9d723a48be641c5eaa12eebd84d65778dcfaf0269",
+  "release_record_path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-node22-scratch-proposal\\release-record.json",
+  "release_record_sha256": "c6a1447dc6a8874ea0fb0aacb2ac074bf11ed053d3a650755c296859486d7de9",
+  "archive_path": "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\express-node22-scratch-20261204-01\\candidate.oci.tar",
+  "archive_sha256": "a7d7b29b4561513d2fc7e937daa444388525ddf761877ed3c0c124af01eeee65",
+  "image_reference": "purple-onboarding-express:release-81245882d012",
+  "image_manifest_digest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+  "image_config_digest": "sha256:c345a3053299cee835037a992043e3ae8383ffb8e7cf33f230101953880590e1",
+  "sbom_path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-node22-scratch-proposal\\candidate.cdx.json",
+  "sbom_sha256": "8b172ce8718b62454cfaa17c929bbc80db82c9d90a23225a1bdc68f884e16ec1",
+  "scanner": {
+    "grype": "0.121.3",
+    "syft": "1.57.2"
+  },
+  "advisory_database": {
+    "built_at_utc": "2026-12-04T01:21:49-05:00",
+    "max_age_hours": 168,
+    "schema": 6,
+    "valid": true,
+    "version": "v6.1.10"
+  },
+  "defensive_test": "health.test.mjs passed in pinned release workflow; staging health plus defensive test will be rerun on this exact image",
+  "project_scope": "one local internal-network disposable Compose project; no published host ports; teardown and zero residual resource verification",
+  "monitor_scope": "register same repository identity and fresh-scan this exact staged image; request closure only for findings absent from its real Grype scan",
+  "target_fixture_modified": false,
+  "registry_push": false,
+  "user_action_required": "Approve or reject this exact release and image identity before any staging or closure test"
+}

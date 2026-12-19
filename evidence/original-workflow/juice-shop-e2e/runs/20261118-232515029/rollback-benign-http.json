@@ -1,0 +1,25 @@
+{
+  "actual": {
+    "catalog": {
+      "media_type": "application/json",
+      "response_sha256": "9e6b152622a32f28345e7a6df910aebd563b66f6b18bab5ddbd6ff0d61e07041",
+      "status": 200
+    },
+    "search": {
+      "media_type": "application/json",
+      "response_sha256": "89014b02b23aa6f3fe83fe6093426c817528622fcd14c1e188ebae1f859906fa",
+      "status": 200
+    },
+    "storefront": {
+      "media_type": "text/html",
+      "response_sha256": "4e0acd50a58d0c1c80db4bc659acaac2b5a6b181b28e396d8939f2d762aa0e96",
+      "status": 200
+    }
+  },
+  "expected_statuses": [
+    200,
+    200,
+    200
+  ],
+  "stage": "rollback-benign"
+}

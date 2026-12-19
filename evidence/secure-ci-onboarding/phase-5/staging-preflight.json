@@ -1,0 +1,17 @@
+{
+  "result": "passed",
+  "release_digest": "d5585cbe83b3463e6b7c9ddce1d7d23cc3f7ab600e7f69b23b5ded7502e775d7",
+  "manifest_digest": "sha256:1b4588eae5c69b277561340922a8771ef44a2fbb28c463ffc421498912271d3f",
+  "compose_sha256": "a111c8a7e56ca4788a4a11a3d062c02dfa090fe0386cc9a77403f8c5a70dbcaa",
+  "checks": {
+    "compose_config_passed": true,
+    "app_image_matches_release_reference": true,
+    "staging_network_internal": true,
+    "no_published_app_ports": true,
+    "defensive_service_network_disabled": true,
+    "project_unused": true,
+    "staging_not_started": true
+  },
+  "stage_command_not_run": true,
+  "owner_approval": "pending"
+}

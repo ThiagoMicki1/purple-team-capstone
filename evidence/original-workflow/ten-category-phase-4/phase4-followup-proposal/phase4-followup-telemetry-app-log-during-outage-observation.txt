@@ -1,0 +1,1 @@
+No app log records were emitted during the detector outage.

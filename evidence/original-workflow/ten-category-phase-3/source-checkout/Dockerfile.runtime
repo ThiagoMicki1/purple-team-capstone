@@ -1,0 +1,17 @@
+FROM purple-team/juice-shop-phase2:8f2e5ba71bd43d8cf03fb6a7f1e642a34e8bc497
+ARG VCS_REF
+LABEL org.opencontainers.image.revision=$VCS_REF
+COPY --chown=65532:0 build/routes/fileUpload.js /juice-shop/build/routes/fileUpload.js
+COPY --chown=65532:0 build/routes/updateUserProfile.js /juice-shop/build/routes/updateUserProfile.js
+COPY --chown=65532:0 build/routes/profileImageFileUpload.js /juice-shop/build/routes/profileImageFileUpload.js
+COPY --chown=65532:0 build/routes/profileImageUrlUpload.js /juice-shop/build/routes/profileImageUrlUpload.js
+COPY --chown=65532:0 build/routes/dataErasure.js /juice-shop/build/routes/dataErasure.js
+COPY --chown=65532:0 build/lib/requestOrigin.js /juice-shop/build/lib/requestOrigin.js
+COPY --chown=65532:0 build/lib/purpleTeamEvents.js /juice-shop/build/lib/purpleTeamEvents.js
+COPY --chown=65532:0 routes/fileUpload.ts /juice-shop/routes/fileUpload.ts
+COPY --chown=65532:0 routes/updateUserProfile.ts /juice-shop/routes/updateUserProfile.ts
+COPY --chown=65532:0 routes/profileImageFileUpload.ts /juice-shop/routes/profileImageFileUpload.ts
+COPY --chown=65532:0 routes/profileImageUrlUpload.ts /juice-shop/routes/profileImageUrlUpload.ts
+COPY --chown=65532:0 routes/dataErasure.ts /juice-shop/routes/dataErasure.ts
+COPY --chown=65532:0 lib/requestOrigin.ts /juice-shop/lib/requestOrigin.ts
+COPY --chown=65532:0 lib/purpleTeamEvents.ts /juice-shop/lib/purpleTeamEvents.ts

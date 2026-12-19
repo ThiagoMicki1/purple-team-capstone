@@ -1,0 +1,66 @@
+$ docker build --label org.opencontainers.image.revision=cd9c3f3c675c9faa73767efa539846a190460fee --tag purple-team/local/aspnet-catalog:lab .
+
+[stderr]
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 397B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for mcr.microsoft.com/dotnet/aspnet:10.0-alpine
+#2 DONE 0.1s
+
+#3 [internal] load metadata for mcr.microsoft.com/dotnet/sdk:10.0-alpine
+#3 DONE 0.1s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 53B done
+#4 DONE 0.0s
+
+#5 [stage-1 1/3] FROM mcr.microsoft.com/dotnet/aspnet:10.0-alpine@sha256:21c3f9798416cba4c0576a947c286231cb71ea2884896cb968253f5c9668f930
+#5 resolve mcr.microsoft.com/dotnet/aspnet:10.0-alpine@sha256:21c3f9798416cba4c0576a947c286231cb71ea2884896cb968253f5c9668f930 0.0s done
+#5 DONE 0.0s
+
+#6 [build 1/6] FROM mcr.microsoft.com/dotnet/sdk:10.0-alpine@sha256:0294f285d062afacc8b5f6d7febb0cd4ee879320e5585fa15f2f4ebf1feb9ba7
+#6 resolve mcr.microsoft.com/dotnet/sdk:10.0-alpine@sha256:0294f285d062afacc8b5f6d7febb0cd4ee879320e5585fa15f2f4ebf1feb9ba7 0.0s done
+#6 DONE 0.0s
+
+#7 [internal] load build context
+#7 transferring context: 66B done
+#7 DONE 0.0s
+
+#8 [build 3/6] COPY Catalog.csproj ./
+#8 CACHED
+
+#9 [stage-1 2/3] WORKDIR /app
+#9 CACHED
+
+#10 [build 6/6] RUN dotnet publish -c Release -o /out --no-restore
+#10 CACHED
+
+#11 [build 4/6] RUN dotnet restore
+#11 CACHED
+
+#12 [build 5/6] COPY Program.cs ./
+#12 CACHED
+
+#13 [build 2/6] WORKDIR /src
+#13 CACHED
+
+#14 [stage-1 3/3] COPY --from=build /out ./
+#14 CACHED
+
+#15 exporting to image
+#15 exporting layers done
+#15 exporting manifest sha256:93ae0a81370eed909695c9ecb8e595e49c32b6894c48d72870199d147b9f1cb1 done
+#15 exporting config sha256:54e06aa579a55b66b1a51813353e64c91abe49140b91188fd8ce17f4c47df6f6 done
+#15 exporting attestation manifest sha256:81c17b4d1179881924ec2e245edd620723428588fa2336684bdc69e89c0e6dde
+#15 exporting attestation manifest sha256:81c17b4d1179881924ec2e245edd620723428588fa2336684bdc69e89c0e6dde 0.0s done
+#15 exporting manifest list sha256:d8d512570f59dab509dbd3594acc2f4f989cbb7b8ded49a9ec5807143202a44a 0.0s done
+#15 naming to docker.io/purple-team/local/aspnet-catalog:lab done
+#15 unpacking to docker.io/purple-team/local/aspnet-catalog:lab 0.0s done
+#15 DONE 0.1s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/ws3mgi9f1mzj8e0w3b96filsf
+
+[exit_code=0]

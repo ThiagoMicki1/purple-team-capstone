@@ -1,0 +1,7 @@
+$ git -c "user.name=Purple Team Local Verification" -c user.email=local-proof@example.invalid commit -m "Add local Purple Team lab Compose input"
+[purple-team/local-onboarding 0591528] Add local Purple Team lab Compose input
+ 2 files changed, 50 insertions(+)
+ create mode 100644 lab/Dockerfile.seed
+ create mode 100644 lab/compose.purple-team.yaml
+
+[exit_code=0]

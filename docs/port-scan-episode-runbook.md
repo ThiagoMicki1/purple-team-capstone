@@ -1,6 +1,6 @@
 # Port-scan episode study runbook — DOROTHEA v1
 
-This runbook covers the frozen, offline DOROTHEA episode study. Raw CSVs and HMAC split material stay under `%LOCALAPPDATA%\CapstonePortScanEpisodeStudy_20261205`; the original CIDDS-002 week2 source and every protected login/Juice Shop holdout remain out of scope.
+This runbook covers the frozen, offline DOROTHEA episode study. The generated partitions, audit record, and post-evaluation test-access record are in the [follow-up archive](../research-data/follow-up-archive/README.md) and can be restored under `%LOCALAPPDATA%\CapstonePortScanEpisodeStudy_20261205`. The DOROTHEA raw source remains available from its linked CC BY 4.0 publisher releases. The test rows and split salt are exposed to private-repository collaborators, so do not rerun them as a confirmatory test. The original CIDDS-002 week2 source and protected login/Juice Shop holdouts remain out of scope.
 
 ## Regressions
 

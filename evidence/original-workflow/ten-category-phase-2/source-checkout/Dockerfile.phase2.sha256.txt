@@ -1,0 +1,10 @@
+
+
+Algorithm : SHA256
+Hash      : F468C047D2AF42F9A4337813109660CE1F32DD8628A1DC2B21DC8B69AACD330A
+Path      : C:\Users\Thiago 
+            Micki\School\Capstone\evidence\original-workflow\ten-category-phase-2\source-checkout\Dockerfile.phase2
+
+
+
+

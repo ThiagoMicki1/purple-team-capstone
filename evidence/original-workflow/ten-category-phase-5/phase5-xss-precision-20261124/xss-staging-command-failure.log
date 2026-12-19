@@ -1,0 +1,9 @@
+ Container capstone-p5-xss-precision-20261124-checks-run-99585b21a83b Creating 
+ Container capstone-p5-xss-precision-20261124-checks-run-99585b21a83b Created 
+Traceback (most recent call last):
+  File "/xss-checks.py", line 163, in <module>
+    proxy_checks(sys.argv[2], sys.argv[3])
+  File "/xss-checks.py", line 141, in proxy_checks
+    raise AssertionError("forwarding-control mismatch: " + json.dumps(
+AssertionError: forwarding-control mismatch: {"benign": {"backend": "disposable-recorder", "backend_call_count": 0, "http_status": 200, "request_id": "7a91262a6173fff89711d519ad69d961"}, "out_of_scope": {"backend": "disposable-recorder", "backend_call_count": 1, "http_status": 200, "request_id": "12e242b9a939d422f852de3bd7872eb9"}, "positive": {"backend": null, "backend_call_count": null, "http_status": 403, "request_id": "eb2cf161aefd73dd7ba4f73456817df8"}}
+

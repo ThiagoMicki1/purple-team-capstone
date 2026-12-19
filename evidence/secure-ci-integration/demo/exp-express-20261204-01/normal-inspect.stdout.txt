@@ -1,0 +1,214 @@
+{
+  "app_id": "web-5780fc8e716621be",
+  "candidates": [
+    "web"
+  ],
+  "catalog_contains": [],
+  "catalog_route": null,
+  "compose_sha256": "5780fc8e716621be947b38e22bda6cd8ce374eacc48e41375513ad4c395a122b",
+  "coverage": {
+    "categories": {
+      "broken_access_control": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "credential_stuffing": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "csrf": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "os_command_injection": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "path_traversal": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "sqli": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "ssrf": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "unsafe_deserialization": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "unsafe_file_uploads": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "xss": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      }
+    },
+    "per_route": [],
+    "telemetry_redaction": "No raw values, query strings, bodies, credentials, cookies, or client addresses are logged or retained."
+  },
+  "defensive_service": "defensive",
+  "environment": "isolated-lab",
+  "health": "/health",
+  "ids": null,
+  "live_status": "prelaunch",
+  "next_action": "Review the isolated result. Confirm launch before any live action.",
+  "port": 3000,
+  "secure_ci": {
+    "approval_status": "required",
+    "diff_path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\secure-ci-integration\\demo\\exp-express-20261204-01\\review\\proposal.diff",
+    "diff_preview": null,
+    "gaps": [
+      {
+        "detail": "no workflow directory exists",
+        "item": "GitHub Actions",
+        "status": "managed addition"
+      }
+    ],
+    "github_settings": {
+      "branch_protection": "unknown",
+      "push_protection": "unknown",
+      "required_status_checks": "unknown",
+      "staging_environment_approval": "unknown"
+    },
+    "next_step": "Review proposal.json and proposal.diff, then approve this exact scope before install.",
+    "policy_sha256": "dc1fe0c168692231e83bef611cb635a80580a95185e2f4ae7f27817b552cff2f",
+    "proposal_digest": "8e196e6e37db46a5b80d084fcc0206966a14d7d5749dbe373911704ee0ccb5dc",
+    "proposal_path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\secure-ci-integration\\demo\\exp-express-20261204-01\\review\\proposal.json",
+    "proposal_scope": [
+      ".github/workflows/security-ci.yml",
+      ".github/workflows/security-release.yml",
+      "ci/compose.ci.yaml",
+      "ci/secure_release.py",
+      "ci/security-policy.json",
+      "ci/security_ci.py",
+      "ci/semgrep.yml"
+    ],
+    "proposed_files": [
+      {
+        "action": "add",
+        "path": ".github/workflows/security-ci.yml",
+        "sha256": "f922e7821cc78da193347405012eb711d74a7af22e221ba36af781625ea2d537",
+        "size": 3980
+      },
+      {
+        "action": "add",
+        "path": ".github/workflows/security-release.yml",
+        "sha256": "24d2c9f3a535b0c145ae53c7468b10ab64bf5e3371bf6d602c728b61185eb8a4",
+        "size": 1303
+      },
+      {
+        "action": "add",
+        "path": "ci/compose.ci.yaml",
+        "sha256": "ee427812a7ff1bb9ac885b7a2ec6f07ac2e247767b190274543dbb77819878b1",
+        "size": 46
+      },
+      {
+        "action": "add",
+        "path": "ci/secure_release.py",
+        "sha256": "719d46af9959a8aa8aed452570055b3db8af134a9b7099fb9ce52ab70bbd3102",
+        "size": 35904
+      },
+      {
+        "action": "add",
+        "path": "ci/security-policy.json",
+        "sha256": "dc1fe0c168692231e83bef611cb635a80580a95185e2f4ae7f27817b552cff2f",
+        "size": 2776
+      },
+      {
+        "action": "add",
+        "path": "ci/security_ci.py",
+        "sha256": "542f66f39fefe977bfc55946df3ef26c412288d405c1268f5768dce4179efdb3",
+        "size": 17050
+      },
+      {
+        "action": "add",
+        "path": "ci/semgrep.yml",
+        "sha256": "44127d89e9f9bd3592738db3be4d04d32dc738f4e0a17eb412656bf4813662be",
+        "size": 686
+      }
+    ],
+    "reused_workflow": null,
+    "status": "awaiting approval",
+    "support_status": "supported",
+    "target_unchanged": true,
+    "templates_sha256": "2bb95d278d269dbfdbdc21a19aa8068eb6f31262cff2571b75fa43b3709d4876",
+    "workflow_sha256": "f922e7821cc78da193347405012eb711d74a7af22e221ba36af781625ea2d537"
+  },
+  "service": "web"
+}

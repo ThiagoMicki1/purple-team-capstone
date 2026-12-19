@@ -1,0 +1,19 @@
+services:
+  app:
+    image: purple-onboarding-express:release-cd8e42b5a3d2
+    platform: linux/amd64
+    networks: [staging]
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/health').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"]
+      interval: 2s
+      timeout: 2s
+      retries: 20
+  defensive:
+    image: purple-onboarding-express:release-cd8e42b5a3d2
+    platform: linux/amd64
+    command: ["node", "--test", "/app/health.test.mjs"]
+    network_mode: none
+    entrypoint: ["node", "-e", "process.exit(1)"]
+networks:
+  staging:
+    internal: true

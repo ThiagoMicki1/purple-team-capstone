@@ -1,0 +1,24 @@
+ Container capstone-ddos-flow-lab-proxy-1 Stopping 
+ Container capstone-ddos-flow-lab-proxy-1 Stopped 
+ Container capstone-ddos-flow-lab-proxy-1 Removing 
+ Container capstone-ddos-flow-lab-proxy-1 Removed 
+ Container capstone-ddos-flow-lab-recorder-1 Stopping 
+ Container capstone-ddos-flow-lab-monitor-1 Stopping 
+ Container capstone-ddos-flow-lab-recorder-1 Stopped 
+ Container capstone-ddos-flow-lab-recorder-1 Removing 
+ Container capstone-ddos-flow-lab-monitor-1 Stopped 
+ Container capstone-ddos-flow-lab-monitor-1 Removing 
+ Container capstone-ddos-flow-lab-recorder-1 Removed 
+ Container capstone-ddos-flow-lab-monitor-1 Removed 
+ Volume capstone-ddos-flow-lab_gate-state Removing 
+ Network capstone-ddos-flow-lab_internal Removing 
+ Volume capstone-ddos-flow-lab_ids-state Removing 
+ Volume capstone-ddos-flow-lab_gate-state Removed 
+ Volume capstone-ddos-flow-lab_ids-state Removed 
+ Network capstone-ddos-flow-lab_internal Removed 
+Remaining project containers:
+CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES
+Remaining project volumes:
+DRIVER    VOLUME NAME
+Remaining project networks:
+NETWORK ID   NAME      DRIVER    SCOPE

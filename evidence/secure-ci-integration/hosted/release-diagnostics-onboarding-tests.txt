@@ -1,0 +1,14 @@
+............F......
+======================================================================
+FAIL: test_normal_onboarding_recommends_then_installs_exact_approved_scope (tests.test_secure_ci_onboard.SecureCIOnboardingTests.test_normal_onboarding_recommends_then_installs_exact_approved_scope)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\tests\test_secure_ci_onboard.py", line 233, in test_normal_onboarding_recommends_then_installs_exact_approved_scope
+    self.assertEqual((output / "proposal.diff").read_text(encoding="utf-8"), expected_diff)
+AssertionError: '--- [4393 chars]ence\n+# purple-team-secure-release: v1\n+\n+o[57317 chars].)\n' != '--- [4393 chars]ence\r\n+# purple-team-secure-release: v1\r\n+[57389 chars].)\n'
+Diff is 65776 characters long. Set self.maxDiff to None to see it.
+
+----------------------------------------------------------------------
+Ran 19 tests in 12.044s
+
+FAILED (failures=1)

@@ -1,0 +1,9 @@
+{
+  "schema_version": "capstone-django-patch-check-attempt/v1",
+  "attempt": 1,
+  "result": "failed",
+  "reason": "git apply --check rejected the candidate-generated patch against the disposable source checkout",
+  "second_check": "The same patch also did not apply with a directory prefix against the exact checked-in target, although the source blob hash matched.",
+  "diagnosis": "Patch representation/path context did not apply; target and proposed Dockerfile byte hashes are intact and no file changed.",
+  "retry": "Generate a fresh unified diff directly from the exact checked-in target and exact tested proposal, then run read-only apply check."
+}

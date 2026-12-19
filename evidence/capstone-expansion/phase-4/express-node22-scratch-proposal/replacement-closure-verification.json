@@ -1,0 +1,20 @@
+{
+  "schema_version": "capstone-express-replacement-closure-verification/v1",
+  "status": "passed",
+  "assertions": {
+    "release_and_archive_hashes_bind_to_approved_request": true,
+    "running_image_matches_approved_manifest": true,
+    "health_and_pt_bac_passed": true,
+    "real_grype_scan_valid_and_fresh": true,
+    "affected_components_absent_from_replacement_sbom": true,
+    "real_finding_closed_against_replacement": true,
+    "synthetic_replay_remains_open_in_separate_state": true,
+    "teardown_left_zero_resources": true
+  },
+  "real_state_path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-20261204-01\\real-grype-state-rebuilt-20261204.json",
+  "synthetic_state_path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\later-advisory-replay-20261204-01\\state.json",
+  "finding_id": "DEP-c06e147b6f64f7b72639",
+  "synthetic_finding_id": "DEP-79fec4961aa72f2bf9aa",
+  "scan_id": "f42d757b25df4ec9a0aa4496a49cb847",
+  "replacement_manifest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78"
+}

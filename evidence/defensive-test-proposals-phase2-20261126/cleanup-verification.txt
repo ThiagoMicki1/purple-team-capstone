@@ -1,0 +1,2 @@
+docker image inspect sha256:afd7bc843a16f699e73f9912239895486aaad64ab0733a2543041d0f5df9edb1 -> absent (exit 1)
+assessment report build_context_removed=true; assessment_image.removed=true

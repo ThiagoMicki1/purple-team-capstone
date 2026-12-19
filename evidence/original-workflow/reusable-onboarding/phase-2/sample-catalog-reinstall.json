@@ -1,0 +1,20 @@
+{
+  "candidates": [
+    "web"
+  ],
+  "defensive_service": "checks",
+  "files_added": 0,
+  "health": "/health",
+  "ids": {
+    "routes": [
+      "/",
+      "/health",
+      "/api/products"
+    ],
+    "test_route": "/api/products"
+  },
+  "live_status": "prelaunch",
+  "next_action": "Review the isolated result. Confirm launch before any live action.",
+  "port": 3000,
+  "service": "web"
+}

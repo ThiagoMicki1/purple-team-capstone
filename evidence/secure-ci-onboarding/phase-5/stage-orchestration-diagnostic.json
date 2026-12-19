@@ -1,0 +1,15 @@
+{
+  "check": "corrected Compose orchestration diagnostic",
+  "release_digest": "d5585cbe83b3463e6b7c9ddce1d7d23cc3f7ab600e7f69b23b5ded7502e775d7",
+  "expected_manifest_digest": "sha256:1b4588eae5c69b277561340922a8771ef44a2fbb28c463ffc421498912271d3f",
+  "app_up_exit_code": 0,
+  "ps_exit_code": 0,
+  "running_manifest_digest": "sha256:1b4588eae5c69b277561340922a8771ef44a2fbb28c463ffc421498912271d3f",
+  "image_matches_scanned_digest": true,
+  "app_health_exit_code": 0,
+  "defensive_exit_code": 0,
+  "down_exit_code": 0,
+  "remaining_container_count": 0,
+  "cleanup": "clean",
+  "result": "passed"
+}

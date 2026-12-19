@@ -1,0 +1,1 @@
+{"reason": "approval does not match the scanned image digest", "result": "failed"}

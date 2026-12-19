@@ -1,0 +1,101 @@
+﻿{
+    "created":  "2026-11-18T18:02:43-05:00",
+    "repository":  "ThiagoMicki1/juice-shop-purple-team",
+    "private":  true,
+    "actions_enabled":  true,
+    "default_branch":  "main",
+    "inherited_workflows":  [
+                                {
+                                    "id":  423121825,
+                                    "name":  "CI/CD Pipeline",
+                                    "path":  ".github/workflows/ci.yml",
+                                    "state":  "disabled_manually"
+                                },
+                                {
+                                    "id":  423121828,
+                                    "name":  "CodeQL Scan",
+                                    "path":  ".github/workflows/codeql-analysis.yml",
+                                    "state":  "disabled_manually"
+                                },
+                                {
+                                    "id":  423121829,
+                                    "name":  "Let me lint:fix that for you",
+                                    "path":  ".github/workflows/lint-fixer.yml",
+                                    "state":  "disabled_manually"
+                                },
+                                {
+                                    "id":  423121832,
+                                    "name":  "Lock Threads",
+                                    "path":  ".github/workflows/lock.yml",
+                                    "state":  "disabled_manually"
+                                },
+                                {
+                                    "id":  423121834,
+                                    "name":  "Automatic Rebase",
+                                    "path":  ".github/workflows/rebase.yml",
+                                    "state":  "disabled_manually"
+                                },
+                                {
+                                    "id":  423121836,
+                                    "name":  "Release Pipeline",
+                                    "path":  ".github/workflows/release.yml",
+                                    "state":  "disabled_manually"
+                                },
+                                {
+                                    "id":  423121837,
+                                    "name":  "Close stale issues and PR",
+                                    "path":  ".github/workflows/stale.yml",
+                                    "state":  "disabled_manually"
+                                },
+                                {
+                                    "id":  423121838,
+                                    "name":  "Update challenges in Companion Guide",
+                                    "path":  ".github/workflows/update-challenges-ebook.yml",
+                                    "state":  "disabled_manually"
+                                },
+                                {
+                                    "id":  423121840,
+                                    "name":  "Update challenges on owasp-juice.shop",
+                                    "path":  ".github/workflows/update-challenges-www.yml",
+                                    "state":  "disabled_manually"
+                                },
+                                {
+                                    "id":  423121841,
+                                    "name":  "Update news on owasp-juice.shop",
+                                    "path":  ".github/workflows/update-news-www.yml",
+                                    "state":  "disabled_manually"
+                                },
+                                {
+                                    "id":  423121842,
+                                    "name":  "ZAP Baseline Scan",
+                                    "path":  ".github/workflows/zap_scan.yml",
+                                    "state":  "disabled_manually"
+                                }
+                            ],
+    "pending_remote_workflows":  [
+
+                                 ],
+    "safe_enable_plan":  [
+                             "Owner-authorized Phase 1 branch push completed while Actions was off.",
+                             "All 11 inherited workflows were disabled and verified disabled_manually.",
+                             "The shared read-only Purple Team Compose workflow remained enabled alongside the app-specific defensive CI workflow.",
+                             "Repository Actions was enabled; the approved branch push and draft PR triggered hosted jobs."
+                         ],
+    "mutations_performed":  true,
+    "registered_workflows":  [
+                                 {
+                                     "path":  ".github/workflows/juice-shop-purple-team.yml",
+                                     "name":  "Juice Shop Purple Team CI",
+                                     "id":  423272116,
+                                     "state":  "active"
+                                 },
+                                 {
+                                     "path":  ".github/workflows/purple-team-compose.yml",
+                                     "name":  "Purple Team Compose",
+                                     "id":  423272118,
+                                     "state":  "active"
+                                 }
+                             ],
+    "phase1_authorization":  "Owner explicitly authorized completion of Phase 1 on 2026-11-18.",
+    "captured_utc":  "2026-11-19T01:21:06Z"
+}

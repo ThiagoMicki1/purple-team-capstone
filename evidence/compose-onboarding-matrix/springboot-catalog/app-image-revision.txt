@@ -1,0 +1,4 @@
+$ docker image inspect --format "{{ index .Config.Labels \"org.opencontainers.image.revision\" }}" purple-team/local/springboot-catalog:lab
+1b0fa76132a48c2ecbfb3d29b17d07f5c712e249
+
+[exit_code=0]

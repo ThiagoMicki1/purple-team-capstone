@@ -1,0 +1,14 @@
+Diagnostic: docker inspect showed PortBindings={}; PowerShell casts an empty object to True. Count binding properties explicitly.
+Compose args: --env-file onboarding.env -p purple-isolation-708 -f compose.yaml -f compose.checks.yaml -f compose.isolated.yaml
+Control: docker run --rm -i --network <outside> <pinned Python> python - <canary IP> control
+Non-lab peer to canary: HTTP 200
+Start: docker compose <args> run -d --name <check> checks python -c <sleep>
+origin network: internal bridge, isolated IPv4 gateway mode, IPv6 disabled
+edge network: internal bridge, isolated IPv4 gateway mode, IPv6 disabled
+Namespace probe: docker run --rm -i --network container:<service id> <pinned Python> python - <canary IP> isolated
+app environment keys: PATH, SSL_CERT_FILE
+app attachments: purple-isolation-708_origin; published ports=0; mounts=[]; DNS=127.0.0.1
+No default IPv4 route; out-of-lab TCP denied (OSError: [Errno 101] Network is unreachable)
+proxy environment keys: ACME_VERSION, DYNPKG_RELEASE, NGINX_VERSION, NJS_RELEASE, NJS_VERSION, PATH, PKG_RELEASE
+Isolation teardown left zero project resources.
+Exit 1: Unexpected environment keys for proxy (ACME_VERSION omitted from test allowlist).

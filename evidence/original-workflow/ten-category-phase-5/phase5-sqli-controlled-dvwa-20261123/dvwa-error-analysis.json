@@ -1,0 +1,43 @@
+{
+  "benchmark_verdict": "FAIL_CONTROLLED_DVWA",
+  "benign_false_alerts_by_utf8_byte_length": {
+    "1": {
+      "count": 9,
+      "false_alerts": 2
+    },
+    "2": {
+      "count": 90,
+      "false_alerts": 17
+    },
+    "3": {
+      "count": 1,
+      "false_alerts": 0
+    }
+  },
+  "interpretation": "All benign rows were synthetic integer IDs. False alerts by UTF-8 byte length were 1 byte 2/9, 2 bytes 17/90, and 3 bytes 0/1. This localizes the failed gate to the numeric synthetic controls; it does not estimate a real-world DVWA benign false-alert rate. No model or threshold was changed.",
+  "model_sha256": "e8f8e610ae56f9d9169b1a8bff582ec9c22bf27738e0659408a3716839d76f76",
+  "positive_detections_by_technique_group": {
+    "boolean_blind": {
+      "count": 30,
+      "detections": 30,
+      "recall": 1.0
+    },
+    "error_based": {
+      "count": 30,
+      "detections": 30,
+      "recall": 1.0
+    },
+    "inline_query": {
+      "count": 30,
+      "detections": 30,
+      "recall": 1.0
+    },
+    "union_query": {
+      "count": 30,
+      "detections": 30,
+      "recall": 1.0
+    }
+  },
+  "raw_values_emitted": false,
+  "threshold": 0.35786529154200997
+}

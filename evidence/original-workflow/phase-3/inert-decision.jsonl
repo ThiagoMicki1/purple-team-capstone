@@ -1,0 +1,1 @@
+{"event":"detector_alert","route":"/rest/products/search","model_version":"v1-17914f353edfc958","classification":["sqli"],"disposition":"monitor_only","source":"inert_test"}

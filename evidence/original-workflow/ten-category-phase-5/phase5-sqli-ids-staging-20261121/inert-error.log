@@ -1,0 +1,9 @@
+Compose command failed with exit code 1 for probe
+At C:\Users\Thiago Micki\School\Capstone\evidence\original-workflow\ten-category-phase-5\phase5-sqli-ids-staging-202611
+21\run_inert_alert_check.ps1:53 char:26
++ ... de -ne 0) { throw "Compose command failed with exit code $exitCode fo ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Compose command...ode 1 for probe:String) [], RuntimeException
+    + FullyQualifiedErrorId : Compose command failed with exit code 1 for probe
+ 
+

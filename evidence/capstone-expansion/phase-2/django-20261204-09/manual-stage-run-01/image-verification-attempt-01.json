@@ -1,0 +1,10 @@
+{
+  "schema_version": "capstone-manual-image-verification-attempt/v1",
+  "attempt": 1,
+  "status": "command_input_missing",
+  "expected": "Inspect the approved image reference before manual Compose staging.",
+  "actual": "The exact request binds digest and Docker image ID but has no image_reference field; the command exited 1 before Docker Compose.",
+  "compose_started": false,
+  "diagnosis": "Use image.reference from the hash-verified release record bound by release_record_sha256.",
+  "next_action": "Rehash and parse the release record, inspect its image.reference, compare the returned image ID to the request."
+}

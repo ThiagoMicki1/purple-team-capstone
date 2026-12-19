@@ -1,0 +1,81 @@
+{
+  "candidate": "pt-ddos-flow-logreg-synthetic-v1",
+  "code_sha256": {
+    "docs/ddos-flow-data-audit.md": "e816a815ca2f6645713b9b1ea585a89769ebec4e3fc35455df030356457fa0a7",
+    "docs/ddos-flow-protocol-synthetic-v1.md": "01fcf2685c089ce482134262b49dfcb0d074516ecd68a1b3f30eb88e94fbf3ae",
+    "docs/ddos-flow-runbook.md": "2cbb25090f63c0b9890fdf70320917e64e83ded2d7bd3540467b6dee2748f7c5",
+    "lab/Detector.Dockerfile": "0c4483df2497d147bdca83c829e9659dc7d248b9892b297e65780658af8e0ec9",
+    "lab/Detector.Dockerfile.dockerignore": "d1609dbf96c88717436a8da40d1aa7c5bfea34601017356d0b6856f769309c2e",
+    "lab/ddos_flow/compose.yaml": "57662d945c24fe1f2f318086a0dd643649d33ba3a375019061f03e2eb472a8c4",
+    "lab/ddos_flow/demo.py": "7fcf92367677078ab692e033af7bc87945b3e9ef568a25eaf8e4579ed52f7788",
+    "lab/ddos_flow/gate_operator.py": "8207c3008a28079e82d2aee1efeaa43127ab6086dc311bbcf7df177ee1880835",
+    "lab/ddos_flow/proxy.py": "088e5edaf9fadfa1a374c1110c7ad3d6b1007848239caeec836531d17e2892cd",
+    "lab/ddos_flow/recorder.py": "f5bf5e1be4ae02e780c22a74a87fd2e2d31bf334d15df8286b3a1acb4f5ac898",
+    "lab/protection/ddos_flow.py": "402d8d87980ac65df44f8afaccd93d93a4bd53c8510540ed75bedf203e728285",
+    "lab/protection/ids.py": "8f065ff89a5b5fcf8ed16171cd3645d765eb062955377faaf1ec8ffcf3b97c59",
+    "requirements-detector.txt": "e60b311cb4bfcd42e1627036821f64565c64f0bc9d06c14cc5a7c24b730d0707",
+    "scripts/ddos_flow_benchmark.py": "15d1221bbadfa2f943a5cbd9028d09097e932963644379108cea0b0aa96afa03",
+    "scripts/evaluate_ddos_flow.py": "deb2495563b59fb797fd9143d5f7952ef46e0fe230afd512808a22c134b10699",
+    "scripts/prepare_ddos_synthetic.py": "4ec96caed4b1695d209fa68b274a6fdb9ea171dc34d9b6186322ca842e6d3e1f",
+    "scripts/train_ddos_flow.py": "79e9a5eb890628603433f2e546c54ab2e01abcc93be842a519dc3ff966938501",
+    "tests/test_ddos_flow.py": "7cdf02143f0f3779f51a1da836f4296864c812b0dc855ff3f76aea953eef9d93"
+  },
+  "config_sha256": "edae63705930d6ec1d49041abd1976f6dfbfb494d141e74a019ff9841854c9c6",
+  "data_sha256": {
+    "cohort_manifest": "10cf4e50fda03a2694a1e00b15d525dbb541d75fb2fba6fc8edad25ec1325309",
+    "sealed_test": "4aa3014757f28bf6c395a3ed600d7bd2e8e18f35e4301070ef0086d14da2083b",
+    "sealed_test_manifest": "287cbd364dcdef2da094d6cf21c8190e60389bdf9372ab9415efe2bcc0c6a489",
+    "test_seed": "213243d16ce38401a1a84987315dd7bca88c0cf27b5ba9c93d92323f0539c6c6",
+    "train_inputs": "c94772f37e2b2da443a0d47fc0bb096bc9435e51e6c895ae5fe7d3521686811f",
+    "validation_inputs": "9831f146c388a0293be6c45fa2c376925d14e0f864738a22629e662184eba35b"
+  },
+  "dependencies": {
+    "joblib": "1.5.3",
+    "numpy": "2.4.2",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.1",
+    "threadpoolctl": "3.6.0"
+  },
+  "evidence_class": "controlled synthetic lab",
+  "frozen_utc": "2026-12-05T05:39:37.773905+00:00",
+  "model_cutoff": 0.95946843334675,
+  "model_sha256": "d94492337b3247cfb8ebdee9ba32a6ffbf0e12ffdcd3cbf8aeaaecd27a1372cb",
+  "policy": {
+    "alert_only_default": true,
+    "approval_request_id": "DDOS-GATE-APPROVAL-2026-12-05-01",
+    "controls": [
+      "/ddos-recorder/control",
+      "/ddos-recorder/below-threshold"
+    ],
+    "deny_status": 403,
+    "expiry_seconds": 600,
+    "method": "GET",
+    "mode": "monitor_only",
+    "route": "/ddos-recorder/targeted",
+    "service_id": "capstone-ddos-recorder",
+    "temporary_gate_requires_separate_owner_approval": true
+  },
+  "rate_rule_cutoff": 922.165,
+  "runtime_code_sha256": {
+    "ddos_flow.py": "402d8d87980ac65df44f8afaccd93d93a4bd53c8510540ed75bedf203e728285",
+    "ids.py": "8f065ff89a5b5fcf8ed16171cd3645d765eb062955377faaf1ec8ffcf3b97c59"
+  },
+  "status": "frozen_before_test_read",
+  "support": {
+    "test": {
+      "benign": 120,
+      "positive": 30
+    },
+    "train": {
+      "benign": 120,
+      "positive": 30
+    },
+    "validation": {
+      "benign": 120,
+      "positive": 30
+    }
+  },
+  "test_rows": 1050,
+  "test_support_pass": true,
+  "training_converged": true
+}

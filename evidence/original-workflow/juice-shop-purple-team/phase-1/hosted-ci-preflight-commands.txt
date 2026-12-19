@@ -1,0 +1,31 @@
+Phase 1 local preflight ? 2026-11-18
+
+Repository checks
+- Capstone root: C:\Users\Thiago Micki\School\Capstone; branch main; no holdout or staging paths accessed.
+- Juice Shop root: C:\Users\Thiago Micki\School\Juice Shop Purple Team; origin https://github.com/ThiagoMicki1/juice-shop-purple-team.git; branch ci/juice-shop-phase1-hosted.
+- Approved source fixes: 9df9ee38fbd97ac6fb8bbfda9f13388d9a5abff4. Phase 1 CI commit: a44b0f6c244ef9140fbff81e966610d9af07384a.
+- GitHub repo is private; repository Actions currently disabled. No remote mutation was performed.
+
+Checks
+1. From Capstone: python -B tests/test_onboard_compose.py -v
+   Expected: all installer tests pass, including HTTP 200 with mismatched image ID rejected and teardown verified.
+   Actual: 6 passed, 0 failed.
+2. From Juice Shop root: npx mocha -r ts-node/register -r source-map-support/register test/server/loginQuerySpec.ts
+   Actual: 1 passed.
+3. From Juice Shop frontend: npx --yes --package node@22.12.0 -- node ./node_modules/@angular/cli/bin/ng.js test --watch=false --source-map=false --browsers=ChromeHeadless --include=src/app/search-result/search-result.component.spec.ts
+   Actual: 25 passed.
+4. Static workflow check: parsed .github/workflows/juice-shop-purple-team.yml; verified push and pull_request triggers, contents:read, checkout persist-credentials:false, no production-secret references, VCS_REF=$GITHUB_SHA, CycloneDX 6.0.1, both regression commands, and the revision label check. Executed its final shell gate under Git Bash: all-success statuses exited 0; forced LOGIN_OUTCOME=failure exited 1.
+5. From Juice Shop root: docker build --build-arg VCS_REF=a44b0f6c244ef9140fbff81e966610d9af07384a --build-arg CYCLONEDX_NPM_VERSION=6.0.1 --tag purple-team/juice-shop:a44b0f6c244ef9140fbff81e966610d9af07384a .
+   Actual: exit 0; CycloneDX JSON and XML generated. Image ID sha256:68c631f0bc515aeca8bec4f54306ac64ba81ff7fb2cc9cf8a4c0b77c2f0c22f6; revision label equals checkout SHA.
+6. From Juice Shop root with GITHUB_ACTIONS=true, GITHUB_SHA=a44b0f6c244ef9140fbff81e966610d9af07384a, PURPLE_TEAM_APP_IMAGE=purple-team/juice-shop:a44b0f6c244ef9140fbff81e966610d9af07384a, and PURPLE_TEAM_EXPECTED_IMAGE_ID=sha256:68c631f0bc515aeca8bec4f54306ac64ba81ff7fb2cc9cf8a4c0b77c2f0c22f6: python -B .purple-team/onboard.py check
+   Actual: HTTP 200 via isolated proxy; running image ID matched expected; teardown passed. See phase1-local-hosted-ci-check.json.
+7. Repeat the check with PURPLE_TEAM_EXPECTED_IMAGE_ID=sha256:0000000000000000000000000000000000000000000000000000000000000000.
+   Expected: fail even if HTTP 200; teardown still succeeds.
+   Actual: exit 1; HTTP 200; image_id_verified=false; passed=false; teardown=true. See phase1-local-image-mismatch.json.
+8. docker compose config confirmed the pinned image remains the default when the override is absent, resolves to the SHA tag when set, and publishes no ports.
+
+Harness correction: a PowerShell Docker-template quoting attempt failed before lab startup; querying the JSON labels object fixed the command. The WSL bash shim did not preserve injected test statuses; Git Bash then exercised the workflow gate correctly. Neither harness issue changed repository files or created lab resources.
+
+Hosted runs: none. Actions and remote workflows were not changed because separate authorization is still required.
+
+This preflight snapshot ended before hosted execution was separately authorized. After authorization, all four push/PR workflows completed successfully; see phase1-hosted-run-commands.txt and phase1-hosted-runs.json.

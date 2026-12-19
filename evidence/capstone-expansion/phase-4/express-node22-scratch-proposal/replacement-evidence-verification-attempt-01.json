@@ -1,0 +1,8 @@
+{
+  "schema_version": "capstone-express-replacement-verification-attempt/v1",
+  "status": "failed_assertion_corrected",
+  "expected": "Synthetic replay state contains only synthetic finding, with real finding ID absent.",
+  "actual": "Separate replay snapshot contains the baseline original CVE finding plus the synthetic replay finding; the operational real-only state is a different file and records the original finding closed.",
+  "diagnosis": "The assertion conflated a replay state snapshot with the operational real-only finding state. No workflow artifact or state was modified by the assertion.",
+  "next_action": "Verify the original real-only state and replay state independently; assert the synthetic advisory remains open only in its own replay state."
+}

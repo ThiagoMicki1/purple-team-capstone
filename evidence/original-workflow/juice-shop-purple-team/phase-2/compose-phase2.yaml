@@ -1,0 +1,7 @@
+services:
+  shop:
+    image: juice-shop-purple-team:phase2-9df9ee38
+    platform: linux/amd64
+    expose: ["3000"]
+    labels:
+      com.purple-team.http.health: /

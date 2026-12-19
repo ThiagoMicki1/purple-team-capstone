@@ -1,0 +1,207 @@
+{
+  "schema_version": "capstone-expansion-dependency-monitor-demo/v2",
+  "status": "passed_real_replacement_closure_synthetic_replay_separate",
+  "holdout_access": "none",
+  "deployment": {
+    "approval_sha256": "10ff993bc8aa194ab34c783b49a7891848c49842af260eaac12f135665d88739",
+    "defensive_test": "passed",
+    "deployment_id": "ccee330de63409fb403e189fed760dace0007b9a552ac0109920871da8f8af88",
+    "grype_version": "0.121.3",
+    "health_check": "passed",
+    "image_manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+    "max_grype_db_age_hours": 168,
+    "registered_at_utc": "2026-12-04T09:53:16.611578+00:00",
+    "release_digest": "18ce41dd382bd3f22bcae3407bb898eb32abf8faf0653f8edc229b4671fc14fb",
+    "release_record_sha256": "0fec455d64d70d8a99dcc694ba4ef764ca37d4045183e3d6ac913251d0da2e6a",
+    "repository_id": "local:capstone-secure-ci-demo-20261204-06",
+    "sbom_path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\secure-ci-integration\\demo\\demo-20261204-06\\candidate.cdx.json",
+    "sbom_sha256": "bb96a6dce6ee4ff067bd707d4d3d7f43edecdd523e32821bb87f167d26c9d06e",
+    "schema_version": "capstone-sbom-deployment/v1",
+    "source_revision": "cda5defb4b6bc6efe2da92c156fff2b526c788de",
+    "staging_record_sha256": "3f1f191fa775ac409dedf0d8d5defb71094462e643f7274677bd53b2493a65ea",
+    "state_at_verification": "running",
+    "evidence": "phase-4/express-20261204-01/deployment.json"
+  },
+  "real_finding": {
+    "advisory_id": "CVE-2025-60876",
+    "closed_advisory_id": "CVE-2025-60876",
+    "closed_at_utc": "2026-12-04T20:07:14.743604+00:00",
+    "closure_scan_id": "f42d757b25df4ec9a0aa4496a49cb847",
+    "components": [
+      {
+        "fix_versions": [],
+        "name": "busybox",
+        "purl": "pkg:apk/alpine/busybox@1.37.0-r32?arch=x86_64&distro=alpine-3.24.4",
+        "type": "apk",
+        "version": "1.37.0-r32"
+      },
+      {
+        "fix_versions": [],
+        "name": "busybox-binsh",
+        "purl": "pkg:apk/alpine/busybox-binsh@1.37.0-r32?arch=x86_64&distro=alpine-3.24.4&upstream=busybox",
+        "type": "apk",
+        "version": "1.37.0-r32"
+      },
+      {
+        "fix_versions": [],
+        "name": "ssl_client",
+        "purl": "pkg:apk/alpine/ssl_client@1.37.0-r32?arch=x86_64&distro=alpine-3.24.4&upstream=busybox",
+        "type": "apk",
+        "version": "1.37.0-r32"
+      }
+    ],
+    "deployment_id": "ccee330de63409fb403e189fed760dace0007b9a552ac0109920871da8f8af88",
+    "finding_id": "DEP-c06e147b6f64f7b72639",
+    "first_seen_utc": "2026-12-04T09:53:23.360141+00:00",
+    "first_source": "grype",
+    "image_manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+    "last_seen_utc": "2026-12-04T19:10:23.818852+00:00",
+    "last_source": "grype",
+    "observations": 3,
+    "release_digest": "18ce41dd382bd3f22bcae3407bb898eb32abf8faf0653f8edc229b4671fc14fb",
+    "replacement_deployment_id": "af43e644d345a526bddfbaa83c77d28c64d1e61e7ba2998e9a1f24c018633950",
+    "replacement_image_manifest_digest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+    "replacement_release_digest": "77c9fa96769d87f8279a61e9d723a48be641c5eaa12eebd84d65778dcfaf0269",
+    "replacement_sbom_sha256": "8b172ce8718b62454cfaa17c929bbc80db82c9d90a23225a1bdc68f884e16ec1",
+    "repository_id": "local:capstone-secure-ci-demo-20261204-06",
+    "severity": "Medium",
+    "source_revision": "cda5defb4b6bc6efe2da92c156fff2b526c788de",
+    "status": "closed",
+    "evidence_state": "phase-4/express-20261204-01/real-grype-state-rebuilt-20261204.json",
+    "state_rebuild_record": "phase-4/express-20261204-01/real-grype-state-rebuild-record.json"
+  },
+  "real_scans": [
+    {
+      "evidence": "phase-4/express-20261204-01/scan-01.json",
+      "scan_id": "5ca3fe44268241908c1e791de2d920f7",
+      "source": "grype",
+      "result": "passed",
+      "match_count": 1,
+      "advisory_database": {
+        "age_hours": 3.526,
+        "built_at_utc": "2026-12-04T06:21:49+00:00",
+        "schema": 6,
+        "valid": true,
+        "version": "v6.1.10"
+      },
+      "advisory_ids": [
+        "CVE-2025-60876"
+      ],
+      "release_digest": "18ce41dd382bd3f22bcae3407bb898eb32abf8faf0653f8edc229b4671fc14fb",
+      "image_manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+      "sbom_sha256": "bb96a6dce6ee4ff067bd707d4d3d7f43edecdd523e32821bb87f167d26c9d06e"
+    },
+    {
+      "evidence": "phase-4/express-20261204-01/scan-02.json",
+      "scan_id": "f80df7ad9f384959a7f7abb2573d3301",
+      "source": "grype",
+      "result": "passed",
+      "match_count": 1,
+      "advisory_database": {
+        "age_hours": 3.539,
+        "built_at_utc": "2026-12-04T06:21:49+00:00",
+        "schema": 6,
+        "valid": true,
+        "version": "v6.1.10"
+      },
+      "advisory_ids": [
+        "CVE-2025-60876"
+      ],
+      "release_digest": "18ce41dd382bd3f22bcae3407bb898eb32abf8faf0653f8edc229b4671fc14fb",
+      "image_manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+      "sbom_sha256": "bb96a6dce6ee4ff067bd707d4d3d7f43edecdd523e32821bb87f167d26c9d06e"
+    },
+    {
+      "evidence": "phase-4/express-20261204-01/scan-03.json",
+      "scan_id": "fbdbd657fd7b4d0f98b2bbdc6c14af46",
+      "source": "grype",
+      "result": "passed",
+      "match_count": 1,
+      "advisory_database": {
+        "age_hours": 12.81,
+        "built_at_utc": "2026-12-04T06:21:49+00:00",
+        "schema": 6,
+        "valid": true,
+        "version": "v6.1.10"
+      },
+      "advisory_ids": [
+        "CVE-2025-60876"
+      ],
+      "release_digest": "18ce41dd382bd3f22bcae3407bb898eb32abf8faf0653f8edc229b4671fc14fb",
+      "image_manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+      "sbom_sha256": "bb96a6dce6ee4ff067bd707d4d3d7f43edecdd523e32821bb87f167d26c9d06e"
+    }
+  ],
+  "same_advisory_replay": {
+    "advisory_id": "CVE-2025-60876",
+    "source": "redacted_replay",
+    "result": "replayed",
+    "scan_id": "04bd6aaf7fb34f1d8cb84cc6e67fac10",
+    "updated": [
+      "DEP-c06e147b6f64f7b72639"
+    ],
+    "explicitly_later_advisory": false,
+    "evidence": "phase-4/express-20261204-01/replay-observation.json",
+    "meaning": "Deduplication only; this advisory was already present in the original release scan."
+  },
+  "synthetic_later_advisory_replay": {
+    "advisory_id": "CAPSTONE-SYNTHETIC-20261204-01",
+    "classification": "synthetic redacted replay; not a real advisory or Grype detection",
+    "source": "redacted_replay",
+    "severity": "High",
+    "synthetic_published_at_utc": "2026-12-04T18:55:49.0856167Z",
+    "first_replay_scan_utc": "2026-12-04T13:55:49.225281-05:00",
+    "advisory_to_alert_seconds": 0.14,
+    "first_result": "replayed",
+    "finding_id": "DEP-79fec4961aa72f2bf9aa",
+    "repeat_result": "replayed",
+    "observations": 2,
+    "status": "open",
+    "real_finding_count": 1,
+    "closure": "open in separate replay state; no real finding state mutation",
+    "timing_correction": "phase-4/later-advisory-replay-20261204-01/timing-correction.json",
+    "evidence": "phase-4/later-advisory-replay-20261204-01/result-retry.json",
+    "finding_state": "phase-4/later-advisory-replay-20261204-01/state.json",
+    "baseline_real_finding_copy": "The replay snapshot retains the pre-closure baseline CVE row; it is not the real-only operational finding state.",
+    "operational_state_separate": true
+  },
+  "replacement_candidate": {
+    "source_revision": "81245882d0120db5ecc377635f430bd65ca35dea",
+    "release_digest": "77c9fa96769d87f8279a61e9d723a48be641c5eaa12eebd84d65778dcfaf0269",
+    "release_record_sha256": "c6a1447dc6a8874ea0fb0aacb2ac074bf11ed053d3a650755c296859486d7de9",
+    "image_reference": "purple-onboarding-express:release-81245882d012",
+    "image_manifest_digest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+    "image_config_digest": "sha256:c345a3053299cee835037a992043e3ae8383ffb8e7cf33f230101953880590e1",
+    "archive_sha256": "a7d7b29b4561513d2fc7e937daa444388525ddf761877ed3c0c124af01eeee65",
+    "decision": "eligible",
+    "severity_counts": {
+      "Critical": 0,
+      "High": 0,
+      "Low": 0,
+      "Medium": 0,
+      "Negligible": 0,
+      "Unknown": 0
+    },
+    "checks": {
+      "build": "passed",
+      "compose": "passed",
+      "image_test": "passed",
+      "secrets": "passed",
+      "semgrep": "passed"
+    },
+    "docker_id_matches_manifest": true,
+    "approval_status": "owner approved for one exact local stage",
+    "staging_performed": true,
+    "approval_request": "phase-4/express-node22-scratch-proposal/replacement-promotion-request.pending.json",
+    "identity_evidence": "phase-4/express-node22-scratch-proposal/identity-verification.json"
+  },
+  "replacement_stage_and_closure": "passed: approved manifest staged, health and PT-BAC-001 passed, fresh real Grype scan found 0 matches and affected BusyBox packages are absent, real finding closed, teardown verified clean",
+  "real_finding_closure": "closed on the approved replacement after a fresh valid real Grype scan",
+  "replacement_lifecycle_evidence": "phase-4/express-node22-scratch-proposal/replacement-lifecycle-summary.json",
+  "replacement_stage_evidence": "phase-4/express-node22-scratch-proposal/staging-20261204-02/staging-record.json",
+  "replacement_retest_evidence": "phase-4/express-node22-scratch-proposal/staging-20261204-02/post-stage-retest.json",
+  "replacement_scan_evidence": "phase-4/express-node22-scratch-proposal/replacement-fresh-real-grype-scan.json",
+  "replacement_closure_evidence": "phase-4/express-node22-scratch-proposal/replacement-finding-closure.json",
+  "replacement_teardown_evidence": "phase-4/express-node22-scratch-proposal/staging-20261204-02/teardown-verification.json",
+  "replacement_verification_attempt": "phase-4/express-node22-scratch-proposal/replacement-evidence-verification-attempt-01.json"
+}

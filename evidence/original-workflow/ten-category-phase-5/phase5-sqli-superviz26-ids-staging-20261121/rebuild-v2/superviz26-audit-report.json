@@ -1,0 +1,431 @@
+{
+  "acceptance_disposition": "May support offline development if grouped sampling remains eligible; cannot support a whole-app final holdout.",
+  "archive": {
+    "actual_md5": "9fd0668bd5c229b1e63771d9d50972bd",
+    "attribution_required": true,
+    "bytes": 2378510564,
+    "full_members_crc_verified_by_complete_stream": true,
+    "license": "CC BY 4.0",
+    "local_sha256": "9f19d1bb675a81d3baacc66f7d783c00f626cd5ad2297b049cfefe93ce2a6cc5",
+    "md5_verified": true,
+    "member_scope": "Only the four superviz26-full CSVs were read; LODO/CD/FSL members were not opened.",
+    "members": {
+      "AdventureWorks": {
+        "compressed_bytes": 267568724,
+        "name": "superviz26-full/AdventureWorks.csv",
+        "uncompressed_bytes": 4453048250,
+        "zip_crc32": "6f0ab371"
+      },
+      "OHR": {
+        "compressed_bytes": 65347424,
+        "name": "superviz26-full/OHR.csv",
+        "uncompressed_bytes": 867558602,
+        "zip_crc32": "991ba8c8"
+      },
+      "OurAirports": {
+        "compressed_bytes": 110732888,
+        "name": "superviz26-full/OurAirports.csv",
+        "uncompressed_bytes": 1058634599,
+        "zip_crc32": "bbb5eb81"
+      },
+      "Sakila": {
+        "compressed_bytes": 229136957,
+        "name": "superviz26-full/sakila.csv",
+        "uncompressed_bytes": 2894794212,
+        "zip_crc32": "f47ca8ca"
+      }
+    },
+    "name": "capstone-superviz26-v2-21068333.zip",
+    "publisher_md5": "9fd0668bd5c229b1e63771d9d50972bd"
+  },
+  "audit_eligibility": {
+    "eligible_for_independent_app_acceptance": false,
+    "eligible_for_offline_development_after_exclusions": true,
+    "reason": "Scalar user_inputs and attack-intent labels support grouped development only; profiles are simulated and ordinary web-search/app attribution is absent.",
+    "sampled_split_rows": {
+      "calibration": 1085,
+      "evaluation": 3202,
+      "train": 5834
+    }
+  },
+  "audit_status": "AUDIT_COMPLETE_DEVELOPMENT_ONLY",
+  "class_and_value_coverage_by_domain": {
+    "AdventureWorks": {
+      "attack_stage_rows": {
+        "exploit": 1203416,
+        "recon": 112040
+      },
+      "attack_status_by_class": {
+        "attack:failure": 47172,
+        "attack:success": 1268284,
+        "normal:empty": 13073150
+      },
+      "attack_technique_rows": {
+        "boolean": 1086139,
+        "error": 147243,
+        "inline": 12200,
+        "insider": 1435,
+        "stacked": 19892,
+        "time": 24681,
+        "union": 23866
+      },
+      "input_length_buckets": {
+        "1-8": 4887598,
+        "33-200": 2005325,
+        "9-32": 7362523
+      },
+      "no_score_after_staging_preprocessing": {
+        "attack": 1435,
+        "normal": 131725
+      },
+      "nonempty_after_staging_preprocessing": {
+        "attack": 1314021,
+        "normal": 12941425
+      },
+      "privacy_pattern_rows": {
+        "email": 952745,
+        "phone_like": 2016075,
+        "rows_flagged": 2968191
+      },
+      "published_split_rows": {
+        "test": 13081361,
+        "train": 1307245
+      },
+      "rows": {
+        "attack": 1315456,
+        "normal": 13073150
+      },
+      "template_groups_by_label": {
+        "attack": 1491,
+        "normal": 76
+      },
+      "transforms": {
+        "app_truncated": 1191753,
+        "non_ascii": 28331
+      }
+    },
+    "OHR": {
+      "attack_stage_rows": {
+        "exploit": 287088,
+        "recon": 96250
+      },
+      "attack_status_by_class": {
+        "attack:failure": 38056,
+        "attack:success": 345282,
+        "normal:empty": 3785340
+      },
+      "attack_technique_rows": {
+        "boolean": 262629,
+        "error": 53500,
+        "inline": 5990,
+        "insider": 1054,
+        "stacked": 12627,
+        "time": 26073,
+        "union": 21465
+      },
+      "input_length_buckets": {
+        "1-8": 2093517,
+        "33-200": 756856,
+        "9-32": 1278577
+      },
+      "no_score_after_staging_preprocessing": {
+        "attack": 1054,
+        "normal": 38674
+      },
+      "nonempty_after_staging_preprocessing": {
+        "attack": 382284,
+        "normal": 3746666
+      },
+      "privacy_pattern_rows": {
+        "phone_like": 1095889,
+        "rows_flagged": 1095889
+      },
+      "published_split_rows": {
+        "test": 3790149,
+        "train": 378529
+      },
+      "rows": {
+        "attack": 383338,
+        "normal": 3785340
+      },
+      "template_groups_by_label": {
+        "attack": 1083,
+        "normal": 46
+      },
+      "transforms": {
+        "app_truncated": 284633,
+        "non_ascii": 10757
+      }
+    },
+    "OurAirports": {
+      "attack_stage_rows": {
+        "exploit": 161178,
+        "recon": 175103
+      },
+      "attack_status_by_class": {
+        "attack:failure": 75607,
+        "attack:success": 260674,
+        "normal:empty": 3352696
+      },
+      "attack_technique_rows": {
+        "boolean": 203845,
+        "error": 40995,
+        "inline": 1389,
+        "insider": 1089,
+        "stacked": 24659,
+        "time": 24713,
+        "union": 39591
+      },
+      "input_length_buckets": {
+        "1-8": 1274022,
+        "33-200": 977776,
+        "9-32": 1402600
+      },
+      "no_score_after_staging_preprocessing": {
+        "attack": 1089,
+        "normal": 33490
+      },
+      "nonempty_after_staging_preprocessing": {
+        "attack": 335192,
+        "normal": 3319206
+      },
+      "privacy_pattern_rows": {
+        "credential_assignment": 6,
+        "ipv4_like": 7,
+        "phone_like": 448388,
+        "rows_flagged": 448394
+      },
+      "published_split_rows": {
+        "test": 3353671,
+        "train": 335306
+      },
+      "rows": {
+        "attack": 336281,
+        "normal": 3352696
+      },
+      "template_groups_by_label": {
+        "attack": 1134,
+        "normal": 65
+      },
+      "transforms": {
+        "app_truncated": 174478,
+        "non_ascii": 245359
+      }
+    },
+    "Sakila": {
+      "attack_stage_rows": {
+        "exploit": 911996,
+        "recon": 156253
+      },
+      "attack_status_by_class": {
+        "attack:failure": 63388,
+        "attack:success": 1004861,
+        "normal:empty": 10599527
+      },
+      "attack_technique_rows": {
+        "boolean": 881550,
+        "error": 72753,
+        "inline": 15244,
+        "insider": 1195,
+        "stacked": 21885,
+        "time": 26784,
+        "union": 48838
+      },
+      "input_length_buckets": {
+        "1-8": 4827693,
+        "33-200": 2906019,
+        "9-32": 3825146
+      },
+      "no_score_after_staging_preprocessing": {
+        "attack": 1195,
+        "normal": 107723
+      },
+      "nonempty_after_staging_preprocessing": {
+        "attack": 1067054,
+        "normal": 10491804
+      },
+      "privacy_pattern_rows": {
+        "email": 549632,
+        "phone_like": 2027033,
+        "rows_flagged": 2391302
+      },
+      "published_split_rows": {
+        "test": 10607792,
+        "train": 1059984
+      },
+      "rows": {
+        "attack": 1068249,
+        "normal": 10599527
+      },
+      "template_groups_by_label": {
+        "attack": 1234,
+        "normal": 57
+      },
+      "transforms": {
+        "app_truncated": 941879,
+        "non_ascii": 98121
+      }
+    }
+  },
+  "development_split_manifest_sha256": "2ca72e629ce15759b8ada9eb6ebe1b91a62ac4e20c01cf9d80f201fb4a992f74",
+  "duplicates_after_staging_preprocessing": {
+    "exact_duplicate_rows": 23212034,
+    "near_duplicate_rows": 24147546,
+    "near_normalized_keys_shared_across_domains": 75449,
+    "near_normalized_label_conflict_keys": 1001,
+    "nonempty_rows": 33597652,
+    "unique_exact_values": 10385618,
+    "unique_near_normalized_values": 9450106
+  },
+  "full_source_cross_role_near_duplicate_keys_after_eligibility_filter": 110584,
+  "group_plan": {
+    "connected_components": 260,
+    "created_before_fitting": true,
+    "fit_domains": [
+      "OurAirports",
+      "Sakila",
+      "OHR"
+    ],
+    "group_overlap_between_roles": 0,
+    "grouping": "domain-scoped query_template_id and attack_id campaign components",
+    "groups_by_role": {
+      "calibration": 37,
+      "evaluation": 80,
+      "train": 143
+    },
+    "heldout_domain_profile": "AdventureWorks",
+    "heldout_is_real_app": false,
+    "independent_final_reserve_opened": false,
+    "manifest_version": "superviz26-sqli-grouped-dev/v1",
+    "original_capstone_holdouts_opened": false,
+    "role_group_hashes_sha256": {
+      "calibration": "fe311739a94b7c55a7ce62b369d77bb109510e090aae34e2cd469dd265df640b",
+      "evaluation": "bc265bcafd0142c5fcaf1a5e8a29727f5e3065df665bafda5253b54e082dff9d",
+      "train": "3ec69fdaf1e5526ffde0bce9215ee66a072bd7ba8d85c2af3f8c83c0ee56b913"
+    },
+    "seed": "phase5-superviz26-grouped-dev-v1"
+  },
+  "groups": {
+    "attack_campaign_ids_crossing_published_train_test": 0,
+    "components_by_domain_profile": {
+      "AdventureWorks": 80,
+      "OHR": 50,
+      "OurAirports": 69,
+      "Sakila": 61
+    },
+    "connected_components": 260,
+    "missing_template_id_rows": 4773,
+    "positive_rows_missing_attack_id": 0,
+    "template_groups_crossing_published_train_test": 244
+  },
+  "input_compatibility": {
+    "contract": "decoded scalar; app truncates to 200 JavaScript UTF-16 code units; same value receives existing 2048-byte UTF-8 cap",
+    "identifiers_as_model_features": false,
+    "old_model_projection": "GET, encoded q target, empty body, from the verified staging hook",
+    "ordinary_web_search_controls_in_release": false,
+    "profile": "simulated SQL/database domain only; not a real Juice Shop or reference-app request",
+    "route_parameter_app_mapping_verified": false,
+    "user_inputs": "scalar user value without SQL query template; projected as decoded q offline"
+  },
+  "invalid_labels": 0,
+  "known_source_overlap": {
+    "exact_overlap_rows": 2235660,
+    "near_normalized_overlap_rows": 2584072,
+    "sealed_or_private_artifacts_opened": false,
+    "source": "Multi-Class Web Attack Dataset v2, DOI 10.17632/zhzd5j9ffy.2; compared only with approved named train/validation exports",
+    "train_sha256": "34ecdde8fc9153419e1414377bce6408f0c124b7433feba8d317c5c14acdc88b",
+    "unique_exact_overlap_keys": 271,
+    "unique_near_normalized_overlap_keys": 415,
+    "unresolved": "Exact and normalized input overlap is measured against the named exports only; SQLMap/source-template lineage can share patterns beyond string overlap and sealed artifacts remain untouched.",
+    "validation_sha256": "94b734e18cf9dd608cf9defbc117f5180e369bbcb57ba5e097383c68fc565bfc"
+  },
+  "label_status_consistency": {
+    "all_rows_follow_publisher_semantics": true,
+    "counts_by_domain": {
+      "AdventureWorks": {
+        "attack_without_success_or_failure": 0,
+        "normal_with_nonempty_attack_status": 0
+      },
+      "OHR": {
+        "attack_without_success_or_failure": 0,
+        "normal_with_nonempty_attack_status": 0
+      },
+      "OurAirports": {
+        "attack_without_success_or_failure": 0,
+        "normal_with_nonempty_attack_status": 0
+      },
+      "Sakila": {
+        "attack_without_success_or_failure": 0,
+        "normal_with_nonempty_attack_status": 0
+      }
+    }
+  },
+  "labels": {
+    "attack_status": "success/failure retained as label-quality metadata; both count as attack-intent positives",
+    "label_0": "normal database-template query",
+    "label_1": "SQL injection attack instance generated by sqlmap against simulated vulnerable HTTP endpoints",
+    "positive_scope": "attack intent; not proof the attempt successfully exploited a database",
+    "provenance": "benign values drawn from public sample-data dumps/docs; schemas ported to MySQL; attack_stage/technique described in the datasheet",
+    "published_privacy_screen_claim": false,
+    "row_level_independent_adjudication": false
+  },
+  "overlap_with_superviz25": "OurAirports is reused verbatim from Superviz25-SQL, per publisher; not independent from that lineage.",
+  "pinned_release": "v2 (Zenodo version record 21068333; publisher page)",
+  "privacy_screen": {
+    "counts_by_domain": {
+      "AdventureWorks": {
+        "email": 952745,
+        "phone_like": 2016075,
+        "rows_flagged": 2968191
+      },
+      "OHR": {
+        "phone_like": 1095889,
+        "rows_flagged": 1095889
+      },
+      "OurAirports": {
+        "credential_assignment": 6,
+        "ipv4_like": 7,
+        "phone_like": 448388,
+        "rows_flagged": 448394
+      },
+      "Sakila": {
+        "email": 549632,
+        "phone_like": 2027033,
+        "rows_flagged": 2391302
+      }
+    },
+    "flagged_rows_excluded_from_fit_calibration_evaluation": true,
+    "limit": "Pattern-only screen, not manual semantic review or a publisher privacy audit; public sample-schema names may remain.",
+    "no_raw_values_saved_or_emitted": true,
+    "patterns": [
+      "email",
+      "phone-like number",
+      "IPv4-like value",
+      "credential assignment"
+    ],
+    "rows_flagged": 6903776
+  },
+  "publisher_rights": "CC BY 4.0; attribute the authors and Zenodo DOI; publisher states no third-party IP restrictions.",
+  "record": "https://zenodo.org/records/21068333",
+  "record_id": 21068333,
+  "rows_total": 33914037,
+  "source_rows_by_domain": {
+    "AdventureWorks": {
+      "attack": 1315456,
+      "normal": 13073150
+    },
+    "OHR": {
+      "attack": 383338,
+      "normal": 3785340
+    },
+    "OurAirports": {
+      "attack": 336281,
+      "normal": 3352696
+    },
+    "Sakila": {
+      "attack": 1068249,
+      "normal": 10599527
+    }
+  },
+  "title": "Superviz26-SQL: A Multi-Domain Benchmark for SQL Attack Detection"
+}

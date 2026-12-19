@@ -1,0 +1,25 @@
+{
+  "artifacts": {
+    "A_model_sha256": "05a49b0bf0c70fa289b976010aa61b1c9ddf0902eb485c852f37dd229f5c2828",
+    "A_vectorizer_sha256": "bd9ec5824b779b263e4b6ac17891ef64e9b43a86063abc1c04a8fffe145180cd",
+    "B_fingerprint": "b6a234a6bab4b2b10c99a1f814a91e92e014c594eec6a2d24bece5c497421804",
+    "B_model_sha256": "e8f8e610ae56f9d9169b1a8bff582ec9c22bf27738e0659408a3716839d76f76",
+    "B_vectorizer_sha256": "daf8b2330557e9ca4feb28a340417626bc4c9394f0b4474891ec28c7fce184cb"
+  },
+  "available_value_policy": "score only the selected model; if its input is absent, no-score; no OR/fallback",
+  "development_calibration_manifest_sha256": "ef58dd2400541a8a1251e1d349b0b47aae0684daa1cde9a9d377d077400e697b",
+  "final_opened": false,
+  "profile_comparison_sha256": "3fe9896ec35ecd027111eafa55cf0aa0d664d4f1fe7b053e6c5e93fc6efdeed5",
+  "profile_model": {
+    "juice_shop_query": "B",
+    "vampi_username_path": "B",
+    "wordpress_json_title": "A"
+  },
+  "rule_version": "profile-router-sqli-v1",
+  "source_features": "A uses method/target/body as the frozen baseline; B uses the decoded value. Profile IDs only choose a single model and never enter model features.",
+  "status": "FROZEN_FOR_FRESH_FINAL_BEFORE_FINAL_SCORING",
+  "thresholds": {
+    "A": 0.20708153611682614,
+    "B": 0.35786529154200997
+  }
+}

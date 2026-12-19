@@ -1,0 +1,59 @@
+[
+    {
+        "evidence":  {
+                         "classification":  [
+                                                "sqli"
+                                            ],
+                         "disposition":  "blocked",
+                         "event":  "detector_alert",
+                         "finding_id":  "JS-LOGIN-SQLI-001",
+                         "model_version":  "v1-17914f353edfc958",
+                         "reason":  "simulated_gate_block",
+                         "route":  "/rest/user/login",
+                         "source":  "controlled_lab"
+                     },
+        "history":  [
+
+                    ],
+        "id":  "417bec362a72484f986f11d48d66bf37",
+        "status":  "open"
+    },
+    {
+        "evidence":  {
+                         "classification":  [
+                                                "xss"
+                                            ],
+                         "disposition":  "blocked",
+                         "event":  "detector_alert",
+                         "finding_id":  "JS-SEARCH-XSS-001",
+                         "model_version":  "v1-17914f353edfc958",
+                         "reason":  "simulated_gate_block",
+                         "route":  "/rest/products/search",
+                         "source":  "controlled_lab"
+                     },
+        "history":  [
+
+                    ],
+        "id":  "69a9f39ad0054aeaba60f88b518dfd17",
+        "status":  "open"
+    },
+    {
+        "evidence":  {
+                         "classification":  [
+                                                "sqli"
+                                            ],
+                         "disposition":  "forwarded",
+                         "event":  "detector_alert",
+                         "finding_id":  "JS-LOGIN-SQLI-001",
+                         "model_version":  "v1-17914f353edfc958",
+                         "reason":  "simulated_ids_alert",
+                         "route":  "/rest/user/login",
+                         "source":  "controlled_lab"
+                     },
+        "history":  [
+
+                    ],
+        "id":  "beb9db97e7304c798b0d9806f77ae716",
+        "status":  "open"
+    }
+]

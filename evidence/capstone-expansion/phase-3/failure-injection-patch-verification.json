@@ -1,0 +1,16 @@
+{
+  "schema_version": "capstone-test-only-failure-injection-patch-verification/v1",
+  "patch_path": "evidence/capstone-expansion/phase-3/failure-injection-stage-runner.patch",
+  "patch_sha256": "8ca31c067efe60152bbaa017346b33c5e2ded8009292725463b1dbbd569f6430",
+  "base_runner": "templates/secure-ci/ci/secure_release.py",
+  "base_runner_sha256": "719d46af9959a8aa8aed452570055b3db8af134a9b7099fb9ce52ab70bbd3102",
+  "patched_copy_sha256": "b1a189dd4a100e33f4e3c653c3636854d80acaaf0eaab4fea8688bc92f8c43a5",
+  "apply_check": "passed in temporary directory",
+  "apply_and_hash": "passed in temporary directory",
+  "changes": "temporary runner copy changes only the defensive test command to a deterministic nonzero exit and allows a unique test project name",
+  "target_app_source_changed": false,
+  "workspace_runner_changed": false,
+  "compose_run_performed": false,
+  "staging_performed": false,
+  "verified_at_utc": "2026-12-04T21:55:01.193267+00:00"
+}

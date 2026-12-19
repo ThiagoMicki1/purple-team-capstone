@@ -1,0 +1,22 @@
+{
+  "schema_version": "capstone-manual-defensive-test/v1",
+  "project": "capstone-django-manual-20261204-01",
+  "command": "docker compose run --rm -T --no-deps defensive",
+  "exit_code": 0,
+  "result": {
+    "other_owner": 403,
+    "owner": 200,
+    "policy": "PT-BAC-001",
+    "root": 200
+  },
+  "network_mode": "none",
+  "test_runner_image": "purple-secure-ci/django-test:manual-20261204-01",
+  "passed": true,
+  "attempts": [
+    "defensive-test-attempt-01.json: recorder asserted for a non-emitted passed marker; process exit and exact result JSON were successful."
+  ],
+  "operator_action": "One manual isolated defensive test-runner command.",
+  "started_at_utc": "2026-12-04T21:03:26.2167429Z",
+  "finished_at_utc": "2026-12-04T21:03:29.2761919Z",
+  "process_wall_seconds": 3.059
+}

@@ -1,0 +1,6 @@
+ Container capstone-express-manual-20261204-01-app-1 Stopping 
+ Container capstone-express-manual-20261204-01-app-1 Stopped 
+ Container capstone-express-manual-20261204-01-app-1 Removing 
+ Container capstone-express-manual-20261204-01-app-1 Removed 
+ Network capstone-express-manual-20261204-01_staging Removing 
+ Network capstone-express-manual-20261204-01_staging Removed 

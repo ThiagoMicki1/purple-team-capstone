@@ -1,0 +1,326 @@
+test_dynamic_ci_image_ids_require_full_sha256_digests (tests.test_assess_compose.AssessmentRedactionTests.test_dynamic_ci_image_ids_require_full_sha256_digests) ... ok
+test_report_status_and_revision_binding_are_validated (tests.test_assess_compose.AssessmentRedactionTests.test_report_status_and_revision_binding_are_validated) ... ok
+test_secret_candidates_have_stable_location_ids (tests.test_assess_compose.AssessmentRedactionTests.test_secret_candidates_have_stable_location_ids) ... ok
+test_secret_value_is_not_reported (tests.test_assess_compose.AssessmentRedactionTests.test_secret_value_is_not_reported) ... ok
+test_semgrep_source_snippet_is_not_reported (tests.test_assess_compose.AssessmentRedactionTests.test_semgrep_source_snippet_is_not_reported) ... ok
+test_candidates_and_explicit_optional_not_run_do_not_hide_or_fail (tests.test_verify_assessment_ci.AssessmentCIGateTests.test_candidates_and_explicit_optional_not_run_do_not_hide_or_fail) ... ok
+test_confirmed_finding_fails_ci (tests.test_verify_assessment_ci.AssessmentCIGateTests.test_confirmed_finding_fails_ci) ... FAIL
+test_failed_required_check_fails (tests.test_verify_assessment_ci.AssessmentCIGateTests.test_failed_required_check_fails) ... ok
+test_wrong_revision_fails (tests.test_verify_assessment_ci.AssessmentCIGateTests.test_wrong_revision_fails) ... ok
+test_approved_proposal_generates_only_matching_runtime_profile (tests.test_input_discovery.InputDiscoveryTest.test_approved_proposal_generates_only_matching_runtime_profile) ... ok
+test_express_and_django_reviewed_manifests_are_deterministic_and_read_only (tests.test_input_discovery.InputDiscoveryTest.test_express_and_django_reviewed_manifests_are_deterministic_and_read_only) ... ok
+test_installer_cli_returns_same_proposals_without_installing (tests.test_input_discovery.InputDiscoveryTest.test_installer_cli_returns_same_proposals_without_installing) ... ok
+test_openapi_scoped_local_refs_sensitive_fields_and_unsupported_shapes (tests.test_input_discovery.InputDiscoveryTest.test_openapi_scoped_local_refs_sensitive_fields_and_unsupported_shapes) ... ok
+test_route_manifest_rejects_duplicate_routes_and_project_escape (tests.test_input_discovery.InputDiscoveryTest.test_route_manifest_rejects_duplicate_routes_and_project_escape) ... ok
+test_ambiguity_requires_confirmation (tests.test_onboard_compose.OnboardingTest.test_ambiguity_requires_confirmation) ... ok
+test_app_provided_defensive_service_runs_after_proxy_check (tests.test_onboard_compose.OnboardingTest.test_app_provided_defensive_service_runs_after_proxy_check) ... ok
+test_approved_fixture_requires_ids_and_a_verified_profile (tests.test_onboard_compose.OnboardingTest.test_approved_fixture_requires_ids_and_a_verified_profile) ... ok
+test_approved_sqli_fixture_is_hash_pinned_and_never_echoed (tests.test_onboard_compose.OnboardingTest.test_approved_sqli_fixture_is_hash_pinned_and_never_echoed) ... ok
+test_catalog_content_mismatch_fails_even_when_health_is_200 (tests.test_onboard_compose.OnboardingTest.test_catalog_content_mismatch_fails_even_when_health_is_200) ... ok
+test_catalog_route_and_expected_content_are_validated (tests.test_onboard_compose.OnboardingTest.test_catalog_route_and_expected_content_are_validated) ... ERROR
+test_compose_failure_diagnostic_names_subcommand (tests.test_onboard_compose.OnboardingTest.test_compose_failure_diagnostic_names_subcommand) ... ERROR
+test_configured_profile_installs_read_only_signed_handoff_for_shared_apps (tests.test_onboard_compose.OnboardingTest.test_configured_profile_installs_read_only_signed_handoff_for_shared_apps) ... ERROR
+test_coverage_manifest_shows_configured_and_unsupported_categories (tests.test_onboard_compose.OnboardingTest.test_coverage_manifest_shows_configured_and_unsupported_categories) ... ERROR
+test_cross_app_profile_managed_files_roll_back_including_wordpress_hook (tests.test_onboard_compose.OnboardingTest.test_cross_app_profile_managed_files_roll_back_including_wordpress_hook) ... ERROR
+test_discover_existing_local_health_command (tests.test_onboard_compose.OnboardingTest.test_discover_existing_local_health_command) ... ERROR
+test_generated_workflow_builds_checked_out_app_and_optional_seed_before_the_lab_check (tests.test_onboard_compose.OnboardingTest.test_generated_workflow_builds_checked_out_app_and_optional_seed_before_the_lab_check) ... ERROR
+test_ids_overlay_is_opt_in_and_reinstall_is_unchanged (tests.test_onboard_compose.OnboardingTest.test_ids_overlay_is_opt_in_and_reinstall_is_unchanged) ... ERROR
+test_ids_routes_are_fixed_and_alert_route_is_allowlisted (tests.test_onboard_compose.OnboardingTest.test_ids_routes_are_fixed_and_alert_route_is_allowlisted) ... ERROR
+test_inspect_returns_scoped_coverage_before_install (tests.test_onboard_compose.OnboardingTest.test_inspect_returns_scoped_coverage_before_install) ... ERROR
+test_install_rollback_removes_only_unchanged_created_files (tests.test_onboard_compose.OnboardingTest.test_install_rollback_removes_only_unchanged_created_files) ... ERROR
+test_juice_shop_handoff_checks_proxy_fallback_and_signed_decoded_values (tests.test_onboard_compose.OnboardingTest.test_juice_shop_handoff_checks_proxy_fallback_and_signed_decoded_values) ... ERROR
+test_juice_shop_monitoring_disabled_forwarding_checks_ordinary_inputs (tests.test_onboard_compose.OnboardingTest.test_juice_shop_monitoring_disabled_forwarding_checks_ordinary_inputs) ... ERROR
+test_juice_shop_profile_is_explicit_and_uses_pinned_app_hook (tests.test_onboard_compose.OnboardingTest.test_juice_shop_profile_is_explicit_and_uses_pinned_app_hook) ... ERROR
+test_offline_profile_fixture_uses_only_the_configured_scorer_paths (tests.test_onboard_compose.OnboardingTest.test_offline_profile_fixture_uses_only_the_configured_scorer_paths) ... ERROR
+test_reject_unsafe_inputs_before_writes_or_startup (tests.test_onboard_compose.OnboardingTest.test_reject_unsafe_inputs_before_writes_or_startup) ... ERROR
+test_rollback_refuses_to_delete_a_changed_managed_file (tests.test_onboard_compose.OnboardingTest.test_rollback_refuses_to_delete_a_changed_managed_file) ... ERROR
+test_shared_http_input_profile_contract_covers_all_supported_locations (tests.test_onboard_compose.OnboardingTest.test_shared_http_input_profile_contract_covers_all_supported_locations) ... ERROR
+test_tampered_resolved_input_is_rejected (tests.test_onboard_compose.OnboardingTest.test_tampered_resolved_input_is_rejected) ... ERROR
+test_url_first_owner_challenge_is_scoped_and_redacted (tests.test_onboard_compose.OnboardingTest.test_url_first_owner_challenge_is_scoped_and_redacted) ... ERROR
+test_url_first_owner_challenge_rejects_external_and_incomplete_targets (tests.test_onboard_compose.OnboardingTest.test_url_first_owner_challenge_rejects_external_and_incomplete_targets) ... ERROR
+test_vampi_and_wordpress_profiles_pin_the_verified_sqliroutes (tests.test_onboard_compose.OnboardingTest.test_vampi_and_wordpress_profiles_pin_the_verified_sqliroutes) ... ERROR
+test_vampi_runtime_extracts_one_real_path_segment (tests.test_onboard_compose.OnboardingTest.test_vampi_runtime_extracts_one_real_path_segment) ... ERROR
+test_wordpress_handoff_checks_title_cap_fallback_and_oversize_skip (tests.test_onboard_compose.OnboardingTest.test_wordpress_handoff_checks_title_cap_fallback_and_oversize_skip) ... ERROR
+test_wordpress_signed_input_rejects_client_routing_overrides (tests.test_onboard_compose.OnboardingTest.test_wordpress_signed_input_rejects_client_routing_overrides) ... ERROR
+test_wrong_running_image_fails_after_http_200_and_tears_down (tests.test_onboard_compose.OnboardingTest.test_wrong_running_image_fails_after_http_200_and_tears_down) ... ERROR
+test_forged_stale_and_wrong_scope_events_do_not_create_incidents (tests.test_phase2_app_events.Phase2AppEventTest.test_forged_stale_and_wrong_scope_events_do_not_create_incidents) ... ok
+test_injected_active_gate_returns_block_and_keeps_app_event_incident (tests.test_phase2_app_events.Phase2AppEventTest.test_injected_active_gate_returns_block_and_keeps_app_event_incident) ... ok
+test_phase3_events_are_scoped_redacted_and_revision_bound (tests.test_phase2_app_events.Phase2AppEventTest.test_phase3_events_are_scoped_redacted_and_revision_bound) ... ok
+test_valid_event_creates_one_redacted_incident_and_deduplicates_repeats (tests.test_phase2_app_events.Phase2AppEventTest.test_valid_event_creates_one_redacted_incident_and_deduplicates_repeats) ... ok
+
+======================================================================
+ERROR: test_catalog_route_and_expected_content_are_validated (tests.test_onboard_compose.OnboardingTest.test_catalog_route_and_expected_content_are_validated)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\tests\test_onboard_compose.py", line 36, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_compose_failure_diagnostic_names_subcommand (tests.test_onboard_compose.OnboardingTest.test_compose_failure_diagnostic_names_subcommand)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\tests\test_onboard_compose.py", line 36, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_configured_profile_installs_read_only_signed_handoff_for_shared_apps (tests.test_onboard_compose.OnboardingTest.test_configured_profile_installs_read_only_signed_handoff_for_shared_apps)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\tests\test_onboard_compose.py", line 36, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_coverage_manifest_shows_configured_and_unsupported_categories (tests.test_onboard_compose.OnboardingTest.test_coverage_manifest_shows_configured_and_unsupported_categories)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\tests\test_onboard_compose.py", line 36, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_cross_app_profile_managed_files_roll_back_including_wordpress_hook (tests.test_onboard_compose.OnboardingTest.test_cross_app_profile_managed_files_roll_back_including_wordpress_hook)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\tests\test_onboard_compose.py", line 36, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_discover_existing_local_health_command (tests.test_onboard_compose.OnboardingTest.test_discover_existing_local_health_command)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\tests\test_onboard_compose.py", line 36, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_generated_workflow_builds_checked_out_app_and_optional_seed_before_the_lab_check (tests.test_onboard_compose.OnboardingTest.test_generated_workflow_builds_checked_out_app_and_optional_seed_before_the_lab_check)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\tests\test_onboard_compose.py", line 36, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_ids_overlay_is_opt_in_and_reinstall_is_unchanged (tests.test_onboard_compose.OnboardingTest.test_ids_overlay_is_opt_in_and_reinstall_is_unchanged)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\tests\test_onboard_compose.py", line 36, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_ids_routes_are_fixed_and_alert_route_is_allowlisted (tests.test_onboard_compose.OnboardingTest.test_ids_routes_are_fixed_and_alert_route_is_allowlisted)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\tests\test_onboard_compose.py", line 36, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_inspect_returns_scoped_coverage_before_install (tests.test_onboard_compose.OnboardingTest.test_inspect_returns_scoped_coverage_before_install)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\tests\test_onboard_compose.py", line 36, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_install_rollback_removes_only_unchanged_created_files (tests.test_onboard_compose.OnboardingTest.test_install_rollback_removes_only_unchanged_created_files)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\tests\test_onboard_compose.py", line 36, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_juice_shop_handoff_checks_proxy_fallback_and_signed_decoded_values (tests.test_onboard_compose.OnboardingTest.test_juice_shop_handoff_checks_proxy_fallback_and_signed_decoded_values)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\tests\test_onboard_compose.py", line 36, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_juice_shop_monitoring_disabled_forwarding_checks_ordinary_inputs (tests.test_onboard_compose.OnboardingTest.test_juice_shop_monitoring_disabled_forwarding_checks_ordinary_inputs)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\tests\test_onboard_compose.py", line 36, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_juice_shop_profile_is_explicit_and_uses_pinned_app_hook (tests.test_onboard_compose.OnboardingTest.test_juice_shop_profile_is_explicit_and_uses_pinned_app_hook)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\tests\test_onboard_compose.py", line 36, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_offline_profile_fixture_uses_only_the_configured_scorer_paths (tests.test_onboard_compose.OnboardingTest.test_offline_profile_fixture_uses_only_the_configured_scorer_paths)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\tests\test_onboard_compose.py", line 36, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_reject_unsafe_inputs_before_writes_or_startup (tests.test_onboard_compose.OnboardingTest.test_reject_unsafe_inputs_before_writes_or_startup)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\tests\test_onboard_compose.py", line 36, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_rollback_refuses_to_delete_a_changed_managed_file (tests.test_onboard_compose.OnboardingTest.test_rollback_refuses_to_delete_a_changed_managed_file)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\tests\test_onboard_compose.py", line 36, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_shared_http_input_profile_contract_covers_all_supported_locations (tests.test_onboard_compose.OnboardingTest.test_shared_http_input_profile_contract_covers_all_supported_locations)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\tests\test_onboard_compose.py", line 36, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_tampered_resolved_input_is_rejected (tests.test_onboard_compose.OnboardingTest.test_tampered_resolved_input_is_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\tests\test_onboard_compose.py", line 36, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_url_first_owner_challenge_is_scoped_and_redacted (tests.test_onboard_compose.OnboardingTest.test_url_first_owner_challenge_is_scoped_and_redacted)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\tests\test_onboard_compose.py", line 36, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_url_first_owner_challenge_rejects_external_and_incomplete_targets (tests.test_onboard_compose.OnboardingTest.test_url_first_owner_challenge_rejects_external_and_incomplete_targets)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\tests\test_onboard_compose.py", line 36, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_vampi_and_wordpress_profiles_pin_the_verified_sqliroutes (tests.test_onboard_compose.OnboardingTest.test_vampi_and_wordpress_profiles_pin_the_verified_sqliroutes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\tests\test_onboard_compose.py", line 36, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_vampi_runtime_extracts_one_real_path_segment (tests.test_onboard_compose.OnboardingTest.test_vampi_runtime_extracts_one_real_path_segment)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\tests\test_onboard_compose.py", line 36, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_wordpress_handoff_checks_title_cap_fallback_and_oversize_skip (tests.test_onboard_compose.OnboardingTest.test_wordpress_handoff_checks_title_cap_fallback_and_oversize_skip)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\tests\test_onboard_compose.py", line 36, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_wordpress_signed_input_rejects_client_routing_overrides (tests.test_onboard_compose.OnboardingTest.test_wordpress_signed_input_rejects_client_routing_overrides)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\tests\test_onboard_compose.py", line 36, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_wrong_running_image_fails_after_http_200_and_tears_down (tests.test_onboard_compose.OnboardingTest.test_wrong_running_image_fails_after_http_200_and_tears_down)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\tests\test_onboard_compose.py", line 36, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+FAIL: test_confirmed_finding_fails_ci (tests.test_verify_assessment_ci.AssessmentCIGateTests.test_confirmed_finding_fails_ci)
+----------------------------------------------------------------------
+ValueError: assessment result counts do not match the report rows
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\tests\test_verify_assessment_ci.py", line 76, in test_confirmed_finding_fails_ci
+    with self.assertRaisesRegex(ValueError, "confirmed finding"):
+AssertionError: "confirmed finding" does not match "assessment result counts do not match the report rows"
+
+----------------------------------------------------------------------
+Ran 49 tests in 3.819s
+
+FAILED (failures=1, errors=26)

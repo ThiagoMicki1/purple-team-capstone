@@ -1,0 +1,28 @@
+{
+  "advisory_database": {
+    "age_hours": 15.13,
+    "built_at_utc": "2026-12-04T06:21:49+00:00",
+    "schema": 6,
+    "valid": true,
+    "version": "v6.1.10"
+  },
+  "deployment_id": "af43e644d345a526bddfbaa83c77d28c64d1e61e7ba2998e9a1f24c018633950",
+  "image_manifest_digest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+  "match_count": 0,
+  "matches": [],
+  "reasons": [],
+  "release_digest": "77c9fa96769d87f8279a61e9d723a48be641c5eaa12eebd84d65778dcfaf0269",
+  "repository_id": "local:capstone-secure-ci-demo-20261204-06",
+  "result": "passed",
+  "sbom_sha256": "8b172ce8718b62454cfaa17c929bbc80db82c9d90a23225a1bdc68f884e16ec1",
+  "scan_id": "2141f7811afa46f29b564e1d18929c92",
+  "scan_time_utc": "2026-12-04T21:29:35.721688+00:00",
+  "scanner": {
+    "expected_version": "0.121.3",
+    "name": "Grype",
+    "version": "0.121.3"
+  },
+  "schema_version": "capstone-sbom-scan/v1",
+  "source": "grype",
+  "source_revision": "81245882d0120db5ecc377635f430bd65ca35dea"
+}

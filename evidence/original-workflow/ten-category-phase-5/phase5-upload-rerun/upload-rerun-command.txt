@@ -1,0 +1,1 @@
+powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File evidence/original-workflow/ten-category-phase-5/phase5-upload-rerun/run-clamav-upload-e2e.ps1

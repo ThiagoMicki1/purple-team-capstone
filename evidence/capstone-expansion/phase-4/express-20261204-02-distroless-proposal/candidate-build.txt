@@ -1,0 +1,160 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 DONE 0.0s
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 573B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/node:22.23.5-alpine3.24@sha256:12f54cafa58d0e96554ae05871e29663ff7241836377dc9a7916449b8adb062c
+#2 DONE 0.4s
+
+#3 [internal] load metadata for gcr.io/distroless/nodejs22-debian13:nonroot@sha256:670d876911422c0ea44c5fb4517aadbbc6bff3ad2b7c0e49043a4a24f635d679
+#3 DONE 0.5s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [build 1/5] FROM docker.io/library/node:22.23.5-alpine3.24@sha256:12f54cafa58d0e96554ae05871e29663ff7241836377dc9a7916449b8adb062c
+#5 resolve docker.io/library/node:22.23.5-alpine3.24@sha256:12f54cafa58d0e96554ae05871e29663ff7241836377dc9a7916449b8adb062c 0.0s done
+#5 CACHED
+
+#6 [internal] load build context
+#6 transferring context: 35.18kB 0.0s done
+#6 DONE 0.1s
+
+#7 [stage-1 1/4] FROM gcr.io/distroless/nodejs22-debian13:nonroot@sha256:670d876911422c0ea44c5fb4517aadbbc6bff3ad2b7c0e49043a4a24f635d679
+#7 resolve gcr.io/distroless/nodejs22-debian13:nonroot@sha256:670d876911422c0ea44c5fb4517aadbbc6bff3ad2b7c0e49043a4a24f635d679 0.0s done
+#7 ...
+
+#8 [build 2/5] WORKDIR /app
+#8 DONE 0.0s
+
+#9 [build 3/5] COPY package.json package-lock.json ./
+#9 DONE 0.1s
+
+#10 [build 4/5] RUN npm ci --omit=dev --ignore-scripts --no-audit --no-fund
+#10 ...
+
+#7 [stage-1 1/4] FROM gcr.io/distroless/nodejs22-debian13:nonroot@sha256:670d876911422c0ea44c5fb4517aadbbc6bff3ad2b7c0e49043a4a24f635d679
+#7 DONE 0.7s
+
+#7 [stage-1 1/4] FROM gcr.io/distroless/nodejs22-debian13:nonroot@sha256:670d876911422c0ea44c5fb4517aadbbc6bff3ad2b7c0e49043a4a24f635d679
+#7 sha256:b65117d04a263cc2c291e76f0ee98b56d04750a28a7303b9ca3c048d7f3cdc79 0B / 44.00MB 0.2s
+#7 sha256:1a4be5562d92d659f95e0b44b245ea5208bf5317481b9a351b07fad7fe5265ec 0B / 51.53kB 0.2s
+#7 sha256:8224d91da70b7992430d3b04040ea38ecdef4a7b719bee38397c89aaa886e198 0B / 84.21kB 0.2s
+#7 sha256:7cc70dfd88cf2327bb827123c9156f7cb95de95b2f98f3a7a931296aacec5786 0B / 901.29kB 0.2s
+#7 sha256:8224d91da70b7992430d3b04040ea38ecdef4a7b719bee38397c89aaa886e198 84.21kB / 84.21kB 0.6s done
+#7 sha256:1a4be5562d92d659f95e0b44b245ea5208bf5317481b9a351b07fad7fe5265ec 51.53kB / 51.53kB 0.6s done
+#7 sha256:dd0d9bfd3bee080ad25a464362ec4f37ec5ca625695a4d7179fe69d207dc068d 0B / 158.45kB 0.2s
+#7 sha256:208bf18bfcdc726b93ead2fc48fe5c02345604d3f4654a96b9d809618f0f5025 0B / 95.97kB 0.2s
+#7 sha256:b65117d04a263cc2c291e76f0ee98b56d04750a28a7303b9ca3c048d7f3cdc79 4.19MB / 44.00MB 1.1s
+#7 sha256:dd0d9bfd3bee080ad25a464362ec4f37ec5ca625695a4d7179fe69d207dc068d 158.45kB / 158.45kB 0.4s done
+#7 sha256:208bf18bfcdc726b93ead2fc48fe5c02345604d3f4654a96b9d809618f0f5025 95.97kB / 95.97kB 0.3s done
+#7 sha256:7c99b5774dc0ec8700e207cadc616517b6e3b95913855c7a4d06ff36563bd5b3 0B / 373.05kB 0.2s
+#7 sha256:00918fc7517485eb1b11624634e4263b03fdb8468079f693d88a883e321eb631 0B / 3.09MB 0.2s
+#7 sha256:7cc70dfd88cf2327bb827123c9156f7cb95de95b2f98f3a7a931296aacec5786 901.29kB / 901.29kB 1.3s done
+#7 sha256:7c99b5774dc0ec8700e207cadc616517b6e3b95913855c7a4d06ff36563bd5b3 373.05kB / 373.05kB 0.4s done
+#7 sha256:2bbca3501723600c3ece1ece8f9cda2ba3247c78d36e247516a41915d07084c0 0B / 5.08MB 0.2s
+#7 sha256:b65117d04a263cc2c291e76f0ee98b56d04750a28a7303b9ca3c048d7f3cdc79 8.39MB / 44.00MB 1.5s
+#7 sha256:ec1b04bf2eb2122e86781f791b03ea0cf6588694e0f4a88245250224c186cdf0 0B / 142.00kB 0.2s
+#7 sha256:ec1b04bf2eb2122e86781f791b03ea0cf6588694e0f4a88245250224c186cdf0 142.00kB / 142.00kB 0.3s
+#7 sha256:b65117d04a263cc2c291e76f0ee98b56d04750a28a7303b9ca3c048d7f3cdc79 11.53MB / 44.00MB 1.8s
+#7 sha256:00918fc7517485eb1b11624634e4263b03fdb8468079f693d88a883e321eb631 1.05MB / 3.09MB 0.8s
+#7 sha256:ec1b04bf2eb2122e86781f791b03ea0cf6588694e0f4a88245250224c186cdf0 142.00kB / 142.00kB 0.3s done
+#7 sha256:00918fc7517485eb1b11624634e4263b03fdb8468079f693d88a883e321eb631 2.10MB / 3.09MB 0.9s
+#7 sha256:c3c9c2f21e6c3293a061cee538a81f4cb29ea224f43d075750ec702b923b77d7 0B / 312B 0.2s
+#7 sha256:c3c9c2f21e6c3293a061cee538a81f4cb29ea224f43d075750ec702b923b77d7 312B / 312B 0.2s done
+#7 sha256:00918fc7517485eb1b11624634e4263b03fdb8468079f693d88a883e321eb631 3.09MB / 3.09MB 1.2s done
+#7 sha256:2bbca3501723600c3ece1ece8f9cda2ba3247c78d36e247516a41915d07084c0 1.05MB / 5.08MB 0.9s
+#7 sha256:d6b1b89eccacc15c2420b2776d72c1dae334a00805ed9af54bf2f71e4d536f28 0B / 32.09kB 0.2s
+#7 sha256:b65117d04a263cc2c291e76f0ee98b56d04750a28a7303b9ca3c048d7f3cdc79 14.68MB / 44.00MB 2.3s
+#7 sha256:d6b1b89eccacc15c2420b2776d72c1dae334a00805ed9af54bf2f71e4d536f28 32.09kB / 32.09kB 0.3s done
+#7 sha256:777e9d0975e474519f4f14ff87e547cbb8f9fff4cfc4f1a147ac81906880e503 0B / 257.71kB 0.2s
+#7 sha256:fc4330146a1cc76e06ce6def693f5da42c16e2615be6f49e1ea5b6e249ff8262 0B / 290.16kB 0.2s
+#7 ...
+
+#10 [build 4/5] RUN npm ci --omit=dev --ignore-scripts --no-audit --no-fund
+#10 2.909 
+#10 2.909 added 65 packages in 2s
+#10 2.910 npm notice
+#10 2.910 npm notice New major version of npm available! 10.9.9 -> 12.2.3
+#10 2.910 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#10 2.910 npm notice To update run: npm install -g npm@12.2.3
+#10 2.910 npm notice
+#10 DONE 3.1s
+
+#7 [stage-1 1/4] FROM gcr.io/distroless/nodejs22-debian13:nonroot@sha256:670d876911422c0ea44c5fb4517aadbbc6bff3ad2b7c0e49043a4a24f635d679
+#7 sha256:b65117d04a263cc2c291e76f0ee98b56d04750a28a7303b9ca3c048d7f3cdc79 18.87MB / 44.00MB 2.6s
+#7 sha256:777e9d0975e474519f4f14ff87e547cbb8f9fff4cfc4f1a147ac81906880e503 257.71kB / 257.71kB 0.3s done
+#7 ...
+
+#11 [build 5/5] COPY app.mjs health.test.mjs ./
+#11 DONE 0.1s
+
+#7 [stage-1 1/4] FROM gcr.io/distroless/nodejs22-debian13:nonroot@sha256:670d876911422c0ea44c5fb4517aadbbc6bff3ad2b7c0e49043a4a24f635d679
+#7 sha256:2bbca3501723600c3ece1ece8f9cda2ba3247c78d36e247516a41915d07084c0 2.10MB / 5.08MB 1.4s
+#7 sha256:fc4330146a1cc76e06ce6def693f5da42c16e2615be6f49e1ea5b6e249ff8262 290.16kB / 290.16kB 0.3s done
+#7 sha256:c172f21841dff4c8cf45cde46589c1c2616cefe7e819965e92e6d3475c428aa0 0B / 12.68kB 0.2s
+#7 sha256:c172f21841dff4c8cf45cde46589c1c2616cefe7e819965e92e6d3475c428aa0 12.68kB / 12.68kB 0.2s done
+#7 sha256:47022ed985f76a5fc9035a24238b283fb1b3e1e27bee9de15b134cdbb39bcfea 0B / 124.56kB 0.2s
+#7 sha256:b65117d04a263cc2c291e76f0ee98b56d04750a28a7303b9ca3c048d7f3cdc79 22.02MB / 44.00MB 2.9s
+#7 sha256:47022ed985f76a5fc9035a24238b283fb1b3e1e27bee9de15b134cdbb39bcfea 124.56kB / 124.56kB 0.3s done
+#7 sha256:2bbca3501723600c3ece1ece8f9cda2ba3247c78d36e247516a41915d07084c0 3.15MB / 5.08MB 1.7s
+#7 extracting sha256:47022ed985f76a5fc9035a24238b283fb1b3e1e27bee9de15b134cdbb39bcfea 0.0s done
+#7 extracting sha256:c172f21841dff4c8cf45cde46589c1c2616cefe7e819965e92e6d3475c428aa0 0.0s done
+#7 extracting sha256:fc4330146a1cc76e06ce6def693f5da42c16e2615be6f49e1ea5b6e249ff8262 0.1s done
+#7 sha256:b65117d04a263cc2c291e76f0ee98b56d04750a28a7303b9ca3c048d7f3cdc79 25.17MB / 44.00MB 3.2s
+#7 extracting sha256:777e9d0975e474519f4f14ff87e547cbb8f9fff4cfc4f1a147ac81906880e503 0.1s done
+#7 sha256:2bbca3501723600c3ece1ece8f9cda2ba3247c78d36e247516a41915d07084c0 4.19MB / 5.08MB 2.0s
+#7 extracting sha256:d6b1b89eccacc15c2420b2776d72c1dae334a00805ed9af54bf2f71e4d536f28 0.0s done
+#7 extracting sha256:2780920e5dbfbe103d03a583ed75345306e572ec5a48cb10361f046767d9f29a 0.0s done
+#7 extracting sha256:7c12895b777bcaa8ccae0605b4de635b68fc32d60fa08f421dc3818bf55ee212 0.0s done
+#7 extracting sha256:3214acf345c0cc6bbdb56b698a41ccdefc624a09d6beb0d38b5de0b2303ecaf4 0.0s done
+#7 extracting sha256:52630fc75a18675c530ed9eba5f55eca09b03e91bd5bc15307918bbc1a7e7296 0.0s done
+#7 sha256:b65117d04a263cc2c291e76f0ee98b56d04750a28a7303b9ca3c048d7f3cdc79 30.41MB / 44.00MB 3.5s
+#7 sha256:2bbca3501723600c3ece1ece8f9cda2ba3247c78d36e247516a41915d07084c0 5.08MB / 5.08MB 2.1s done
+#7 extracting sha256:dd64bf2dd177757451a98fcdc999a339c35dee5d9872d8f4dc69c8f3c4dd0112 0.0s done
+#7 extracting sha256:b839dfae01f66e15c6a8b63520557ed315bdfe036342fa7a0c537259f10d7a9a 0.0s done
+#7 extracting sha256:c3c9c2f21e6c3293a061cee538a81f4cb29ea224f43d075750ec702b923b77d7 0.0s done
+#7 extracting sha256:ec1b04bf2eb2122e86781f791b03ea0cf6588694e0f4a88245250224c186cdf0 0.0s done
+#7 extracting sha256:2bbca3501723600c3ece1ece8f9cda2ba3247c78d36e247516a41915d07084c0 0.1s done
+#7 sha256:b65117d04a263cc2c291e76f0ee98b56d04750a28a7303b9ca3c048d7f3cdc79 33.55MB / 44.00MB 3.6s
+#7 extracting sha256:00918fc7517485eb1b11624634e4263b03fdb8468079f693d88a883e321eb631 0.1s done
+#7 extracting sha256:7c99b5774dc0ec8700e207cadc616517b6e3b95913855c7a4d06ff36563bd5b3 0.0s done
+#7 sha256:b65117d04a263cc2c291e76f0ee98b56d04750a28a7303b9ca3c048d7f3cdc79 36.70MB / 44.00MB 3.8s
+#7 extracting sha256:208bf18bfcdc726b93ead2fc48fe5c02345604d3f4654a96b9d809618f0f5025 0.0s done
+#7 extracting sha256:dd0d9bfd3bee080ad25a464362ec4f37ec5ca625695a4d7179fe69d207dc068d 0.0s done
+#7 extracting sha256:7cc70dfd88cf2327bb827123c9156f7cb95de95b2f98f3a7a931296aacec5786 0.1s done
+#7 sha256:b65117d04a263cc2c291e76f0ee98b56d04750a28a7303b9ca3c048d7f3cdc79 42.99MB / 44.00MB 4.1s
+#7 extracting sha256:8224d91da70b7992430d3b04040ea38ecdef4a7b719bee38397c89aaa886e198 0.0s done
+#7 extracting sha256:1a4be5562d92d659f95e0b44b245ea5208bf5317481b9a351b07fad7fe5265ec 0.0s done
+#7 sha256:b65117d04a263cc2c291e76f0ee98b56d04750a28a7303b9ca3c048d7f3cdc79 44.00MB / 44.00MB 4.2s done
+#7 extracting sha256:b65117d04a263cc2c291e76f0ee98b56d04750a28a7303b9ca3c048d7f3cdc79
+#7 extracting sha256:b65117d04a263cc2c291e76f0ee98b56d04750a28a7303b9ca3c048d7f3cdc79 0.5s done
+#7 DONE 5.4s
+
+#12 [stage-1 2/4] WORKDIR /app
+#12 DONE 0.3s
+
+#13 [stage-1 3/4] COPY --from=build --chown=nonroot:nonroot /app/node_modules ./node_modules
+#13 DONE 0.1s
+
+#14 [stage-1 4/4] COPY --chown=nonroot:nonroot app.mjs health.test.mjs ./
+#14 DONE 0.1s
+
+#15 exporting to image
+#15 exporting layers
+#15 exporting layers 0.2s done
+#15 exporting manifest sha256:e30bcb39bdb11a5f52cfe9e0ab94dc6a86745efec459bfa48e20482870635cc1 0.0s done
+#15 exporting config sha256:4c95db14ceb2f9a353dfcf2b50e49d4b26ba3e28ff5ab477125b30264cb645b5 0.0s done
+#15 exporting attestation manifest sha256:3556aba2e417481dea0408b1f72c60d2546da65fa08318399e4e2c6dde1d4393 0.0s done
+#15 exporting manifest list sha256:1ac92d8dfcde07fdb5919250a0a18f39565c1b0d7695f41b9d053231b48f253d 0.0s done
+#15 naming to docker.io/library/capstone-express-distroless-proposal:20261204-01 done
+#15 unpacking to docker.io/library/capstone-express-distroless-proposal:20261204-01
+#15 unpacking to docker.io/library/capstone-express-distroless-proposal:20261204-01 1.4s done
+#15 DONE 1.7s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/s8zomthuahh5mm95zm4lo56k6

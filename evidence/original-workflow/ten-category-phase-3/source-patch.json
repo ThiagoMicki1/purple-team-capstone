@@ -1,0 +1,13 @@
+﻿{
+    "source_checkout":  "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-ten-cat-phase2-juice-shop-20261119",
+    "source_revision":  "45b5becc2a9b0ace8d55e8cdb7bcf26586e4d214",
+    "local_only_commit":  true,
+    "published_or_pushed":  false,
+    "checkout_status_clean":  true,
+    "app_image":  "purple-team/juice-shop-phase3:45b5becc2a9b0ace8d55e8cdb7bcf26586e4d214",
+    "app_image_id":  "sha256:bf7879da1826be844bbbe44619709177e45f5a314680ecfc952a91f2d63343ac",
+    "detector_image":  "purple-team/offline-ids:phase3-45b5bec",
+    "detector_image_id":  "sha256:e154de2493ff6d6a95743b225be17abd83dcf43fd653e18ddfe4bf501fe7f7f3",
+    "base_app_revision":  "8f2e5ba71bd43d8cf03fb6a7f1e642a34e8bc497",
+    "passed":  true
+}

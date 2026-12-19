@@ -1,0 +1,138 @@
+{
+  "hosted_runs": [
+    {
+      "name": "app-push",
+      "workflow": "Juice Shop Purple Team CI",
+      "run_id": 44443853604,
+      "url": "https://github.com/ThiagoMicki1/juice-shop-purple-team/actions/runs/44443853604",
+      "event": "push",
+      "conclusion": "success",
+      "head_sha": "5960fe0d01019b794858f9d5af58c1f95ecfbf79",
+      "tested_sha": "5960fe0d01019b794858f9d5af58c1f95ecfbf79",
+      "expected_image_id": "sha256:669c171a88c7954c364ff2e697f44479856762be25690b686a0f33cc2ab9ea44",
+      "running_image_id": "sha256:669c171a88c7954c364ff2e697f44479856762be25690b686a0f33cc2ab9ea44",
+      "http_status": 200,
+      "proxy_access": true,
+      "teardown": true,
+      "report_sha256": "6b122be011b26e92c9297e641bf63163924b786356984989026f8d20cbf10def",
+      "defensive_checks": {
+        "JS-LOGIN-SQLI-001": "success",
+        "JS-SEARCH-XSS-001": "success"
+      },
+      "image_archive_sha256": "058acdb8830b804e4663eb66ae394e71cc07a3d67b0c1fc12471994ea5f723ce"
+    },
+    {
+      "name": "app-pr",
+      "workflow": "Juice Shop Purple Team CI",
+      "run_id": 44443859909,
+      "url": "https://github.com/ThiagoMicki1/juice-shop-purple-team/actions/runs/44443859909",
+      "event": "pull_request",
+      "conclusion": "success",
+      "head_sha": "5960fe0d01019b794858f9d5af58c1f95ecfbf79",
+      "tested_sha": "ed6054e0d379682a8a1a0530d9be3f50bc5634e6",
+      "expected_image_id": "sha256:cb624940f6b4869714f022d00a7e67087fc88221444bbcb8218c7291d38d4f15",
+      "running_image_id": "sha256:cb624940f6b4869714f022d00a7e67087fc88221444bbcb8218c7291d38d4f15",
+      "http_status": 200,
+      "proxy_access": true,
+      "teardown": true,
+      "report_sha256": "bca57c43167ba86d66286221d4de3e85cbbb183fec19021c1e474f2f4dcf2391",
+      "defensive_checks": {
+        "JS-LOGIN-SQLI-001": "success",
+        "JS-SEARCH-XSS-001": "success"
+      }
+    },
+    {
+      "name": "compose-push",
+      "workflow": "Purple Team Compose",
+      "run_id": 44443853553,
+      "url": "https://github.com/ThiagoMicki1/juice-shop-purple-team/actions/runs/44443853553",
+      "event": "push",
+      "conclusion": "success",
+      "head_sha": "5960fe0d01019b794858f9d5af58c1f95ecfbf79",
+      "tested_sha": "5960fe0d01019b794858f9d5af58c1f95ecfbf79",
+      "expected_image_id": "sha256:744a5ec715cdeada8caee806cf9125f0325432159aa658f828dff2a3ddcaa556",
+      "running_image_id": "sha256:744a5ec715cdeada8caee806cf9125f0325432159aa658f828dff2a3ddcaa556",
+      "http_status": 200,
+      "proxy_access": true,
+      "teardown": true
+    },
+    {
+      "name": "compose-pr",
+      "workflow": "Purple Team Compose",
+      "run_id": 44443859870,
+      "url": "https://github.com/ThiagoMicki1/juice-shop-purple-team/actions/runs/44443859870",
+      "event": "pull_request",
+      "conclusion": "success",
+      "head_sha": "5960fe0d01019b794858f9d5af58c1f95ecfbf79",
+      "tested_sha": "ed6054e0d379682a8a1a0530d9be3f50bc5634e6",
+      "expected_image_id": "sha256:076ae886663717effeb36fda974cae34aa3e17b5eaffbaf6da4644e4ab527a80",
+      "running_image_id": "sha256:076ae886663717effeb36fda974cae34aa3e17b5eaffbaf6da4644e4ab527a80",
+      "http_status": 200,
+      "proxy_access": true,
+      "teardown": true
+    }
+  ],
+  "runtime_image_mapping": {
+    "hosted_image_config_digest": "sha256:669c171a88c7954c364ff2e697f44479856762be25690b686a0f33cc2ab9ea44",
+    "docker_desktop_image_id": "sha256:38dfc586129a950429ca01f04951bd6f923fb2cb0f15fcbf2e899adb0512dc60",
+    "container_image_id": "sha256:38dfc586129a950429ca01f04951bd6f923fb2cb0f15fcbf2e899adb0512dc60",
+    "config_digest_and_rootfs_match": true,
+    "rootfs_layer_count": 21
+  },
+  "negative_image_check": {
+    "http_statuses": {
+      "storefront": 200,
+      "catalog": 200,
+      "search": 200
+    },
+    "retire_exit_code": 1,
+    "gate_state": "gate"
+  },
+  "invalid_evidence": [
+    {
+      "evidence": "pr",
+      "rejected": true,
+      "reason": "Retest is not from a successful push"
+    },
+    {
+      "evidence": "failed",
+      "rejected": true,
+      "reason": "Retest is not from a successful push"
+    },
+    {
+      "evidence": "stale",
+      "rejected": true,
+      "reason": "Retest is stale, untrusted, or for another revision"
+    },
+    {
+      "evidence": "wrong-revision",
+      "rejected": true,
+      "reason": "Retest is stale, untrusted, or for another revision"
+    }
+  ],
+  "retirement": {
+    "finding": "JS-LOGIN-SQLI-001",
+    "state": {
+      "JS-LOGIN-SQLI-001": "ids",
+      "JS-SEARCH-XSS-001": "gate"
+    },
+    "ids_incident_id": "b6931ba80411439c9b93692235bf3353",
+    "ids_disposition": "forwarded"
+  },
+  "rollback": {
+    "http_statuses": {
+      "storefront": 200,
+      "catalog": 403,
+      "search": 403
+    },
+    "gates_rearmed": true
+  },
+  "teardown": {
+    "compose_down_exit_code": 0,
+    "passed": true,
+    "remaining_networks": [],
+    "remaining_containers": [],
+    "remaining_volumes": []
+  },
+  "verified": true
+}

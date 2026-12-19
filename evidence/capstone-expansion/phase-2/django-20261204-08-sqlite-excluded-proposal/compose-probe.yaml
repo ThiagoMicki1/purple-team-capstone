@@ -1,0 +1,35 @@
+services:
+  web:
+    image: purple-onboarding-express:release-5a19beb3ce11
+    platform: linux/amd64
+    expose: ["8000"]
+    environment:
+      DB_HOST: db
+      DB_PASSWORD: purple-lab-postgres
+      PURPLE_FIXTURE_AUTH_MATERIAL: purple-lab-phase4-auth-material
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-B", "-c", "import json,urllib.request; request=urllib.request.Request('http://127.0.0.1:8000/healthz',headers={'Host':'web'}); response=urllib.request.urlopen(request,timeout=3); assert json.load(response).get('postgres_ready') is True"]
+      interval: 2s
+      timeout: 2s
+      retries: 20
+  db:
+    image: postgres:16-alpine
+    platform: linux/amd64
+    environment:
+      POSTGRES_DB: purple_lab
+      POSTGRES_USER: purple_lab
+      POSTGRES_PASSWORD: purple-lab-postgres
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U purple_lab -d purple_lab"]
+      interval: 2s
+      timeout: 2s
+      retries: 20
+    volumes: [pgdata:/var/lib/postgresql/data]
+networks:
+  default:
+    internal: true
+volumes:
+  pgdata: {}

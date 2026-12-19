@@ -1,0 +1,22 @@
+{
+  "candidates": [
+    "shop"
+  ],
+  "defensive_service": "checks",
+  "files_added": 0,
+  "health": "/",
+  "ids": {
+    "routes": [
+      "/",
+      "/api/Products",
+      "/rest/products/search",
+      "/api/Products/1",
+      "/rest/products/1/reviews"
+    ],
+    "test_route": "/rest/products/search"
+  },
+  "live_status": "prelaunch",
+  "next_action": "Review the isolated result. Confirm launch before any live action.",
+  "port": 3000,
+  "service": "shop"
+}

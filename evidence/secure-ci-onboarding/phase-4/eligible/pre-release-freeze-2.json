@@ -1,0 +1,43 @@
+{
+  "base_image_reference": "node:22-alpine with apk upgrade --no-cache in the candidate build",
+  "clean_checkout": true,
+  "configuration_sha256": {
+    ".github/workflows/security-ci.yml": "e36275938a6ad59afe7b5e54d7129fc50fb99bc036bbad1f7b21676c0bce86d8",
+    ".github/workflows/security-release.yml": "ae2d65539de0bd4c764ccb2f2461e23d39db66ba397469dd1eee6fadc54ad9b3",
+    "Dockerfile": "abde387e3f4e432fb56d4341de25fd2187a5bf3a73e6a93a67f315b7635747a9",
+    "ci/compose.ci.yaml": "e32b837486406c9b4f1f41868bec901dcde6b5ba6c59ecf0af405640e329f0e8",
+    "ci/secure_release.py": "4381c53830f13ecf2f0b1fd87b9a5ec6e3c48be683708870504979a755de24fd",
+    "ci/security-policy.json": "811245d1429b7aaa2ca4e8479790d9e985cd72a1b5d687eb8b6ea0fb135a5375",
+    "ci/security_ci.py": "61d0f2b173212332e8496c36b274db1118cecf4ccbae9528c0fb433464d78d0c",
+    "ci/semgrep.yml": "f7362fe839bc613f61e69a0c460caeb4970652646c37385703258340dd5fbd00"
+  },
+  "freeze_digest": "sha256:1572d72ee7a22fb28c205b58d736c9f7fe643a298fa5b4be11f52ffe8246ef69",
+  "frozen_at_utc": "2026-12-03T22:39:22.219683+00:00",
+  "policy_thresholds": {
+    "blocking_grype_severities": [
+      "Critical",
+      "High",
+      "Unknown"
+    ],
+    "max_grype_db_age_hours": 168
+  },
+  "schema_version": "secure-ci-pre-release-freeze/v1",
+  "source_checks": {
+    "aggregate": "passed",
+    "compose": "passed",
+    "secrets": "passed",
+    "semgrep": "passed",
+    "unit": "passed"
+  },
+  "source_revision": "e1ecc03e52df957a7b1d6c5cb59525ecaeb34cb9",
+  "tools": {
+    "grype": {
+      "binary_sha256": "05e7faff2354b7e125ad4bd481a4a9ac967325c49f5331dfcffac7e98a3e262d",
+      "version": "0.121.3"
+    },
+    "syft": {
+      "binary_sha256": "5c9d2ba5affae29c3c5ba5796ad28fc72780189fafcb893544325902a298b17e",
+      "version": "1.57.2"
+    }
+  }
+}

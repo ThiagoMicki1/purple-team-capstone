@@ -1,0 +1,141 @@
+{
+  "app_id": "vampi-a5b34ab3e735bc70",
+  "candidates": [
+    "vampi"
+  ],
+  "catalog_contains": [],
+  "catalog_route": null,
+  "compose_sha256": "a5b34ab3e735bc70dfb6d9a6136ccb6ac4a1d30161e1c49d6c4299a4363f51e5",
+  "coverage": {
+    "categories": {
+      "broken_access_control": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "credential_stuffing": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "csrf": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "os_command_injection": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "path_traversal": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "sqli": {
+        "check": "check --ids verifies decoded app input, selected model, and redaction",
+        "enforcement": "monitor_only",
+        "missing_prerequisites": [],
+        "routes": [
+          "/users/v1/"
+        ],
+        "signal": "GET /users/v1/{username}; frozen router decodes one path segment, caps at 2,048 UTF-8 bytes",
+        "status": "configured"
+      },
+      "ssrf": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "unsafe_deserialization": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "unsafe_file_uploads": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "xss": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      }
+    },
+    "detectors": {
+      "sqli_router": "profile-router-sqli-v2; Juice Shop query selects B, VAmPI username path selects A, WordPress JSON title selects B; no-value requests fall back to A when request context exists"
+    },
+    "telemetry_redaction": "No raw values, query strings, bodies, credentials, cookies, or client addresses are logged or retained."
+  },
+  "defensive_service": null,
+  "environment": "isolated-lab",
+  "files_added": 0,
+  "health": "/",
+  "ids": {
+    "profile": "vampi",
+    "routes": [
+      "/users/v1/"
+    ],
+    "test_route": null
+  },
+  "live_status": "prelaunch",
+  "next_action": "Review the isolated result. Confirm launch before any live action.",
+  "port": 5000,
+  "service": "vampi"
+}

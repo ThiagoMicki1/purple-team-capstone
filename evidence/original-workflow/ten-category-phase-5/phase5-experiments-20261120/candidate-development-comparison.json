@@ -1,0 +1,465 @@
+{
+  "app_ids_in_source_exports": false,
+  "candidate_input_contract": {
+    "approved_fields": [
+      "method",
+      "target",
+      "body"
+    ],
+    "bounds_utf8_bytes": {
+      "body": 8192,
+      "method": 32,
+      "target": 2048
+    },
+    "host_headers_app_ids_and_response_fields_used": false,
+    "query_key_identifiers_removed_in_values_only": true,
+    "route_identifiers_removed": true,
+    "same_preprocessor_used_for_each_candidate_train_and_validation": true,
+    "version": "pt-http-text/2-experimental"
+  },
+  "candidate_latency": {
+    "separate-route-and-key-free-v2": {
+      "p50_ms": 0.35985,
+      "p95_ms": 0.636025,
+      "samples": 1000,
+      "scope": "preprocess plus vectorize plus model score"
+    },
+    "separate-route-free-keys-v2": {
+      "p50_ms": 0.40165,
+      "p95_ms": 0.80628,
+      "samples": 1000,
+      "scope": "preprocess plus vectorize plus model score"
+    },
+    "shared-route-free-keys-v2": {
+      "p50_ms": 0.85055,
+      "p95_ms": 1.197735,
+      "samples": 1000,
+      "scope": "preprocess plus vectorize plus model score"
+    }
+  },
+  "candidate_models": {
+    "separate-route-and-key-free-v2": {
+      "artifacts": {
+        "contract.json": "62ff605280dc7beef647391a6b87abc38416e76629fda538c3a3e4552dbbbaeb",
+        "sqli.joblib": "89b765b28510288643ef0379452c14d569e1203e79e90c46cea0acddd8e4b719",
+        "vectorizer.joblib": "bd7902037421aab19068fb904c6b9314f988ae153eb78363f989ab0f49e8f873",
+        "xss.joblib": "a21ce7dc369163e0347e10d6472b0a087baf301c62f4956c3e2fffc430a3e868"
+      },
+      "configuration": {
+        "analyzer": "char",
+        "calibration": "per-family dev threshold selection",
+        "class_weight": "balanced",
+        "max_features": 50000,
+        "ngram_range": [
+          3,
+          5
+        ]
+      },
+      "contract": {
+        "bounds_utf8_bytes": {
+          "body": 8192,
+          "method": 32,
+          "target": 2048
+        },
+        "contract_version": "pt-http-text/2-experimental",
+        "feature_fields": [
+          "method",
+          "target",
+          "body"
+        ],
+        "files": {
+          "sqli.joblib": "89b765b28510288643ef0379452c14d569e1203e79e90c46cea0acddd8e4b719",
+          "vectorizer.joblib": "bd7902037421aab19068fb904c6b9314f988ae153eb78363f989ab0f49e8f873",
+          "xss.joblib": "a21ce7dc369163e0347e10d6472b0a087baf301c62f4956c3e2fffc430a3e868"
+        },
+        "model_version": "p5dev-8cd3d43434a23507",
+        "organization": "separate",
+        "representation": "route-and-key-free-v2",
+        "scope": "offline diagnostic only; not production or staging eligible",
+        "thresholds": {
+          "sqli": 0.421060240467396,
+          "xss": 0.44429042612545244
+        }
+      },
+      "eligible_for_final": false,
+      "families": {
+        "sqli": {
+          "benign_alerts_per_100_equivalent": 0.9702457956015523,
+          "benign_controls": 1546,
+          "benign_false_alert_rate": 0.009702457956015523,
+          "benign_false_alerts": 15,
+          "detections": 465,
+          "detections_of_120_equivalent": 117.72151898734177,
+          "eligible_groups_below_80_percent": 0,
+          "eligible_positive_groups": 0,
+          "false_alerts_all_other_classes": 29,
+          "minimum_eligible_group_recall": null,
+          "misses": 9,
+          "positives": 474,
+          "recall": 0.9810126582278481,
+          "selection": {
+            "development_benign_fpr_limit": 0.01,
+            "development_recall_target": 0.95,
+            "eligible_positive_groups": 0,
+            "group_recall_limit": 0.8,
+            "meets_development_benign_fpr_limit": true,
+            "meets_development_recall_and_benign_limits": true,
+            "threshold_selection": "maximize recall subject to <=1% benign FPR; then group criterion when available"
+          },
+          "threshold": 0.421060240467396
+        },
+        "xss": {
+          "benign_alerts_per_100_equivalent": 0.19404915912031048,
+          "benign_controls": 1546,
+          "benign_false_alert_rate": 0.0019404915912031048,
+          "benign_false_alerts": 3,
+          "detections": 387,
+          "detections_of_120_equivalent": 119.69072164948454,
+          "eligible_groups_below_80_percent": 0,
+          "eligible_positive_groups": 0,
+          "false_alerts_all_other_classes": 5,
+          "minimum_eligible_group_recall": null,
+          "misses": 1,
+          "positives": 388,
+          "recall": 0.9974226804123711,
+          "selection": {
+            "development_benign_fpr_limit": 0.01,
+            "development_recall_target": 0.95,
+            "eligible_positive_groups": 0,
+            "group_recall_limit": 0.8,
+            "meets_development_benign_fpr_limit": true,
+            "meets_development_recall_and_benign_limits": true,
+            "threshold_selection": "maximize recall subject to <=1% benign FPR; then group criterion when available"
+          },
+          "threshold": 0.44429042612545244
+        }
+      },
+      "limitations": [
+        "No app IDs; no whole-app holdout.",
+        "Validation is same-parent development data used for threshold selection.",
+        "No exact deployed Juice Shop q-profile positive support.",
+        "No independent final set scored."
+      ],
+      "model_version": "p5dev-8cd3d43434a23507",
+      "organization": "separate",
+      "representation": "route-and-key-free-v2",
+      "training_rows": 11230,
+      "validation_rows": 2408
+    },
+    "separate-route-free-keys-v2": {
+      "artifacts": {
+        "contract.json": "ec66f5378942ab6dd7d6f2982e47f9934c1ed3086aa5b945ccaab18c2d38ba84",
+        "sqli.joblib": "ed4ff32e5427b8dfb454838bcb709886e10a0da2cd9b36738e02558c938cce4b",
+        "vectorizer.joblib": "3ff6801858336db24a0ed4e2b9db693d9b822ed475cd0812b554e7177e54ac06",
+        "xss.joblib": "52b9343f72a1e86bfcdda3cbdb9e0adf9f39fc5785db079f34134b17a8aa621a"
+      },
+      "configuration": {
+        "analyzer": "char",
+        "calibration": "per-family dev threshold selection",
+        "class_weight": "balanced",
+        "max_features": 50000,
+        "ngram_range": [
+          3,
+          5
+        ]
+      },
+      "contract": {
+        "bounds_utf8_bytes": {
+          "body": 8192,
+          "method": 32,
+          "target": 2048
+        },
+        "contract_version": "pt-http-text/2-experimental",
+        "feature_fields": [
+          "method",
+          "target",
+          "body"
+        ],
+        "files": {
+          "sqli.joblib": "ed4ff32e5427b8dfb454838bcb709886e10a0da2cd9b36738e02558c938cce4b",
+          "vectorizer.joblib": "3ff6801858336db24a0ed4e2b9db693d9b822ed475cd0812b554e7177e54ac06",
+          "xss.joblib": "52b9343f72a1e86bfcdda3cbdb9e0adf9f39fc5785db079f34134b17a8aa621a"
+        },
+        "model_version": "p5dev-3bb73125aed7fd66",
+        "organization": "separate",
+        "representation": "route-free-keys-v2",
+        "scope": "offline diagnostic only; not production or staging eligible",
+        "thresholds": {
+          "sqli": 0.3774994371372566,
+          "xss": 0.49331529902562493
+        }
+      },
+      "eligible_for_final": false,
+      "families": {
+        "sqli": {
+          "benign_alerts_per_100_equivalent": 0.517464424320828,
+          "benign_controls": 1546,
+          "benign_false_alert_rate": 0.00517464424320828,
+          "benign_false_alerts": 8,
+          "detections": 474,
+          "detections_of_120_equivalent": 120.0,
+          "eligible_groups_below_80_percent": 0,
+          "eligible_positive_groups": 0,
+          "false_alerts_all_other_classes": 14,
+          "minimum_eligible_group_recall": null,
+          "misses": 0,
+          "positives": 474,
+          "recall": 1.0,
+          "selection": {
+            "development_benign_fpr_limit": 0.01,
+            "development_recall_target": 0.95,
+            "eligible_positive_groups": 0,
+            "group_recall_limit": 0.8,
+            "meets_development_benign_fpr_limit": true,
+            "meets_development_recall_and_benign_limits": true,
+            "threshold_selection": "maximize recall subject to <=1% benign FPR; then group criterion when available"
+          },
+          "threshold": 0.3774994371372566
+        },
+        "xss": {
+          "benign_alerts_per_100_equivalent": 0.258732212160414,
+          "benign_controls": 1546,
+          "benign_false_alert_rate": 0.00258732212160414,
+          "benign_false_alerts": 4,
+          "detections": 388,
+          "detections_of_120_equivalent": 120.0,
+          "eligible_groups_below_80_percent": 0,
+          "eligible_positive_groups": 0,
+          "false_alerts_all_other_classes": 4,
+          "minimum_eligible_group_recall": null,
+          "misses": 0,
+          "positives": 388,
+          "recall": 1.0,
+          "selection": {
+            "development_benign_fpr_limit": 0.01,
+            "development_recall_target": 0.95,
+            "eligible_positive_groups": 0,
+            "group_recall_limit": 0.8,
+            "meets_development_benign_fpr_limit": true,
+            "meets_development_recall_and_benign_limits": true,
+            "threshold_selection": "maximize recall subject to <=1% benign FPR; then group criterion when available"
+          },
+          "threshold": 0.49331529902562493
+        }
+      },
+      "limitations": [
+        "No app IDs; no whole-app holdout.",
+        "Validation is same-parent development data used for threshold selection.",
+        "No exact deployed Juice Shop q-profile positive support.",
+        "No independent final set scored."
+      ],
+      "model_version": "p5dev-3bb73125aed7fd66",
+      "organization": "separate",
+      "representation": "route-free-keys-v2",
+      "training_rows": 11230,
+      "validation_rows": 2408
+    },
+    "shared-route-free-keys-v2": {
+      "artifacts": {
+        "contract.json": "de508cf958f19f7581d08165bf820f26f26125c20bbd8a7f9bac515b36c84303",
+        "shared.joblib": "490026e5b19e488e26a053bb7867e7ebc06216bf9a54c3d2922775982eeea3f5",
+        "vectorizer.joblib": "3ff6801858336db24a0ed4e2b9db693d9b822ed475cd0812b554e7177e54ac06"
+      },
+      "configuration": {
+        "analyzer": "char",
+        "calibration": "per-family dev threshold selection",
+        "class_weight": "balanced",
+        "max_features": 50000,
+        "ngram_range": [
+          3,
+          5
+        ]
+      },
+      "contract": {
+        "bounds_utf8_bytes": {
+          "body": 8192,
+          "method": 32,
+          "target": 2048
+        },
+        "contract_version": "pt-http-text/2-experimental",
+        "feature_fields": [
+          "method",
+          "target",
+          "body"
+        ],
+        "files": {
+          "shared.joblib": "490026e5b19e488e26a053bb7867e7ebc06216bf9a54c3d2922775982eeea3f5",
+          "vectorizer.joblib": "3ff6801858336db24a0ed4e2b9db693d9b822ed475cd0812b554e7177e54ac06"
+        },
+        "model_version": "p5dev-4943262b67e4a631",
+        "organization": "shared",
+        "representation": "route-free-keys-v2",
+        "scope": "offline diagnostic only; not production or staging eligible",
+        "thresholds": {
+          "sqli": 0.36228309256617564,
+          "xss": 0.3683442977868399
+        }
+      },
+      "eligible_for_final": false,
+      "families": {
+        "sqli": {
+          "benign_alerts_per_100_equivalent": 0.38809831824062097,
+          "benign_controls": 1546,
+          "benign_false_alert_rate": 0.0038809831824062097,
+          "benign_false_alerts": 6,
+          "detections": 474,
+          "detections_of_120_equivalent": 120.0,
+          "eligible_groups_below_80_percent": 0,
+          "eligible_positive_groups": 0,
+          "false_alerts_all_other_classes": 7,
+          "minimum_eligible_group_recall": null,
+          "misses": 0,
+          "positives": 474,
+          "recall": 1.0,
+          "selection": {
+            "development_benign_fpr_limit": 0.01,
+            "development_recall_target": 0.95,
+            "eligible_positive_groups": 0,
+            "group_recall_limit": 0.8,
+            "meets_development_benign_fpr_limit": true,
+            "meets_development_recall_and_benign_limits": true,
+            "threshold_selection": "maximize recall subject to <=1% benign FPR; then group criterion when available"
+          },
+          "threshold": 0.36228309256617564
+        },
+        "xss": {
+          "benign_alerts_per_100_equivalent": 0.517464424320828,
+          "benign_controls": 1546,
+          "benign_false_alert_rate": 0.00517464424320828,
+          "benign_false_alerts": 8,
+          "detections": 388,
+          "detections_of_120_equivalent": 120.0,
+          "eligible_groups_below_80_percent": 0,
+          "eligible_positive_groups": 0,
+          "false_alerts_all_other_classes": 8,
+          "minimum_eligible_group_recall": null,
+          "misses": 0,
+          "positives": 388,
+          "recall": 1.0,
+          "selection": {
+            "development_benign_fpr_limit": 0.01,
+            "development_recall_target": 0.95,
+            "eligible_positive_groups": 0,
+            "group_recall_limit": 0.8,
+            "meets_development_benign_fpr_limit": true,
+            "meets_development_recall_and_benign_limits": true,
+            "threshold_selection": "maximize recall subject to <=1% benign FPR; then group criterion when available"
+          },
+          "threshold": 0.3683442977868399
+        }
+      },
+      "limitations": [
+        "No app IDs; no whole-app holdout.",
+        "Validation is same-parent development data used for threshold selection.",
+        "No exact deployed Juice Shop q-profile positive support.",
+        "No independent final set scored."
+      ],
+      "model_version": "p5dev-4943262b67e4a631",
+      "organization": "shared",
+      "representation": "route-free-keys-v2",
+      "training_rows": 11230,
+      "validation_rows": 2408
+    }
+  },
+  "development_exports": {
+    "sha256": {
+      "train": "34ecdde8fc9153419e1414377bce6408f0c124b7433feba8d317c5c14acdc88b",
+      "validation": "94b734e18cf9dd608cf9defbc117f5180e369bbcb57ba5e097383c68fc565bfc"
+    },
+    "train_rows": 11230,
+    "train_validation_group_overlap": false,
+    "validation_group_count": 2210,
+    "validation_rows": 2408
+  },
+  "final_candidate_frozen": false,
+  "frozen_baseline": {
+    "families": {
+      "sqli": {
+        "benign_alerts_per_100_equivalent": 0.0646830530401035,
+        "benign_controls": 1546,
+        "benign_false_alert_rate": 0.000646830530401035,
+        "benign_false_alerts": 1,
+        "detections": 471,
+        "detections_of_120_equivalent": 119.24050632911391,
+        "eligible_groups_below_80_percent": 0,
+        "eligible_positive_groups": 0,
+        "false_alerts_all_other_classes": 3,
+        "minimum_eligible_group_recall": null,
+        "misses": 3,
+        "positives": 474,
+        "recall": 0.9936708860759493
+      },
+      "xss": {
+        "benign_alerts_per_100_equivalent": 0.0,
+        "benign_controls": 1546,
+        "benign_false_alert_rate": 0.0,
+        "benign_false_alerts": 0,
+        "detections": 387,
+        "detections_of_120_equivalent": 119.69072164948454,
+        "eligible_groups_below_80_percent": 0,
+        "eligible_positive_groups": 0,
+        "false_alerts_all_other_classes": 0,
+        "minimum_eligible_group_recall": null,
+        "misses": 1,
+        "positives": 388,
+        "recall": 0.9974226804123711
+      }
+    },
+    "model_version": "v1-17914f353edfc958",
+    "thresholds": {
+      "sqli": 0.20708153611682614,
+      "xss": 0.23780463217514838
+    }
+  },
+  "independent_final_set_scored": false,
+  "models_fitted": true,
+  "original_holdouts_opened": false,
+  "preprocessor_self_check": {
+    "key_removed_in_keyless_representation": true,
+    "passed": true,
+    "path_removed": true
+  },
+  "rule_baseline": {
+    "families": {
+      "sqli": {
+        "benign_alerts_per_100_equivalent": 0.0,
+        "benign_controls": 1546,
+        "benign_false_alert_rate": 0.0,
+        "benign_false_alerts": 0,
+        "detections": 83,
+        "detections_of_120_equivalent": 21.0126582278481,
+        "eligible_groups_below_80_percent": 0,
+        "eligible_positive_groups": 0,
+        "false_alerts_all_other_classes": 0,
+        "minimum_eligible_group_recall": null,
+        "misses": 391,
+        "positives": 474,
+        "recall": 0.1751054852320675
+      },
+      "xss": {
+        "benign_alerts_per_100_equivalent": 0.0,
+        "benign_controls": 1546,
+        "benign_false_alert_rate": 0.0,
+        "benign_false_alerts": 0,
+        "detections": 231,
+        "detections_of_120_equivalent": 71.44329896907216,
+        "eligible_groups_below_80_percent": 0,
+        "eligible_positive_groups": 0,
+        "false_alerts_all_other_classes": 0,
+        "minimum_eligible_group_recall": null,
+        "misses": 157,
+        "positives": 388,
+        "recall": 0.595360824742268
+      }
+    },
+    "name": "existing fixed syntax rules; diagnostic only"
+  },
+  "scope": "development-only; diagnostic candidates, not eligible for promotion",
+  "selection_limits": {
+    "benign_false_alert_rate": 0.01,
+    "group_recall": 0.8,
+    "note": "Applied to dev threshold selection, not a final evaluation.",
+    "recall": 0.95
+  },
+  "whole_app_holdout_possible_from_source_exports": false
+}

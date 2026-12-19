@@ -1,0 +1,213 @@
+{
+  "approval_inputs": [
+    "decision",
+    "approved_by",
+    "approved_at_utc",
+    "repository_id",
+    "target_root",
+    "base_revision",
+    "proposal_digest",
+    "scope",
+    "simulation"
+  ],
+  "approval_scope": [
+    ".github/workflows/security-ci.yml",
+    ".github/workflows/security-release.yml",
+    "ci/Dockerfile.test",
+    "ci/compose.ci.yaml",
+    "ci/django_defensive_test.py",
+    "ci/secure_release.py",
+    "ci/security-policy.json",
+    "ci/security_ci.py",
+    "ci/semgrep.yml"
+  ],
+  "checks": [
+    {
+      "id": "unit",
+      "policy": "run the fixture test inside its network-disabled container",
+      "status": "managed addition"
+    },
+    {
+      "id": "semgrep",
+      "policy": "local reviewed rules; ERROR blocks, lower severities are reported candidates",
+      "status": "managed addition"
+    },
+    {
+      "id": "secrets",
+      "policy": "pinned detect-secrets; every new candidate blocks; reports omit values and hashes",
+      "status": "managed addition"
+    },
+    {
+      "id": "compose",
+      "policy": "render Compose and reject host ports, host network, privileged mode, external networks, and bind mounts",
+      "status": "managed addition"
+    },
+    {
+      "id": "required",
+      "policy": "all four jobs must be success; missing, skipped, canceled, or failed holds the change",
+      "status": "managed addition"
+    }
+  ],
+  "file_changes": [
+    {
+      "action": "add",
+      "path": ".github/workflows/security-ci.yml",
+      "sha256": "f922e7821cc78da193347405012eb711d74a7af22e221ba36af781625ea2d537",
+      "size": 3980
+    },
+    {
+      "action": "add",
+      "path": ".github/workflows/security-release.yml",
+      "sha256": "24d2c9f3a535b0c145ae53c7468b10ab64bf5e3371bf6d602c728b61185eb8a4",
+      "size": 1303
+    },
+    {
+      "action": "add",
+      "path": "ci/Dockerfile.test",
+      "sha256": "bdc18377f59d867ca31cc41c8ca9109424e94109bcfc398a14aaea0bb2c502d6",
+      "size": 151
+    },
+    {
+      "action": "add",
+      "path": "ci/compose.ci.yaml",
+      "sha256": "ee427812a7ff1bb9ac885b7a2ec6f07ac2e247767b190274543dbb77819878b1",
+      "size": 46
+    },
+    {
+      "action": "add",
+      "path": "ci/django_defensive_test.py",
+      "sha256": "38e6ac64fba63a2a72fc44a5a814c4f10c8c9dd4f1c9e3e8df317fad679bc6c8",
+      "size": 817
+    },
+    {
+      "action": "add",
+      "path": "ci/secure_release.py",
+      "sha256": "719d46af9959a8aa8aed452570055b3db8af134a9b7099fb9ce52ab70bbd3102",
+      "size": 35904
+    },
+    {
+      "action": "add",
+      "path": "ci/security-policy.json",
+      "sha256": "f3afbf1f0e93d1968dd9954f9746297b380b8ac828ddd65d3791ee438c0943f6",
+      "size": 3315
+    },
+    {
+      "action": "add",
+      "path": "ci/security_ci.py",
+      "sha256": "542f66f39fefe977bfc55946df3ef26c412288d405c1268f5768dce4179efdb3",
+      "size": 17050
+    },
+    {
+      "action": "add",
+      "path": "ci/semgrep.yml",
+      "sha256": "44127d89e9f9bd3592738db3be4d04d32dc738f4e0a17eb412656bf4813662be",
+      "size": 686
+    }
+  ],
+  "gaps": [
+    {
+      "detail": "direct packages are pinned in the Dockerfile, but no lockfile fixes transitive dependencies",
+      "item": "Python dependency lock",
+      "status": "gap"
+    },
+    {
+      "detail": "no workflow directory exists",
+      "item": "GitHub Actions",
+      "status": "managed addition"
+    },
+    {
+      "detail": "Dockerfile uses a mutable base-image tag; exact built OCI bytes are still recorded and scanned",
+      "item": "base image identity",
+      "status": "gap"
+    }
+  ],
+  "github_settings": {
+    "branch_protection": "unknown",
+    "push_protection": "unknown",
+    "required_status_checks": "unknown",
+    "staging_environment_approval": "unknown"
+  },
+  "input_snapshot_sha256": "161b693645726597937ef2187a8a3c521a579457843e80574db3769ef001c1ce",
+  "installable": true,
+  "inventory": {
+    "app_profile": "django-compose",
+    "branch": "main",
+    "compose_test_file": "ci/django_defensive_test.py",
+    "compose_test_service": "defensive",
+    "compose_test_service_for_check": "web",
+    "default_branch": null,
+    "existing_decisions": {
+      "security_ci": {
+        "path": ".github/workflows/security-ci.yml",
+        "status": "managed addition"
+      }
+    },
+    "existing_test": "isolated Django Client PT-BAC-001 test",
+    "health_path": "/healthz",
+    "reviewed_fixture_files": [
+      {
+        "path": "app.py",
+        "sha256": "cc97fc64f8568ff55e0179cd6fe2a6303bfc3e552ad371164daa721ed8fa2109"
+      },
+      {
+        "path": "compose.yaml",
+        "sha256": "05785443de586e413b97e9e7dfd266788f57fb937b2d92254a6fb27ceb5a6393"
+      }
+    ],
+    "revision": "a62c54ea86f326ff95ea72e115262a4a3078fa9a",
+    "source_files": [
+      {
+        "path": "Dockerfile",
+        "sha256": "9b2c8c456486ac3e08cfcb660f747d2f5d77ed2be0601ee70b1f9251e4004525",
+        "size": 144
+      },
+      {
+        "path": "Dockerfile.phase2",
+        "sha256": "bed2f71820e6a8e899a497b9b5e9c73b7a8993190917ed3d212b7c352458ea8e",
+        "size": 89
+      },
+      {
+        "path": "app.py",
+        "sha256": "cc97fc64f8568ff55e0179cd6fe2a6303bfc3e552ad371164daa721ed8fa2109",
+        "size": 5430
+      },
+      {
+        "path": "compose.yaml",
+        "sha256": "05785443de586e413b97e9e7dfd266788f57fb937b2d92254a6fb27ceb5a6393",
+        "size": 738
+      }
+    ],
+    "test_mode": "django-client",
+    "workflows": [],
+    "working_tree_dirty": false
+  },
+  "proposal_digest": "876ac785cc1afee4932fd688a40dc72ddb70360d588e8d24d4ac7edb6612822a",
+  "release_policy": {
+    "approval": "required, binds target repository, source revision, release record digest, and OCI manifest digest",
+    "blocking": [
+      "Critical",
+      "High",
+      "Unknown"
+    ],
+    "build": "one linux/amd64 OCI build from the checked-out revision",
+    "rollback": "clean Compose teardown when no previous approved digest exists",
+    "sbom": "CycloneDX JSON generated from the OCI archive with pinned Syft",
+    "scan": "Grype scans that SBOM with a database no older than 168 hours",
+    "staging": "isolated internal Compose network, no published ports; compare loaded image and running container config digests",
+    "trigger": "push to the reviewed default branch"
+  },
+  "schema_version": "secure-ci-proposal/v1",
+  "supported_choices": [
+    "approve exact proposal digest",
+    "reject",
+    "defer for a missing prerequisite"
+  ],
+  "target": {
+    "base_revision": "a62c54ea86f326ff95ea72e115262a4a3078fa9a",
+    "branch": "main",
+    "git_root": "C:/Users/Thiago Micki/AppData/Local/Temp/capstone-secure-ci-django-django-20261204-02",
+    "repository_id": "local:capstone-secure-ci-django-django-20261204-02",
+    "root": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-secure-ci-django-django-20261204-02"
+  },
+  "templates_sha256": "69997c3b1fe437118f2472a37cb4ce290bc021bddf5a8e61ca1b74e85e942e63"
+}

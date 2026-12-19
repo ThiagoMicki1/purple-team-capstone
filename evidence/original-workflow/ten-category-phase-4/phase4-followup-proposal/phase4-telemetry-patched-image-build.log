@@ -1,0 +1,59 @@
+#0 building with "desktop-linux" instance using docker driver
+System.Management.Automation.RemoteException
+#1 [internal] load build definition from phase4-test-image.Dockerfile
+#1 transferring dockerfile: 447B done
+#1 DONE 0.0s
+System.Management.Automation.RemoteException
+#2 [internal] load metadata for docker.io/purple-team/juice-shop-phase3:eebf5f697b14502c00fa17b24972c28a4a94198c
+#2 DONE 0.0s
+System.Management.Automation.RemoteException
+#3 [internal] load metadata for docker.io/library/node:22@sha256:e13726ca604184d7a91fcacab1fc09eefd642dc28e79ac34e85540dd93b78cfb
+#3 DONE 0.0s
+System.Management.Automation.RemoteException
+#4 [internal] load .dockerignore
+#4 transferring context: 302B done
+#4 DONE 0.0s
+System.Management.Automation.RemoteException
+#5 [internal] load build context
+#5 DONE 0.0s
+System.Management.Automation.RemoteException
+#6 [stage-1 1/5] FROM docker.io/library/node:22@sha256:e13726ca604184d7a91fcacab1fc09eefd642dc28e79ac34e85540dd93b78cfb
+#6 resolve docker.io/library/node:22@sha256:e13726ca604184d7a91fcacab1fc09eefd642dc28e79ac34e85540dd93b78cfb 0.0s done
+#6 DONE 0.0s
+System.Management.Automation.RemoteException
+#7 [phase3 1/1] FROM docker.io/purple-team/juice-shop-phase3:eebf5f697b14502c00fa17b24972c28a4a94198c@sha256:fc84eb88d18c27536114ed4e578150b9033a7f3e460babd9bad6daf8b87a865d
+#7 resolve docker.io/purple-team/juice-shop-phase3:eebf5f697b14502c00fa17b24972c28a4a94198c@sha256:fc84eb88d18c27536114ed4e578150b9033a7f3e460babd9bad6daf8b87a865d 0.0s done
+#7 DONE 0.0s
+System.Management.Automation.RemoteException
+#5 [internal] load build context
+#5 transferring context: 1.95MB 0.8s done
+#5 DONE 0.8s
+System.Management.Automation.RemoteException
+#8 [stage-1 2/5] COPY --from=phase3 /juice-shop/node_modules /juice-shop/node_modules
+#8 CACHED
+System.Management.Automation.RemoteException
+#9 [stage-1 3/5] COPY --from=phase3 /juice-shop/frontend/dist /juice-shop/frontend/dist
+#9 CACHED
+System.Management.Automation.RemoteException
+#10 [stage-1 4/5] COPY . /juice-shop
+#10 DONE 0.6s
+System.Management.Automation.RemoteException
+#11 [stage-1 5/5] WORKDIR /juice-shop
+#11 DONE 0.1s
+System.Management.Automation.RemoteException
+#12 exporting to image
+#12 exporting layers
+#12 exporting layers 1.6s done
+#12 exporting manifest sha256:34bd41e6d9d7a5a234955d2828a21312a4903819851e2de1b64d495455255437 0.1s done
+#12 exporting config sha256:ba7ab7aa1d059fe5fcd42d027b7d2044e49db6d8775bc08fb60b5a2de94beaf0
+#12 exporting config sha256:ba7ab7aa1d059fe5fcd42d027b7d2044e49db6d8775bc08fb60b5a2de94beaf0 0.1s done
+#12 exporting attestation manifest sha256:68951a3d8ec0ead92da1f6131a4dc26107090537124d4b7f5a54030ed992ec7c
+#12 exporting attestation manifest sha256:68951a3d8ec0ead92da1f6131a4dc26107090537124d4b7f5a54030ed992ec7c 0.1s done
+#12 exporting manifest list sha256:fbe3e2ed0d73e97cf9dcc62e5ffd6bbb5f4ffa6979f8db318a132a1860652045
+#12 exporting manifest list sha256:fbe3e2ed0d73e97cf9dcc62e5ffd6bbb5f4ffa6979f8db318a132a1860652045 0.1s done
+#12 naming to docker.io/purple-team/juice-shop-phase4-followup-tests:1f98d2496e17271a0b99e20f107ede94cb012397 0.0s done
+#12 unpacking to docker.io/purple-team/juice-shop-phase4-followup-tests:1f98d2496e17271a0b99e20f107ede94cb012397
+#12 unpacking to docker.io/purple-team/juice-shop-phase4-followup-tests:1f98d2496e17271a0b99e20f107ede94cb012397 0.4s done
+#12 DONE 2.7s
+System.Management.Automation.RemoteException
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/xgcq4n7wf87wjbtg4minxsng7

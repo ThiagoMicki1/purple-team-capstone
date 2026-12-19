@@ -1,0 +1,11 @@
+{
+  "advisory_id": "CVE-2025-60876",
+  "closed_at_utc": "2026-12-04T20:07:14.743604+00:00",
+  "finding_id": "DEP-c06e147b6f64f7b72639",
+  "replacement_deployment_id": "af43e644d345a526bddfbaa83c77d28c64d1e61e7ba2998e9a1f24c018633950",
+  "replacement_image_manifest_digest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+  "replacement_release_digest": "77c9fa96769d87f8279a61e9d723a48be641c5eaa12eebd84d65778dcfaf0269",
+  "replacement_scan_id": "f42d757b25df4ec9a0aa4496a49cb847",
+  "result": "closed",
+  "schema_version": "capstone-sbom-closure/v1"
+}

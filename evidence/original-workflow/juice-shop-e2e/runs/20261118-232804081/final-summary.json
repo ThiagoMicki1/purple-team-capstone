@@ -1,0 +1,14 @@
+{
+  "evidence_directory": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\original-workflow\\juice-shop-e2e\\runs\\20261118-232804081",
+  "local_running_image_id": "sha256:38dfc586129a950429ca01f04951bd6f923fb2cb0f15fcbf2e899adb0512dc60",
+  "model_version": "v1-17914f353edfc958",
+  "steps": {
+    "fix_to_ids": "PASS",
+    "ids_incident_outage_recovery": "PASS",
+    "ml_gate": "UNVERIFIED for model-driven blocking; actual model decisions were preserved and exercised",
+    "rollback_cleanup": "PASS"
+  },
+  "tested_checkout_sha": "5960fe0d01019b794858f9d5af58c1f95ecfbf79",
+  "tested_hosted_image_id": "sha256:669c171a88c7954c364ff2e697f44479856762be25690b686a0f33cc2ab9ea44",
+  "verdict": "UNVERIFIED: actual ML-driven blocking had no eligible approved inert fixture"
+}

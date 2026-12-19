@@ -1,0 +1,187 @@
+{
+  "name": "capstone-p4-telemetry-1f98d24",
+  "networks": {
+    "app-events": {
+      "name": "capstone-p4-telemetry-1f98d24_app-events",
+      "driver": "bridge",
+      "ipam": {},
+      "internal": true
+    },
+    "edge": {
+      "name": "capstone-p4-telemetry-1f98d24_edge",
+      "driver": "bridge",
+      "driver_opts": {
+        "com.docker.network.bridge.gateway_mode_ipv4": "isolated"
+      },
+      "ipam": {},
+      "internal": true,
+      "enable_ipv6": false
+    },
+    "origin": {
+      "name": "capstone-p4-telemetry-1f98d24_origin",
+      "driver": "bridge",
+      "driver_opts": {
+        "com.docker.network.bridge.gateway_mode_ipv4": "isolated"
+      },
+      "ipam": {},
+      "internal": true,
+      "enable_ipv6": false
+    }
+  },
+  "services": {
+    "app": {
+      "command": null,
+      "dns": [
+        "127.0.0.1"
+      ],
+      "entrypoint": null,
+      "environment": {
+        "NODE_ENV": "test",
+        "PURPLE_TEAM_APP_ID": "capstone-juice-shop",
+        "PURPLE_TEAM_APP_IMAGE_ID": "sha256:fbe3e2ed0d73e97cf9dcc62e5ffd6bbb5f4ffa6979f8db318a132a1860652045",
+        "PURPLE_TEAM_ENVIRONMENT": "isolated-lab",
+        "PURPLE_TEAM_EVENT_SECRET": "0061e1e449e35ca8e3a7d35bec7b98c895f8634119d2ef8479e325e232ab8a59",
+        "PURPLE_TEAM_SOURCE_REVISION": "1f98d2496e17271a0b99e20f107ede94cb012397"
+      },
+      "image": "purple-team/juice-shop-phase4-followup-tests:1f98d2496e17271a0b99e20f107ede94cb012397",
+      "networks": {
+        "app-events": null,
+        "origin": null
+      },
+      "platform": "linux/amd64"
+    },
+    "checks": {
+      "command": [
+        "python",
+        "-B",
+        "/checks/checks.py"
+      ],
+      "depends_on": {
+        "proxy": {
+          "condition": "service_started",
+          "required": true
+        }
+      },
+      "dns": [
+        "127.0.0.1"
+      ],
+      "entrypoint": null,
+      "environment": {
+        "GITHUB_SHA": null,
+        "PURPLE_TEAM_SOURCE_REVISION": "1f98d2496e17271a0b99e20f107ede94cb012397"
+      },
+      "image": "docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177",
+      "networks": {
+        "edge": null
+      },
+      "platform": "linux/amd64",
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "C:\\Users\\Thiago Micki\\School\\Capstone\\lab\\checks",
+          "target": "/checks",
+          "read_only": true,
+          "bind": {}
+        }
+      ]
+    },
+    "detector": {
+      "build": {
+        "context": "C:\\Users\\Thiago Micki\\School\\Capstone",
+        "dockerfile": "lab/Detector.Dockerfile"
+      },
+      "command": [
+        "serve"
+      ],
+      "dns": [
+        "127.0.0.1"
+      ],
+      "entrypoint": null,
+      "environment": {
+        "PURPLE_TEAM_APP_EVENT_SECRET": "0061e1e449e35ca8e3a7d35bec7b98c895f8634119d2ef8479e325e232ab8a59",
+        "PURPLE_TEAM_APP_ID": "capstone-juice-shop",
+        "PURPLE_TEAM_ENVIRONMENT": "isolated-lab",
+        "PURPLE_TEAM_SOURCE_REVISION": "1f98d2496e17271a0b99e20f107ede94cb012397"
+      },
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://127.0.0.1:9000/ready', timeout=1).close()"
+        ],
+        "timeout": "2s",
+        "interval": "2s",
+        "retries": 10
+      },
+      "image": "purple-team/offline-ids:v1-17914f353edfc958",
+      "logging": {
+        "driver": "local",
+        "options": {
+          "max-file": "2",
+          "max-size": "1m"
+        }
+      },
+      "networks": {
+        "app-events": null,
+        "edge": null
+      },
+      "platform": "linux/amd64",
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "ids-state",
+          "target": "/state",
+          "volume": {}
+        }
+      ]
+    },
+    "proxy": {
+      "command": null,
+      "depends_on": {
+        "app": {
+          "condition": "service_started",
+          "required": true
+        }
+      },
+      "dns": [
+        "127.0.0.1"
+      ],
+      "entrypoint": null,
+      "image": "docker.io/library/nginx@sha256:0dcc88822d45581e65ae329f8be769762bf628d3b2bb7d2a077d4aa5c98b30e3",
+      "logging": {
+        "driver": "local",
+        "options": {
+          "max-file": "2",
+          "max-size": "1m"
+        }
+      },
+      "networks": {
+        "edge": null,
+        "origin": null
+      },
+      "platform": "linux/amd64",
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "C:\\Users\\Thiago Micki\\School\\Capstone\\lab\\nginx.ids.conf",
+          "target": "/etc/nginx/conf.d/default.conf",
+          "read_only": true,
+          "bind": {}
+        },
+        {
+          "type": "bind",
+          "source": "C:\\Users\\Thiago Micki\\School\\Capstone\\lab\\phase4\\nginx",
+          "target": "/etc/nginx/purple-gate",
+          "read_only": true,
+          "bind": {}
+        }
+      ]
+    }
+  },
+  "volumes": {
+    "ids-state": {
+      "name": "capstone-p4-telemetry-1f98d24_ids-state"
+    }
+  }
+}

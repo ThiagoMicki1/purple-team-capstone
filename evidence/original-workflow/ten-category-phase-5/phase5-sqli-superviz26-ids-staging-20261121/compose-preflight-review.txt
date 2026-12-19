@@ -1,0 +1,9 @@
+status=PASS
+services=
+app,checks,detector,proxy
+gate_service=none
+host_published_ports=none
+origin_and_edge_internal=true
+candidate_mount_read_only=true
+local_images_only=true
+blocking=disabled

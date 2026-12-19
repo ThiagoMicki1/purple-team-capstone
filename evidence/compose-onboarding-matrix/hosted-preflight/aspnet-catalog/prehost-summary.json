@@ -1,0 +1,83 @@
+{
+  "app": "aspnet-catalog",
+  "branch": "purple-team/local-onboarding",
+  "defensive_image_id": null,
+  "image": "purple-team/onboarded-app:99fc4c8da7d886eed33900648723bd2b4bfd27a4",
+  "image_id": "sha256:f700aa20471e3574e190dabc488b11c1cb75c98cf89a2d4c96db2cf00f62e158",
+  "inspect": {
+    "candidates": [
+      "web"
+    ],
+    "catalog_contains": [
+      "Notebook",
+      "Desk Lamp",
+      "Water Bottle"
+    ],
+    "catalog_route": "/api/products",
+    "defensive_service": null,
+    "health": "/health",
+    "ids": null,
+    "live_status": "prelaunch",
+    "next_action": "Review the isolated result. Confirm launch before any live action.",
+    "port": 8080,
+    "service": "web"
+  },
+  "install_files_added": 6,
+  "installer_check": {
+    "blocking_enabled": false,
+    "blocking_readiness": "not_assessed",
+    "catalog_response": {
+      "expected_contains": [
+        "Notebook",
+        "Desk Lamp",
+        "Water Bottle"
+      ],
+      "http_status": 200,
+      "matched_contains": [
+        "Notebook",
+        "Desk Lamp",
+        "Water Bottle"
+      ],
+      "passed": true,
+      "response_sha256": "70d6f2af38485090d980cbe5cc152c0586ad91655fa387002c1d75dfed982fbb",
+      "route": "/api/products"
+    },
+    "ci": "workflow_installed",
+    "ci_checkout_verified": false,
+    "cleanup": {
+      "containers_remaining": [],
+      "expected_volumes": [],
+      "networks_remaining": [],
+      "passed": true,
+      "project": "purple-5036e386f40d",
+      "volumes_before_teardown": [],
+      "volumes_remaining": []
+    },
+    "compose_sha256": "221ed7cf1be42936666cb71ceb85d3e1edc4f54a8b73650e29f16d7686c9a7ad",
+    "defensive_checks": "not_provided",
+    "defensive_image": null,
+    "expected_image_id": "sha256:f700aa20471e3574e190dabc488b11c1cb75c98cf89a2d4c96db2cf00f62e158",
+    "health": "/health",
+    "http_status": 200,
+    "image_id_verified": true,
+    "isolated_bridges": [
+      "origin",
+      "edge"
+    ],
+    "isolated_startup": true,
+    "live_status": "prelaunch",
+    "monitoring_mode": "not_enabled",
+    "monitoring_readiness": "not_assessed",
+    "passed": true,
+    "port": 8080,
+    "proxy_access": true,
+    "revision": "99fc4c8da7d886eed33900648723bd2b4bfd27a4",
+    "running_image_id": "sha256:f700aa20471e3574e190dabc488b11c1cb75c98cf89a2d4c96db2cf00f62e158",
+    "service": "web",
+    "teardown": true
+  },
+  "local_passed": true,
+  "normal_compose_unchanged": true,
+  "reinstall_files_added": 0,
+  "revision": "99fc4c8da7d886eed33900648723bd2b4bfd27a4"
+}

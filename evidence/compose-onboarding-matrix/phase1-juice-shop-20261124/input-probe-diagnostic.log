@@ -1,0 +1,11 @@
+ Container pt-onboarding-diag-cfcab10b-juice-profile-probe-run-f743b7de9010 Creating 
+ Container pt-onboarding-diag-cfcab10b-juice-profile-probe-run-f743b7de9010 Created 
+{"case_sent":"apostrophe","target_utf8_bytes":28}
+{"case_sent":"at_target_limit","target_utf8_bytes":2048}
+{"case_sent":"empty","target_utf8_bytes":10}
+{"case_sent":"missing","target_utf8_bytes":null}
+{"case_sent":"over_target_limit","target_utf8_bytes":2049}
+{"case_sent":"plain","target_utf8_bytes":37}
+{"case_sent":"technical","target_utf8_bytes":31}
+{"case_sent":"unicode","target_utf8_bytes":32}
+{"status":"PASS","searches":[{"case":"apostrophe","http_status":500,"request_id":"6382ec6feb8821f04706b2ad187734ee","target_utf8_bytes":42},{"case":"empty","http_status":200,"request_id":"f0d80492eb252d1c7ff8a4f6c19a45d6","target_utf8_bytes":24},{"case":"exact_200_utf16_units","http_status":200,"request_id":"c7261227a32618a1875450354731ff7e","target_utf8_bytes":224},{"case":"missing","http_status":200,"request_id":"296ec6fc88743e44aa5387e5375e25da","target_utf8_bytes":21},{"case":"over_200_utf16_units","http_status":200,"request_id":"8a1a757688dcb44e2e50410f93e05f10","target_utf8_bytes":225},{"case":"plain","http_status":200,"request_id":"d8f449e97730b948ad1e6b0952219b3b","target_utf8_bytes":51},{"case":"technical","http_status":200,"request_id":"3bdbc15e523a29d95afd471a6fca6937","target_utf8_bytes":45},{"case":"unicode","http_status":200,"request_id":"e580b465fb942232ef24bab6d2b37b25","target_utf8_bytes":46}],"xss_cases_sent":["apostrophe","at_target_limit","empty","missing","over_target_limit","plain","technical","unicode"]}

@@ -1,0 +1,4 @@
+Command: docker compose --project-name capstone-phase4-followup-1f98d24 -f lab/compose.yaml -f lab/compose.ids.yaml -f lab/compose.phase4.yaml -f lab/compose.isolated.yaml -f lab/compose.checks.yaml run --rm --no-deps -T checks python -B /checks/phase4_checks.py policy-events
+ Container capstone-phase4-followup-1f98d24-checks-run-adb667283b74 Creating 
+ Container capstone-phase4-followup-1f98d24-checks-run-adb667283b74 Created 
+{"memory_count_unchanged": true, "memory_spoof": 415, "oversize_memory": 413, "passed": true, "profile_spoof": 415, "ssrf_denial": 403, "zip_rejection": 415}

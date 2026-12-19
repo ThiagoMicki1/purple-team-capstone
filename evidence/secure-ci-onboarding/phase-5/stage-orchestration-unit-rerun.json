@@ -1,0 +1,7 @@
+{
+  "check": "test_staging_waits_for_app_then_runs_defensive_test",
+  "command": "python -B -m unittest tests.test_secure_ci_policy",
+  "observed": "10 tests passed after the test double was corrected to model ps -q app",
+  "initial_failure": "stage-orchestration-unit-failure.json",
+  "result": "passed"
+}

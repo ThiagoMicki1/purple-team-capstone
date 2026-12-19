@@ -1,0 +1,474 @@
+[
+  {
+    "command": [
+      "git",
+      "init",
+      "-q"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\juice-shop",
+    "exit_code": 0,
+    "name": "juice-shop-git-init"
+  },
+  {
+    "command": [
+      "git",
+      "-c",
+      "safe.directory=C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\juice-shop",
+      "-c",
+      "core.autocrlf=false",
+      "add",
+      "compose.yaml"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\juice-shop",
+    "exit_code": 0,
+    "name": "juice-shop-git-add"
+  },
+  {
+    "command": [
+      "git",
+      "-c",
+      "safe.directory=C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\juice-shop",
+      "-c",
+      "core.autocrlf=false",
+      "-c",
+      "user.name=Purple Team Test",
+      "-c",
+      "user.email=purple-team-local@example.invalid",
+      "commit",
+      "-q",
+      "-m",
+      "isolated fixture"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\juice-shop",
+    "exit_code": 0,
+    "name": "juice-shop-git-commit"
+  },
+  {
+    "command": [
+      "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      "C:\\Users\\Thiago Micki\\School\\Capstone\\scripts\\onboard_compose.py",
+      "inspect",
+      "--compose",
+      "compose.yaml",
+      "--status",
+      "prelaunch",
+      "--ids-profile",
+      "juice-shop"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\juice-shop",
+    "exit_code": 0,
+    "name": "juice-shop-inspect"
+  },
+  {
+    "command": [
+      "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      "C:\\Users\\Thiago Micki\\School\\Capstone\\scripts\\onboard_compose.py",
+      "install",
+      "--compose",
+      "compose.yaml",
+      "--status",
+      "prelaunch",
+      "--ids-profile",
+      "juice-shop",
+      "--confirm-lab-inputs"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\juice-shop",
+    "exit_code": 0,
+    "name": "juice-shop-install-first"
+  },
+  {
+    "command": [
+      "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      "C:\\Users\\Thiago Micki\\School\\Capstone\\scripts\\onboard_compose.py",
+      "install",
+      "--compose",
+      "compose.yaml",
+      "--status",
+      "prelaunch",
+      "--ids-profile",
+      "juice-shop",
+      "--confirm-lab-inputs"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\juice-shop",
+    "exit_code": 0,
+    "name": "juice-shop-install-repeat"
+  },
+  {
+    "command": [
+      "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      ".purple-team/onboard.py",
+      "check"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\juice-shop",
+    "exit_code": 0,
+    "name": "juice-shop-check-ids-off"
+  },
+  {
+    "command": [
+      "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      ".purple-team/onboard.py",
+      "check",
+      "--ids"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\juice-shop",
+    "exit_code": 0,
+    "name": "juice-shop-check-ids"
+  },
+  {
+    "command": [
+      "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      ".purple-team/onboard.py",
+      "check",
+      "--ids",
+      "--ids-alert-test",
+      "--approved-sqli-fixture",
+      "C:\\Users\\Thiago Micki\\School\\Purple Team Artifacts\\purple-team-phase5-gate3-portable-20261125\\approved-sqli-fixture.json"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\juice-shop",
+    "exit_code": 0,
+    "name": "juice-shop-check-offline-fixture"
+  },
+  {
+    "command": [
+      "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      ".purple-team/onboard.py",
+      "rollback"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\juice-shop",
+    "exit_code": 0,
+    "name": "juice-shop-rollback"
+  },
+  {
+    "command": [
+      "git",
+      "-c",
+      "safe.directory=C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\juice-shop",
+      "status",
+      "--porcelain"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\juice-shop",
+    "exit_code": 0,
+    "name": "juice-shop-git-status-after-rollback"
+  },
+  {
+    "command": [
+      "git",
+      "init",
+      "-q"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\vampi",
+    "exit_code": 0,
+    "name": "vampi-git-init"
+  },
+  {
+    "command": [
+      "git",
+      "-c",
+      "safe.directory=C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\vampi",
+      "-c",
+      "core.autocrlf=false",
+      "add",
+      "compose.yaml"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\vampi",
+    "exit_code": 0,
+    "name": "vampi-git-add"
+  },
+  {
+    "command": [
+      "git",
+      "-c",
+      "safe.directory=C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\vampi",
+      "-c",
+      "core.autocrlf=false",
+      "-c",
+      "user.name=Purple Team Test",
+      "-c",
+      "user.email=purple-team-local@example.invalid",
+      "commit",
+      "-q",
+      "-m",
+      "isolated fixture"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\vampi",
+    "exit_code": 0,
+    "name": "vampi-git-commit"
+  },
+  {
+    "command": [
+      "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      "C:\\Users\\Thiago Micki\\School\\Capstone\\scripts\\onboard_compose.py",
+      "inspect",
+      "--compose",
+      "compose.yaml",
+      "--status",
+      "prelaunch",
+      "--ids-profile",
+      "vampi"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\vampi",
+    "exit_code": 0,
+    "name": "vampi-inspect"
+  },
+  {
+    "command": [
+      "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      "C:\\Users\\Thiago Micki\\School\\Capstone\\scripts\\onboard_compose.py",
+      "install",
+      "--compose",
+      "compose.yaml",
+      "--status",
+      "prelaunch",
+      "--ids-profile",
+      "vampi",
+      "--confirm-lab-inputs"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\vampi",
+    "exit_code": 0,
+    "name": "vampi-install-first"
+  },
+  {
+    "command": [
+      "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      "C:\\Users\\Thiago Micki\\School\\Capstone\\scripts\\onboard_compose.py",
+      "install",
+      "--compose",
+      "compose.yaml",
+      "--status",
+      "prelaunch",
+      "--ids-profile",
+      "vampi",
+      "--confirm-lab-inputs"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\vampi",
+    "exit_code": 0,
+    "name": "vampi-install-repeat"
+  },
+  {
+    "command": [
+      "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      ".purple-team/onboard.py",
+      "check"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\vampi",
+    "exit_code": 0,
+    "name": "vampi-check-ids-off"
+  },
+  {
+    "command": [
+      "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      ".purple-team/onboard.py",
+      "check",
+      "--ids"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\vampi",
+    "exit_code": 0,
+    "name": "vampi-check-ids"
+  },
+  {
+    "command": [
+      "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      ".purple-team/onboard.py",
+      "check",
+      "--ids",
+      "--approved-sqli-fixture",
+      "C:\\Users\\Thiago Micki\\School\\Purple Team Artifacts\\purple-team-phase5-gate3-portable-20261125\\approved-sqli-fixture.json"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\vampi",
+    "exit_code": 0,
+    "name": "vampi-check-offline-fixture"
+  },
+  {
+    "command": [
+      "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      ".purple-team/onboard.py",
+      "rollback"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\vampi",
+    "exit_code": 0,
+    "name": "vampi-rollback"
+  },
+  {
+    "command": [
+      "git",
+      "-c",
+      "safe.directory=C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\vampi",
+      "status",
+      "--porcelain"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\vampi",
+    "exit_code": 0,
+    "name": "vampi-git-status-after-rollback"
+  },
+  {
+    "command": [
+      "git",
+      "init",
+      "-q"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\wordpress",
+    "exit_code": 0,
+    "name": "wordpress-git-init"
+  },
+  {
+    "command": [
+      "git",
+      "-c",
+      "safe.directory=C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\wordpress",
+      "-c",
+      "core.autocrlf=false",
+      "add",
+      "compose.yaml"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\wordpress",
+    "exit_code": 0,
+    "name": "wordpress-git-add"
+  },
+  {
+    "command": [
+      "git",
+      "-c",
+      "safe.directory=C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\wordpress",
+      "-c",
+      "core.autocrlf=false",
+      "-c",
+      "user.name=Purple Team Test",
+      "-c",
+      "user.email=purple-team-local@example.invalid",
+      "commit",
+      "-q",
+      "-m",
+      "isolated fixture"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\wordpress",
+    "exit_code": 0,
+    "name": "wordpress-git-commit"
+  },
+  {
+    "command": [
+      "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      "C:\\Users\\Thiago Micki\\School\\Capstone\\scripts\\onboard_compose.py",
+      "inspect",
+      "--compose",
+      "compose.yaml",
+      "--status",
+      "prelaunch",
+      "--ids-profile",
+      "wordpress"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\wordpress",
+    "exit_code": 0,
+    "name": "wordpress-inspect"
+  },
+  {
+    "command": [
+      "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      "C:\\Users\\Thiago Micki\\School\\Capstone\\scripts\\onboard_compose.py",
+      "install",
+      "--compose",
+      "compose.yaml",
+      "--status",
+      "prelaunch",
+      "--ids-profile",
+      "wordpress",
+      "--confirm-lab-inputs"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\wordpress",
+    "exit_code": 0,
+    "name": "wordpress-install-first"
+  },
+  {
+    "command": [
+      "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      "C:\\Users\\Thiago Micki\\School\\Capstone\\scripts\\onboard_compose.py",
+      "install",
+      "--compose",
+      "compose.yaml",
+      "--status",
+      "prelaunch",
+      "--ids-profile",
+      "wordpress",
+      "--confirm-lab-inputs"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\wordpress",
+    "exit_code": 0,
+    "name": "wordpress-install-repeat"
+  },
+  {
+    "command": [
+      "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      ".purple-team/onboard.py",
+      "check"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\wordpress",
+    "exit_code": 0,
+    "name": "wordpress-check-ids-off"
+  },
+  {
+    "command": [
+      "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      ".purple-team/onboard.py",
+      "check",
+      "--ids"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\wordpress",
+    "exit_code": 0,
+    "name": "wordpress-check-ids"
+  },
+  {
+    "command": [
+      "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      ".purple-team/onboard.py",
+      "check",
+      "--ids",
+      "--approved-sqli-fixture",
+      "C:\\Users\\Thiago Micki\\School\\Purple Team Artifacts\\purple-team-phase5-gate3-portable-20261125\\approved-sqli-fixture.json"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\wordpress",
+    "exit_code": 0,
+    "name": "wordpress-check-offline-fixture"
+  },
+  {
+    "command": [
+      "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      ".purple-team/onboard.py",
+      "rollback"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\wordpress",
+    "exit_code": 0,
+    "name": "wordpress-rollback"
+  },
+  {
+    "command": [
+      "git",
+      "-c",
+      "safe.directory=C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\wordpress",
+      "status",
+      "--porcelain"
+    ],
+    "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch\\wordpress",
+    "exit_code": 0,
+    "name": "wordpress-git-status-after-rollback"
+  }
+]

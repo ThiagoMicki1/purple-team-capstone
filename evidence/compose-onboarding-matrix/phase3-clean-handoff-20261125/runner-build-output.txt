@@ -1,0 +1,33 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from clean-runner.Dockerfile
+#1 transferring dockerfile: 188B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/docker:29-dind@sha256:1c90c08b6c8fc312aa4afd066d19edeb94b0c25384e9e7f2cd9e74a28a670be8
+#2 DONE 0.4s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/2] FROM docker.io/library/docker:29-dind@sha256:1c90c08b6c8fc312aa4afd066d19edeb94b0c25384e9e7f2cd9e74a28a670be8
+#4 resolve docker.io/library/docker:29-dind@sha256:1c90c08b6c8fc312aa4afd066d19edeb94b0c25384e9e7f2cd9e74a28a670be8 0.0s done
+#4 DONE 0.0s
+
+#5 [2/2] RUN apk add --no-cache python3 py3-yaml git
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:4c3964de5587514650659ee61c96f0bc313591b78c29a2d1af43c5ddaefb5434 done
+#6 exporting config sha256:7e07685c13db07b6eb761e2c249ab7848da575161683cfe71589b43e63645e1a done
+#6 exporting attestation manifest sha256:22656bbd0617b4ccfcedabfa5926e83e23f9b86406aae8754db164e8646cf497 0.0s done
+#6 exporting manifest list sha256:be85defd7b714b871557ea3932f7c1c969797a72b1c3739cf7b23be4c50caaf7 0.0s done
+#6 naming to docker.io/purple-team/clean-runner:phase3-input-discovery-20261125
+#6 naming to docker.io/purple-team/clean-runner:phase3-input-discovery-20261125 done
+#6 unpacking to docker.io/purple-team/clean-runner:phase3-input-discovery-20261125
+#6 unpacking to docker.io/purple-team/clean-runner:phase3-input-discovery-20261125 0.4s done
+#6 DONE 0.5s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/j9m0vfretjbj100tmrr7sd6tj

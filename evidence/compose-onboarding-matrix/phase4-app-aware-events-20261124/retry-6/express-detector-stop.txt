@@ -1,0 +1,2 @@
+ Container pt-p4-express-e45abe2b-detector-1 Stopping 
+ Container pt-p4-express-e45abe2b-detector-1 Stopped 

@@ -1,0 +1,60 @@
+{
+  "schema_version": "secure-ci-hosted-trusted-release/v1",
+  "repository": "ThiagoMicki1/capstone-secure-ci-integration-20261204",
+  "run_id": 47299367361,
+  "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47299367361",
+  "event": "push",
+  "branch": "main",
+  "commit": "8fcf49c06517ae4632693abf2a64460fa8197344",
+  "created_at": "2026-12-04T08:38:54Z",
+  "updated_at": "2026-12-04T08:39:19Z",
+  "status": "completed",
+  "conclusion": "failure",
+  "jobs": [
+    {
+      "name": "release",
+      "conclusion": "failure",
+      "steps": [
+        {
+          "name": "Set up job",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+          "conclusion": "success"
+        },
+        {
+          "name": "Install pinned source scanners",
+          "conclusion": "success"
+        },
+        {
+          "name": "Install checksum-verified Syft and Grype",
+          "conclusion": "success"
+        },
+        {
+          "name": "Build once, test, generate CycloneDX, and scan the OCI artifact",
+          "conclusion": "failure"
+        },
+        {
+          "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "conclusion": "failure"
+        },
+        {
+          "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ],
+  "artifact_count": 0,
+  "artifacts": [],
+  "failure_reason": "The release script rejected its own checkout as dirty because Python import created ci/__pycache__/security_ci.cpython-312.pyc before clean_checkout.",
+  "release_output_generated": false,
+  "failure_log": "evidence/secure-ci-integration/hosted/trusted-release-run-01-failure.log",
+  "failure_log_sha256": "52fc9d8c894b24511131fc22512ded0eb46a38f5426f8bed96dcdea85c53709d",
+  "reproduction": "hosted/release-clean-check-diagnostic.json"
+}

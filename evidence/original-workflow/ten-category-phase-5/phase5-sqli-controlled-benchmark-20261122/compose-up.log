@@ -1,0 +1,73 @@
+ Image purple-team/local/wordpress-catalog:phase5-sqli-json-profile-20261122 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 665B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 155B 0.0s done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/wordpress:7.1.5-php8.3-apache
+#3 DONE 0.3s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 64B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 39B done
+#5 DONE 0.0s
+
+#6 [1/2] FROM docker.io/library/wordpress:7.1.5-php8.3-apache@sha256:2e5145737f46b8fd53f333a05eb3a4f21321c90e20475b7827082dd5f75b62b0
+#6 resolve docker.io/library/wordpress:7.1.5-php8.3-apache@sha256:2e5145737f46b8fd53f333a05eb3a4f21321c90e20475b7827082dd5f75b62b0 0.0s done
+#6 DONE 0.0s
+
+#7 [2/2] COPY health-plugin.php /usr/src/wordpress/wp-content/mu-plugins/catalog-health.php
+#7 CACHED
+
+#8 exporting to image
+#8 exporting layers done
+#8 exporting manifest sha256:6c5bee1fc2fca5db09b4a19eb3df239d3e08190799e58034c39901d1e58d2f68 done
+#8 exporting config sha256:c7032c51bf35f548bcebc72390c2d18ed3e73165a8910a33e2123c3b21ced736 done
+#8 exporting attestation manifest sha256:a59cc8591d25515e2b672da5843f294fd3a7d390440c59218174136ee878bace 0.0s done
+#8 exporting manifest list sha256:86c6c5f08956d3cfef88c638e1f52d3fb8c8e3062c352f8cc4876437d6595246 0.0s done
+#8 naming to docker.io/purple-team/local/wordpress-catalog:phase5-sqli-json-profile-20261122
+#8 naming to docker.io/purple-team/local/wordpress-catalog:phase5-sqli-json-profile-20261122 done
+#8 unpacking to docker.io/purple-team/local/wordpress-catalog:phase5-sqli-json-profile-20261122 done
+#8 DONE 0.1s
+
+#9 resolving provenance for metadata file
+#9 DONE 0.0s
+ Image purple-team/local/wordpress-catalog:phase5-sqli-json-profile-20261122 Built 
+ Network pt-sqli-wp-profile-20261122_default Creating 
+ Volume pt-sqli-wp-profile-20261122_wordpress-db Creating 
+ Network pt-sqli-wp-profile-20261122_default Creating 
+ Volume pt-sqli-wp-profile-20261122_wordpress-db Creating 
+ Volume pt-sqli-wp-profile-20261122_wordpress-files Creating 
+ Volume pt-sqli-wp-profile-20261122_wordpress-files Creating 
+ Volume pt-sqli-wp-profile-20261122_wordpress-files Created 
+ Volume pt-sqli-wp-profile-20261122_wordpress-files Created 
+ Volume pt-sqli-wp-profile-20261122_wordpress-db Created 
+ Volume pt-sqli-wp-profile-20261122_wordpress-db Created 
+ Network pt-sqli-wp-profile-20261122_default Created 
+ Network pt-sqli-wp-profile-20261122_default Created 
+ Container pt-sqli-wp-profile-20261122-sqli-scorer-1 Creating 
+ Container pt-sqli-wp-profile-20261122-db-1 Creating 
+ Container pt-sqli-wp-profile-20261122-sqli-scorer-1 Created 
+ Container pt-sqli-wp-profile-20261122-db-1 Created 
+ Container pt-sqli-wp-profile-20261122-web-1 Creating 
+ Container pt-sqli-wp-profile-20261122-web-1 Created 
+ Container pt-sqli-wp-profile-20261122-db-1 Starting 
+ Container pt-sqli-wp-profile-20261122-sqli-scorer-1 Starting 
+ Container pt-sqli-wp-profile-20261122-sqli-scorer-1 Started 
+ Container pt-sqli-wp-profile-20261122-db-1 Started 
+ Container pt-sqli-wp-profile-20261122-db-1 Waiting 
+ Container pt-sqli-wp-profile-20261122-db-1 Healthy 
+ Container pt-sqli-wp-profile-20261122-web-1 Starting 
+ Container pt-sqli-wp-profile-20261122-web-1 Started 
+ Container pt-sqli-wp-profile-20261122-web-1 Waiting 
+ Container pt-sqli-wp-profile-20261122-sqli-scorer-1 Waiting 
+ Container pt-sqli-wp-profile-20261122-db-1 Waiting 
+ Container pt-sqli-wp-profile-20261122-web-1 Healthy 
+ Container pt-sqli-wp-profile-20261122-sqli-scorer-1 Healthy 
+ Container pt-sqli-wp-profile-20261122-db-1 Healthy 

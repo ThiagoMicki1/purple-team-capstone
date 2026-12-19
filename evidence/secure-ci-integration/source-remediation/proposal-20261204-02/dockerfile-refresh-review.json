@@ -1,0 +1,27 @@
+{
+  "schema_version": "source-patch-review/v1",
+  "status": "applied-with-approval",
+  "target_file": "tests/compose-onboarding/express/Dockerfile",
+  "current_sha256": "ce64a4297b7e9aab6032d60297b244940374b5ce6394c66d225564d0ea81be48",
+  "proposed_sha256": "45310377dbe50b35da01cfa59e574877f279e84887e59cd2d341714dcbc442fe",
+  "patch_file": "evidence\\secure-ci-integration\\source-remediation\\proposal-20261204-02\\dockerfile-refresh.patch",
+  "patch_sha256": "c59c2fc5b99658df27803f1072690c3b47818089401f45ca7e9a60e84004492d",
+  "exact_change": [
+    "Pin node:22.23.5-alpine3.24 to amd64 manifest sha256:12f54cafa58d0e96554ae05871e29663ff7241836377dc9a7916449b8adb062c",
+    "Add RUN apk upgrade --no-cache"
+  ],
+  "diagnostic": {
+    "health_test": "passed",
+    "grype_severity_counts": {
+      "Medium": 3
+    },
+    "build": "passed",
+    "grype_report": "evidence\\secure-ci-integration\\source-remediation\\proposal-20261204-02\\patched-image-diagnostic-grype.json",
+    "dockerfile_patch_check": "git apply --check passed"
+  },
+  "routes_or_dependencies_changed": false,
+  "source_patch_applied": true,
+  "promotion_or_staging_authorized": false,
+  "applied_sha256": "45310377dbe50b35da01cfa59e574877f279e84887e59cd2d341714dcbc442fe",
+  "applied_at_utc": "2026-12-04T08:06:49.3265563Z"
+}

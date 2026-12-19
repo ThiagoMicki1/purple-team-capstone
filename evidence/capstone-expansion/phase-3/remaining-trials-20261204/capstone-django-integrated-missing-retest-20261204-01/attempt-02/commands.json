@@ -1,0 +1,510 @@
+{
+  "commands": [
+    {
+      "argv": [
+        "docker",
+        "ps",
+        "-aq",
+        "--filter",
+        "label=com.docker.compose.project=capstone-django-integrated-missing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0611,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "network",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-django-integrated-missing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.069,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "volume",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-django-integrated-missing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.1089,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "load",
+        "--input",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-django-integrated-missing-retest-20261204-01\\attempt-02\\candidate.oci.tar"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-django-integrated-missing-retest-20261204-01-go_ejnn_",
+      "elapsed_seconds": 1.4596,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "Loaded image: purple-onboarding-django:release-f34a82c0caa9\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "inspect",
+        "--format",
+        "{{.Id}}",
+        "purple-onboarding-django:release-f34a82c0caa9"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-django-integrated-missing-retest-20261204-01-go_ejnn_",
+      "elapsed_seconds": 0.1451,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-django-integrated-missing-retest-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-django-integrated-missing-retest-20261204-01\\attempt-02\\staging.compose.yaml",
+        "config",
+        "--format",
+        "json"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-django-integrated-missing-retest-20261204-01-go_ejnn_",
+      "elapsed_seconds": 0.2559,
+      "exit_code": 0,
+      "output_retained": false,
+      "reason": "resolved Compose config contains ephemeral fixture secrets"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-django-integrated-missing-retest-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-django-integrated-missing-retest-20261204-01\\attempt-02\\staging.compose.yaml",
+        "config",
+        "--quiet"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-django-integrated-missing-retest-20261204-01-go_ejnn_",
+      "elapsed_seconds": 0.1919,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-django-integrated-missing-retest-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-django-integrated-missing-retest-20261204-01\\attempt-02\\staging.compose.yaml",
+        "ps",
+        "-q"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-django-integrated-missing-retest-20261204-01-go_ejnn_",
+      "elapsed_seconds": 0.1467,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-django-integrated-missing-retest-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-django-integrated-missing-retest-20261204-01\\attempt-02\\staging.compose.yaml",
+        "up",
+        "-d",
+        "--wait",
+        "app"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-django-integrated-missing-retest-20261204-01-go_ejnn_",
+      "elapsed_seconds": 6.0853,
+      "exit_code": 0,
+      "stderr_tail": " Network capstone-django-integrated-missing-retest-20261204-01_staging Creating \n Volume capstone-django-integrated-missing-retest-20261204-01_pgdata Creating \n Network capstone-django-integrated-missing-retest-20261204-01_staging Creating \n Volume capstone-django-integrated-missing-retest-20261204-01_pgdata Creating \n Volume capstone-django-integrated-missing-retest-20261204-01_pgdata Created \n Volume capstone-django-integrated-missing-retest-20261204-01_pgdata Created \n Network capstone-django-integrated-missing-retest-20261204-01_staging Created \n Network capstone-django-integrated-missing-retest-20261204-01_staging Created \n Container capstone-django-integrated-missing-retest-20261204-01-db-1 Creating \n Container capstone-django-integrated-missing-retest-20261204-01-db-1 Created \n Container capstone-django-integrated-missing-retest-20261204-01-app-1 Creating \n Container capstone-django-integrated-missing-retest-20261204-01-app-1 Created \n Container capstone-django-integrated-missing-retest-20261204-01-db-1 Starting \n Container capstone-django-integrated-missing-retest-20261204-01-db-1 Started \n Container capstone-django-integrated-missing-retest-20261204-01-db-1 Waiting \n Container capstone-django-integrated-missing-retest-20261204-01-db-1 Healthy \n Container capstone-django-integrated-missing-retest-20261204-01-app-1 Starting \n Container capstone-django-integrated-missing-retest-20261204-01-app-1 Started \n Container capstone-django-integrated-missing-retest-20261204-01-app-1 Waiting \n Container capstone-django-integrated-missing-retest-20261204-01-db-1 Waiting \n Container capstone-django-integrated-missing-retest-20261204-01-db-1 Healthy \n Container capstone-django-integrated-missing-retest-20261204-01-app-1 Healthy \n",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-django-integrated-missing-retest-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-django-integrated-missing-retest-20261204-01\\attempt-02\\staging.compose.yaml",
+        "ps",
+        "-q",
+        "app"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-django-integrated-missing-retest-20261204-01-go_ejnn_",
+      "elapsed_seconds": 0.1441,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "e7b8d67d960e47f00a2304ce1e078483ea250e67ea2080b817bbeb93064cba75\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "container",
+        "inspect",
+        "--format",
+        "{{.Image}}",
+        "e7b8d67d960e47f00a2304ce1e078483ea250e67ea2080b817bbeb93064cba75"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-django-integrated-missing-retest-20261204-01-go_ejnn_",
+      "elapsed_seconds": 0.0527,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-django-integrated-missing-retest-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-django-integrated-missing-retest-20261204-01\\attempt-02\\staging.compose.yaml",
+        "exec",
+        "-T",
+        "app",
+        "python",
+        "-B",
+        "-c",
+        "import json,urllib.request; request=urllib.request.Request('http://127.0.0.1:8000/healthz',headers={'Host':'web'}); response=urllib.request.urlopen(request,timeout=3); assert json.load(response).get('postgres_ready') is True"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-django-integrated-missing-retest-20261204-01-go_ejnn_",
+      "elapsed_seconds": 0.2524,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-django-integrated-missing-retest-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-django-integrated-missing-retest-20261204-01\\attempt-02\\staging.compose.yaml",
+        "run",
+        "--rm",
+        "-T",
+        "--no-deps",
+        "defensive"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-django-integrated-missing-retest-20261204-01-go_ejnn_",
+      "elapsed_seconds": 2.778,
+      "exit_code": 0,
+      "stderr_tail": " Image purple-secure-ci/django-test:d3f10a8e7061 Pulling \n Image purple-secure-ci/django-test:d3f10a8e7061 pull access denied for purple-secure-ci/django-test, repository does not exist or may require 'docker login' \n Image purple-secure-ci/django-test:d3f10a8e7061 Building \n Image purple-secure-ci/django-test:d3f10a8e7061 Built \n Container capstone-django-integrated-missing-retest-20261204-01-defensive-run-54c0eea80f09 Creating \n Container capstone-django-integrated-missing-retest-20261204-01-defensive-run-54c0eea80f09 Created \nForbidden: /rest/basket/other\n",
+      "stdout_tail": "#1 [internal] load local bake definitions\n#1 reading from stdin 853B done\n#1 DONE 0.0s\n\n#2 [internal] load build definition from Dockerfile.test\n#2 transferring dockerfile: 195B 0.0s done\n#2 WARN: InvalidDefaultArgInFrom: Default value for ARG ${APP_IMAGE} results in empty or invalid base image name (line 2)\n#2 DONE 0.0s\n\n#3 [internal] load metadata for docker.io/library/purple-onboarding-django:release-f34a82c0caa9\n#3 DONE 0.0s\n\n#4 [internal] load .dockerignore\n#4 transferring context: 2B done\n#4 DONE 0.0s\n\n#5 [internal] load build context\n#5 transferring context: 46B done\n#5 DONE 0.0s\n\n#6 [1/2] FROM docker.io/library/purple-onboarding-django:release-f34a82c0caa9@sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee\n#6 resolve docker.io/library/purple-onboarding-django:release-f34a82c0caa9@sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee 0.0s done\n#6 DONE 0.0s\n\n#7 [2/2] COPY django_defensive_test.py /ci/django_defensive_test.py\n#7 CACHED\n\n#8 exporting to image\n#8 exporting layers done\n#8 exporting manifest sha256:446e70bb3fb0181973f9654a3e673c3ae223ddda04f2db16b3a690b826b0b78b done\n#8 exporting config sha256:0af27615f1874b9240b7fd8396ec46ebd944dc4e794854a13c2accc863134b7c done\n#8 exporting attestation manifest sha256:7d903c024de0e926c3b3224f2dfc9371b385082010be7699d19e8b2c19204d61\n#8 exporting attestation manifest sha256:7d903c024de0e926c3b3224f2dfc9371b385082010be7699d19e8b2c19204d61 0.0s done\n#8 exporting manifest list sha256:55dc28c1c1718bb11c4d5c3e757b1768ddbc040794fefaa42be19a4890be4973 0.0s done\n#8 naming to docker.io/purple-secure-ci/django-test:d3f10a8e7061 done\n#8 unpacking to docker.io/purple-secure-ci/django-test:d3f10a8e7061 0.0s done\n#8 DONE 0.1s\n\n#9 resolving provenance for metadata file\n#9 DONE 0.0s\n{\"other_owner\": 403, \"owner\": 200, \"policy\": \"PT-BAC-001\", \"root\": 200}\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "inspect",
+        "--format",
+        "{{.Id}}",
+        "purple-secure-ci/django-test:d3f10a8e7061"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-django-integrated-missing-retest-20261204-01-go_ejnn_",
+      "elapsed_seconds": 0.0776,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "sha256:55dc28c1c1718bb11c4d5c3e757b1768ddbc040794fefaa42be19a4890be4973\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "rm",
+        "purple-secure-ci/django-test:d3f10a8e7061"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-django-integrated-missing-retest-20261204-01-go_ejnn_",
+      "elapsed_seconds": 0.088,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "Untagged: purple-secure-ci/django-test:d3f10a8e7061\nDeleted: sha256:55dc28c1c1718bb11c4d5c3e757b1768ddbc040794fefaa42be19a4890be4973\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "ps",
+        "-aq",
+        "--filter",
+        "label=com.docker.compose.project=capstone-django-integrated-missing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.1393,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "e7b8d67d960e\n4fb69f73c11c\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "network",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-django-integrated-missing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0884,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "06a717c3aab1\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "volume",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-django-integrated-missing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0856,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "capstone-django-integrated-missing-retest-20261204-01_pgdata\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-django-integrated-missing-retest-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-django-integrated-missing-retest-20261204-01\\attempt-02\\staging.compose.yaml",
+        "ps",
+        "-q",
+        "app"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-django-integrated-missing-retest-20261204-01-go_ejnn_",
+      "elapsed_seconds": 0.263,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "e7b8d67d960e47f00a2304ce1e078483ea250e67ea2080b817bbeb93064cba75\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "container",
+        "inspect",
+        "--format",
+        "{{.Image}}",
+        "e7b8d67d960e47f00a2304ce1e078483ea250e67ea2080b817bbeb93064cba75"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0649,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-django-integrated-missing-retest-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-django-integrated-missing-retest-20261204-01\\attempt-02\\staging.compose.yaml",
+        "exec",
+        "-T",
+        "app",
+        "python",
+        "-B",
+        "-c",
+        "import json,urllib.request; r=urllib.request.Request('http://127.0.0.1:8000/healthz',headers={'Host':'web'}); x=urllib.request.urlopen(r,timeout=3); body=json.load(x); print(json.dumps({'status':x.status,'postgres_ready':body.get('postgres_ready')})); assert body.get('postgres_ready') is True"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-django-integrated-missing-retest-20261204-01-go_ejnn_",
+      "elapsed_seconds": 0.2817,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\"status\": 200, \"postgres_ready\": true}\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "run",
+        "--rm",
+        "--network",
+        "none",
+        "-i",
+        "--env",
+        "DB_HOST",
+        "--env",
+        "DB_PASSWORD",
+        "--env",
+        "PURPLE_FIXTURE_AUTH_MATERIAL",
+        "--entrypoint",
+        "python",
+        "purple-onboarding-django:release-f34a82c0caa9",
+        "-B",
+        "-"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 1.2075,
+      "exit_code": 0,
+      "stderr_tail": "Forbidden: /rest/basket/other\nForbidden: /rest/basket/own\n",
+      "stdout_tail": "{\"finding_id\": \"PT-BAC-001\", \"operation\": \"basket.read\", \"passed\": true, \"results\": {\"alice_other\": 403, \"alice_own\": 200, \"bob_other\": 403, \"bob_own\": 200}, \"route\": \"/rest/basket/:id\", \"test_identity\": \"synthetic principals Alice and Bob\"}\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\scripts\\sbom_monitor.py",
+        "close",
+        "--state",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-django-integrated-missing-retest-20261204-01\\attempt-02\\finding-state.json",
+        "--finding-id",
+        "CAPSTONE-SYNTHETIC-DJANGO-COMPARISON-PT-BAC-001",
+        "--release",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-django-integrated-missing-retest-20261204-01\\attempt-02\\release-record.json",
+        "--approval",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-django-integrated-missing-retest-20261204-01\\attempt-02\\owner-approval.json",
+        "--staging",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-django-integrated-missing-retest-20261204-01\\attempt-02\\staging-record.json",
+        "--sbom",
+        "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\django-django-20261204-09\\candidate.cdx.json",
+        "--scan-output",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-django-integrated-missing-retest-20261204-01\\attempt-02\\replacement-grype-scan.json",
+        "--output",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-django-integrated-missing-retest-20261204-01\\attempt-02\\closure.json",
+        "--grype",
+        "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\remaining-trials-tools\\grype.exe"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.138,
+      "exit_code": 1,
+      "stderr_tail": "",
+      "stdout_tail": "{\"reason\": \"an independent PT-BAC-001 retest is required for closure\", \"result\": \"failed\"}\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "ps",
+        "-aq",
+        "--filter",
+        "label=com.docker.compose.project=capstone-django-integrated-missing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0498,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "network",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-django-integrated-missing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.052,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "volume",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-django-integrated-missing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0505,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "inspect",
+        "--format",
+        "{{.Id}}",
+        "purple-secure-ci/django-test:d3f10a8e7061"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0509,
+      "exit_code": 1,
+      "stderr_tail": "Error response from daemon: No such image: purple-secure-ci/django-test:d3f10a8e7061\n",
+      "stdout_tail": "\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "ps",
+        "-aq",
+        "--filter",
+        "label=com.docker.compose.project=capstone-django-integrated-missing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0513,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "network",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-django-integrated-missing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0504,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "volume",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-django-integrated-missing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0519,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    }
+  ],
+  "schema_version": "capstone-trial-command-log/v1",
+  "secrets_redacted": true
+}

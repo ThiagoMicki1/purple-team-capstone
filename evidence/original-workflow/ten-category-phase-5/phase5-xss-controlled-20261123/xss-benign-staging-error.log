@@ -1,0 +1,7 @@
+Exception: C:\Users\Thiago Micki\School\Capstone\evidence\original-workflow\ten-category-phase-5\phase5-xss-controlled-20261123\run_xss_benign_staging.ps1:39
+Line |
+  39 |      throw 'Isolated input-path stack contract failed'
+     |      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Isolated input-path stack contract failed
+
+

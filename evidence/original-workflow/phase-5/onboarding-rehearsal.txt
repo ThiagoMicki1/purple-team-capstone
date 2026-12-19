@@ -1,0 +1,8 @@
+Command: git clone --quiet --no-checkout <pinned local upstream copy> <fresh checkout>
+Installed 10 files. Assess isolated copy. Live routing requires separate approval.
+Installed 0 files. Assess isolated copy. Live routing requires separate approval.
+live reinstallation matched; next action: Assess isolated copy. Live routing requires separate approval.
+Installed 0 files. Assess isolated copy. Confirm launch and obtain separate routing approval.
+Installed 0 files. Assess isolated copy. Confirm launch and obtain separate routing approval.
+prelaunch reinstallation matched; next action: Assess isolated copy. Confirm launch and obtain separate routing approval.
+Both scenarios used the same-agent isolated rehearsal with test answers.

@@ -1,0 +1,4 @@
+warning: in the working copy of 'lib/purpleTeamEvents.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'lib/startup/registerWebsocketEvents.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'routes/search.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'test/server/purpleTeamScoringSpec.ts', LF will be replaced by CRLF the next time Git touches it

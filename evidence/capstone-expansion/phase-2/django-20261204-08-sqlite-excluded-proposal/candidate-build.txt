@@ -1,0 +1,90 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 675B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-alpine3.24@sha256:a61cbd76a882645de7f91423329fe43a67eed60d7da24f9e5331414bb3618b20
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/5] FROM docker.io/library/python:3.12-alpine3.24@sha256:a61cbd76a882645de7f91423329fe43a67eed60d7da24f9e5331414bb3618b20
+#4 resolve docker.io/library/python:3.12-alpine3.24@sha256:a61cbd76a882645de7f91423329fe43a67eed60d7da24f9e5331414bb3618b20 0.0s done
+#4 CACHED
+
+#5 [internal] load build context
+#5 transferring context: 5.46kB done
+#5 DONE 0.0s
+
+#6 [2/5] RUN apk upgrade --no-cache  && apk add --no-cache --virtual .python-runtime-keep     gdbm libbz2 libffi libnsl libpanelw libtirpc libuuid readline xz-libs     krb5-libs krb5-conf keyutils-libs libcom_err libintl libncursesw ncurses-terminfo-base libverto  && apk del --no-network .python-rundeps sqlite-libs  && rm -rf /usr/local/lib/python3.12/sqlite3 /usr/local/lib/python3.12/lib-dynload/_sqlite3*.so
+#6 0.933 Preupgrading:
+#6 0.933 (1/2) Upgrading libapk (3.0.9-r0 -> 3.0.11-r0)
+#6 0.975 (2/2) Upgrading apk-tools (3.0.9-r0 -> 3.0.11-r0)
+#6 0.993 Executing busybox-1.37.0-r31.trigger
+#6 1.029 Continuing with the main upgrade transaction:
+#6 1.528 (1/8) Upgrading libcrypto3 (3.5.9-r0 -> 3.5.10-r0)
+#6 1.660 (2/8) Upgrading libffi (3.5.2-r1 -> 3.8.2-r0)
+#6 1.677 (3/8) Upgrading libssl3 (3.5.9-r0 -> 3.5.10-r0)
+#6 1.703 (4/8) Upgrading krb5-libs (1.22.2-r1 -> 1.22.3-r0)
+#6 1.951 (5/8) Upgrading zlib (1.3.2-r1 -> 1.4-r0)
+#6 1.973 (6/8) Upgrading busybox (1.37.0-r31 -> 1.37.0-r32)
+#6 2.031   Executing busybox-1.37.0-r32.post-upgrade
+#6 2.058 (7/8) Upgrading ssl_client (1.37.0-r31 -> 1.37.0-r32)
+#6 2.088 (8/8) Upgrading busybox-binsh (1.37.0-r31 -> 1.37.0-r32)
+#6 2.100 Executing busybox-1.37.0-r32.trigger
+#6 2.103 Executing ca-certificates-20261020-r0.trigger
+#6 2.159 OK: 13.5 MiB in 38 packages
+#6 2.696 (1/1) Installing .python-runtime-keep (20261204.184628)
+#6 2.697 OK: 13.5 MiB in 39 packages
+#6 2.723 WARNING: opening from cache https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/APKINDEX.tar.gz: No such file or directory
+#6 2.723 WARNING: opening from cache https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/APKINDEX.tar.gz: No such file or directory
+#6 2.723 (1/2) Purging .python-rundeps (20261105.193119)
+#6 2.723 (2/2) Purging sqlite-libs (3.53.4-r0)
+#6 2.725 OK: 11.9 MiB in 37 packages
+#6 DONE 2.7s
+
+#7 [3/5] WORKDIR /app
+#7 DONE 0.0s
+
+#8 [4/5] RUN pip install --no-cache-dir Django==5.2.20 psycopg2-binary==2.9.10
+#8 2.310 Collecting Django==5.2.20
+#8 2.416   Downloading django-5.2.20-py3-none-any.whl.metadata (4.1 kB)
+#8 2.490 Collecting psycopg2-binary==2.9.10
+#8 2.502   Downloading psycopg2_binary-2.9.10-cp312-cp312-musllinux_1_2_x86_64.whl.metadata (4.9 kB)
+#8 2.527 Collecting asgiref>=3.8.1 (from Django==5.2.20)
+#8 2.551   Downloading asgiref-3.13.0-py3-none-any.whl.metadata (12 kB)
+#8 2.588 Collecting sqlparse>=0.3.1 (from Django==5.2.20)
+#8 2.601   Downloading sqlparse-0.6.1-py3-none-any.whl.metadata (6.9 kB)
+#8 2.619 Downloading django-5.2.20-py3-none-any.whl (8.3 MB)
+#8 3.254    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.3/8.3 MB 14.0 MB/s eta 0:00:00
+#8 3.273 Downloading psycopg2_binary-2.9.10-cp312-cp312-musllinux_1_2_x86_64.whl (3.0 MB)
+#8 3.486    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 15.0 MB/s eta 0:00:00
+#8 3.497 Downloading asgiref-3.13.0-py3-none-any.whl (27 kB)
+#8 3.524 Downloading sqlparse-0.6.1-py3-none-any.whl (51 kB)
+#8 3.603 Installing collected packages: sqlparse, psycopg2-binary, asgiref, Django
+#8 6.112 Successfully installed Django-5.2.20 asgiref-3.13.0 psycopg2-binary-2.9.10 sqlparse-0.6.1
+#8 6.112 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#8 6.225 
+#8 6.225 [notice] A new release of pip is available: 25.0.1 -> 26.3
+#8 6.225 [notice] To update, run: pip install --upgrade pip
+#8 DONE 6.4s
+
+#9 [5/5] COPY app.py ./
+#9 DONE 0.1s
+
+#10 exporting to image
+#10 exporting layers
+#10 exporting layers 1.6s done
+#10 exporting manifest sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee 0.0s done
+#10 exporting config sha256:146e98b43f35446b2f55ae71fe1030ae3d14e51448c6e592cfd80638adefbf59 0.0s done
+#10 exporting attestation manifest sha256:4d0a8abc2397353e1548021908c9358982ddc462d054c45ee9608720dc08f84e 0.0s done
+#10 exporting manifest list sha256:1cdb320a65c0db20d208b19a78e2e0bc9d1523fa95cf8b2c710898e1804b9f22 0.0s done
+#10 naming to docker.io/library/capstone-django-sqlite-excluded-candidate:20261204-01 done
+#10 unpacking to docker.io/library/capstone-django-sqlite-excluded-candidate:20261204-01
+#10 unpacking to docker.io/library/capstone-django-sqlite-excluded-candidate:20261204-01 1.7s done
+#10 DONE 3.4s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/4vf961z1a604e1t64my3wbt14

@@ -1,0 +1,27 @@
+{
+  "blocking_enabled": false,
+  "blocking_readiness": "not_assessed",
+  "ci": "workflow_installed",
+  "ci_checkout_verified": false,
+  "compose_sha256": "da38189e9c21bfea382a2612685fcc0b6f1d29ebc0b98e6eb93caa2d13d2bdcf",
+  "defensive_checks": "not_provided",
+  "expected_image_id": "sha256:f5fe0d53ecabcc0b69c537fb90160d05daf672fd4bd4a77f53313a246c1eae78",
+  "health": "/health",
+  "http_status": 200,
+  "image_id_verified": true,
+  "isolated_bridges": [
+    "origin",
+    "edge"
+  ],
+  "isolated_startup": true,
+  "live_status": "prelaunch",
+  "monitoring_mode": "not_enabled",
+  "monitoring_readiness": "not_assessed",
+  "passed": true,
+  "port": 8000,
+  "proxy_access": true,
+  "revision": "71230d7f2a32e420a2f075b8d715b43175e49ccd",
+  "running_image_id": "sha256:f5fe0d53ecabcc0b69c537fb90160d05daf672fd4bd4a77f53313a246c1eae78",
+  "service": "web",
+  "teardown": true
+}

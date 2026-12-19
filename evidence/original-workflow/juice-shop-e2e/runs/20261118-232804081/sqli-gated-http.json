@@ -1,0 +1,25 @@
+{
+  "actual": {
+    "catalog": {
+      "media_type": "text/html",
+      "response_sha256": "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500",
+      "status": 403
+    },
+    "search": {
+      "media_type": "application/json",
+      "response_sha256": "d7aa00dc54e132620658bf145f417b490e592abf6ddd36a6ba980bc4c98b0870",
+      "status": 200
+    },
+    "storefront": {
+      "media_type": "text/html",
+      "response_sha256": "1c40061dcfd594d53e03ed3d26c3d79c259cd351d0a02d0cdfd25d65aabb78d6",
+      "status": 200
+    }
+  },
+  "expected_statuses": [
+    200,
+    403,
+    200
+  ],
+  "stage": "sqli-gated"
+}

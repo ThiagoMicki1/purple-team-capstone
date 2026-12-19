@@ -1,0 +1,13 @@
+{
+  "active_configuration_changed": false,
+  "approval_sha256": "2e063a6ffc4c0eac2a537aa84aa317180541bf167bc2389d62892fb00de95d37",
+  "approved_profile_ids": [
+    "form_search_sqli"
+  ],
+  "config_sha256": "2d419fc706ba95933daadd3378e7be08d0c8a321328a2a04889c8466024dd28c",
+  "monitoring_active": false,
+  "output": "input-profiles.json",
+  "proposal_sha256": "daefb83f895afe22e794199a03bb1e5cb9cecf955ddeba4b93ebc7ebb87350b5",
+  "runtime_verification_required": true,
+  "status": "PASS"
+}

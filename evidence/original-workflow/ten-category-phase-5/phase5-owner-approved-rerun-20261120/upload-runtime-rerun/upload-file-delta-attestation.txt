@@ -1,0 +1,1 @@
+Exactly two new upload files exist after two clean accepts and two policy rejections.

@@ -1,0 +1,21 @@
+{
+  "phase": "phase-4",
+  "result": "passed_local_mocked_state",
+  "test_modules": [
+    "tests.test_phase2_gate",
+    "tests.test_phase2_app_events",
+    "tests.test_phase1_records",
+    "tests.test_phase3_process_adapter"
+  ],
+  "test_count": 10,
+  "exit_code": 0,
+  "coverage": [
+    "wrong-image or stale finding evidence leaves gate state unchanged",
+    "matching finding only retires",
+    "redacted trusted app event creates monitoring incident",
+    "safe mocked adapter emits one redacted incident"
+  ],
+  "execution": "local unit tests with temporary state and local mock services; no Docker gate activation",
+  "live_gate": "not activated",
+  "holdout_access": "none"
+}

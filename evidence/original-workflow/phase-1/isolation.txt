@@ -1,0 +1,17 @@
+Compose arguments: --env-file onboarding.env -p purple-isolation-23108 -f compose.yaml -f compose.checks.yaml -f compose.isolated.yaml
+Control: docker run --rm -i --network <outside> <pinned Python> python - <canary IP>
+Non-lab peer to canary: HTTP 200
+Start: docker compose <args> run -d --name <check> checks python -c <sleep>
+origin network: internal bridge, isolated IPv4 gateway mode, IPv6 disabled
+edge network: internal bridge, isolated IPv4 gateway mode, IPv6 disabled
+Probe: docker run --rm -i --network container:<service id> <pinned Python> python - <canary IP>
+app attachments=purple-isolation-23108_origin; published ports=0; mounts=[]; DNS=127.0.0.1; env beyond pinned image=[]
+No default IPv4 route; out-of-lab TCP denied ([Errno 101] Network is unreachable)
+proxy attachments=purple-isolation-23108_edge,purple-isolation-23108_origin; published ports=0; mounts=[bind:/etc/nginx/conf.d/default.conf:False]; DNS=127.0.0.1; env beyond pinned image=[]
+No default IPv4 route; out-of-lab TCP denied ([Errno 101] Network is unreachable)
+checks attachments=purple-isolation-23108_edge; published ports=0; mounts=[bind:/checks:False]; DNS=127.0.0.1; env beyond pinned image=[GITHUB_SHA]
+No default IPv4 route; out-of-lab TCP denied ([Errno 101] Network is unreachable)
+Non-lab peer to canary: HTTP 200
+Regression: docker compose <args> run --rm -T checks
+Regression passed: 2 fixtures, 5 routes, 14 retest assertions.
+Isolation teardown left zero project resources.

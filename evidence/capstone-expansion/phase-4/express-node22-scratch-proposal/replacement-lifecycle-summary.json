@@ -1,0 +1,101 @@
+{
+  "schema_version": "capstone-express-approved-replacement-lifecycle/v1",
+  "status": "passed",
+  "approval": {
+    "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-node22-scratch-proposal\\approval.json",
+    "sha256": "ecb24a9654aac8dd825f229f0aee6777cf100eeca21a879da19696acea1c41d8",
+    "request_sha256": "a2aa00f53f7f3b12ff8ab4712be68edccb3a9d0a8322492751519af281f016c2",
+    "scope": "one exact local Compose stage, no registry push"
+  },
+  "release_identity": {
+    "source_revision": "81245882d0120db5ecc377635f430bd65ca35dea",
+    "release_digest": "77c9fa96769d87f8279a61e9d723a48be641c5eaa12eebd84d65778dcfaf0269",
+    "release_record_sha256": "c6a1447dc6a8874ea0fb0aacb2ac074bf11ed053d3a650755c296859486d7de9",
+    "archive_sha256": "a7d7b29b4561513d2fc7e937daa444388525ddf761877ed3c0c124af01eeee65",
+    "image_manifest_digest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+    "docker_image_id": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+    "sbom_sha256": "8b172ce8718b62454cfaa17c929bbc80db82c9d90a23225a1bdc68f884e16ec1"
+  },
+  "pre_stage": {
+    "evidence": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-node22-scratch-proposal\\pre-stage-verification-attempt-02.json",
+    "passed": true,
+    "no_published_ports": true,
+    "internal_network": true
+  },
+  "stage": {
+    "evidence": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-node22-scratch-proposal\\staging-20261204-02\\staging-record.json",
+    "project": "secure-staging",
+    "health": "passed",
+    "defensive_test": "passed",
+    "running_manifest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+    "elapsed_seconds": 7.894,
+    "timing_start_boundary": "After exact approval and artifact/project preflight; integrated stage entrypoint start.",
+    "timing_end_boundary": "Stage entrypoint verified the exact running image, health, and image defensive test."
+  },
+  "independent_retest": {
+    "evidence": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-node22-scratch-proposal\\staging-20261204-02\\post-stage-retest.json",
+    "elapsed_seconds": 0.876,
+    "health_status": 200,
+    "pt_bac_001": {
+      "alice_own": 200,
+      "alice_other": 403,
+      "bob_own": 200,
+      "bob_other": 403
+    },
+    "runner_network_mode": "none"
+  },
+  "real_grype_scan": {
+    "evidence": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-node22-scratch-proposal\\replacement-fresh-real-grype-scan.json",
+    "scanner": {
+      "expected_version": "0.121.3",
+      "name": "Grype",
+      "version": "0.121.3"
+    },
+    "database": {
+      "age_hours": 13.754,
+      "built_at_utc": "2026-12-04T06:21:49+00:00",
+      "schema": 6,
+      "valid": true,
+      "version": "v6.1.10"
+    },
+    "match_count": 0,
+    "affected_busybox_components": "absent_from_replacement_sbom"
+  },
+  "real_finding_closure": {
+    "evidence": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-node22-scratch-proposal\\replacement-finding-closure.json",
+    "finding_id": "DEP-c06e147b6f64f7b72639",
+    "advisory_id": "CVE-2025-60876",
+    "result": "closed",
+    "replacement_manifest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+    "scan_id": "f42d757b25df4ec9a0aa4496a49cb847",
+    "real_state": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-20261204-01\\real-grype-state-rebuilt-20261204.json"
+  },
+  "synthetic_replay": {
+    "evidence": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\later-advisory-replay-20261204-01\\result-retry.json",
+    "state": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\later-advisory-replay-20261204-01\\state.json",
+    "synthetic_finding_status": "open",
+    "classification": "synthetic; separate replay state; not a Grype finding"
+  },
+  "teardown": {
+    "evidence": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-node22-scratch-proposal\\staging-20261204-02\\teardown-verification.json",
+    "result": "passed",
+    "containers": 0,
+    "networks": 0,
+    "volumes": 0,
+    "elapsed_seconds": 4.194
+  },
+  "timing": {
+    "stage_start_utc": "2026-12-04T20:04:06.2208062Z",
+    "stage_to_verified_running_seconds": 7.894,
+    "stage_start_to_teardown_complete_seconds": 235.456,
+    "active_operator_time": "not instrumented",
+    "comparison_cell": "not counted; dependency closure lifecycle is not a paired manual-versus-integrated trial"
+  },
+  "operator_actions": [
+    "Verify owner approval, release record, archive hash, manifest/config/image identity and clean no-port project preflight.",
+    "Run the exact approved image through the integrated local stage entrypoint.",
+    "Independently query staged health and run PT-BAC-001 in a same-image network-none container.",
+    "Register the approved replacement and run fresh pinned Grype scan against its CycloneDX SBOM; close only after zero advisory matches and affected components absent.",
+    "Roll back the disposable Compose project and verify zero project containers, networks and volumes."
+  ]
+}

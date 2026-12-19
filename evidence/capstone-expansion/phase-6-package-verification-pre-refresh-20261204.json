@@ -1,0 +1,574 @@
+{
+  "schema_version": "capstone-expansion-package-verification/v2",
+  "status": "passed",
+  "all_relative_links_exist": true,
+  "relative_links_checked": 119,
+  "missing_links": [],
+  "markdown_documents": [
+    "docs/capstone-expansion-agent-prompt.md",
+    "docs/capstone-expansion-plan.md",
+    "docs/capstone-expansion-protocol.md",
+    "docs/capstone-expansion-runbook.md",
+    "evidence/capstone-expansion/README.md",
+    "evidence/capstone-expansion/results-table.md",
+    "evidence/capstone-expansion/phase-5-data-readiness.md",
+    "evidence/capstone-expansion/demo.md",
+    "evidence/capstone-expansion/phase-3/express-clean-release-20261204-01/README.md"
+  ],
+  "evidence_checks": [
+    {
+      "name": "all_markdown_links_resolve",
+      "passed": true,
+      "evidence": {
+        "documents": [
+          "docs/capstone-expansion-agent-prompt.md",
+          "docs/capstone-expansion-plan.md",
+          "docs/capstone-expansion-protocol.md",
+          "docs/capstone-expansion-runbook.md",
+          "evidence/capstone-expansion/README.md",
+          "evidence/capstone-expansion/results-table.md",
+          "evidence/capstone-expansion/phase-5-data-readiness.md",
+          "evidence/capstone-expansion/demo.md",
+          "evidence/capstone-expansion/phase-3/express-clean-release-20261204-01/README.md"
+        ],
+        "links_checked": 119,
+        "missing": []
+      }
+    },
+    {
+      "name": "approved_express_release_chain_matches",
+      "passed": true,
+      "evidence": {
+        "source_revision": "cd8e42b5a3d223b840c7806900db909af0150493",
+        "release_digest": "da8200ab53af1ce26ba5484f29f4b1588605c86fbec6d3209ead00b54091cc8a",
+        "manifest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e"
+      }
+    },
+    {
+      "name": "express_integrated_cell_verified",
+      "passed": true,
+      "evidence": "phase-3/express-clean-release-20261204-01/integrated/"
+    },
+    {
+      "name": "express_manual_cell_verified",
+      "passed": true,
+      "evidence": "phase-3/express-clean-release-20261204-01/manual/"
+    },
+    {
+      "name": "express_two_cell_summary_passed",
+      "passed": true,
+      "evidence": "phase-3/express-clean-release-20261204-01/summary.json"
+    },
+    {
+      "name": "django_prior_corrected_candidate_passed",
+      "passed": true,
+      "evidence": "phase-2/django-20261204-08-sqlite-excluded-proposal/secure-ci-release-profile-fixed/identity-verification.json"
+    },
+    {
+      "name": "django_approved_patch_release_verified_stage_held",
+      "passed": true,
+      "evidence": {
+        "verification": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-2\\django-20261204-09\\approved-patch-release-verification.json",
+        "patch_application": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-2\\django-20261204-08-sqlite-excluded-proposal\\target-patch-application.json",
+        "stage_request": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-2\\django-20261204-09\\exact-image-staging-approval-request.pending.json",
+        "staging_performed": false
+      }
+    },
+    {
+      "name": "real_scans_and_labeled_replay_are_separated",
+      "passed": true,
+      "evidence": {
+        "real_state": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-20261204-01\\real-grype-state-rebuilt-20261204.json",
+        "replay_state": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\later-advisory-replay-20261204-01\\state.json",
+        "synthetic_finding_id": "DEP-79fec4961aa72f2bf9aa",
+        "synthetic_status": "open"
+      }
+    },
+    {
+      "name": "focused_regressions_passed",
+      "passed": true,
+      "evidence": {
+        "run": "phase-6/regression-tests-final-20261204.txt",
+        "tests": 43
+      }
+    },
+    {
+      "name": "express_archive_and_approval_verified_before_staging",
+      "passed": true,
+      "evidence": "phase-3/express-clean-release-20261204-01/preflight.json"
+    },
+    {
+      "name": "express_replacement_closure_and_teardown_verified",
+      "passed": true,
+      "evidence": {
+        "lifecycle": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-node22-scratch-proposal\\replacement-lifecycle-summary.json",
+        "fresh_scan": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-node22-scratch-proposal\\replacement-fresh-real-grype-scan.json",
+        "closure": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-node22-scratch-proposal\\replacement-finding-closure.json",
+        "teardown": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-node22-scratch-proposal\\staging-20261204-02\\teardown-verification.json"
+      }
+    },
+    {
+      "name": "holdout_access_none",
+      "passed": true,
+      "evidence": {
+        "AGENTS.md": "followed",
+        "access": "none"
+      }
+    },
+    {
+      "name": "package_verification_retry_passed",
+      "passed": true,
+      "evidence": "phase-6/package-verification-attempt-01.json"
+    },
+    {
+      "name": "django_integrated_clean_release_verified",
+      "passed": true,
+      "evidence": "evidence/capstone-expansion/phase-2/django-20261204-09/staging-run-01/lifecycle-summary.json"
+    },
+    {
+      "name": "django_manual_stage_still_unperformed_and_scoped",
+      "passed": true,
+      "evidence": "evidence/capstone-expansion/phase-2/django-20261204-09/manual-stage-approval-request.pending.json"
+    },
+    {
+      "name": "phase3_counts_sum_to_plan",
+      "passed": true,
+      "evidence": "evidence/capstone-expansion/results-table.md"
+    },
+    {
+      "name": "demo_evidence_reports_current_django_and_matrix_state",
+      "passed": true,
+      "evidence": "evidence/capstone-expansion/demo-evidence.json"
+    },
+    {
+      "name": "django_manual_clean_release_correctly_held_before_compose",
+      "passed": true,
+      "evidence": "evidence/capstone-expansion/phase-2/django-20261204-09/manual-clean-release-hold.json"
+    },
+    {
+      "name": "verification_attempt_02_diagnostic_preserved",
+      "passed": true,
+      "evidence": "evidence/capstone-expansion/phase-6-package-verification-attempt-02.json"
+    },
+    {
+      "name": "manual_stage_request_binds_exact_record_archive_and_sbom_paths",
+      "passed": true,
+      "evidence": "evidence/capstone-expansion/phase-2/django-20261204-09/manual-stage-approval-request.pending.json"
+    },
+    {
+      "name": "approved_django_target_dockerfile_matches_patch_result",
+      "passed": true,
+      "evidence": "tests/compose-onboarding/django/Dockerfile"
+    }
+  ],
+  "hash_checks": [
+    {
+      "label": "Original Express release record",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\secure-ci-integration\\demo\\exp-express-20261204-01\\release-record.json",
+      "expected_sha256": "a7fa772ac79eb4eef6fadb2269a5e83d62c025d86d6e1e2d73cc90a2f256e1e8",
+      "actual_sha256": "a7fa772ac79eb4eef6fadb2269a5e83d62c025d86d6e1e2d73cc90a2f256e1e8",
+      "passed": true,
+      "expected_source": "prior package verification"
+    },
+    {
+      "label": "Original Express OCI archive",
+      "path": "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\express-exp-express-20261204-01\\candidate.oci.tar",
+      "expected_sha256": "ff0c37544152a2f19e2ffe70070711ea6f7d34741dce9bed0101185b45a67232",
+      "actual_sha256": "ff0c37544152a2f19e2ffe70070711ea6f7d34741dce9bed0101185b45a67232",
+      "passed": true,
+      "expected_source": "prior package verification"
+    },
+    {
+      "label": "Original Express stage approval request",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\express-stage-approval-request.json",
+      "expected_sha256": "dc2ceb4b233bfc11c3296f0589c6f908adb8420619d4966890cc6556b7c009a0",
+      "actual_sha256": "dc2ceb4b233bfc11c3296f0589c6f908adb8420619d4966890cc6556b7c009a0",
+      "passed": true,
+      "expected_source": "prior package verification"
+    },
+    {
+      "label": "Express pair approval",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\express-clean-release-20261204-01\\approval.json",
+      "expected_sha256": "833752e903b2c5615321fec73813aab866ad5c60c8bdb5307a1b64e97c08682d",
+      "actual_sha256": "833752e903b2c5615321fec73813aab866ad5c60c8bdb5307a1b64e97c08682d",
+      "passed": true,
+      "expected_source": "package snapshot"
+    },
+    {
+      "label": "Express preflight",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\express-clean-release-20261204-01\\preflight.json",
+      "expected_sha256": "223b6388ec6d980bee06c584e7bf48c45bde6f657e98c269724044e8a5845ca1",
+      "actual_sha256": "223b6388ec6d980bee06c584e7bf48c45bde6f657e98c269724044e8a5845ca1",
+      "passed": true,
+      "expected_source": "package snapshot"
+    },
+    {
+      "label": "Express identity join",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\express-clean-release-20261204-01\\post-run-identity-verification.json",
+      "expected_sha256": "4769bb604535efd9f57a8d1447b3a25b7570d1fce17c3797553d350657448fec",
+      "actual_sha256": "4769bb604535efd9f57a8d1447b3a25b7570d1fce17c3797553d350657448fec",
+      "passed": true,
+      "expected_source": "package snapshot"
+    },
+    {
+      "label": "Express integrated stage record",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\express-clean-release-20261204-01\\integrated\\staging-record.json",
+      "expected_sha256": "29b04f7c06dc59ad9af01988f5527de56511a3064b7458bdc5abe48ce6d48317",
+      "actual_sha256": "29b04f7c06dc59ad9af01988f5527de56511a3064b7458bdc5abe48ce6d48317",
+      "passed": true,
+      "expected_source": "package snapshot"
+    },
+    {
+      "label": "Express manual stage record",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\express-clean-release-20261204-01\\manual\\staging-record.json",
+      "expected_sha256": "f8811a83e102237b51699a58fccad917ff285a274a35f3ac50d307eb13385642",
+      "actual_sha256": "f8811a83e102237b51699a58fccad917ff285a274a35f3ac50d307eb13385642",
+      "passed": true,
+      "expected_source": "package snapshot"
+    },
+    {
+      "label": "Express comparison summary",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\express-clean-release-20261204-01\\summary.json",
+      "expected_sha256": "0d576935b0167a5483ba5107f99b880c09a2bc226978d19b68fc5172a1498403",
+      "actual_sha256": "0d576935b0167a5483ba5107f99b880c09a2bc226978d19b68fc5172a1498403",
+      "passed": true,
+      "expected_source": "package snapshot"
+    },
+    {
+      "label": "Django original target bytes",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-2\\django-20261204-08-sqlite-excluded-proposal\\Dockerfile.original",
+      "expected_sha256": "9b2c8c456486ac3e08cfcb660f747d2f5d77ed2be0601ee70b1f9251e4004525",
+      "actual_sha256": "9b2c8c456486ac3e08cfcb660f747d2f5d77ed2be0601ee70b1f9251e4004525",
+      "passed": true,
+      "expected_source": "pending patch request pre-write hash"
+    },
+    {
+      "label": "Django approved patch",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-2\\django-20261204-08-sqlite-excluded-proposal\\target-dockerfile-proposal.patch",
+      "expected_sha256": "434de99bb1e5903e735dbe28ee007b65f4ecd368e405b94129d74876c228d115",
+      "actual_sha256": "434de99bb1e5903e735dbe28ee007b65f4ecd368e405b94129d74876c228d115",
+      "passed": true,
+      "expected_source": "pending patch request and owner approval"
+    },
+    {
+      "label": "Django patch request",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-2\\django-20261204-08-sqlite-excluded-proposal\\target-patch-approval-request.pending.json",
+      "expected_sha256": "f27722fb7f19cdc4012ad063de6bfaf389f24414ca14727e44477ddec51629a6",
+      "actual_sha256": "f27722fb7f19cdc4012ad063de6bfaf389f24414ca14727e44477ddec51629a6",
+      "passed": true,
+      "expected_source": "recorded by owner approval"
+    },
+    {
+      "label": "Django patch owner approval",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-2\\django-20261204-08-sqlite-excluded-proposal\\target-patch-owner-approval.json",
+      "expected_sha256": "43dc291b58285e29da6a90bd26b3ffdb8aec5fa6a49b2a19243a5f11d7d4f7af",
+      "actual_sha256": "43dc291b58285e29da6a90bd26b3ffdb8aec5fa6a49b2a19243a5f11d7d4f7af",
+      "passed": true,
+      "expected_source": "package snapshot"
+    },
+    {
+      "label": "Django applied target Dockerfile",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\tests\\compose-onboarding\\django\\Dockerfile",
+      "expected_sha256": "7a4186f9856c70dc64d519d1493263d94d3e4a268af6caa3fe46997dfc139be5",
+      "actual_sha256": "7a4186f9856c70dc64d519d1493263d94d3e4a268af6caa3fe46997dfc139be5",
+      "passed": true,
+      "expected_source": "approved proposed result"
+    },
+    {
+      "label": "Django disposable checkout Dockerfile",
+      "path": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-secure-ci-django-django-20261204-09\\Dockerfile",
+      "expected_sha256": "7a4186f9856c70dc64d519d1493263d94d3e4a268af6caa3fe46997dfc139be5",
+      "actual_sha256": "7a4186f9856c70dc64d519d1493263d94d3e4a268af6caa3fe46997dfc139be5",
+      "passed": true,
+      "expected_source": "approved proposed result"
+    },
+    {
+      "label": "Django patch application record",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-2\\django-20261204-08-sqlite-excluded-proposal\\target-patch-application.json",
+      "expected_sha256": "8f7387e44662d1108becee1b7e58b4dbf744afbec3bb7219e2344bfc053d3aba",
+      "actual_sha256": "8f7387e44662d1108becee1b7e58b4dbf744afbec3bb7219e2344bfc053d3aba",
+      "passed": true,
+      "expected_source": "package snapshot"
+    },
+    {
+      "label": "Django patched release record",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-2\\django-20261204-09\\release-record.json",
+      "expected_sha256": "f5f32812ca6594e39cadeb3936bed2cc1ab82d0615f87b89fa5287d84245dc92",
+      "actual_sha256": "f5f32812ca6594e39cadeb3936bed2cc1ab82d0615f87b89fa5287d84245dc92",
+      "passed": true,
+      "expected_source": "promotion request"
+    },
+    {
+      "label": "Django candidate OCI archive",
+      "path": "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\django-django-20261204-09\\candidate.oci.tar",
+      "expected_sha256": "fd8fb0a4165ffbd6fc698af14df70f00f0ce57fa7b9094c17561107b2585d9a7",
+      "actual_sha256": "fd8fb0a4165ffbd6fc698af14df70f00f0ce57fa7b9094c17561107b2585d9a7",
+      "passed": true,
+      "expected_source": "promotion request"
+    },
+    {
+      "label": "Django candidate SBOM",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-2\\django-20261204-09\\candidate.cdx.json",
+      "expected_sha256": "15b5413d42ae443b05a538ad12b50890ca68a4c02f3f4a6f61b52d3e9f6fbcae",
+      "actual_sha256": "15b5413d42ae443b05a538ad12b50890ca68a4c02f3f4a6f61b52d3e9f6fbcae",
+      "passed": true,
+      "expected_source": "eligible release record"
+    },
+    {
+      "label": "Django patched release verification",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-2\\django-20261204-09\\approved-patch-release-verification.json",
+      "expected_sha256": "2a43fdc297b2a74210ec45a792f3576b235cfec35b498ea580150013f06e0b45",
+      "actual_sha256": "2a43fdc297b2a74210ec45a792f3576b235cfec35b498ea580150013f06e0b45",
+      "passed": true,
+      "expected_source": "package snapshot"
+    },
+    {
+      "label": "Django exact staging request",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-2\\django-20261204-09\\exact-image-staging-approval-request.pending.json",
+      "expected_sha256": "eeaa900693125008db90a60da9ea853a948279dad2ba16d5c4dfacefc7a4f010",
+      "actual_sha256": "eeaa900693125008db90a60da9ea853a948279dad2ba16d5c4dfacefc7a4f010",
+      "passed": true,
+      "expected_source": "package snapshot"
+    },
+    {
+      "label": "Express replacement release record",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-node22-scratch-proposal\\release-record.json",
+      "expected_sha256": "c6a1447dc6a8874ea0fb0aacb2ac074bf11ed053d3a650755c296859486d7de9",
+      "actual_sha256": "c6a1447dc6a8874ea0fb0aacb2ac074bf11ed053d3a650755c296859486d7de9",
+      "passed": true,
+      "expected_source": "approved replacement request"
+    },
+    {
+      "label": "Express replacement OCI archive",
+      "path": "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\express-node22-scratch-20261204-01\\candidate.oci.tar",
+      "expected_sha256": "a7d7b29b4561513d2fc7e937daa444388525ddf761877ed3c0c124af01eeee65",
+      "actual_sha256": "a7d7b29b4561513d2fc7e937daa444388525ddf761877ed3c0c124af01eeee65",
+      "passed": true,
+      "expected_source": "approved replacement request"
+    },
+    {
+      "label": "Express replacement SBOM",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-node22-scratch-proposal\\candidate.cdx.json",
+      "expected_sha256": "8b172ce8718b62454cfaa17c929bbc80db82c9d90a23225a1bdc68f884e16ec1",
+      "actual_sha256": "8b172ce8718b62454cfaa17c929bbc80db82c9d90a23225a1bdc68f884e16ec1",
+      "passed": true,
+      "expected_source": "approved replacement request"
+    },
+    {
+      "label": "Express replacement request",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-node22-scratch-proposal\\replacement-promotion-request.pending.json",
+      "expected_sha256": "a2aa00f53f7f3b12ff8ab4712be68edccb3a9d0a8322492751519af281f016c2",
+      "actual_sha256": "a2aa00f53f7f3b12ff8ab4712be68edccb3a9d0a8322492751519af281f016c2",
+      "passed": true,
+      "expected_source": "owner approval"
+    },
+    {
+      "label": "Express replacement owner approval",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-node22-scratch-proposal\\approval.json",
+      "expected_sha256": "ecb24a9654aac8dd825f229f0aee6777cf100eeca21a879da19696acea1c41d8",
+      "actual_sha256": "ecb24a9654aac8dd825f229f0aee6777cf100eeca21a879da19696acea1c41d8",
+      "passed": true,
+      "expected_source": "package snapshot"
+    },
+    {
+      "label": "Express replacement pre-stage verification",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-node22-scratch-proposal\\pre-stage-verification-attempt-02.json",
+      "expected_sha256": "2fe0a3e53da6d691bb4b4b05273458d455acdeda085f816ef9e91015d06b8361",
+      "actual_sha256": "2fe0a3e53da6d691bb4b4b05273458d455acdeda085f816ef9e91015d06b8361",
+      "passed": true,
+      "expected_source": "package snapshot"
+    },
+    {
+      "label": "Express replacement staging record",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-node22-scratch-proposal\\staging-20261204-02\\staging-record.json",
+      "expected_sha256": "7e233dafcffad01609ab40a8f5becaa7408430ae411f4dabb3d02f3d08f59996",
+      "actual_sha256": "7e233dafcffad01609ab40a8f5becaa7408430ae411f4dabb3d02f3d08f59996",
+      "passed": true,
+      "expected_source": "package snapshot"
+    },
+    {
+      "label": "Express replacement Compose config",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-node22-scratch-proposal\\staging-20261204-02\\staging.compose.yaml",
+      "expected_sha256": "042aee8202bf1dfc58c2d1bb2a27b417ca9109805abf4d07c8b2ac61ed49ef9a",
+      "actual_sha256": "042aee8202bf1dfc58c2d1bb2a27b417ca9109805abf4d07c8b2ac61ed49ef9a",
+      "passed": true,
+      "expected_source": "staging record"
+    },
+    {
+      "label": "Express post-stage retest",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-node22-scratch-proposal\\staging-20261204-02\\post-stage-retest.json",
+      "expected_sha256": "4eb8f60ae143980a16fecfa9ddea7a23f54921e54acd8f2045aaea1e1bb2f930",
+      "actual_sha256": "4eb8f60ae143980a16fecfa9ddea7a23f54921e54acd8f2045aaea1e1bb2f930",
+      "passed": true,
+      "expected_source": "package snapshot"
+    },
+    {
+      "label": "Express replacement fresh Grype scan",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-node22-scratch-proposal\\replacement-fresh-real-grype-scan.json",
+      "expected_sha256": "1e2cef0d2d8d3a3d6631a3e3deefdd242cb3e80befe0590966a1b44e2b29a5d4",
+      "actual_sha256": "1e2cef0d2d8d3a3d6631a3e3deefdd242cb3e80befe0590966a1b44e2b29a5d4",
+      "passed": true,
+      "expected_source": "package snapshot"
+    },
+    {
+      "label": "Express real finding closure",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-node22-scratch-proposal\\replacement-finding-closure.json",
+      "expected_sha256": "670922ca4d74f49c79fcb29b825da8d9a9942b9d4bcc71a427d5d8d2442edbdd",
+      "actual_sha256": "670922ca4d74f49c79fcb29b825da8d9a9942b9d4bcc71a427d5d8d2442edbdd",
+      "passed": true,
+      "expected_source": "package snapshot"
+    },
+    {
+      "label": "Express real-only finding state",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-20261204-01\\real-grype-state-rebuilt-20261204.json",
+      "expected_sha256": "cdf1d8de497e5f674f3467495eb2d52a205141c4623eca3d45e265d598c49f2e",
+      "actual_sha256": "cdf1d8de497e5f674f3467495eb2d52a205141c4623eca3d45e265d598c49f2e",
+      "passed": true,
+      "expected_source": "package snapshot"
+    },
+    {
+      "label": "Express replay snapshot",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\later-advisory-replay-20261204-01\\state.json",
+      "expected_sha256": "4c5dfd742f2186c7c38ba40152296fac4941997102beb645d2f4fac7d48be900",
+      "actual_sha256": "4c5dfd742f2186c7c38ba40152296fac4941997102beb645d2f4fac7d48be900",
+      "passed": true,
+      "expected_source": "package snapshot"
+    },
+    {
+      "label": "Express approved replacement teardown",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-node22-scratch-proposal\\staging-20261204-02\\teardown-verification.json",
+      "expected_sha256": "e8d14ac59e63403f92ea30718ad31f821c297f91bdc8c7d78037667871e67fd4",
+      "actual_sha256": "e8d14ac59e63403f92ea30718ad31f821c297f91bdc8c7d78037667871e67fd4",
+      "passed": true,
+      "expected_source": "package snapshot"
+    },
+    {
+      "label": "Express closure verification",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-node22-scratch-proposal\\replacement-closure-verification.json",
+      "expected_sha256": "ae806817252232321025e746b6a634d45d83691b0a794837ca2cdcd160de40c5",
+      "actual_sha256": "ae806817252232321025e746b6a634d45d83691b0a794837ca2cdcd160de40c5",
+      "passed": true,
+      "expected_source": "package snapshot"
+    },
+    {
+      "label": "Express replacement lifecycle summary",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-node22-scratch-proposal\\replacement-lifecycle-summary.json",
+      "expected_sha256": "7b27b06d518d898dd6be404e7d3f22c5baf9c06eb6a3a7940373a469e444a280",
+      "actual_sha256": "7b27b06d518d898dd6be404e7d3f22c5baf9c06eb6a3a7940373a469e444a280",
+      "passed": true,
+      "expected_source": "package snapshot"
+    },
+    {
+      "label": "Phase 4 monitor demo join",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4-monitor-demo.json",
+      "expected_sha256": "1d9fdfc17860902da726843bee356be2b13d124153625bd9e9635d1f78d4aa4b",
+      "actual_sha256": "1d9fdfc17860902da726843bee356be2b13d124153625bd9e9635d1f78d4aa4b",
+      "passed": true,
+      "expected_source": "package snapshot"
+    },
+    {
+      "label": "Focused regression run record",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-6\\regression-tests-final-20261204.json",
+      "expected_sha256": "60c8b7836f4b1f32097b4bf3f99d08830c2e4b2fd62d98362694a87a78814af8",
+      "actual_sha256": "60c8b7836f4b1f32097b4bf3f99d08830c2e4b2fd62d98362694a87a78814af8",
+      "passed": true,
+      "expected_source": "package snapshot"
+    },
+    {
+      "label": "Focused regression output",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-6\\regression-tests-final-20261204.txt",
+      "expected_sha256": "870cd30f06b4246a2469720aa2dc51495314c6dd516eba18a0c61f070b8a1c97",
+      "actual_sha256": "870cd30f06b4246a2469720aa2dc51495314c6dd516eba18a0c61f070b8a1c97",
+      "passed": true,
+      "expected_source": "package snapshot"
+    },
+    {
+      "label": "Secure CI onboarding source snapshot",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\scripts\\secure_ci_onboard.py",
+      "expected_sha256": "8c9ef698af1f9e8b80166bab606371fa9ac510c033814e1c588f601ef91a156d",
+      "actual_sha256": "8c9ef698af1f9e8b80166bab606371fa9ac510c033814e1c588f601ef91a156d",
+      "passed": true,
+      "expected_source": "package snapshot"
+    },
+    {
+      "label": "Onboarding regression source snapshot",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\tests\\test_secure_ci_onboard.py",
+      "expected_sha256": "095aa6d73d92a8cc889b0f7f4d1fbf9e5e211fe883443d60876998e79cdee108",
+      "actual_sha256": "095aa6d73d92a8cc889b0f7f4d1fbf9e5e211fe883443d60876998e79cdee108",
+      "passed": true,
+      "expected_source": "package snapshot"
+    },
+    {
+      "label": "Package verification diagnostic attempt",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-6\\package-verification-attempt-01.json",
+      "expected_sha256": "bc720350089b192e4eb6e3d536054cf8adba8c3f1fdef9ecd5b3db1f40f09f01",
+      "actual_sha256": "bc720350089b192e4eb6e3d536054cf8adba8c3f1fdef9ecd5b3db1f40f09f01",
+      "passed": true,
+      "expected_source": "package snapshot"
+    },
+    {
+      "label": "Django integrated stage lifecycle",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-2\\django-20261204-09\\staging-run-01\\lifecycle-summary.json",
+      "expected_sha256": "2c8e782e3846e3e45448358f48a6a88611534030fdb128fdc7fab520a1265533",
+      "actual_sha256": "2c8e782e3846e3e45448358f48a6a88611534030fdb128fdc7fab520a1265533",
+      "passed": true,
+      "expected_source": "current evidence record"
+    },
+    {
+      "label": "Django manual stage approval request",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-2\\django-20261204-09\\manual-stage-approval-request.pending.json",
+      "expected_sha256": "1d1b1d0cffd4c96a6d6c70873911f2e2ec35a677875f3e791e3f0f0eef168032",
+      "actual_sha256": "1d1b1d0cffd4c96a6d6c70873911f2e2ec35a677875f3e791e3f0f0eef168032",
+      "passed": true,
+      "expected_source": "current evidence record"
+    },
+    {
+      "label": "Demo evidence join",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\demo-evidence.json",
+      "expected_sha256": "d52bb3a6cf622d2977df909d1bb9638aa0c94c242e2223d17f13bd58c3c1e0e1",
+      "actual_sha256": "d52bb3a6cf622d2977df909d1bb9638aa0c94c242e2223d17f13bd58c3c1e0e1",
+      "passed": true,
+      "expected_source": "current evidence record"
+    },
+    {
+      "label": "Django manual clean-release hold",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-2\\django-20261204-09\\manual-clean-release-hold.json",
+      "expected_sha256": "d42b07633da3360ff55563a50f7a59233b9675179d531f26c44c685aebd385c2",
+      "actual_sha256": "d42b07633da3360ff55563a50f7a59233b9675179d531f26c44c685aebd385c2",
+      "passed": true,
+      "expected_source": "current evidence record"
+    },
+    {
+      "label": "Package verifier diagnostic attempt 02",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-6-package-verification-attempt-02.json",
+      "expected_sha256": "461c69efc45840e8f7260206efe15229de266cf68933840d87c9b37add35b81a",
+      "actual_sha256": "461c69efc45840e8f7260206efe15229de266cf68933840d87c9b37add35b81a",
+      "passed": true,
+      "expected_source": "current diagnostic record"
+    },
+    {
+      "label": "Django patched target Dockerfile",
+      "path": "C:\\Users\\Thiago Micki\\School\\Capstone\\tests\\compose-onboarding\\django\\Dockerfile",
+      "expected_sha256": "7a4186f9856c70dc64d519d1493263d94d3e4a268af6caa3fe46997dfc139be5",
+      "actual_sha256": "7a4186f9856c70dc64d519d1493263d94d3e4a268af6caa3fe46997dfc139be5",
+      "passed": true,
+      "expected_source": "approved request or current evidence record"
+    }
+  ],
+  "phase2_status": "passed_local_scope; hosted_django_actions_not_run",
+  "phase3_planned_cells": 24,
+  "phase3_complete_cells": 3,
+  "phase3_partial_cells": 1,
+  "phase3_unrun_cells": 20,
+  "phase4_real_finding_status": "closed_on_approved_replacement",
+  "phase4_later_advisory": "synthetic replay remains open in a separate snapshot; not a real advisory or Grype detection",
+  "phase4_replacement": "approved exact image staged; fresh real scan 0 matches; affected packages absent; teardown clean",
+  "phase5_status": "unmeasured_no_new_rules_baseline_cohort",
+  "focused_regressions": "43 passed",
+  "holdout_access": "none",
+  "approval_and_image_identity_preflight": "passed for the approved Django integrated stage and Express replacement; Django manual cell was correctly held before Compose on the exact additional-project approval request",
+  "hash_check_count": 49,
+  "evidence_check_count": 21,
+  "generated_at_utc": "2026-12-04T20:50:04.3273414Z",
+  "hash_manifest_note": "Historical pre-patch Django bytes are checked against the preserved Dockerfile.original. Exact release hashes are bound to requests/records; package snapshot files without prior expected digests are pinned by measured SHA-256. Prior package verification reported 95 links, 9 assertions and 20 hashes; this refreshed record includes the new approval, release, closure and teardown chain. Django integrated stage lifecycle and the separate manual-stage approval request were added as current SHA-256 checks; the prior 43 verified rows were reused. The Django manual partial hold and updated demo evidence were hash checked. The package-verifier text-assertion diagnostic is preserved and hash checked."
+}

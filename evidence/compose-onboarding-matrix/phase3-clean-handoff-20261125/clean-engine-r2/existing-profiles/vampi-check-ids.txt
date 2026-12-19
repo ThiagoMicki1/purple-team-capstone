@@ -1,0 +1,464 @@
+{
+  "app_id": "vampi-a5b34ab3e735bc70",
+  "app_image": "purple-team/vampi-sqli-safe:f16052dce83f",
+  "app_image_expected_id": "sha256:02969bf9de186e73b80c882e716440c14039b8f8558b1c4834ab32c9605e6873",
+  "app_profile": "vampi",
+  "app_source_revision": "f16052dce83f05847133ec98f01c5193a41de7d8",
+  "app_url": null,
+  "blocking_enabled": false,
+  "blocking_readiness": "not_assessed",
+  "catalog_response": null,
+  "ci": "workflow_installed",
+  "ci_checkout_verified": false,
+  "cleanup": {
+    "containers_remaining": [],
+    "expected_volumes": [
+      "purple-3192c2c8304e_ids-state"
+    ],
+    "networks_remaining": [],
+    "passed": true,
+    "project": "purple-3192c2c8304e",
+    "volumes_before_teardown": [
+      "purple-3192c2c8304e_ids-state"
+    ],
+    "volumes_remaining": []
+  },
+  "compose_sha256": "a5b34ab3e735bc70dfb6d9a6136ccb6ac4a1d30161e1c49d6c4299a4363f51e5",
+  "coverage": {
+    "categories": {
+      "broken_access_control": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "credential_stuffing": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "csrf": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "os_command_injection": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "path_traversal": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "sqli": {
+        "check": "check --ids verifies decoded app input, selected model, and redaction",
+        "enforcement": "monitor_only",
+        "missing_prerequisites": [],
+        "routes": [
+          "/users/v1/"
+        ],
+        "signal": "GET /users/v1/{username}; frozen router decodes one path segment, caps at 2,048 UTF-8 bytes",
+        "status": "configured"
+      },
+      "ssrf": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "unsafe_deserialization": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "unsafe_file_uploads": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "xss": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      }
+    },
+    "detectors": {
+      "sqli_router": "profile-router-sqli-v2; Juice Shop query selects B, VAmPI username path selects A, WordPress JSON title selects B; no-value requests fall back to A when request context exists"
+    },
+    "per_route": [
+      {
+        "alert_basis": "decoded username path segment",
+        "can_alert": [
+          "sqli"
+        ],
+        "input": "path segment username",
+        "inspectable": [
+          "method",
+          "route",
+          "path:username"
+        ],
+        "method": "GET",
+        "mode": "monitor_only",
+        "needs_app_integration": [],
+        "route": "/users/v1/{username}"
+      }
+    ],
+    "telemetry_redaction": "No raw values, query strings, bodies, credentials, cookies, or client addresses are logged or retained."
+  },
+  "defensive_checks": "not_provided",
+  "defensive_image": null,
+  "detector_decision_summary": [
+    {
+      "app_id": "vampi-a5b34ab3e735bc70",
+      "body_utf8_bytes": null,
+      "correlation_id": null,
+      "disposition": "monitor_only",
+      "event": "decision",
+      "input_bytes": 5,
+      "input_profile": "vampi_username_path",
+      "model_version": "v1-17914f353edfc958",
+      "models_scored": 1,
+      "reason": null,
+      "request_id": "f901ee79f6d2f4d6d4e20da0410c970e",
+      "route": "/users/v1/",
+      "router_version": "profile-router-sqli-v2",
+      "score": 0.02898366865374404,
+      "selected_model": "A",
+      "signal_profile": null,
+      "source": "offline_model",
+      "target_utf8_bytes": 15,
+      "threshold": 0.20708153611682614
+    },
+    {
+      "app_id": "vampi-a5b34ab3e735bc70",
+      "body_utf8_bytes": null,
+      "correlation_id": null,
+      "disposition": "monitor_only",
+      "event": "decision",
+      "input_bytes": 5,
+      "input_profile": "vampi_username_path",
+      "model_version": "v1-17914f353edfc958",
+      "models_scored": 1,
+      "reason": null,
+      "request_id": "e75c4eeaed62be7d8d9b329310cfca14",
+      "route": "/users/v1/",
+      "router_version": "profile-router-sqli-v2",
+      "score": 0.04816234101129867,
+      "selected_model": "A",
+      "signal_profile": null,
+      "source": "offline_model",
+      "target_utf8_bytes": 17,
+      "threshold": 0.20708153611682614
+    },
+    {
+      "app_id": "vampi-a5b34ab3e735bc70",
+      "body_utf8_bytes": null,
+      "correlation_id": null,
+      "disposition": "monitor_only",
+      "event": "decision",
+      "input_bytes": 8,
+      "input_profile": "vampi_username_path",
+      "model_version": "v1-17914f353edfc958",
+      "models_scored": 1,
+      "reason": null,
+      "request_id": "2df27490cab7fb370bd4184bb8c25ce2",
+      "route": "/users/v1/",
+      "router_version": "profile-router-sqli-v2",
+      "score": 0.06710701824383737,
+      "selected_model": "A",
+      "signal_profile": null,
+      "source": "offline_model",
+      "target_utf8_bytes": 20,
+      "threshold": 0.20708153611682614
+    },
+    {
+      "app_id": "vampi-a5b34ab3e735bc70",
+      "body_utf8_bytes": null,
+      "correlation_id": null,
+      "disposition": "monitor_only",
+      "event": "decision",
+      "input_bytes": 6,
+      "input_profile": "vampi_username_path",
+      "model_version": "v1-17914f353edfc958",
+      "models_scored": 1,
+      "reason": null,
+      "request_id": "b512bd00f3c1bbf85a91b6c422c95cd5",
+      "route": "/users/v1/",
+      "router_version": "profile-router-sqli-v2",
+      "score": 0.029209754776175018,
+      "selected_model": "A",
+      "signal_profile": null,
+      "source": "offline_model",
+      "target_utf8_bytes": 20,
+      "threshold": 0.20708153611682614
+    },
+    {
+      "app_id": "vampi-a5b34ab3e735bc70",
+      "body_utf8_bytes": null,
+      "correlation_id": null,
+      "disposition": "monitor_only",
+      "event": "decision",
+      "input_bytes": 12,
+      "input_profile": "vampi_username_path",
+      "model_version": "v1-17914f353edfc958",
+      "models_scored": 1,
+      "reason": null,
+      "request_id": "7aac4bdb30cdc94e2d320e643d15a323",
+      "route": "/users/v1/",
+      "router_version": "profile-router-sqli-v2",
+      "score": 0.03134949210931571,
+      "selected_model": "A",
+      "signal_profile": null,
+      "source": "offline_model",
+      "target_utf8_bytes": 22,
+      "threshold": 0.20708153611682614
+    },
+    {
+      "app_id": "vampi-a5b34ab3e735bc70",
+      "body_utf8_bytes": null,
+      "correlation_id": null,
+      "disposition": "monitor_only",
+      "event": "decision",
+      "input_bytes": 2048,
+      "input_profile": "vampi_username_path",
+      "model_version": "v1-17914f353edfc958",
+      "models_scored": 1,
+      "reason": null,
+      "request_id": "d84f3ef52b17dbd37774219c0cbaf9d7",
+      "route": "/users/v1/",
+      "router_version": "profile-router-sqli-v2",
+      "score": 0.0985643321099823,
+      "selected_model": "A",
+      "signal_profile": null,
+      "source": "offline_model",
+      "target_utf8_bytes": 2418,
+      "threshold": 0.20708153611682614
+    },
+    {
+      "app_id": "vampi-a5b34ab3e735bc70",
+      "body_utf8_bytes": null,
+      "correlation_id": null,
+      "disposition": "monitor_only",
+      "event": "decision",
+      "input_bytes": 0,
+      "input_profile": "vampi_username_path",
+      "model_version": "v1-17914f353edfc958",
+      "models_scored": 1,
+      "reason": null,
+      "request_id": "bf9d6892aa7d3883f815248e48a44b27",
+      "route": "/users/v1/",
+      "router_version": "profile-router-sqli-v2",
+      "score": 0.008909984983634675,
+      "selected_model": "A",
+      "signal_profile": null,
+      "source": "offline_model",
+      "target_utf8_bytes": 10,
+      "threshold": 0.20708153611682614
+    }
+  ],
+  "detector_image_id": "sha256:731c3da16331e201f3d72c6a13685fb181376640c0ed4897a665d97edb9d51de",
+  "detector_startup_identity": {
+    "event": "frozen_sqli_router_ready",
+    "models": {
+      "A": {
+        "model_sha256": "05a49b0bf0c70fa289b976010aa61b1c9ddf0902eb485c852f37dd229f5c2828",
+        "threshold": 0.20708153611682614,
+        "vectorizer_sha256": "bd9ec5824b779b263e4b6ac17891ef64e9b43a86063abc1c04a8fffe145180cd",
+        "version": "v1-17914f353edfc958"
+      },
+      "B": {
+        "contract_sha256": "82a450fde161f3f86dbda103eb0839ef75fafea1dcd99084b6d29fc0e0a1b0f3",
+        "fingerprint": "b6a234a6bab4b2b10c99a1f814a91e92e014c594eec6a2d24bece5c497421804",
+        "model_sha256": "e8f8e610ae56f9d9169b1a8bff582ec9c22bf27738e0659408a3716839d76f76",
+        "threshold": 0.35786529154200997,
+        "vectorizer_sha256": "daf8b2330557e9ca4feb28a340417626bc4c9394f0b4474891ec28c7fce184cb",
+        "version": "sqli-superviz26-char-superviz26-v1-dev"
+      }
+    },
+    "raw_values_logged": false,
+    "router_code_sha256": "e6230660fbd881cac4030f559356556e811630c71ce387de10ef3e0150973d6a",
+    "router_sha256": "96153eb4570091d8ca8de05e0c721dc35770ecdd91ecafd6e16f9e2d895beac5",
+    "router_version": "profile-router-sqli-v2",
+    "selected_model_by_profile": {
+      "juice_shop_query": "B",
+      "vampi_username_path": "A",
+      "wordpress_json_title": "B"
+    }
+  },
+  "environment": "isolated-lab",
+  "expected_image_id": "sha256:02969bf9de186e73b80c882e716440c14039b8f8558b1c4834ab32c9605e6873",
+  "health": "/",
+  "http_status": 200,
+  "image_id_verified": true,
+  "input_handoff": {
+    "cleanup": null,
+    "decisions": [
+      {
+        "case": "ordinary",
+        "flagged": false,
+        "http_status": 200,
+        "input_bytes": 5,
+        "model_version": "v1-17914f353edfc958",
+        "models_scored": 1,
+        "no_score": false,
+        "request_id": "f901ee79f6d2f4d6d4e20da0410c970e",
+        "selected_model": "A"
+      },
+      {
+        "case": "percent_encoded",
+        "flagged": false,
+        "http_status": 200,
+        "input_bytes": 5,
+        "model_version": "v1-17914f353edfc958",
+        "models_scored": 1,
+        "no_score": false,
+        "request_id": "e75c4eeaed62be7d8d9b329310cfca14",
+        "selected_model": "A"
+      },
+      {
+        "case": "apostrophe",
+        "flagged": false,
+        "http_status": 404,
+        "input_bytes": 8,
+        "model_version": "v1-17914f353edfc958",
+        "models_scored": 1,
+        "no_score": false,
+        "request_id": "2df27490cab7fb370bd4184bb8c25ce2",
+        "selected_model": "A"
+      },
+      {
+        "case": "unicode",
+        "flagged": false,
+        "http_status": 404,
+        "input_bytes": 6,
+        "model_version": "v1-17914f353edfc958",
+        "models_scored": 1,
+        "no_score": false,
+        "request_id": "b512bd00f3c1bbf85a91b6c422c95cd5",
+        "selected_model": "A"
+      },
+      {
+        "case": "technical",
+        "flagged": false,
+        "http_status": 404,
+        "input_bytes": 12,
+        "model_version": "v1-17914f353edfc958",
+        "models_scored": 1,
+        "no_score": false,
+        "request_id": "7aac4bdb30cdc94e2d320e643d15a323",
+        "selected_model": "A"
+      },
+      {
+        "case": "long",
+        "flagged": false,
+        "http_status": 404,
+        "input_bytes": 2048,
+        "model_version": "v1-17914f353edfc958",
+        "models_scored": 1,
+        "no_score": false,
+        "request_id": "d84f3ef52b17dbd37774219c0cbaf9d7",
+        "selected_model": "A"
+      },
+      {
+        "case": "empty",
+        "flagged": false,
+        "http_status": 404,
+        "input_bytes": 0,
+        "model_version": "v1-17914f353edfc958",
+        "models_scored": 1,
+        "no_score": true,
+        "request_id": "bf9d6892aa7d3883f815248e48a44b27",
+        "selected_model": "A"
+      },
+      {
+        "case": "missing",
+        "http_status": 200,
+        "models_scored": 0,
+        "no_score": true,
+        "selected_model": null
+      }
+    ],
+    "profile": "vampi",
+    "raw_values_in_scoring_logs": false,
+    "status": "PASS"
+  },
+  "isolated_bridges": [
+    "edge",
+    "origin"
+  ],
+  "isolated_startup": true,
+  "live_status": "prelaunch",
+  "monitoring_mode": "offline_model",
+  "monitoring_readiness": "ready",
+  "passed": true,
+  "port": 5000,
+  "proxy_access": true,
+  "revision": "bd17075b74a368ccf7ef3304596761de0193b6db",
+  "running_image_id": "sha256:02969bf9de186e73b80c882e716440c14039b8f8558b1c4834ab32c9605e6873",
+  "runtime_images": {
+    "probe": {
+      "image_id": "sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177",
+      "reference": "purple-team/local/python-pinned:05a994d2344e"
+    },
+    "proxy": {
+      "image_id": "sha256:0dcc88822d45581e65ae329f8be769762bf628d3b2bb7d2a077d4aa5c98b30e3",
+      "reference": "purple-team/local/nginx-pinned:0dcc88822d45"
+    }
+  },
+  "service": "vampi",
+  "teardown": true
+}

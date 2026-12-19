@@ -1,0 +1,22 @@
+{
+  "signal_category": "xss",
+  "incident_status": "open",
+  "finding_id": "PT-XSS-001",
+  "correlation_id": "9aacb0d1b158494db1fee6e2d7b380b7",
+  "classification": [
+    "xss"
+  ],
+  "incident_id": "43d3d17254cc4dfebf93d1a61e943014",
+  "target_utf8_bytes": 225,
+  "threshold": 0.7574261506846934,
+  "signal_profile": "xss_search",
+  "route": "/#/search",
+  "vectorizer_sha256": "ef172c210a8bd8b178c7c90342565edeaa9462a9682bf92ea2e12d32822ba7ed",
+  "status": "PASS",
+  "source": "approved_offline_fixture",
+  "model_version": "p5-xss-decoded-q-char-v1-20261124",
+  "model_sha256": "700aec00d810ccdc9b6e7790566d91076c161ced1715033c088af244dcb31ef5",
+  "raw_values_logged": false,
+  "score": 0.9894518339967318,
+  "model_fingerprint": "86664e7f60734b0d4e4bb1084ad9b7c8242bacc68c995f684febb399c3bedff5"
+}

@@ -1,0 +1,82 @@
+{
+  "acceptance": {
+    "benign_controls": 100,
+    "maximum_false_alerts": 1,
+    "minimum_detections": 114,
+    "minimum_positive_group_recall": 0.8,
+    "positives": 120
+  },
+  "algorithm": "character TF-IDF (2,5), min_df=2, max_features=100000, sublinear_tf; logistic regression C=1, liblinear, no class weights",
+  "candidate": "dedicated_decoded_c1",
+  "candidate_selection": "development-evaluation group used to choose among frozen candidates; no final data read",
+  "candidate_version": "p5-xss-decoded-q-char-v1-20261124",
+  "failed_final_row_and_template_groups_excluded": 2,
+  "final_allocation": {
+    "benign_source_derived": {
+      "apostrophe_text": 8,
+      "near_limit_prose": 8,
+      "ordinary_text": 8,
+      "technical_text": 18,
+      "unicode_text": 8
+    },
+    "benign_synthetic": {
+      "apostrophe_text": 8,
+      "documentation_snippet": 8,
+      "near_limit_prose": 8,
+      "ordinary_text": 8,
+      "technical_terms": 10,
+      "unicode_text": 8
+    },
+    "positive_pattern_families": {
+      "encoded_or_obfuscated": 24,
+      "event_handler": 24,
+      "javascript_uri": 24,
+      "markup_or_script": 24,
+      "other_malicious": 24
+    },
+    "technical_text_cohort": {
+      "source_derived": 18,
+      "synthetic_documentation": 8,
+      "synthetic_terms": 10,
+      "total": 36
+    }
+  },
+  "final_fixture_sha256": "8030d9980754b4adeec811a37343d4bd91e008bb49c3d1ada3bb56fe59250ff3",
+  "final_manifest_sha256": "9278a6601a46c2c8ce08806da3ef7c296b6186996ccfb33aa00977d5b79af88e",
+  "final_scoring_performed": false,
+  "input_contract": {
+    "body": "empty",
+    "empty_value_scored": true,
+    "method": "GET",
+    "missing_nonstring_overlimit": "no score; counted as a miss for positive records",
+    "model_feature": "decoded q only",
+    "parameter": "q decoded once from the signed target",
+    "path": "/search",
+    "profile": "Juice Shop xss_search",
+    "target_utf8_cap": 2048
+  },
+  "labeled_rows_sent_to_app_or_proxy": false,
+  "model_sha256": "700aec00d810ccdc9b6e7790566d91076c161ced1715033c088af244dcb31ef5",
+  "original_capstone_holdouts_opened": false,
+  "protocol": "phase5-xss-final-freeze/v1",
+  "raw_values_logged": false,
+  "sealed": true,
+  "source": {
+    "dataset": "XSSDataSets/Payloads.csv",
+    "dataset_sha256": "e2066cf19015c5169330487bd86f0803042b3fe0da287ac39798852d52fab5cb",
+    "license": "MIT",
+    "license_sha256": "d25f0796d0e5586618091edd9e29e61a5f65f4dc9b68424211a5065992ad00b1",
+    "repo": "fmereani/Cross-Site-Scripting-XSS",
+    "revision": "17241cafedba2833d8206934c06fcaa0184289e5",
+    "source_label_semantics": "repository Malicious/Benign labels; cited methodology says manually labeled; no row-level app result"
+  },
+  "split_manifest_sha256": "9278a6601a46c2c8ce08806da3ef7c296b6186996ccfb33aa00977d5b79af88e",
+  "threshold": 0.7574261506846934,
+  "threshold_selection": {
+    "maximum_false_positive_rate": 0.01,
+    "minimum_overall_recall": 0.98,
+    "minimum_positive_group_recall": 0.9,
+    "split": "grouped calibration only"
+  },
+  "vectorizer_sha256": "ef172c210a8bd8b178c7c90342565edeaa9462a9682bf92ea2e12d32822ba7ed"
+}

@@ -1,0 +1,2723 @@
+{
+  "freeze_sha256": "4bbf13b8a35dbae923fe1da6d08be18b9bfdedc83605b488caf2eec406d09641",
+  "gates": {
+    "all_positive_groups_with_20_or_more_recall_at_least_80_percent": true,
+    "detections_at_least_114_of_120": true,
+    "false_alerts_at_most_1_of_100": false
+  },
+  "labeled_rows_sent_to_app_or_proxy": false,
+  "latency_ms": {
+    "max": 4.328323,
+    "median": 0.9831764999999999,
+    "p95": 2.912835
+  },
+  "manifest_sha256": "1412fda61781aa9cb8d7d33390f5f3a4a0ddefcf71a4d72fa7e5c62a63dcd0a0",
+  "model_sha256": "05a49b0bf0c70fa289b976010aa61b1c9ddf0902eb485c852f37dd229f5c2828",
+  "model_version": "p5-xss-baseline-calibrated-20261124-v1",
+  "overall": {
+    "accuracy": 0.8409090909090909,
+    "benign": 100,
+    "detections": 120,
+    "f1": 0.8727272727272727,
+    "false_alerts": 35,
+    "false_positive_rate": 0.35,
+    "false_positive_rate_wilson_95": [
+      0.26364248243097527,
+      0.44745556703112027
+    ],
+    "fn": 0,
+    "fp": 35,
+    "misses": 0,
+    "no_score_positives": 0,
+    "no_score_total": 0,
+    "positives": 120,
+    "precision": 0.7741935483870968,
+    "precision_wilson_95": [
+      0.7022033100831999,
+      0.8329214654702091
+    ],
+    "recall": 1.0,
+    "recall_wilson_95": [
+      0.9689808335812966,
+      1.0
+    ],
+    "rows": 220,
+    "tn": 65,
+    "tp": 120
+  },
+  "pattern_family_metrics": {
+    "apostrophe_text": {
+      "accuracy": 0.8,
+      "benign": 20,
+      "detections": 0,
+      "f1": 0.0,
+      "false_alerts": 4,
+      "false_positive_rate": 0.2,
+      "false_positive_rate_wilson_95": [
+        0.08065766257979806,
+        0.41601743225189364
+      ],
+      "fn": 0,
+      "fp": 4,
+      "misses": 0,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 0,
+      "precision": 0.0,
+      "precision_wilson_95": [
+        0.0,
+        0.4898908364545973
+      ],
+      "recall": 0.0,
+      "recall_wilson_95": null,
+      "rows": 20,
+      "tn": 16,
+      "tp": 0
+    },
+    "encoded_or_obfuscated": {
+      "accuracy": 1.0,
+      "benign": 0,
+      "detections": 24,
+      "f1": 1.0,
+      "false_alerts": 0,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_wilson_95": null,
+      "fn": 0,
+      "fp": 0,
+      "misses": 0,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 24,
+      "precision": 1.0,
+      "precision_wilson_95": [
+        0.8620237953250198,
+        1.0
+      ],
+      "recall": 1.0,
+      "recall_wilson_95": [
+        0.8620237953250198,
+        1.0
+      ],
+      "rows": 24,
+      "tn": 0,
+      "tp": 24
+    },
+    "event_handler": {
+      "accuracy": 1.0,
+      "benign": 0,
+      "detections": 24,
+      "f1": 1.0,
+      "false_alerts": 0,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_wilson_95": null,
+      "fn": 0,
+      "fp": 0,
+      "misses": 0,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 24,
+      "precision": 1.0,
+      "precision_wilson_95": [
+        0.8620237953250198,
+        1.0
+      ],
+      "recall": 1.0,
+      "recall_wilson_95": [
+        0.8620237953250198,
+        1.0
+      ],
+      "rows": 24,
+      "tn": 0,
+      "tp": 24
+    },
+    "javascript_uri": {
+      "accuracy": 1.0,
+      "benign": 0,
+      "detections": 24,
+      "f1": 1.0,
+      "false_alerts": 0,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_wilson_95": null,
+      "fn": 0,
+      "fp": 0,
+      "misses": 0,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 24,
+      "precision": 1.0,
+      "precision_wilson_95": [
+        0.8620237953250198,
+        1.0
+      ],
+      "recall": 1.0,
+      "recall_wilson_95": [
+        0.8620237953250198,
+        1.0
+      ],
+      "rows": 24,
+      "tn": 0,
+      "tp": 24
+    },
+    "markup_or_script": {
+      "accuracy": 1.0,
+      "benign": 0,
+      "detections": 24,
+      "f1": 1.0,
+      "false_alerts": 0,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_wilson_95": null,
+      "fn": 0,
+      "fp": 0,
+      "misses": 0,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 24,
+      "precision": 1.0,
+      "precision_wilson_95": [
+        0.8620237953250198,
+        1.0
+      ],
+      "recall": 1.0,
+      "recall_wilson_95": [
+        0.8620237953250198,
+        1.0
+      ],
+      "rows": 24,
+      "tn": 0,
+      "tp": 24
+    },
+    "near_limit_prose": {
+      "accuracy": 0.85,
+      "benign": 20,
+      "detections": 0,
+      "f1": 0.0,
+      "false_alerts": 3,
+      "false_positive_rate": 0.15,
+      "false_positive_rate_wilson_95": [
+        0.052368745896216595,
+        0.36041886474075696
+      ],
+      "fn": 0,
+      "fp": 3,
+      "misses": 0,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 0,
+      "precision": 0.0,
+      "precision_wilson_95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "recall": 0.0,
+      "recall_wilson_95": null,
+      "rows": 20,
+      "tn": 17,
+      "tp": 0
+    },
+    "ordinary_text": {
+      "accuracy": 0.85,
+      "benign": 20,
+      "detections": 0,
+      "f1": 0.0,
+      "false_alerts": 3,
+      "false_positive_rate": 0.15,
+      "false_positive_rate_wilson_95": [
+        0.052368745896216595,
+        0.36041886474075696
+      ],
+      "fn": 0,
+      "fp": 3,
+      "misses": 0,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 0,
+      "precision": 0.0,
+      "precision_wilson_95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "recall": 0.0,
+      "recall_wilson_95": null,
+      "rows": 20,
+      "tn": 17,
+      "tp": 0
+    },
+    "other_malicious": {
+      "accuracy": 1.0,
+      "benign": 0,
+      "detections": 24,
+      "f1": 1.0,
+      "false_alerts": 0,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_wilson_95": null,
+      "fn": 0,
+      "fp": 0,
+      "misses": 0,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 24,
+      "precision": 1.0,
+      "precision_wilson_95": [
+        0.8620237953250198,
+        1.0
+      ],
+      "recall": 1.0,
+      "recall_wilson_95": [
+        0.8620237953250198,
+        1.0
+      ],
+      "rows": 24,
+      "tn": 0,
+      "tp": 24
+    },
+    "technical_text": {
+      "accuracy": 0.0,
+      "benign": 20,
+      "detections": 0,
+      "f1": 0.0,
+      "false_alerts": 20,
+      "false_positive_rate": 1.0,
+      "false_positive_rate_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "fn": 0,
+      "fp": 20,
+      "misses": 0,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 0,
+      "precision": 0.0,
+      "precision_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "recall": 0.0,
+      "recall_wilson_95": null,
+      "rows": 20,
+      "tn": 0,
+      "tp": 0
+    },
+    "unicode_text": {
+      "accuracy": 0.75,
+      "benign": 20,
+      "detections": 0,
+      "f1": 0.0,
+      "false_alerts": 5,
+      "false_positive_rate": 0.25,
+      "false_positive_rate_wilson_95": [
+        0.11186170140766569,
+        0.468700877618744
+      ],
+      "fn": 0,
+      "fp": 5,
+      "misses": 0,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 0,
+      "precision": 0.0,
+      "precision_wilson_95": [
+        0.0,
+        0.43448246478317476
+      ],
+      "recall": 0.0,
+      "recall_wilson_95": null,
+      "rows": 20,
+      "tn": 15,
+      "tp": 0
+    }
+  },
+  "per_profile": {
+    "xss_search": {
+      "accuracy": 0.8409090909090909,
+      "benign": 100,
+      "detections": 120,
+      "f1": 0.8727272727272727,
+      "false_alerts": 35,
+      "false_positive_rate": 0.35,
+      "false_positive_rate_wilson_95": [
+        0.26364248243097527,
+        0.44745556703112027
+      ],
+      "fn": 0,
+      "fp": 35,
+      "misses": 0,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 120,
+      "precision": 0.7741935483870968,
+      "precision_wilson_95": [
+        0.7022033100831999,
+        0.8329214654702091
+      ],
+      "recall": 1.0,
+      "recall_wilson_95": [
+        0.9689808335812966,
+        1.0
+      ],
+      "rows": 220,
+      "tn": 65,
+      "tp": 120
+    }
+  },
+  "per_record_redacted_scores": [
+    {
+      "detected": true,
+      "group": "encoded_or_obfuscated",
+      "label": "xss",
+      "latency_ms": 4.328323,
+      "no_score": false,
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "4a1c3137dfd90abb5ef4825b",
+      "score": 0.4919887991818475
+    },
+    {
+      "detected": true,
+      "group": "encoded_or_obfuscated",
+      "label": "xss",
+      "latency_ms": 2.13541,
+      "no_score": false,
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "3859eb1f548e4312789be0c6",
+      "score": 0.9203406230325311
+    },
+    {
+      "detected": true,
+      "group": "encoded_or_obfuscated",
+      "label": "xss",
+      "latency_ms": 0.960302,
+      "no_score": false,
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "572fde62d1317cc28f6c7e0a",
+      "score": 0.9243785452553662
+    },
+    {
+      "detected": true,
+      "group": "encoded_or_obfuscated",
+      "label": "xss",
+      "latency_ms": 0.81614,
+      "no_score": false,
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "e49288facecec2dcbd817ab3",
+      "score": 0.9753949208094305
+    },
+    {
+      "detected": true,
+      "group": "encoded_or_obfuscated",
+      "label": "xss",
+      "latency_ms": 0.957753,
+      "no_score": false,
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "af6da0e25bd5fe510afd71a3",
+      "score": 0.9452152570249946
+    },
+    {
+      "detected": true,
+      "group": "encoded_or_obfuscated",
+      "label": "xss",
+      "latency_ms": 1.384384,
+      "no_score": false,
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "caa08d4c7aafa8df2b77233e",
+      "score": 0.9193793520972497
+    },
+    {
+      "detected": true,
+      "group": "encoded_or_obfuscated",
+      "label": "xss",
+      "latency_ms": 1.00831,
+      "no_score": false,
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "0230228eef8f34ddccff2944",
+      "score": 0.8466318139760393
+    },
+    {
+      "detected": true,
+      "group": "encoded_or_obfuscated",
+      "label": "xss",
+      "latency_ms": 0.883382,
+      "no_score": false,
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "4e42c02803fac8ec972295cd",
+      "score": 0.9621274623331684
+    },
+    {
+      "detected": true,
+      "group": "encoded_or_obfuscated",
+      "label": "xss",
+      "latency_ms": 1.197988,
+      "no_score": false,
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "80347264b3b5fd8703496bde",
+      "score": 0.960977432584035
+    },
+    {
+      "detected": true,
+      "group": "encoded_or_obfuscated",
+      "label": "xss",
+      "latency_ms": 0.908974,
+      "no_score": false,
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "15383f8ea68ffecb037ee1e2",
+      "score": 0.810220951710845
+    },
+    {
+      "detected": true,
+      "group": "encoded_or_obfuscated",
+      "label": "xss",
+      "latency_ms": 1.091642,
+      "no_score": false,
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "04a4cfc3d41d6e17bbaf7de0",
+      "score": 0.9827801074861159
+    },
+    {
+      "detected": true,
+      "group": "encoded_or_obfuscated",
+      "label": "xss",
+      "latency_ms": 0.903464,
+      "no_score": false,
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "c15b1c6143baf84e08ac3897",
+      "score": 0.9715380866181491
+    },
+    {
+      "detected": true,
+      "group": "encoded_or_obfuscated",
+      "label": "xss",
+      "latency_ms": 0.949025,
+      "no_score": false,
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "d066a32468655a4713dcee64",
+      "score": 0.9728095776889414
+    },
+    {
+      "detected": true,
+      "group": "encoded_or_obfuscated",
+      "label": "xss",
+      "latency_ms": 0.934473,
+      "no_score": false,
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "a7092e190346b52d1d7d659e",
+      "score": 0.9846664067168305
+    },
+    {
+      "detected": true,
+      "group": "encoded_or_obfuscated",
+      "label": "xss",
+      "latency_ms": 1.074768,
+      "no_score": false,
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "665d894ae9c7424d2c3c3777",
+      "score": 0.9344907027355255
+    },
+    {
+      "detected": true,
+      "group": "encoded_or_obfuscated",
+      "label": "xss",
+      "latency_ms": 0.910981,
+      "no_score": false,
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "61b613b415f4688b32d71d45",
+      "score": 0.8463751817005843
+    },
+    {
+      "detected": true,
+      "group": "encoded_or_obfuscated",
+      "label": "xss",
+      "latency_ms": 1.038723,
+      "no_score": false,
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "1f18baa17bb5789f5439a34f",
+      "score": 0.9722204158648009
+    },
+    {
+      "detected": true,
+      "group": "encoded_or_obfuscated",
+      "label": "xss",
+      "latency_ms": 1.690013,
+      "no_score": false,
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "0ea2d25e082cbf7712b8077c",
+      "score": 0.9494890597893045
+    },
+    {
+      "detected": true,
+      "group": "encoded_or_obfuscated",
+      "label": "xss",
+      "latency_ms": 1.215102,
+      "no_score": false,
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "ec03fa2deb6cff3ee95ac860",
+      "score": 0.5260395147660507
+    },
+    {
+      "detected": true,
+      "group": "encoded_or_obfuscated",
+      "label": "xss",
+      "latency_ms": 0.979424,
+      "no_score": false,
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "537b27e369aa790f8b5d66dd",
+      "score": 0.961028254066906
+    },
+    {
+      "detected": true,
+      "group": "encoded_or_obfuscated",
+      "label": "xss",
+      "latency_ms": 1.243849,
+      "no_score": false,
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "fc1f96272753dec4d8a17780",
+      "score": 0.827327880158577
+    },
+    {
+      "detected": true,
+      "group": "encoded_or_obfuscated",
+      "label": "xss",
+      "latency_ms": 0.870911,
+      "no_score": false,
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "59f78db0e7b825324469c17d",
+      "score": 0.9782334777008063
+    },
+    {
+      "detected": true,
+      "group": "encoded_or_obfuscated",
+      "label": "xss",
+      "latency_ms": 1.041472,
+      "no_score": false,
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "a4b90e6ad38979faa0f53635",
+      "score": 0.9760285442857662
+    },
+    {
+      "detected": true,
+      "group": "encoded_or_obfuscated",
+      "label": "xss",
+      "latency_ms": 1.091591,
+      "no_score": false,
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "1c29d133c7c3d4d28e60591d",
+      "score": 0.9188685208389522
+    },
+    {
+      "detected": true,
+      "group": "event_handler",
+      "label": "xss",
+      "latency_ms": 1.242878,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "0e4a9de953ad12ce153c359f",
+      "score": 0.20154030930872144
+    },
+    {
+      "detected": true,
+      "group": "event_handler",
+      "label": "xss",
+      "latency_ms": 1.147206,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "3307830ac73e8443d7f1a4aa",
+      "score": 0.7273351201816057
+    },
+    {
+      "detected": true,
+      "group": "event_handler",
+      "label": "xss",
+      "latency_ms": 1.18823,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "de705e14e53c107853c9939c",
+      "score": 0.9982301554102236
+    },
+    {
+      "detected": true,
+      "group": "event_handler",
+      "label": "xss",
+      "latency_ms": 1.076215,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "f5875ae6f3903d67508df4f8",
+      "score": 0.9525930965649516
+    },
+    {
+      "detected": true,
+      "group": "event_handler",
+      "label": "xss",
+      "latency_ms": 1.008115,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "6a18210eb76486ba2b5174c8",
+      "score": 0.8303947999546077
+    },
+    {
+      "detected": true,
+      "group": "event_handler",
+      "label": "xss",
+      "latency_ms": 1.024398,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "0c3e5884c88a9cc9ce8a9fab",
+      "score": 0.894339928087787
+    },
+    {
+      "detected": true,
+      "group": "event_handler",
+      "label": "xss",
+      "latency_ms": 1.048481,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "8bf4078121c13ae25c9133c6",
+      "score": 0.53233200478867
+    },
+    {
+      "detected": true,
+      "group": "event_handler",
+      "label": "xss",
+      "latency_ms": 1.009765,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "cb6a98215352a7c7cc521d31",
+      "score": 0.9417403207878181
+    },
+    {
+      "detected": true,
+      "group": "event_handler",
+      "label": "xss",
+      "latency_ms": 1.354069,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "b0dd3bb8136145d7f34f0c7a",
+      "score": 0.9304494144498262
+    },
+    {
+      "detected": true,
+      "group": "event_handler",
+      "label": "xss",
+      "latency_ms": 1.083015,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "bd0e9b4382b91ebfa081ea2f",
+      "score": 0.7719053999183509
+    },
+    {
+      "detected": true,
+      "group": "event_handler",
+      "label": "xss",
+      "latency_ms": 0.928112,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "5e2ce4ae1c55e95d89b887eb",
+      "score": 0.8775697597364731
+    },
+    {
+      "detected": true,
+      "group": "event_handler",
+      "label": "xss",
+      "latency_ms": 0.996606,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "f9682deabb70d3609e708937",
+      "score": 0.8894682713754312
+    },
+    {
+      "detected": true,
+      "group": "event_handler",
+      "label": "xss",
+      "latency_ms": 0.958456,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "648c27acff0c4cd92bafcb9c",
+      "score": 0.8816057822098095
+    },
+    {
+      "detected": true,
+      "group": "event_handler",
+      "label": "xss",
+      "latency_ms": 0.831286,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "9f128d9e44a46760bb900120",
+      "score": 0.6056944140637356
+    },
+    {
+      "detected": true,
+      "group": "event_handler",
+      "label": "xss",
+      "latency_ms": 1.161411,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "0c689b5366b76d7f91d4e313",
+      "score": 0.8438593533901116
+    },
+    {
+      "detected": true,
+      "group": "event_handler",
+      "label": "xss",
+      "latency_ms": 0.81373,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "f3ec0a5184dcead65fdde0d8",
+      "score": 0.9732483570455206
+    },
+    {
+      "detected": true,
+      "group": "event_handler",
+      "label": "xss",
+      "latency_ms": 0.899637,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "74bf990c9e4c9650e9e9cdd2",
+      "score": 0.993911791160335
+    },
+    {
+      "detected": true,
+      "group": "event_handler",
+      "label": "xss",
+      "latency_ms": 0.861115,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "c264fe8b8f181731ab8b3d85",
+      "score": 0.9623059024713625
+    },
+    {
+      "detected": true,
+      "group": "event_handler",
+      "label": "xss",
+      "latency_ms": 0.960941,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "7e38f9ff9f7e529db0d07e18",
+      "score": 0.9228410403740951
+    },
+    {
+      "detected": true,
+      "group": "event_handler",
+      "label": "xss",
+      "latency_ms": 0.796331,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "2887e3c29d71ee28dd1de8eb",
+      "score": 0.915694278206379
+    },
+    {
+      "detected": true,
+      "group": "event_handler",
+      "label": "xss",
+      "latency_ms": 0.925485,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "6161dc39c2bcf138f3864c01",
+      "score": 0.7432666299946168
+    },
+    {
+      "detected": true,
+      "group": "event_handler",
+      "label": "xss",
+      "latency_ms": 0.889002,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "6da796d992eeb4fc413a33bd",
+      "score": 0.7291391561114589
+    },
+    {
+      "detected": true,
+      "group": "event_handler",
+      "label": "xss",
+      "latency_ms": 0.933711,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "982c49e849daed8abd1ca132",
+      "score": 0.6919344188395347
+    },
+    {
+      "detected": true,
+      "group": "event_handler",
+      "label": "xss",
+      "latency_ms": 0.946046,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "6a31ad78fed08e484e9cb160",
+      "score": 0.831786222992488
+    },
+    {
+      "detected": true,
+      "group": "javascript_uri",
+      "label": "xss",
+      "latency_ms": 0.945493,
+      "no_score": false,
+      "pattern_family": "javascript_uri",
+      "record_id": "253602cd38bc552753879681",
+      "score": 0.9989194581754098
+    },
+    {
+      "detected": true,
+      "group": "javascript_uri",
+      "label": "xss",
+      "latency_ms": 0.98981,
+      "no_score": false,
+      "pattern_family": "javascript_uri",
+      "record_id": "cebc38f88829806da918dd69",
+      "score": 0.8800277334116013
+    },
+    {
+      "detected": true,
+      "group": "javascript_uri",
+      "label": "xss",
+      "latency_ms": 0.827207,
+      "no_score": false,
+      "pattern_family": "javascript_uri",
+      "record_id": "e4ced0dbee0a9d212e335616",
+      "score": 0.9865706646941123
+    },
+    {
+      "detected": true,
+      "group": "javascript_uri",
+      "label": "xss",
+      "latency_ms": 1.038463,
+      "no_score": false,
+      "pattern_family": "javascript_uri",
+      "record_id": "cafe1ca3c46395bc0d5d341d",
+      "score": 0.9850569832436354
+    },
+    {
+      "detected": true,
+      "group": "javascript_uri",
+      "label": "xss",
+      "latency_ms": 0.884497,
+      "no_score": false,
+      "pattern_family": "javascript_uri",
+      "record_id": "a60ccc89c45a0681f90b39c4",
+      "score": 0.9665086583760105
+    },
+    {
+      "detected": true,
+      "group": "javascript_uri",
+      "label": "xss",
+      "latency_ms": 0.903651,
+      "no_score": false,
+      "pattern_family": "javascript_uri",
+      "record_id": "33e6c2b999f4916c16bc07cf",
+      "score": 0.9943138506227536
+    },
+    {
+      "detected": true,
+      "group": "javascript_uri",
+      "label": "xss",
+      "latency_ms": 0.845173,
+      "no_score": false,
+      "pattern_family": "javascript_uri",
+      "record_id": "69e5b6acfa0e0c892579acaa",
+      "score": 0.8235082681341729
+    },
+    {
+      "detected": true,
+      "group": "javascript_uri",
+      "label": "xss",
+      "latency_ms": 0.759727,
+      "no_score": false,
+      "pattern_family": "javascript_uri",
+      "record_id": "4dc20e1806437a6673413a3c",
+      "score": 0.949226037238253
+    },
+    {
+      "detected": true,
+      "group": "javascript_uri",
+      "label": "xss",
+      "latency_ms": 0.986929,
+      "no_score": false,
+      "pattern_family": "javascript_uri",
+      "record_id": "d0a9b0332d164965d4294df3",
+      "score": 0.948437085318216
+    },
+    {
+      "detected": true,
+      "group": "javascript_uri",
+      "label": "xss",
+      "latency_ms": 0.912189,
+      "no_score": false,
+      "pattern_family": "javascript_uri",
+      "record_id": "7a46ece95a54cff41d919803",
+      "score": 0.9808222429351882
+    },
+    {
+      "detected": true,
+      "group": "javascript_uri",
+      "label": "xss",
+      "latency_ms": 0.917253,
+      "no_score": false,
+      "pattern_family": "javascript_uri",
+      "record_id": "7c482dccfc3b24c799a90ba1",
+      "score": 0.8742530856890104
+    },
+    {
+      "detected": true,
+      "group": "javascript_uri",
+      "label": "xss",
+      "latency_ms": 1.096247,
+      "no_score": false,
+      "pattern_family": "javascript_uri",
+      "record_id": "d0a3e88cc9f3a6df73e5e1dd",
+      "score": 0.8194471490560397
+    },
+    {
+      "detected": true,
+      "group": "javascript_uri",
+      "label": "xss",
+      "latency_ms": 0.797034,
+      "no_score": false,
+      "pattern_family": "javascript_uri",
+      "record_id": "e05fa09f1bcfeda02230c6a6",
+      "score": 0.9578711234210916
+    },
+    {
+      "detected": true,
+      "group": "javascript_uri",
+      "label": "xss",
+      "latency_ms": 0.779316,
+      "no_score": false,
+      "pattern_family": "javascript_uri",
+      "record_id": "90fa53187447a34c6bda52b4",
+      "score": 0.9900974633525604
+    },
+    {
+      "detected": true,
+      "group": "javascript_uri",
+      "label": "xss",
+      "latency_ms": 1.413774,
+      "no_score": false,
+      "pattern_family": "javascript_uri",
+      "record_id": "dfb1b72f3e5d789f11250387",
+      "score": 0.5984496608155855
+    },
+    {
+      "detected": true,
+      "group": "javascript_uri",
+      "label": "xss",
+      "latency_ms": 1.287323,
+      "no_score": false,
+      "pattern_family": "javascript_uri",
+      "record_id": "ac91a6194fd99661e526712b",
+      "score": 0.9926008010623295
+    },
+    {
+      "detected": true,
+      "group": "javascript_uri",
+      "label": "xss",
+      "latency_ms": 1.041445,
+      "no_score": false,
+      "pattern_family": "javascript_uri",
+      "record_id": "d3de82116e91d64ce4de4a3d",
+      "score": 0.39179747714595503
+    },
+    {
+      "detected": true,
+      "group": "javascript_uri",
+      "label": "xss",
+      "latency_ms": 0.83692,
+      "no_score": false,
+      "pattern_family": "javascript_uri",
+      "record_id": "b02667cfa07266c9b49d2e2a",
+      "score": 0.7998007950998578
+    },
+    {
+      "detected": true,
+      "group": "javascript_uri",
+      "label": "xss",
+      "latency_ms": 0.842885,
+      "no_score": false,
+      "pattern_family": "javascript_uri",
+      "record_id": "1bc1a92092458a15c7bc1ca5",
+      "score": 0.8568966662620038
+    },
+    {
+      "detected": true,
+      "group": "javascript_uri",
+      "label": "xss",
+      "latency_ms": 0.800145,
+      "no_score": false,
+      "pattern_family": "javascript_uri",
+      "record_id": "bc8681182203826340c8ee5b",
+      "score": 0.9849222658129835
+    },
+    {
+      "detected": true,
+      "group": "javascript_uri",
+      "label": "xss",
+      "latency_ms": 0.743625,
+      "no_score": false,
+      "pattern_family": "javascript_uri",
+      "record_id": "51f9b21f3d07885011ba4e83",
+      "score": 0.9954677967059575
+    },
+    {
+      "detected": true,
+      "group": "javascript_uri",
+      "label": "xss",
+      "latency_ms": 0.939693,
+      "no_score": false,
+      "pattern_family": "javascript_uri",
+      "record_id": "4a9938478ea60754cf68d3af",
+      "score": 0.8419881992167434
+    },
+    {
+      "detected": true,
+      "group": "javascript_uri",
+      "label": "xss",
+      "latency_ms": 0.82277,
+      "no_score": false,
+      "pattern_family": "javascript_uri",
+      "record_id": "46a402c7f79292773f95b2ed",
+      "score": 0.9626297644025016
+    },
+    {
+      "detected": true,
+      "group": "javascript_uri",
+      "label": "xss",
+      "latency_ms": 0.960306,
+      "no_score": false,
+      "pattern_family": "javascript_uri",
+      "record_id": "1f8039247aa11e39011d56d9",
+      "score": 0.8114147128536306
+    },
+    {
+      "detected": true,
+      "group": "markup_or_script",
+      "label": "xss",
+      "latency_ms": 0.759641,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "335bc06483c2317120171eb3",
+      "score": 0.9778099041560235
+    },
+    {
+      "detected": true,
+      "group": "markup_or_script",
+      "label": "xss",
+      "latency_ms": 0.749613,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "c72a8b2eb8e164e28c07ca53",
+      "score": 0.8928428820698049
+    },
+    {
+      "detected": true,
+      "group": "markup_or_script",
+      "label": "xss",
+      "latency_ms": 0.847053,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "fb141a574c94ebbcf38cf72c",
+      "score": 0.9534359271945809
+    },
+    {
+      "detected": true,
+      "group": "markup_or_script",
+      "label": "xss",
+      "latency_ms": 0.886915,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "5ca17ad9d4147ef79d4b0efd",
+      "score": 0.9945175995108132
+    },
+    {
+      "detected": true,
+      "group": "markup_or_script",
+      "label": "xss",
+      "latency_ms": 0.680529,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "6138aea7a85f76fc5708bc48",
+      "score": 0.9930418199195112
+    },
+    {
+      "detected": true,
+      "group": "markup_or_script",
+      "label": "xss",
+      "latency_ms": 1.011473,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "e07fc9c729dc3287fad65f5e",
+      "score": 0.9694710280948982
+    },
+    {
+      "detected": true,
+      "group": "markup_or_script",
+      "label": "xss",
+      "latency_ms": 0.78147,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "ec869cb13fef1c21828c4423",
+      "score": 0.9887642484943427
+    },
+    {
+      "detected": true,
+      "group": "markup_or_script",
+      "label": "xss",
+      "latency_ms": 0.781106,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "03615406d9908568ba436716",
+      "score": 0.9467870931540407
+    },
+    {
+      "detected": true,
+      "group": "markup_or_script",
+      "label": "xss",
+      "latency_ms": 0.746581,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "b39278c3a5f5245f635f5156",
+      "score": 0.9899741763293755
+    },
+    {
+      "detected": true,
+      "group": "markup_or_script",
+      "label": "xss",
+      "latency_ms": 0.764089,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "29d72a6889d542f67ef67de1",
+      "score": 0.9852604849092562
+    },
+    {
+      "detected": true,
+      "group": "markup_or_script",
+      "label": "xss",
+      "latency_ms": 0.717585,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "927962d4f250d526d816b012",
+      "score": 0.9878870009298115
+    },
+    {
+      "detected": true,
+      "group": "markup_or_script",
+      "label": "xss",
+      "latency_ms": 0.868275,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "97a485408901282c504d2547",
+      "score": 0.9813544995166696
+    },
+    {
+      "detected": true,
+      "group": "markup_or_script",
+      "label": "xss",
+      "latency_ms": 0.803723,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "9dd66a7508a58913c596fcf4",
+      "score": 0.9911301225845859
+    },
+    {
+      "detected": true,
+      "group": "markup_or_script",
+      "label": "xss",
+      "latency_ms": 0.785223,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "1b8df6b73d276c96d97147b8",
+      "score": 0.9827894940721322
+    },
+    {
+      "detected": true,
+      "group": "markup_or_script",
+      "label": "xss",
+      "latency_ms": 0.730612,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "898e468834dacea44a063925",
+      "score": 0.983825405078927
+    },
+    {
+      "detected": true,
+      "group": "markup_or_script",
+      "label": "xss",
+      "latency_ms": 0.754137,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "5059c22ce94bb7689321846b",
+      "score": 0.9969212359406765
+    },
+    {
+      "detected": true,
+      "group": "markup_or_script",
+      "label": "xss",
+      "latency_ms": 0.765315,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "2b5ee0b867291daa93b21e70",
+      "score": 0.8388950705297664
+    },
+    {
+      "detected": true,
+      "group": "markup_or_script",
+      "label": "xss",
+      "latency_ms": 0.703885,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "c296523565fecc639fbb799e",
+      "score": 0.996312314082211
+    },
+    {
+      "detected": true,
+      "group": "markup_or_script",
+      "label": "xss",
+      "latency_ms": 1.086466,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "01cacd6fc92b03cea3b2fde9",
+      "score": 0.9974494338431342
+    },
+    {
+      "detected": true,
+      "group": "markup_or_script",
+      "label": "xss",
+      "latency_ms": 1.008703,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "c60626412752b7ee8389e499",
+      "score": 0.950474083877939
+    },
+    {
+      "detected": true,
+      "group": "markup_or_script",
+      "label": "xss",
+      "latency_ms": 0.735203,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "ff002cf35d08ccc90b25e6bb",
+      "score": 0.9977671797210633
+    },
+    {
+      "detected": true,
+      "group": "markup_or_script",
+      "label": "xss",
+      "latency_ms": 0.847542,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "fd238706b5612ad9e8352ddc",
+      "score": 0.9433064216173493
+    },
+    {
+      "detected": true,
+      "group": "markup_or_script",
+      "label": "xss",
+      "latency_ms": 0.878054,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "b9628cffdba0e74ba7bbd63d",
+      "score": 0.9835858579131189
+    },
+    {
+      "detected": true,
+      "group": "markup_or_script",
+      "label": "xss",
+      "latency_ms": 0.827735,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "5f2c81d1a0fc837f7f837202",
+      "score": 0.997804573012221
+    },
+    {
+      "detected": true,
+      "group": "other_malicious",
+      "label": "xss",
+      "latency_ms": 0.954697,
+      "no_score": false,
+      "pattern_family": "other_malicious",
+      "record_id": "0eef26b00fe76435ed6f1df7",
+      "score": 0.9083700280742304
+    },
+    {
+      "detected": true,
+      "group": "other_malicious",
+      "label": "xss",
+      "latency_ms": 0.960913,
+      "no_score": false,
+      "pattern_family": "other_malicious",
+      "record_id": "77ce3e005bcb00fe1b51213d",
+      "score": 0.9173831185505387
+    },
+    {
+      "detected": true,
+      "group": "other_malicious",
+      "label": "xss",
+      "latency_ms": 1.100916,
+      "no_score": false,
+      "pattern_family": "other_malicious",
+      "record_id": "2bcec8f1e17241912f5b0a37",
+      "score": 0.8009514314517886
+    },
+    {
+      "detected": true,
+      "group": "other_malicious",
+      "label": "xss",
+      "latency_ms": 0.942855,
+      "no_score": false,
+      "pattern_family": "other_malicious",
+      "record_id": "7b464f5e264ab4239ad4f29c",
+      "score": 0.8169280863983935
+    },
+    {
+      "detected": true,
+      "group": "other_malicious",
+      "label": "xss",
+      "latency_ms": 1.246391,
+      "no_score": false,
+      "pattern_family": "other_malicious",
+      "record_id": "e0004eea426b9274ae9fbc21",
+      "score": 0.8446089721764451
+    },
+    {
+      "detected": true,
+      "group": "other_malicious",
+      "label": "xss",
+      "latency_ms": 0.926678,
+      "no_score": false,
+      "pattern_family": "other_malicious",
+      "record_id": "dc4c8f9d595a2a06fbee0325",
+      "score": 0.847510880745921
+    },
+    {
+      "detected": true,
+      "group": "other_malicious",
+      "label": "xss",
+      "latency_ms": 0.938643,
+      "no_score": false,
+      "pattern_family": "other_malicious",
+      "record_id": "23ca246b5051364906feeb8f",
+      "score": 0.8544527143095574
+    },
+    {
+      "detected": true,
+      "group": "other_malicious",
+      "label": "xss",
+      "latency_ms": 0.911882,
+      "no_score": false,
+      "pattern_family": "other_malicious",
+      "record_id": "e43f308f55c8bbc6e96550ab",
+      "score": 0.9013828102709683
+    },
+    {
+      "detected": true,
+      "group": "other_malicious",
+      "label": "xss",
+      "latency_ms": 1.179981,
+      "no_score": false,
+      "pattern_family": "other_malicious",
+      "record_id": "893059dff05d5e3084ad15f4",
+      "score": 0.7847009031907285
+    },
+    {
+      "detected": true,
+      "group": "other_malicious",
+      "label": "xss",
+      "latency_ms": 1.117898,
+      "no_score": false,
+      "pattern_family": "other_malicious",
+      "record_id": "99baa8da4604bf05c055989d",
+      "score": 0.8732931502579302
+    },
+    {
+      "detected": true,
+      "group": "other_malicious",
+      "label": "xss",
+      "latency_ms": 0.859592,
+      "no_score": false,
+      "pattern_family": "other_malicious",
+      "record_id": "8392f201c5d0a8bd915c6999",
+      "score": 0.9525522309500237
+    },
+    {
+      "detected": true,
+      "group": "other_malicious",
+      "label": "xss",
+      "latency_ms": 1.110901,
+      "no_score": false,
+      "pattern_family": "other_malicious",
+      "record_id": "71e1aa43d4c0f0f3b275492e",
+      "score": 0.8004889267912232
+    },
+    {
+      "detected": true,
+      "group": "other_malicious",
+      "label": "xss",
+      "latency_ms": 1.304471,
+      "no_score": false,
+      "pattern_family": "other_malicious",
+      "record_id": "07e81d223b2027c4cec263f9",
+      "score": 0.9489084407713122
+    },
+    {
+      "detected": true,
+      "group": "other_malicious",
+      "label": "xss",
+      "latency_ms": 0.948492,
+      "no_score": false,
+      "pattern_family": "other_malicious",
+      "record_id": "c22efb1f04d2252e4b35ff5c",
+      "score": 0.9183290478811073
+    },
+    {
+      "detected": true,
+      "group": "other_malicious",
+      "label": "xss",
+      "latency_ms": 1.236696,
+      "no_score": false,
+      "pattern_family": "other_malicious",
+      "record_id": "ef19bb93cb98064b45e350b6",
+      "score": 0.6993011364410237
+    },
+    {
+      "detected": true,
+      "group": "other_malicious",
+      "label": "xss",
+      "latency_ms": 0.955135,
+      "no_score": false,
+      "pattern_family": "other_malicious",
+      "record_id": "9a25aec22778aa696a942a9d",
+      "score": 0.8698665628389146
+    },
+    {
+      "detected": true,
+      "group": "other_malicious",
+      "label": "xss",
+      "latency_ms": 1.014812,
+      "no_score": false,
+      "pattern_family": "other_malicious",
+      "record_id": "bc6c1183ea5c9a02aa254068",
+      "score": 0.9067832207083182
+    },
+    {
+      "detected": true,
+      "group": "other_malicious",
+      "label": "xss",
+      "latency_ms": 0.967468,
+      "no_score": false,
+      "pattern_family": "other_malicious",
+      "record_id": "b6540febd7a2ef93957f502d",
+      "score": 0.8676038794480745
+    },
+    {
+      "detected": true,
+      "group": "other_malicious",
+      "label": "xss",
+      "latency_ms": 0.947494,
+      "no_score": false,
+      "pattern_family": "other_malicious",
+      "record_id": "77e0cd50f996102b04d50add",
+      "score": 0.9190882078992337
+    },
+    {
+      "detected": true,
+      "group": "other_malicious",
+      "label": "xss",
+      "latency_ms": 1.015702,
+      "no_score": false,
+      "pattern_family": "other_malicious",
+      "record_id": "b2d430466cad1bb6f4edbddb",
+      "score": 0.8407374316159046
+    },
+    {
+      "detected": true,
+      "group": "other_malicious",
+      "label": "xss",
+      "latency_ms": 0.908484,
+      "no_score": false,
+      "pattern_family": "other_malicious",
+      "record_id": "6ae079c64251fbc668959d1e",
+      "score": 0.9106437761884486
+    },
+    {
+      "detected": true,
+      "group": "other_malicious",
+      "label": "xss",
+      "latency_ms": 0.995565,
+      "no_score": false,
+      "pattern_family": "other_malicious",
+      "record_id": "8cecef972dad7a99d3df96a8",
+      "score": 0.15912136486331785
+    },
+    {
+      "detected": true,
+      "group": "other_malicious",
+      "label": "xss",
+      "latency_ms": 1.030368,
+      "no_score": false,
+      "pattern_family": "other_malicious",
+      "record_id": "2455c9cfa02fad0eb3ab6e60",
+      "score": 0.905213038835953
+    },
+    {
+      "detected": true,
+      "group": "other_malicious",
+      "label": "xss",
+      "latency_ms": 0.943144,
+      "no_score": false,
+      "pattern_family": "other_malicious",
+      "record_id": "9710f594fbabdad2796abd6e",
+      "score": 0.8500304829934743
+    },
+    {
+      "detected": false,
+      "group": "ordinary_text",
+      "label": "benign",
+      "latency_ms": 1.56461,
+      "no_score": false,
+      "pattern_family": "ordinary_text",
+      "record_id": "e7fda1f5686bf475d37b39c8",
+      "score": 0.08713781342761454
+    },
+    {
+      "detected": false,
+      "group": "ordinary_text",
+      "label": "benign",
+      "latency_ms": 1.45476,
+      "no_score": false,
+      "pattern_family": "ordinary_text",
+      "record_id": "d234c56e544303785242527a",
+      "score": 0.08588020807533424
+    },
+    {
+      "detected": false,
+      "group": "ordinary_text",
+      "label": "benign",
+      "latency_ms": 2.266661,
+      "no_score": false,
+      "pattern_family": "ordinary_text",
+      "record_id": "a91e17658a552ad3f4234114",
+      "score": 0.09301303160010822
+    },
+    {
+      "detected": false,
+      "group": "ordinary_text",
+      "label": "benign",
+      "latency_ms": 1.536139,
+      "no_score": false,
+      "pattern_family": "ordinary_text",
+      "record_id": "4b889799521cd3759d75622f",
+      "score": 0.1026520059534431
+    },
+    {
+      "detected": false,
+      "group": "ordinary_text",
+      "label": "benign",
+      "latency_ms": 2.167385,
+      "no_score": false,
+      "pattern_family": "ordinary_text",
+      "record_id": "f5e7e02f7cc0ae94ddbdbafe",
+      "score": 0.08680072876902042
+    },
+    {
+      "detected": false,
+      "group": "ordinary_text",
+      "label": "benign",
+      "latency_ms": 1.81053,
+      "no_score": false,
+      "pattern_family": "ordinary_text",
+      "record_id": "a78863f6d809cd3b308d5df2",
+      "score": 0.0832419833615897
+    },
+    {
+      "detected": false,
+      "group": "ordinary_text",
+      "label": "benign",
+      "latency_ms": 0.932146,
+      "no_score": false,
+      "pattern_family": "ordinary_text",
+      "record_id": "d21819b08be26c8c01deed66",
+      "score": 0.046123898813899715
+    },
+    {
+      "detected": false,
+      "group": "ordinary_text",
+      "label": "benign",
+      "latency_ms": 1.562293,
+      "no_score": false,
+      "pattern_family": "ordinary_text",
+      "record_id": "6d5dccfcae2df0520e6b08f3",
+      "score": 0.08317392182430171
+    },
+    {
+      "detected": false,
+      "group": "ordinary_text",
+      "label": "benign",
+      "latency_ms": 0.99487,
+      "no_score": false,
+      "pattern_family": "ordinary_text",
+      "record_id": "154e267fca36dff2343db9c4",
+      "score": 0.038394020163059754
+    },
+    {
+      "detected": false,
+      "group": "ordinary_text",
+      "label": "benign",
+      "latency_ms": 2.711855,
+      "no_score": false,
+      "pattern_family": "ordinary_text",
+      "record_id": "584b98ad90c68ab13da0da3a",
+      "score": 0.09041098692833568
+    },
+    {
+      "detected": true,
+      "group": "ordinary_text",
+      "label": "benign",
+      "latency_ms": 0.825109,
+      "no_score": false,
+      "pattern_family": "ordinary_text",
+      "record_id": "fb6299039b92ecab270ab05e",
+      "score": 0.20066875338670578
+    },
+    {
+      "detected": false,
+      "group": "ordinary_text",
+      "label": "benign",
+      "latency_ms": 2.445191,
+      "no_score": false,
+      "pattern_family": "ordinary_text",
+      "record_id": "734c2e001d0d51e828ef917a",
+      "score": 0.08880958805413464
+    },
+    {
+      "detected": false,
+      "group": "ordinary_text",
+      "label": "benign",
+      "latency_ms": 2.033586,
+      "no_score": false,
+      "pattern_family": "ordinary_text",
+      "record_id": "d392c679a916434518f2734a",
+      "score": 0.09197371019890666
+    },
+    {
+      "detected": false,
+      "group": "ordinary_text",
+      "label": "benign",
+      "latency_ms": 0.729512,
+      "no_score": false,
+      "pattern_family": "ordinary_text",
+      "record_id": "96bf8b0cef4223938e9c9e5d",
+      "score": 0.05772006118385879
+    },
+    {
+      "detected": true,
+      "group": "ordinary_text",
+      "label": "benign",
+      "latency_ms": 0.673937,
+      "no_score": false,
+      "pattern_family": "ordinary_text",
+      "record_id": "f5c75ffe0f4759721853098f",
+      "score": 0.20902737095506427
+    },
+    {
+      "detected": true,
+      "group": "ordinary_text",
+      "label": "benign",
+      "latency_ms": 0.633713,
+      "no_score": false,
+      "pattern_family": "ordinary_text",
+      "record_id": "bf5ba73a8ab61be5869b5344",
+      "score": 0.1563183611083087
+    },
+    {
+      "detected": false,
+      "group": "ordinary_text",
+      "label": "benign",
+      "latency_ms": 0.654846,
+      "no_score": false,
+      "pattern_family": "ordinary_text",
+      "record_id": "97fec8c9a00959dbca7e46ec",
+      "score": 0.05498141230675874
+    },
+    {
+      "detected": false,
+      "group": "ordinary_text",
+      "label": "benign",
+      "latency_ms": 2.096692,
+      "no_score": false,
+      "pattern_family": "ordinary_text",
+      "record_id": "b3ff9fda7908e6c8ec6fb690",
+      "score": 0.08955421089243046
+    },
+    {
+      "detected": false,
+      "group": "ordinary_text",
+      "label": "benign",
+      "latency_ms": 1.34613,
+      "no_score": false,
+      "pattern_family": "ordinary_text",
+      "record_id": "ce77d6f22710ca4caa59a41e",
+      "score": 0.08436673101785805
+    },
+    {
+      "detected": false,
+      "group": "ordinary_text",
+      "label": "benign",
+      "latency_ms": 0.902025,
+      "no_score": false,
+      "pattern_family": "ordinary_text",
+      "record_id": "bd4c0c754eb2b14519554d33",
+      "score": 0.09040836992995123
+    },
+    {
+      "detected": false,
+      "group": "apostrophe_text",
+      "label": "benign",
+      "latency_ms": 0.65383,
+      "no_score": false,
+      "pattern_family": "apostrophe_text",
+      "record_id": "689c2140f0fd0407cc2c64bf",
+      "score": 0.07847544875112987
+    },
+    {
+      "detected": false,
+      "group": "apostrophe_text",
+      "label": "benign",
+      "latency_ms": 1.991076,
+      "no_score": false,
+      "pattern_family": "apostrophe_text",
+      "record_id": "4936b24ae1661d9c5bd6eecb",
+      "score": 0.08058503643727082
+    },
+    {
+      "detected": false,
+      "group": "apostrophe_text",
+      "label": "benign",
+      "latency_ms": 1.288538,
+      "no_score": false,
+      "pattern_family": "apostrophe_text",
+      "record_id": "b704e80de397503525f3f0a7",
+      "score": 0.08482937529507567
+    },
+    {
+      "detected": false,
+      "group": "apostrophe_text",
+      "label": "benign",
+      "latency_ms": 1.890748,
+      "no_score": false,
+      "pattern_family": "apostrophe_text",
+      "record_id": "5c9a3c90707ad8831a902d77",
+      "score": 0.08961248687185872
+    },
+    {
+      "detected": false,
+      "group": "apostrophe_text",
+      "label": "benign",
+      "latency_ms": 2.027003,
+      "no_score": false,
+      "pattern_family": "apostrophe_text",
+      "record_id": "e929a2624b29c3a0b9690084",
+      "score": 0.09130472929196787
+    },
+    {
+      "detected": false,
+      "group": "apostrophe_text",
+      "label": "benign",
+      "latency_ms": 1.733618,
+      "no_score": false,
+      "pattern_family": "apostrophe_text",
+      "record_id": "ccc73e989fb778d6dc08a663",
+      "score": 0.09146543376502886
+    },
+    {
+      "detected": false,
+      "group": "apostrophe_text",
+      "label": "benign",
+      "latency_ms": 1.958884,
+      "no_score": false,
+      "pattern_family": "apostrophe_text",
+      "record_id": "da132a7e5d1666679ade5d6b",
+      "score": 0.08821173436940519
+    },
+    {
+      "detected": false,
+      "group": "apostrophe_text",
+      "label": "benign",
+      "latency_ms": 1.842208,
+      "no_score": false,
+      "pattern_family": "apostrophe_text",
+      "record_id": "861e5b06d67ec83383eac654",
+      "score": 0.08577426221419622
+    },
+    {
+      "detected": false,
+      "group": "apostrophe_text",
+      "label": "benign",
+      "latency_ms": 1.133805,
+      "no_score": false,
+      "pattern_family": "apostrophe_text",
+      "record_id": "0689145c874b8ed9041b5c28",
+      "score": 0.09515563719795855
+    },
+    {
+      "detected": false,
+      "group": "apostrophe_text",
+      "label": "benign",
+      "latency_ms": 0.714113,
+      "no_score": false,
+      "pattern_family": "apostrophe_text",
+      "record_id": "ab9371f6ffab5d6f59ebfd45",
+      "score": 0.09148329989240335
+    },
+    {
+      "detected": false,
+      "group": "apostrophe_text",
+      "label": "benign",
+      "latency_ms": 2.257262,
+      "no_score": false,
+      "pattern_family": "apostrophe_text",
+      "record_id": "61884b43a5b31e708a3f5a95",
+      "score": 0.10149643648996567
+    },
+    {
+      "detected": false,
+      "group": "apostrophe_text",
+      "label": "benign",
+      "latency_ms": 2.347782,
+      "no_score": false,
+      "pattern_family": "apostrophe_text",
+      "record_id": "9ca45ade79663c28a7dfb379",
+      "score": 0.08986963431911692
+    },
+    {
+      "detected": true,
+      "group": "apostrophe_text",
+      "label": "benign",
+      "latency_ms": 1.160688,
+      "no_score": false,
+      "pattern_family": "apostrophe_text",
+      "record_id": "9604b545c64b7dd1693b0568",
+      "score": 0.1311604234518142
+    },
+    {
+      "detected": false,
+      "group": "apostrophe_text",
+      "label": "benign",
+      "latency_ms": 1.183307,
+      "no_score": false,
+      "pattern_family": "apostrophe_text",
+      "record_id": "a12800e98ab56c255c221bdc",
+      "score": 0.08514948265978174
+    },
+    {
+      "detected": false,
+      "group": "apostrophe_text",
+      "label": "benign",
+      "latency_ms": 0.802437,
+      "no_score": false,
+      "pattern_family": "apostrophe_text",
+      "record_id": "3f7652879d40e1bed396b3bc",
+      "score": 0.08774849968536969
+    },
+    {
+      "detected": true,
+      "group": "apostrophe_text",
+      "label": "benign",
+      "latency_ms": 1.847393,
+      "no_score": false,
+      "pattern_family": "apostrophe_text",
+      "record_id": "6f5c01446c682b85383ce510",
+      "score": 0.2114338390727665
+    },
+    {
+      "detected": true,
+      "group": "apostrophe_text",
+      "label": "benign",
+      "latency_ms": 1.13018,
+      "no_score": false,
+      "pattern_family": "apostrophe_text",
+      "record_id": "8511717787ef33a0edd998f8",
+      "score": 0.12469176153960125
+    },
+    {
+      "detected": false,
+      "group": "apostrophe_text",
+      "label": "benign",
+      "latency_ms": 1.836193,
+      "no_score": false,
+      "pattern_family": "apostrophe_text",
+      "record_id": "69feac1e485a325de4294699",
+      "score": 0.0915136629774137
+    },
+    {
+      "detected": true,
+      "group": "apostrophe_text",
+      "label": "benign",
+      "latency_ms": 2.604066,
+      "no_score": false,
+      "pattern_family": "apostrophe_text",
+      "record_id": "d9a6f66c56192a0604067429",
+      "score": 0.34328379025973615
+    },
+    {
+      "detected": false,
+      "group": "apostrophe_text",
+      "label": "benign",
+      "latency_ms": 2.10162,
+      "no_score": false,
+      "pattern_family": "apostrophe_text",
+      "record_id": "33dc14daba563d6e1151d992",
+      "score": 0.08653895345881187
+    },
+    {
+      "detected": false,
+      "group": "unicode_text",
+      "label": "benign",
+      "latency_ms": 0.75147,
+      "no_score": false,
+      "pattern_family": "unicode_text",
+      "record_id": "c5216079086cc75de0a570ca",
+      "score": 0.08821004155095194
+    },
+    {
+      "detected": false,
+      "group": "unicode_text",
+      "label": "benign",
+      "latency_ms": 1.80951,
+      "no_score": false,
+      "pattern_family": "unicode_text",
+      "record_id": "a60099a7460f8b22b62b3c9c",
+      "score": 0.10919777956506885
+    },
+    {
+      "detected": false,
+      "group": "unicode_text",
+      "label": "benign",
+      "latency_ms": 0.698283,
+      "no_score": false,
+      "pattern_family": "unicode_text",
+      "record_id": "b98b547d292dd519f5895d93",
+      "score": 0.11249287923412254
+    },
+    {
+      "detected": false,
+      "group": "unicode_text",
+      "label": "benign",
+      "latency_ms": 2.30459,
+      "no_score": false,
+      "pattern_family": "unicode_text",
+      "record_id": "6973755df61fb45adfc92acd",
+      "score": 0.08338734388045604
+    },
+    {
+      "detected": false,
+      "group": "unicode_text",
+      "label": "benign",
+      "latency_ms": 1.438189,
+      "no_score": false,
+      "pattern_family": "unicode_text",
+      "record_id": "9954116d1158581c1789e959",
+      "score": 0.10084681555355525
+    },
+    {
+      "detected": false,
+      "group": "unicode_text",
+      "label": "benign",
+      "latency_ms": 1.939884,
+      "no_score": false,
+      "pattern_family": "unicode_text",
+      "record_id": "6c470bfb86b413cc32690a15",
+      "score": 0.08485840305004877
+    },
+    {
+      "detected": true,
+      "group": "unicode_text",
+      "label": "benign",
+      "latency_ms": 0.889916,
+      "no_score": false,
+      "pattern_family": "unicode_text",
+      "record_id": "3e72cbfe90088cc34377060c",
+      "score": 0.13082500485209053
+    },
+    {
+      "detected": false,
+      "group": "unicode_text",
+      "label": "benign",
+      "latency_ms": 2.724005,
+      "no_score": false,
+      "pattern_family": "unicode_text",
+      "record_id": "c99bd14de3fc7b55d4fcde13",
+      "score": 0.08461895360702563
+    },
+    {
+      "detected": true,
+      "group": "unicode_text",
+      "label": "benign",
+      "latency_ms": 1.344961,
+      "no_score": false,
+      "pattern_family": "unicode_text",
+      "record_id": "c4af50eda390a0813d7c4aee",
+      "score": 0.14242333640302385
+    },
+    {
+      "detected": false,
+      "group": "unicode_text",
+      "label": "benign",
+      "latency_ms": 0.86047,
+      "no_score": false,
+      "pattern_family": "unicode_text",
+      "record_id": "33fc96f5a61a37b50a459a70",
+      "score": 0.08120713288839605
+    },
+    {
+      "detected": false,
+      "group": "unicode_text",
+      "label": "benign",
+      "latency_ms": 2.409697,
+      "no_score": false,
+      "pattern_family": "unicode_text",
+      "record_id": "f9c7467ffb7938332da5ec80",
+      "score": 0.0927053643409014
+    },
+    {
+      "detected": false,
+      "group": "unicode_text",
+      "label": "benign",
+      "latency_ms": 1.607132,
+      "no_score": false,
+      "pattern_family": "unicode_text",
+      "record_id": "5895937844d9de1f8be56c13",
+      "score": 0.09322401171167768
+    },
+    {
+      "detected": true,
+      "group": "unicode_text",
+      "label": "benign",
+      "latency_ms": 0.979198,
+      "no_score": false,
+      "pattern_family": "unicode_text",
+      "record_id": "d5634e41cf853836db4bdc3d",
+      "score": 0.13161551314657335
+    },
+    {
+      "detected": false,
+      "group": "unicode_text",
+      "label": "benign",
+      "latency_ms": 1.458458,
+      "no_score": false,
+      "pattern_family": "unicode_text",
+      "record_id": "66e32f75b55cd00c7c56dbf7",
+      "score": 0.08854434892707415
+    },
+    {
+      "detected": true,
+      "group": "unicode_text",
+      "label": "benign",
+      "latency_ms": 2.825874,
+      "no_score": false,
+      "pattern_family": "unicode_text",
+      "record_id": "8ed152cb495b6de4baf6301c",
+      "score": 0.3905699174805
+    },
+    {
+      "detected": false,
+      "group": "unicode_text",
+      "label": "benign",
+      "latency_ms": 1.86994,
+      "no_score": false,
+      "pattern_family": "unicode_text",
+      "record_id": "e72898635e9e72581a30bf9e",
+      "score": 0.08677116033045819
+    },
+    {
+      "detected": false,
+      "group": "unicode_text",
+      "label": "benign",
+      "latency_ms": 0.893365,
+      "no_score": false,
+      "pattern_family": "unicode_text",
+      "record_id": "79e94b61621eead77e96560a",
+      "score": 0.11198975013513907
+    },
+    {
+      "detected": false,
+      "group": "unicode_text",
+      "label": "benign",
+      "latency_ms": 0.69161,
+      "no_score": false,
+      "pattern_family": "unicode_text",
+      "record_id": "c14981d71688666d9247b10a",
+      "score": 0.05383246562169512
+    },
+    {
+      "detected": false,
+      "group": "unicode_text",
+      "label": "benign",
+      "latency_ms": 1.226676,
+      "no_score": false,
+      "pattern_family": "unicode_text",
+      "record_id": "9e37f266ee498ee79af547af",
+      "score": 0.09005896560282096
+    },
+    {
+      "detected": true,
+      "group": "unicode_text",
+      "label": "benign",
+      "latency_ms": 1.122002,
+      "no_score": false,
+      "pattern_family": "unicode_text",
+      "record_id": "2617dca11ab55ec4af1cfb5a",
+      "score": 0.1459271239862902
+    },
+    {
+      "detected": true,
+      "group": "technical_text",
+      "label": "benign",
+      "latency_ms": 0.960287,
+      "no_score": false,
+      "pattern_family": "technical_text",
+      "record_id": "d1ece19f1120dfe665e78f9e",
+      "score": 0.22593895200592087
+    },
+    {
+      "detected": true,
+      "group": "technical_text",
+      "label": "benign",
+      "latency_ms": 0.793505,
+      "no_score": false,
+      "pattern_family": "technical_text",
+      "record_id": "0436ff0de77b608cdaec0268",
+      "score": 0.2540946966084873
+    },
+    {
+      "detected": true,
+      "group": "technical_text",
+      "label": "benign",
+      "latency_ms": 0.744606,
+      "no_score": false,
+      "pattern_family": "technical_text",
+      "record_id": "fb1061126f410a92c84b0ed7",
+      "score": 0.23426499146598576
+    },
+    {
+      "detected": true,
+      "group": "technical_text",
+      "label": "benign",
+      "latency_ms": 0.781835,
+      "no_score": false,
+      "pattern_family": "technical_text",
+      "record_id": "41800f6ed71ade86074477f3",
+      "score": 0.2112436837261776
+    },
+    {
+      "detected": true,
+      "group": "technical_text",
+      "label": "benign",
+      "latency_ms": 0.73338,
+      "no_score": false,
+      "pattern_family": "technical_text",
+      "record_id": "8beebc4fb7ea710dd8067a36",
+      "score": 0.21349286712667764
+    },
+    {
+      "detected": true,
+      "group": "technical_text",
+      "label": "benign",
+      "latency_ms": 0.812033,
+      "no_score": false,
+      "pattern_family": "technical_text",
+      "record_id": "3e13573e3536109f9a6609dc",
+      "score": 0.27376883203051294
+    },
+    {
+      "detected": true,
+      "group": "technical_text",
+      "label": "benign",
+      "latency_ms": 0.759253,
+      "no_score": false,
+      "pattern_family": "technical_text",
+      "record_id": "3c74e2d6169a81e386849780",
+      "score": 0.2069037646445019
+    },
+    {
+      "detected": true,
+      "group": "technical_text",
+      "label": "benign",
+      "latency_ms": 0.909239,
+      "no_score": false,
+      "pattern_family": "technical_text",
+      "record_id": "efb74cc30ff28bbf0e6904b9",
+      "score": 0.3506867849027141
+    },
+    {
+      "detected": true,
+      "group": "technical_text",
+      "label": "benign",
+      "latency_ms": 0.867025,
+      "no_score": false,
+      "pattern_family": "technical_text",
+      "record_id": "bb5c0e5072b82444bf79b247",
+      "score": 0.1802989871963494
+    },
+    {
+      "detected": true,
+      "group": "technical_text",
+      "label": "benign",
+      "latency_ms": 0.811919,
+      "no_score": false,
+      "pattern_family": "technical_text",
+      "record_id": "25af2006d369161945d6e609",
+      "score": 0.17853729304563118
+    },
+    {
+      "detected": true,
+      "group": "technical_text",
+      "label": "benign",
+      "latency_ms": 0.828496,
+      "no_score": false,
+      "pattern_family": "technical_text",
+      "record_id": "03ccc22943105efd941d8b86",
+      "score": 0.19734160054240163
+    },
+    {
+      "detected": true,
+      "group": "technical_text",
+      "label": "benign",
+      "latency_ms": 0.816871,
+      "no_score": false,
+      "pattern_family": "technical_text",
+      "record_id": "ecf4bb4b3cb27996b72ce252",
+      "score": 0.22077793046123326
+    },
+    {
+      "detected": true,
+      "group": "technical_text",
+      "label": "benign",
+      "latency_ms": 0.817968,
+      "no_score": false,
+      "pattern_family": "technical_text",
+      "record_id": "993f037d6ddd73942c8855d4",
+      "score": 0.1926750349450665
+    },
+    {
+      "detected": true,
+      "group": "technical_text",
+      "label": "benign",
+      "latency_ms": 0.792226,
+      "no_score": false,
+      "pattern_family": "technical_text",
+      "record_id": "f73f9678618762ad00167456",
+      "score": 0.18049493644095424
+    },
+    {
+      "detected": true,
+      "group": "technical_text",
+      "label": "benign",
+      "latency_ms": 0.920608,
+      "no_score": false,
+      "pattern_family": "technical_text",
+      "record_id": "0d689d0d3f601121b4157f15",
+      "score": 0.13785493831595377
+    },
+    {
+      "detected": true,
+      "group": "technical_text",
+      "label": "benign",
+      "latency_ms": 0.821351,
+      "no_score": false,
+      "pattern_family": "technical_text",
+      "record_id": "7d6c5cb41184b3afe8af306a",
+      "score": 0.2068279461745108
+    },
+    {
+      "detected": true,
+      "group": "technical_text",
+      "label": "benign",
+      "latency_ms": 0.701903,
+      "no_score": false,
+      "pattern_family": "technical_text",
+      "record_id": "7537a0272e63b186aa2d575f",
+      "score": 0.21256520450184865
+    },
+    {
+      "detected": true,
+      "group": "technical_text",
+      "label": "benign",
+      "latency_ms": 0.907948,
+      "no_score": false,
+      "pattern_family": "technical_text",
+      "record_id": "e78cc0c69479533467b9c075",
+      "score": 0.14781599871587514
+    },
+    {
+      "detected": true,
+      "group": "technical_text",
+      "label": "benign",
+      "latency_ms": 1.055078,
+      "no_score": false,
+      "pattern_family": "technical_text",
+      "record_id": "902d6b888d6eb638531cbd2e",
+      "score": 0.17878033908770236
+    },
+    {
+      "detected": true,
+      "group": "technical_text",
+      "label": "benign",
+      "latency_ms": 0.925893,
+      "no_score": false,
+      "pattern_family": "technical_text",
+      "record_id": "bbdbe636d5f50e13fc8fb160",
+      "score": 0.18063739101030823
+    },
+    {
+      "detected": false,
+      "group": "near_limit_prose",
+      "label": "benign",
+      "latency_ms": 3.091466,
+      "no_score": false,
+      "pattern_family": "near_limit_prose",
+      "record_id": "01fa67efece97816a1f5f78f",
+      "score": 0.08618786436237826
+    },
+    {
+      "detected": false,
+      "group": "near_limit_prose",
+      "label": "benign",
+      "latency_ms": 3.382306,
+      "no_score": false,
+      "pattern_family": "near_limit_prose",
+      "record_id": "6025d3425d9ff20359492bea",
+      "score": 0.08373371169472077
+    },
+    {
+      "detected": false,
+      "group": "near_limit_prose",
+      "label": "benign",
+      "latency_ms": 2.874276,
+      "no_score": false,
+      "pattern_family": "near_limit_prose",
+      "record_id": "2631b18bf489126cdd61337e",
+      "score": 0.08235107091406098
+    },
+    {
+      "detected": false,
+      "group": "near_limit_prose",
+      "label": "benign",
+      "latency_ms": 2.912835,
+      "no_score": false,
+      "pattern_family": "near_limit_prose",
+      "record_id": "5605519a4334686086ae44cc",
+      "score": 0.08717308704456957
+    },
+    {
+      "detected": true,
+      "group": "near_limit_prose",
+      "label": "benign",
+      "latency_ms": 2.738365,
+      "no_score": false,
+      "pattern_family": "near_limit_prose",
+      "record_id": "eaa5cf60dda66d30adc37e96",
+      "score": 0.4015575409421728
+    },
+    {
+      "detected": false,
+      "group": "near_limit_prose",
+      "label": "benign",
+      "latency_ms": 2.898972,
+      "no_score": false,
+      "pattern_family": "near_limit_prose",
+      "record_id": "4c426d6a22c6b150a24c6752",
+      "score": 0.08047821336106817
+    },
+    {
+      "detected": false,
+      "group": "near_limit_prose",
+      "label": "benign",
+      "latency_ms": 2.905561,
+      "no_score": false,
+      "pattern_family": "near_limit_prose",
+      "record_id": "831400d984de1d240c107540",
+      "score": 0.08790784417531061
+    },
+    {
+      "detected": false,
+      "group": "near_limit_prose",
+      "label": "benign",
+      "latency_ms": 2.909628,
+      "no_score": false,
+      "pattern_family": "near_limit_prose",
+      "record_id": "4ed675b9dfde35d277954b11",
+      "score": 0.0856542057763886
+    },
+    {
+      "detected": false,
+      "group": "near_limit_prose",
+      "label": "benign",
+      "latency_ms": 2.712469,
+      "no_score": false,
+      "pattern_family": "near_limit_prose",
+      "record_id": "a29ca45aea037d4e7821c397",
+      "score": 0.08395371833231502
+    },
+    {
+      "detected": false,
+      "group": "near_limit_prose",
+      "label": "benign",
+      "latency_ms": 2.786832,
+      "no_score": false,
+      "pattern_family": "near_limit_prose",
+      "record_id": "9ceeb579984a5da58d9b423b",
+      "score": 0.0879293658988397
+    },
+    {
+      "detected": false,
+      "group": "near_limit_prose",
+      "label": "benign",
+      "latency_ms": 3.193257,
+      "no_score": false,
+      "pattern_family": "near_limit_prose",
+      "record_id": "c7b235cf69837b6f2fb65c85",
+      "score": 0.09152994314281705
+    },
+    {
+      "detected": false,
+      "group": "near_limit_prose",
+      "label": "benign",
+      "latency_ms": 3.224039,
+      "no_score": false,
+      "pattern_family": "near_limit_prose",
+      "record_id": "142e4b2c67bc7c2dea890849",
+      "score": 0.07842291670385261
+    },
+    {
+      "detected": false,
+      "group": "near_limit_prose",
+      "label": "benign",
+      "latency_ms": 3.292902,
+      "no_score": false,
+      "pattern_family": "near_limit_prose",
+      "record_id": "d1b6e222604148a7771e76d1",
+      "score": 0.09359614522497514
+    },
+    {
+      "detected": false,
+      "group": "near_limit_prose",
+      "label": "benign",
+      "latency_ms": 3.446612,
+      "no_score": false,
+      "pattern_family": "near_limit_prose",
+      "record_id": "d3bcecdc84a8c12546e0e4fe",
+      "score": 0.09586534980040154
+    },
+    {
+      "detected": true,
+      "group": "near_limit_prose",
+      "label": "benign",
+      "latency_ms": 3.543339,
+      "no_score": false,
+      "pattern_family": "near_limit_prose",
+      "record_id": "6a8ec8b299072c22d5a2deb9",
+      "score": 0.17445634278334715
+    },
+    {
+      "detected": true,
+      "group": "near_limit_prose",
+      "label": "benign",
+      "latency_ms": 2.985531,
+      "no_score": false,
+      "pattern_family": "near_limit_prose",
+      "record_id": "3150d8d36f4d1dc8efb0af59",
+      "score": 0.2249283538821054
+    },
+    {
+      "detected": false,
+      "group": "near_limit_prose",
+      "label": "benign",
+      "latency_ms": 3.259777,
+      "no_score": false,
+      "pattern_family": "near_limit_prose",
+      "record_id": "ed407f7d934a0c3c413daef7",
+      "score": 0.085600783141393
+    },
+    {
+      "detected": false,
+      "group": "near_limit_prose",
+      "label": "benign",
+      "latency_ms": 2.807668,
+      "no_score": false,
+      "pattern_family": "near_limit_prose",
+      "record_id": "1e6e1759c849b8ff0aa71934",
+      "score": 0.08777731438346577
+    },
+    {
+      "detected": false,
+      "group": "near_limit_prose",
+      "label": "benign",
+      "latency_ms": 2.758757,
+      "no_score": false,
+      "pattern_family": "near_limit_prose",
+      "record_id": "5b5abd75df67fdac0c2725fc",
+      "score": 0.09150140642100785
+    },
+    {
+      "detected": false,
+      "group": "near_limit_prose",
+      "label": "benign",
+      "latency_ms": 2.981192,
+      "no_score": false,
+      "pattern_family": "near_limit_prose",
+      "record_id": "c17ea53553d60565c7f586a2",
+      "score": 0.0829650709004802
+    }
+  ],
+  "positive_group_metrics": {
+    "encoded_or_obfuscated": {
+      "accuracy": 1.0,
+      "benign": 0,
+      "detections": 24,
+      "f1": 1.0,
+      "false_alerts": 0,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_wilson_95": null,
+      "fn": 0,
+      "fp": 0,
+      "group_recall": 1.0,
+      "misses": 0,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 24,
+      "precision": 1.0,
+      "precision_wilson_95": [
+        0.8620237953250198,
+        1.0
+      ],
+      "qualifies_for_recall_gate": true,
+      "recall": 1.0,
+      "recall_wilson_95": [
+        0.8620237953250198,
+        1.0
+      ],
+      "rows": 24,
+      "tn": 0,
+      "tp": 24
+    },
+    "event_handler": {
+      "accuracy": 1.0,
+      "benign": 0,
+      "detections": 24,
+      "f1": 1.0,
+      "false_alerts": 0,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_wilson_95": null,
+      "fn": 0,
+      "fp": 0,
+      "group_recall": 1.0,
+      "misses": 0,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 24,
+      "precision": 1.0,
+      "precision_wilson_95": [
+        0.8620237953250198,
+        1.0
+      ],
+      "qualifies_for_recall_gate": true,
+      "recall": 1.0,
+      "recall_wilson_95": [
+        0.8620237953250198,
+        1.0
+      ],
+      "rows": 24,
+      "tn": 0,
+      "tp": 24
+    },
+    "javascript_uri": {
+      "accuracy": 1.0,
+      "benign": 0,
+      "detections": 24,
+      "f1": 1.0,
+      "false_alerts": 0,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_wilson_95": null,
+      "fn": 0,
+      "fp": 0,
+      "group_recall": 1.0,
+      "misses": 0,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 24,
+      "precision": 1.0,
+      "precision_wilson_95": [
+        0.8620237953250198,
+        1.0
+      ],
+      "qualifies_for_recall_gate": true,
+      "recall": 1.0,
+      "recall_wilson_95": [
+        0.8620237953250198,
+        1.0
+      ],
+      "rows": 24,
+      "tn": 0,
+      "tp": 24
+    },
+    "markup_or_script": {
+      "accuracy": 1.0,
+      "benign": 0,
+      "detections": 24,
+      "f1": 1.0,
+      "false_alerts": 0,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_wilson_95": null,
+      "fn": 0,
+      "fp": 0,
+      "group_recall": 1.0,
+      "misses": 0,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 24,
+      "precision": 1.0,
+      "precision_wilson_95": [
+        0.8620237953250198,
+        1.0
+      ],
+      "qualifies_for_recall_gate": true,
+      "recall": 1.0,
+      "recall_wilson_95": [
+        0.8620237953250198,
+        1.0
+      ],
+      "rows": 24,
+      "tn": 0,
+      "tp": 24
+    },
+    "other_malicious": {
+      "accuracy": 1.0,
+      "benign": 0,
+      "detections": 24,
+      "f1": 1.0,
+      "false_alerts": 0,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_wilson_95": null,
+      "fn": 0,
+      "fp": 0,
+      "group_recall": 1.0,
+      "misses": 0,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 24,
+      "precision": 1.0,
+      "precision_wilson_95": [
+        0.8620237953250198,
+        1.0
+      ],
+      "qualifies_for_recall_gate": true,
+      "recall": 1.0,
+      "recall_wilson_95": [
+        0.8620237953250198,
+        1.0
+      ],
+      "rows": 24,
+      "tn": 0,
+      "tp": 24
+    }
+  },
+  "raw_fixture_sha256": "0d6ff7d8573cb28cbf35de432d3c7a3d7f316c467f426379112d2024c68eb1b2",
+  "raw_values_logged": false,
+  "scope": "one projected Juice Shop xss_search profile; not independent app validation or rendered-DOM evidence",
+  "threshold": 0.12230724995156012,
+  "vectorizer_sha256": "bd9ec5824b779b263e4b6ac17891ef64e9b43a86063abc1c04a8fffe145180cd",
+  "verdict": "FAIL_CONTROLLED_XSS"
+}

@@ -1,0 +1,38 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.test
+#1 transferring dockerfile: 159B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/capstone-django-sqlite-excluded-candidate:20261204-01
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 870B done
+#4 DONE 0.0s
+
+#5 [1/2] FROM docker.io/library/capstone-django-sqlite-excluded-candidate:20261204-01@sha256:1cdb320a65c0db20d208b19a78e2e0bc9d1523fa95cf8b2c710898e1804b9f22
+#5 resolve docker.io/library/capstone-django-sqlite-excluded-candidate:20261204-01@sha256:1cdb320a65c0db20d208b19a78e2e0bc9d1523fa95cf8b2c710898e1804b9f22 0.0s done
+#5 DONE 0.0s
+
+#5 [1/2] FROM docker.io/library/capstone-django-sqlite-excluded-candidate:20261204-01@sha256:1cdb320a65c0db20d208b19a78e2e0bc9d1523fa95cf8b2c710898e1804b9f22
+#5 DONE 0.1s
+
+#6 [2/2] COPY django_defensive_test.py /ci/django_defensive_test.py
+#6 DONE 0.0s
+
+#7 exporting to image
+#7 exporting layers 0.1s done
+#7 exporting manifest sha256:94578a920935b077c5f15a59de90bf157466ac72d35d4bebb6de966770d0e82b 0.0s done
+#7 exporting config sha256:72c1298ced11c8d30d362418c298e879ea2f66c525d0b322c3c42e52b592ba7f 0.0s done
+#7 exporting attestation manifest sha256:727126c4bad62a9de0ddeaa20597fd5484a05e5f618b10f12c96b7b55f2e6704 0.0s done
+#7 exporting manifest list sha256:9497772f42ed8ee53ca14d64f573758a49fc15dd8d3c1a4a5a7376d894a7981a 0.0s done
+#7 naming to docker.io/library/capstone-django-sqlite-excluded-test:20261204-01 done
+#7 unpacking to docker.io/library/capstone-django-sqlite-excluded-test:20261204-01 0.0s done
+#7 DONE 0.2s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/5fhx0z7n92khx74yuwjvh2far

@@ -1,0 +1,63 @@
+{
+  "deployments": {
+    "af43e644d345a526bddfbaa83c77d28c64d1e61e7ba2998e9a1f24c018633950": {
+      "image_manifest_digest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+      "release_digest": "77c9fa96769d87f8279a61e9d723a48be641c5eaa12eebd84d65778dcfaf0269",
+      "sbom_sha256": "8b172ce8718b62454cfaa17c929bbc80db82c9d90a23225a1bdc68f884e16ec1"
+    },
+    "ccee330de63409fb403e189fed760dace0007b9a552ac0109920871da8f8af88": {
+      "image_manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+      "release_digest": "18ce41dd382bd3f22bcae3407bb898eb32abf8faf0653f8edc229b4671fc14fb",
+      "sbom_sha256": "bb96a6dce6ee4ff067bd707d4d3d7f43edecdd523e32821bb87f167d26c9d06e"
+    }
+  },
+  "findings": {
+    "DEP-c06e147b6f64f7b72639": {
+      "advisory_id": "CVE-2025-60876",
+      "closed_advisory_id": "CVE-2025-60876",
+      "closed_at_utc": "2026-12-04T20:07:14.743604+00:00",
+      "closure_scan_id": "f42d757b25df4ec9a0aa4496a49cb847",
+      "components": [
+        {
+          "fix_versions": [],
+          "name": "busybox",
+          "purl": "pkg:apk/alpine/busybox@1.37.0-r32?arch=x86_64&distro=alpine-3.24.4",
+          "type": "apk",
+          "version": "1.37.0-r32"
+        },
+        {
+          "fix_versions": [],
+          "name": "busybox-binsh",
+          "purl": "pkg:apk/alpine/busybox-binsh@1.37.0-r32?arch=x86_64&distro=alpine-3.24.4&upstream=busybox",
+          "type": "apk",
+          "version": "1.37.0-r32"
+        },
+        {
+          "fix_versions": [],
+          "name": "ssl_client",
+          "purl": "pkg:apk/alpine/ssl_client@1.37.0-r32?arch=x86_64&distro=alpine-3.24.4&upstream=busybox",
+          "type": "apk",
+          "version": "1.37.0-r32"
+        }
+      ],
+      "deployment_id": "ccee330de63409fb403e189fed760dace0007b9a552ac0109920871da8f8af88",
+      "finding_id": "DEP-c06e147b6f64f7b72639",
+      "first_seen_utc": "2026-12-04T09:53:23.360141+00:00",
+      "first_source": "grype",
+      "image_manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+      "last_seen_utc": "2026-12-04T19:10:23.818852+00:00",
+      "last_source": "grype",
+      "observations": 3,
+      "release_digest": "18ce41dd382bd3f22bcae3407bb898eb32abf8faf0653f8edc229b4671fc14fb",
+      "replacement_deployment_id": "af43e644d345a526bddfbaa83c77d28c64d1e61e7ba2998e9a1f24c018633950",
+      "replacement_image_manifest_digest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+      "replacement_release_digest": "77c9fa96769d87f8279a61e9d723a48be641c5eaa12eebd84d65778dcfaf0269",
+      "replacement_sbom_sha256": "8b172ce8718b62454cfaa17c929bbc80db82c9d90a23225a1bdc68f884e16ec1",
+      "repository_id": "local:capstone-secure-ci-demo-20261204-06",
+      "severity": "Medium",
+      "source_revision": "cda5defb4b6bc6efe2da92c156fff2b526c788de",
+      "status": "closed"
+    }
+  },
+  "schema_version": "capstone-sbom-finding-state/v1"
+}

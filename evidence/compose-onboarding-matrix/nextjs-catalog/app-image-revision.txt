@@ -1,0 +1,4 @@
+$ docker image inspect --format "{{ index .Config.Labels \"org.opencontainers.image.revision\" }}" purple-team/local/nextjs-catalog:lab
+f4b53ea81ef654f14266ea6e567e309f25cd297c
+
+[exit_code=0]

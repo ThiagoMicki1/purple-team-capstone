@@ -1,0 +1,28 @@
+{
+  "finding_id": "DEP-c06e147b6f64f7b72639",
+  "inputs": [
+    {
+      "file": "scan-01.json",
+      "opened": [
+        "DEP-c06e147b6f64f7b72639"
+      ],
+      "scan_id": "5ca3fe44268241908c1e791de2d920f7",
+      "source": "grype",
+      "updated": []
+    },
+    {
+      "file": "scan-02.json",
+      "opened": [],
+      "scan_id": "f80df7ad9f384959a7f7abb2573d3301",
+      "source": "grype",
+      "updated": [
+        "DEP-c06e147b6f64f7b72639"
+      ]
+    }
+  ],
+  "method": "replay only the two verified real Grype observations against the verified deployment record",
+  "observations": 2,
+  "schema_version": "capstone-sbom-state-rebuild/v1",
+  "status": "open",
+  "synthetic_replay_included": false
+}

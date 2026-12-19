@@ -1,0 +1,25 @@
+{
+  "schema_version": "capstone-comparison-cell-timing/v1",
+  "app": "express",
+  "method": "integrated",
+  "case": "clean_release",
+  "case_started_at_utc": "2026-12-04T18:21:44.3928072Z",
+  "verified_staging_at_utc": "2026-12-04T18:21:53.8054679Z",
+  "time_to_verified_staging_seconds": 9.413,
+  "stage_process_wall_seconds": 9.411,
+  "explicit_health_process_wall_seconds": 0.271,
+  "pt_bac_001_retest_process_wall_seconds": 0.723,
+  "teardown_process_wall_seconds": 4.014,
+  "approval_wait_seconds": null,
+  "approval_wait_status": "not_measured_across_turns",
+  "active_operator_time_seconds": null,
+  "active_operator_time_status": "not_instrumented; command wall times and operator actions are recorded",
+  "top_level_operator_actions": [
+    "start generated release stage entrypoint",
+    "independently verify running image and run PT-BAC-001 retest",
+    "rollback and verify project cleanup"
+  ],
+  "operator_action_count": 3,
+  "staging_decision": "eligible exact image staged; health and defensive checks passed",
+  "measurement_boundary": "Begins at stage entrypoint after shared approval and artifact preflight; manual cell timing includes its evidence review, so elapsed-to-stage values have different start boundaries."
+}

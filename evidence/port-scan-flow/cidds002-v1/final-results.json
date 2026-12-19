@@ -1,0 +1,214 @@
+{
+  "config_sha256": "eb51be7d5ba81e11c7836ae6714c3948753ac066d895d0d5a080f3cac3600fc3",
+  "evidence_class": "public emulated-flow capture; offline",
+  "fixed_rule": {
+    "confusion": {
+      "fn": 12339,
+      "fp": 1148,
+      "tn": 365749,
+      "tp": 4699
+    },
+    "false_alerted_benign_groups": 202,
+    "false_alerts_per_benign_group": 0.04282382870468518,
+    "false_alerts_per_benign_group_95_wilson_ci": [
+      0.03740854094048437,
+      0.04898314629964936
+    ],
+    "false_alerts_per_benign_window": 0.003128943545463713,
+    "false_alerts_per_benign_window_95_wilson_ci": [
+      0.0029533568085070043,
+      0.0033149347813306775
+    ],
+    "per_scenario": {
+      "benign": {
+        "false_alert_rate_per_source_hour_group": 0.04282382870468518,
+        "false_alert_rate_per_source_hour_group_95_wilson_ci": [
+          0.03740854094048437,
+          0.04898314629964936
+        ],
+        "false_alert_rate_per_window": 0.003128943545463713,
+        "false_alert_rate_per_window_95_wilson_ci": [
+          0.0029533568085070043,
+          0.0033149347813306775
+        ],
+        "false_alerts": 1148,
+        "groups_alerted": 202,
+        "source_hour_groups": 4717,
+        "windows": 366897
+      },
+      "scan": {
+        "episode_groups": 23,
+        "episode_recall": 0.7391304347826086,
+        "episode_recall_95_wilson_ci": [
+          0.5352999516257462,
+          0.8745138395501366
+        ],
+        "groups_detected": 17,
+        "true_positives": 4699,
+        "window_recall": 0.2757952811362836,
+        "window_recall_95_wilson_ci": [
+          0.26913576240304277,
+          0.28255587734956095
+        ],
+        "windows": 17038
+      }
+    },
+    "positive_episode_recall": 0.7391304347826086,
+    "positive_episode_recall_95_wilson_ci": [
+      0.5352999516257462,
+      0.8745138395501366
+    ],
+    "precision": 0.8036599965794424,
+    "precision_95_wilson_ci": [
+      0.7932802719111272,
+      0.813640976082447
+    ],
+    "support": {
+      "benign_source_hour_groups": 4717,
+      "benign_windows": 366897,
+      "positive_episode_groups": 23,
+      "positive_windows": 17038,
+      "windows": 383935
+    },
+    "time_to_first_alert_seconds": {
+      "detected_episodes": 17,
+      "median": 960.0,
+      "missed_episodes": 6,
+      "p95": 9483.999999999996
+    },
+    "uncertainty": "Wilson 95% intervals; group support is small and all flows share one emulated source.",
+    "window_recall": 0.2757952811362836,
+    "window_recall_95_wilson_ci": [
+      0.26913576240304277,
+      0.28255587734956095
+    ]
+  },
+  "fixed_rule_cutoff": 7.0,
+  "limitations": [
+    "one emulated environment and scanner source",
+    "source scan-family labels do not support per-tool method scoring",
+    "offline capture evidence only; no IDS or gate integration"
+  ],
+  "model": {
+    "confusion": {
+      "fn": 8467,
+      "fp": 3369,
+      "tn": 363528,
+      "tp": 8571
+    },
+    "false_alerted_benign_groups": 465,
+    "false_alerts_per_benign_group": 0.09857960568157727,
+    "false_alerts_per_benign_group_95_wilson_ci": [
+      0.09039652059983382,
+      0.10741598104134086
+    ],
+    "false_alerts_per_benign_window": 0.009182413592915722,
+    "false_alerts_per_benign_window_95_wilson_ci": [
+      0.008878871954310535,
+      0.009496232970537038
+    ],
+    "per_scenario": {
+      "benign": {
+        "false_alert_rate_per_source_hour_group": 0.09857960568157727,
+        "false_alert_rate_per_source_hour_group_95_wilson_ci": [
+          0.09039652059983382,
+          0.10741598104134086
+        ],
+        "false_alert_rate_per_window": 0.009182413592915722,
+        "false_alert_rate_per_window_95_wilson_ci": [
+          0.008878871954310535,
+          0.009496232970537038
+        ],
+        "false_alerts": 3369,
+        "groups_alerted": 465,
+        "source_hour_groups": 4717,
+        "windows": 366897
+      },
+      "scan": {
+        "episode_groups": 23,
+        "episode_recall": 1.0,
+        "episode_recall_95_wilson_ci": [
+          0.8568833815495731,
+          1.0
+        ],
+        "groups_detected": 23,
+        "true_positives": 8571,
+        "window_recall": 0.5030520014086161,
+        "window_recall_95_wilson_ci": [
+          0.4955445670183091,
+          0.510558059875111
+        ],
+        "windows": 17038
+      }
+    },
+    "positive_episode_recall": 1.0,
+    "positive_episode_recall_95_wilson_ci": [
+      0.8568833815495731,
+      1.0
+    ],
+    "precision": 0.7178391959798995,
+    "precision_95_wilson_ci": [
+      0.7096976309641609,
+      0.7258406351736779
+    ],
+    "support": {
+      "benign_source_hour_groups": 4717,
+      "benign_windows": 366897,
+      "positive_episode_groups": 23,
+      "positive_windows": 17038,
+      "windows": 383935
+    },
+    "time_to_first_alert_seconds": {
+      "detected_episodes": 23,
+      "median": 20.0,
+      "missed_episodes": 0,
+      "p95": 420.9999999999999
+    },
+    "uncertainty": "Wilson 95% intervals; group support is small and all flows share one emulated source.",
+    "window_recall": 0.5030520014086161,
+    "window_recall_95_wilson_ci": [
+      0.4955445670183091,
+      0.510558059875111
+    ]
+  },
+  "model_cutoff": 0.9563262409850759,
+  "model_pass": false,
+  "model_sha256": "33e7da91b153af4678b7874b9dac2c928fd750b70b992bdcb55a58c325b2b96c",
+  "model_version": "pt-portscan-flow-logreg-cidds002-v1",
+  "paired_disagreements": {
+    "both_alert": 5699,
+    "model_only": 6241,
+    "neither": 371847,
+    "rule_only": 148
+  },
+  "protocol": "portscan-cidds002-flow-v1",
+  "screening_gates": {
+    "benign_window_false_alerts_at_most_1_percent": true,
+    "precision_at_least_95_percent": false,
+    "recall_at_least_70_percent": false,
+    "warm_p95_at_most_20ms": true
+  },
+  "test_data_audit": {
+    "benign_source_hour_groups": 4717,
+    "benign_windows_purged_near_scan": 3081,
+    "csv_rows": 7975191,
+    "excluded_other_label_rows": 107205,
+    "invalid_destination_port_rows": 6385,
+    "invalid_required_rows": 4395,
+    "invalid_source_rows": 3568768,
+    "labeled_windows": 383935,
+    "scan_episode_groups": 23,
+    "source_windows": 387016
+  },
+  "test_feature_sha256": "fecc1dd1414bf4f537c58e90eac35b25080eb189b5a5751932f09a5b49f5c522",
+  "test_member": "CIDDS-002/traffic/week2.csv",
+  "warm_latency": {
+    "fixed_rule_p50_ms": 0.0005,
+    "fixed_rule_p95_ms": 0.0006,
+    "measured_calls": 1000,
+    "model_p50_ms": 0.13574999999999998,
+    "model_p95_ms": 0.155305,
+    "scope": "warm in-process scorer; excludes flow-window acquisition",
+    "warmup_calls": 300
+  }
+}

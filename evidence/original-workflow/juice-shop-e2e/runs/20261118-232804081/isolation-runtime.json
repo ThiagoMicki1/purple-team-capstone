@@ -1,0 +1,8 @@
+{
+  "host_port_bindings": {
+    "app": {},
+    "detector": {},
+    "proxy": {}
+  },
+  "project": "purple-juice-e2e-27612-1795062484"
+}

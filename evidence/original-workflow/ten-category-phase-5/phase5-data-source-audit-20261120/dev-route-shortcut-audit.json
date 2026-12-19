@@ -1,0 +1,113 @@
+{
+  "development_exports_sha256": {
+    "train": "34ecdde8fc9153419e1414377bce6408f0c124b7433feba8d317c5c14acdc88b",
+    "validation": "94b734e18cf9dd608cf9defbc117f5180e369bbcb57ba5e097383c68fc565bfc"
+  },
+  "feature_fields": [
+    "method",
+    "target",
+    "body"
+  ],
+  "final_set_opened": false,
+  "frozen_validation_original_vs_path_masked": {
+    "sqli": {
+      "original": {
+        "benign_controls": 1546,
+        "benign_fpr": 0.000646830530401035,
+        "false_alerts": 1,
+        "positives": 474,
+        "recall": 0.9936708860759493,
+        "true_positives": 471
+      },
+      "path_ablation": {
+        "flag_changes": 8,
+        "mean_absolute_score_change": 0.020132552852439412
+      },
+      "path_masked": {
+        "benign_controls": 1546,
+        "benign_fpr": 0.003234152652005175,
+        "false_alerts": 5,
+        "positives": 474,
+        "recall": 1.0,
+        "true_positives": 474
+      }
+    },
+    "xss": {
+      "original": {
+        "benign_controls": 1546,
+        "benign_fpr": 0.0,
+        "false_alerts": 0,
+        "positives": 388,
+        "recall": 0.9974226804123711,
+        "true_positives": 387
+      },
+      "path_ablation": {
+        "flag_changes": 1,
+        "mean_absolute_score_change": 0.01119222975963571
+      },
+      "path_masked": {
+        "benign_controls": 1546,
+        "benign_fpr": 0.0,
+        "false_alerts": 0,
+        "positives": 388,
+        "recall": 1.0,
+        "true_positives": 388
+      }
+    }
+  },
+  "model_version": "v1-17914f353edfc958",
+  "original_holdouts_opened": false,
+  "purpose": "development-only app/route shortcut diagnostic",
+  "raw_values_emitted": false,
+  "thresholds_unchanged": {
+    "sqli": 0.20708153611682614,
+    "xss": 0.23780463217514838
+  },
+  "train": {
+    "class_counts": {
+      "benign": 7211,
+      "sqli": 2208,
+      "xss": 1811
+    },
+    "distinct_paths": 9568,
+    "positive_groups": {
+      "sqli": {
+        "groups": 2174,
+        "groups_with_at_least_20": 0
+      },
+      "xss": {
+        "groups": 1720,
+        "groups_with_at_least_20": 0
+      }
+    },
+    "row_share_on_single_label_paths": 0.866340160284951,
+    "rows": 11230,
+    "rows_on_single_label_paths": 9729,
+    "rows_with_app_id": 0,
+    "single_label_paths": 9466
+  },
+  "training_performed": false,
+  "validation": {
+    "class_counts": {
+      "benign": 1546,
+      "sqli": 474,
+      "xss": 388
+    },
+    "distinct_paths": 2175,
+    "positive_groups": {
+      "sqli": {
+        "groups": 474,
+        "groups_with_at_least_20": 0
+      },
+      "xss": {
+        "groups": 385,
+        "groups_with_at_least_20": 0
+      }
+    },
+    "row_share_on_single_label_paths": 0.9069767441860465,
+    "rows": 2408,
+    "rows_on_single_label_paths": 2184,
+    "rows_with_app_id": 0,
+    "single_label_paths": 2159
+  }
+}

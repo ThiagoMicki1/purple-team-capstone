@@ -1,0 +1,13 @@
+test_categorical_states_add_only_the_declared_indicators (test_login_abuse_context.LoginAbuseContextTest.test_categorical_states_add_only_the_declared_indicators) ... ok
+test_early_warning_weights_only_failures_and_device_state (test_login_abuse_context.LoginAbuseContextTest.test_early_warning_weights_only_failures_and_device_state) ... ok
+test_existing_ten_failure_limiter_is_unchanged (test_login_abuse_context.LoginAbuseContextTest.test_existing_ten_failure_limiter_is_unchanged) ... ok
+test_freeze_checks_seal_hashes_and_support_in_their_recorded_fields (test_login_abuse_context.LoginAbuseContextTest.test_freeze_checks_seal_hashes_and_support_in_their_recorded_fields) ... ok
+test_generator_keeps_context_and_scenario_inputs_bounded (test_login_abuse_context.LoginAbuseContextTest.test_generator_keeps_context_and_scenario_inputs_bounded) ... ok
+test_loader_rejects_identifying_fields_and_projects_three_states (test_login_abuse_context.LoginAbuseContextTest.test_loader_rejects_identifying_fields_and_projects_three_states) ... ok
+test_signed_first_alert_delay_covers_early_and_late_detections (test_login_abuse_context.LoginAbuseContextTest.test_signed_first_alert_delay_covers_early_and_late_detections) ... ok
+test_zero_alert_cutoff_is_available_when_every_alert_breaches_budget (test_login_abuse_context.LoginAbuseContextTest.test_zero_alert_cutoff_is_available_when_every_alert_breaches_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.007s
+
+OK

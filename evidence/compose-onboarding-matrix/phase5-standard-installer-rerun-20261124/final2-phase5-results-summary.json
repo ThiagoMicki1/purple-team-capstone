@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "direct_gate_http_status": 403,
+  "active_mode": {
+    "status": "PASS",
+    "request_id": "8510190a3ae518f4f5b73caccf85cbcc",
+    "model_branch": "B",
+    "http_status": 403,
+    "recorder_calls": 0,
+    "incident_id": "5507b1da70954b2890247d94d39db269",
+    "source": "offline_model",
+    "reason": "offline_model_gate_block",
+    "finding_id": "PT-SQLI-001",
+    "score": 0.882592759733467,
+    "threshold": 0.35786529154200997
+  },
+  "active_benign_profiles": {
+    "count": 15,
+    "all_http_200": true,
+    "ordinary_search_backend": "juice-shop",
+    "raw_values_written": false
+  },
+  "monitor_mode": {
+    "status": "PASS",
+    "request_id": "fbb55fce4a4de35b9ab9201a3129db52",
+    "http_status": 200,
+    "recorder_calls": 1,
+    "incident_id": "1152501f30ee43f9aecbcf61cbe67e8a",
+    "source": "offline_model",
+    "reason": "offline_model_monitoring",
+    "score": 0.882592759733467,
+    "threshold": 0.35786529154200997
+  },
+  "monitor_benign_profiles": {
+    "count": 15,
+    "all_http_200": true,
+    "ordinary_search_backend": "juice-shop",
+    "raw_values_written": false
+  }
+}

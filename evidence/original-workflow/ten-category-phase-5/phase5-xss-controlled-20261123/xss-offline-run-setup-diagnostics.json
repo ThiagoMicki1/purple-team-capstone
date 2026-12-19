@@ -1,0 +1,19 @@
+{
+  "attempts": [
+    {
+      "command": "docker run with read-only /inputs directory and separate bind mount targeting /inputs/xss-final-fixture.json",
+      "expected": "Start the local scorer and read the fixture read-only.",
+      "actual": "Failed before container process start: Docker could not create the fixture mountpoint beneath the read-only /inputs bind mount (exit 125). No fixture was scored.",
+      "correction": "Mount the fixture parent directory read-only at /fixture and read /fixture/xss-final-fixture.json."
+    },
+    {
+      "command": "docker run using the detector image default entrypoint with python arguments",
+      "expected": "Run the frozen offline scoring script.",
+      "actual": "The image default entrypoint launched /protection/ids.py instead of Python and exited because read-only container had no /state/ids-incidents.lock (exit 1). No fixture was scored.",
+      "correction": "Override entrypoint with --entrypoint python; retain --network none and read-only mounts."
+    }
+  ],
+  "successful_command": "docker run --rm --network none --read-only --tmpfs /tmp --entrypoint python with read-only evidence, fixture, bundle, and scorer mounts; python -B /scoring/score_xss_benchmark.py --manifest /inputs/xss-final-manifest.json --freeze /inputs/xss-final-freeze.json --input /fixture/xss-final-fixture.json --bundle /bundle",
+  "successful_scoring_started_only_after_freeze_verification": true,
+  "labeled_rows_sent_to_app_or_proxy": false
+}

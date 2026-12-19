@@ -1,0 +1,27 @@
+{
+  "ci_triggers": [
+    "push",
+    "pull_request"
+  ],
+  "hosted_actions_run": false,
+  "parser": "PyYAML BaseLoader",
+  "pinned_action_count": 10,
+  "pr_jobs": [
+    "compose",
+    "required",
+    "secrets",
+    "semgrep",
+    "unit"
+  ],
+  "release_triggers": [
+    "push:main"
+  ],
+  "required_needs": [
+    "unit",
+    "semgrep",
+    "secrets",
+    "compose"
+  ],
+  "result": "passed",
+  "target_revision": "0cf4629da2112499acae381908e4aefbccf0a73c"
+}

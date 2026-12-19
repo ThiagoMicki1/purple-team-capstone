@@ -1,0 +1,8 @@
+{
+  ".github/workflows/purple-team-compose.yml": "0e31c3c3da034c1e05795fa32f7f359e270c6bff7c1feb9fe69b760ebd547aff",
+  ".purple-team/compose.json": "6dbc6e5054620a4531be7da3de19234754904a2a7b58f717bc0b460150fa5517",
+  ".purple-team/lab.env": "c08aa57255fbbcbf69eb9b7e339e73641f28c7d08ad1e851e78182f636aa6316",
+  ".purple-team/nginx.conf": "d8e4faeef8290371e04f28ea439a45a1ba2bd21977247c54a17dcd5d028a379a",
+  ".purple-team/onboard.py": "385b813b8ff2a6ecc55af5cac3c426a98cce96d039950fdbc3b31c3bfcf466c0",
+  ".purple-team/onboarding.json": "9e00cf45d51e10abb19304d4020826ef2cd54a7e4adff6acc09edaf32c68a73d"
+}

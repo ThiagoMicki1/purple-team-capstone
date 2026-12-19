@@ -1,0 +1,17 @@
+{
+  "approval_recorded_at_utc": "2026-12-04T22:32:33.118531+00:00",
+  "approval_request_sha256": "a417ddff4a31118b5791c9948519bee1d574f69f92484dd7111a1e58234bfb09",
+  "approved_at_utc": "2026-12-04T22:32:33.118531+00:00",
+  "approved_by": "Owner; explicit Codex approval bound to the saved request SHA-256",
+  "approved_scope": "exactly one isolated local Compose project; no published ports; internal network; no external GitHub or registry action",
+  "case": "missing_retest",
+  "decision": "approve",
+  "image_manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "method": "integrated",
+  "project": "capstone-django-integrated-missing-retest-20261204-01",
+  "release_digest": "f9968399fa4f14f157b3d076648932076d0348bc7d6cf012e9c5ca661141e4b9",
+  "repository_id": "local:capstone-secure-ci-django-django-20261204-09",
+  "schema_version": "secure-ci-promotion-approval/v1",
+  "simulation": false,
+  "source_revision": "f34a82c0caa9d6a7afe732d2a48b7a6ee27fd24e"
+}

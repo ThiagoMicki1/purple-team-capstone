@@ -1,0 +1,12 @@
+git : warning: in the working copy of 'Dockerfile', LF will be replaced by CRLF the next time Git touches it
+At C:\Users\Thiago Micki\School\Capstone\evidence\compose-onboarding-matrix\phase2-configurable-inputs-20261124\run_pha
+se2_configurable_inputs.ps1:44 char:46
++         Save-CommandResult "$name-git-add" { git add --all }
++                                              ~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (warning: in the... Git touches it:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+warning: in the working copy of 'Dockerfile.phase2', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'compose.yaml', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'input-profiles.json', LF will be replaced by CRLF the next time Git touches it

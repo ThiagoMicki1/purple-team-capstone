@@ -1,0 +1,17 @@
+$ docker compose --env-file .purple-team/lab.env --project-name pt-matrix-nextjs-catalog --file .purple-team/compose.json down --volumes --remove-orphans
+
+[stderr]
+ Container pt-matrix-nextjs-catalog-purple-proxy-1 Stopping 
+ Container pt-matrix-nextjs-catalog-purple-proxy-1 Stopped 
+ Container pt-matrix-nextjs-catalog-purple-proxy-1 Removing 
+ Container pt-matrix-nextjs-catalog-purple-proxy-1 Removed 
+ Container pt-matrix-nextjs-catalog-web-1 Stopping 
+ Container pt-matrix-nextjs-catalog-web-1 Stopped 
+ Container pt-matrix-nextjs-catalog-web-1 Removing 
+ Container pt-matrix-nextjs-catalog-web-1 Removed 
+ Network pt-matrix-nextjs-catalog_origin Removing 
+ Network pt-matrix-nextjs-catalog_edge Removing 
+ Network pt-matrix-nextjs-catalog_edge Removed 
+ Network pt-matrix-nextjs-catalog_origin Removed 
+
+[exit_code=0]

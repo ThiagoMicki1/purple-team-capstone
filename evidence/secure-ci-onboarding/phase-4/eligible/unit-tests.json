@@ -1,0 +1,12 @@
+{
+  "command": "python -B -m unittest tests.test_secure_ci_onboard tests.test_secure_ci_policy",
+  "result": "passed",
+  "tests": 18,
+  "covers": [
+    "approval, stale proposal, conflict, idempotency, and rollback controls",
+    "missing, rejected, simulated, or mismatched promotion approval",
+    "required-check aggregation and unsafe Compose rejection",
+    "Grype blocker, stale DB, missing evidence, and artifact mismatch holds",
+    "current Grype database version metadata and OCI manifest identity"
+  ]
+}

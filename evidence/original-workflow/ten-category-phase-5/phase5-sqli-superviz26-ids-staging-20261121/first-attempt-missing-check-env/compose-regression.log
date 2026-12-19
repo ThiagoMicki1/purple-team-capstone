@@ -1,0 +1,12 @@
+Command: docker compose --project-name capstone-p5-sqli-superviz26-ids-20261121 -f lab/compose.yaml -f lab/compose.ids.yaml -f lab/compose.phase4.yaml -f lab/compose.isolated.yaml -f lab/compose.checks.yaml -f evidence/original-workflow/ten-category-phase-5/phase5-applied-rerun-20261120/phase5-runtime-compose-overlay.yaml -f evidence/original-workflow/ten-category-phase-5/phase5-sqli-superviz26-ids-staging-20261121/comparison-compose-overlay.yaml run -T --rm --no-deps --pull never checks
+ Container capstone-p5-sqli-superviz26-ids-20261121-checks-run-80d2256b82bf Creating 
+ Container capstone-p5-sqli-superviz26-ids-20261121-checks-run-80d2256b82bf Created 
+Traceback (most recent call last):
+  File "/checks/phase5_sqli_search_regression.py", line 77, in <module>
+    main()
+  File "/checks/phase5_sqli_search_regression.py", line 48, in main
+    expected_image_id = os.environ["PURPLE_TEAM_APP_IMAGE_ID"]
+                        ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen os>", line 715, in __getitem__
+KeyError: 'PURPLE_TEAM_APP_IMAGE_ID'
+System.Management.Automation.RemoteException

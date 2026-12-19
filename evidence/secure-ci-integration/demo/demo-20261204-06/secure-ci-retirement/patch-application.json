@@ -1,0 +1,13 @@
+{
+  "schema_version": "secure-ci-gate-patch-application/v1",
+  "patch": "evidence/secure-ci-integration/demo/demo-20261204-06/secure-ci-retirement/secure-ci-retirement.patch",
+  "patch_sha256": "b7f465f7d38f1d2a1692b4635213748ff0a4e41e272390110f50ccdb20c6d5fc",
+  "workspace_files": [
+    "lab/protection/gate.py",
+    "tests/test_phase2_gate.py"
+  ],
+  "focused_test": "python -B -m unittest tests.test_phase2_gate",
+  "exit_code": 0,
+  "result": "passed",
+  "test_output": "evidence/secure-ci-integration/demo/demo-20261204-06/secure-ci-retirement/gate-patch-test.txt"
+}

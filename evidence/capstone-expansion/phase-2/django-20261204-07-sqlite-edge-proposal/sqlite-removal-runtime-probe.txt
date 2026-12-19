@@ -1,0 +1,37 @@
+( 1/20) Purging .python-rundeps (20261105.193119)
+( 2/20) Purging gdbm (1.26-r0)
+WARNING: opening from cache https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/APKINDEX.tar.gz: No such file or directory
+WARNING: opening from cache https://dl-cdn.alpinelinux.org/alpine/v3.24/community/x86_64/APKINDEX.tar.gz: No such file or directory
+( 3/20) Purging libbz2 (1.0.8-r6)
+( 4/20) Purging libffi (3.8.2-r0)
+( 5/20) Purging libnsl (2.0.1-r2)
+( 6/20) Purging libpanelw (6.6_p20260516-r0)
+( 7/20) Purging libtirpc (1.3.5-r1)
+( 8/20) Purging libtirpc-conf (1.3.5-r1)
+( 9/20) Purging libuuid (2.42.3-r1)
+(10/20) Purging readline (8.3.3-r1)
+(11/20) Purging sqlite-libs (3.54.1-r0)
+(12/20) Purging xz-libs (5.8.4-r0)
+(13/20) Purging krb5-libs (1.22.3-r0)
+(14/20) Purging krb5-conf (1.0-r2)
+(15/20) Purging keyutils-libs (1.6.3-r4)
+(16/20) Purging libcom_err (1.47.4-r0)
+(17/20) Purging libintl (1.0-r0)
+(18/20) Purging libncursesw (6.6_p20260516-r0)
+(19/20) Purging ncurses-terminfo-base (6.6_p20260516-r0)
+(20/20) Purging libverto (0.3.2-r2)
+OK: 8881 KiB in 18 packages
+--- packages ---
+libcrypto3
+libssl3
+zlib
+--- Django and psycopg2 imports ---
+5.2.20 2.9.10 (dt dec pq3 ext lo64)
+--- sqlite import ---
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/usr/local/lib/python3.12/sqlite3/__init__.py", line 57, in <module>
+    from sqlite3.dbapi2 import *
+  File "/usr/local/lib/python3.12/sqlite3/dbapi2.py", line 27, in <module>
+    from _sqlite3 import *
+ImportError: Error loading shared library libsqlite3.so.0: No such file or directory (needed by /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so)

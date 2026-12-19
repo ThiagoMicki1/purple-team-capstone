@@ -1,0 +1,13 @@
+{
+  "attempt": 1,
+  "status": "pretest_verification_failed",
+  "command": "python scripts/evaluate_login_abuse_context.py <approved-new-context-staging> evidence/login-abuse-ml/context-followup",
+  "expected": "Verify all frozen hashes and support fields before opening the test JSONL or scenario map.",
+  "actual": "ValueError: Frozen sealed-test metadata mismatch: test_rows",
+  "diagnosis": "Evaluator looked for support counts inside data_sha256; trainer records test support at the top level of frozen-manifest.json.",
+  "test_jsonl_opened": false,
+  "test_scenario_map_opened": false,
+  "test_seed_opened": false,
+  "freeze_check_created": false,
+  "next_action": "Correct the metadata check, retain this attempt, run regression tests, and refreeze before final scoring."
+}

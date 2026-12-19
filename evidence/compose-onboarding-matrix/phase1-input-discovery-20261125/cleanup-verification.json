@@ -1,0 +1,32 @@
+{
+  "phase": 1,
+  "verdict": "PASS",
+  "app_traffic_sent": false,
+  "docker_operations": 0,
+  "express_active_configuration": {
+    "before": false,
+    "after": false
+  },
+  "django_active_configuration": {
+    "before": false,
+    "after": false
+  },
+  "temporary_test_directories": "created with context-managed temporary directories and removed at test exit",
+  "generated_bytecode": {
+    "explicit_compile_check_artifacts_removed": [
+      "scripts/__pycache__/input_discovery.cpython-312.pyc",
+      "scripts/__pycache__/onboard_compose.cpython-312.pyc",
+      "tests/__pycache__/test_input_discovery.cpython-312.pyc"
+    ],
+    "regression_runs_used_python_B_flag": true
+  },
+  "runtime_resources_created": [],
+  "retained_outputs": [
+    "express-proposals.json",
+    "django-proposals.json",
+    "openapi-proposals.json",
+    "test_input_discovery-output.txt",
+    "test_onboard_compose-output.txt",
+    "phase1-input-discovery-results.json"
+  ]
+}

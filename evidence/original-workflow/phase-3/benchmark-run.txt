@@ -1,0 +1,45 @@
+Start unmodified proxy: docker compose -p purple-phase3-benchmark-32632 --env-file lab/onboarding.env -f lab/compose.yaml -f lab/compose.checks.yaml -f lab/compose.isolated.yaml up -d --wait proxy
+Benchmark command: Get-Content -Raw lab/protection/verify_ids.py | docker compose <files> run --rm -T checks python - benchmark
+Enable IDS in same project: docker compose -p purple-phase3-benchmark-32632 --env-file lab/onboarding.env -f lab/compose.yaml -f lab/compose.checks.yaml -f lab/compose.isolated.yaml -f lab/compose.ids.yaml up -d --wait proxy detector
+#1 [internal] load local bake definitions
+#1 reading from stdin 653B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Detector.Dockerfile
+#2 transferring dockerfile: 406B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177
+#3 DONE 0.0s
+
+#4 [1/3] FROM docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177
+#4 resolve docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 46B done
+#5 DONE 0.0s
+
+#6 [2/3] COPY requirements-detector.txt /tmp/requirements-detector.txt
+#6 CACHED
+
+#7 [3/3] RUN python -m pip install --disable-pip-version-check --no-cache-dir -r /tmp/requirements-detector.txt
+#7 CACHED
+
+#8 exporting to image
+#8 exporting layers done
+#8 exporting manifest sha256:b6735100790c368baced7d13135124fbd220f6ec79aad8993d716141d74e12ba 0.0s done
+#8 exporting config sha256:79eb77cd9fc177dedec6a1cc9badf2589ce2f322f7d5d556d3bb906e7772ac21 0.0s done
+#8 exporting attestation manifest sha256:1e2aeb94b1f253943867f6377fc9e7bd79851087075035374215bcffb98a8f89 0.0s done
+#8 exporting manifest list sha256:af543ec4f6019d4a8f2758a84f3b3e0f72f790fee410709831cbca8d10a3ec2e 0.0s done
+#8 naming to docker.io/library/purple-phase3-benchmark-32632-detector:latest done
+#8 unpacking to docker.io/library/purple-phase3-benchmark-32632-detector:latest done
+#8 DONE 0.1s
+
+#9 resolving provenance for metadata file
+#9 DONE 0.0s
+Exact same running origin container and start time after config switch.
+All 25 defensive assertions passed through the IDS overlay.
+Matched exact response fingerprints for 5 routes. Per-route scored counts: {'/': 45, '/api/Products': 44, '/rest/products/search': 44, '/api/Products/1': 44, '/rest/products/1/reviews': 44}
+Model v1-17914f353edfc958. 0/221 ordinary scoring decisions flagged; 0 health alerts.
+Baseline p50/p95 6.607/25.132 ms; IDS 6.142/24.725 ms; added p95 -0.407 ms.

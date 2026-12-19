@@ -1,0 +1,10 @@
+Verification PR: https://github.com/ThiagoMicki1/purple-team-capstone/pull/2
+[{"conclusion":"success","databaseId":44232727332,"event":"pull_request","headSha":"56b352c5efc49a0973f750bd691622e4b4098bf8","status":"completed","url":"https://github.com/ThiagoMicki1/purple-team-capstone/actions/runs/44232727332"},{"conclusion":"success","databaseId":44232721987,"event":"push","headSha":"56b352c5efc49a0973f750bd691622e4b4098bf8","status":"completed","url":"https://github.com/ThiagoMicki1/purple-team-capstone/actions/runs/44232721987"}]
+PR test merge ref:
+40b84c5fe722e715ec5db6e72420fa59658f1bdc	refs/pull/2/merge
+Artifact for run 44232721987
+{"digest":"sha256:4ddf4c4186526a9f3991f6cd42adb08474a9abe22cf139e9985bea48d1acd9e7","id":14396291013,"name":"defensive-56b352c5efc49a0973f750bd691622e4b4098bf8","size_in_bytes":988}
+Artifact for run 44232727332
+{"digest":"sha256:d47dd2857becae77d20c788fb7c2340a1eaacde69ea48abe60ca8861909a2cd7","id":14395891347,"name":"defensive-40b84c5fe722e715ec5db6e72420fa59658f1bdc","size_in_bytes":988}
+push: artifact SHA-256 22df14a5ee199c150002852953c9732d5c6895ab956e70230a1902616e2b6420; checkout 56b352c5efc49a0973f750bd691622e4b4098bf8; 2 verified fixtures, 5 ordinary, 2 application, 16 retest rules.
+pull-request: artifact SHA-256 1b6496f9c17b4df1d6aedb50fe5cb6c284a9199394c94d9eef3932be527cde58; checkout 40b84c5fe722e715ec5db6e72420fa59658f1bdc; 2 verified fixtures, 5 ordinary, 2 application, 16 retest rules.

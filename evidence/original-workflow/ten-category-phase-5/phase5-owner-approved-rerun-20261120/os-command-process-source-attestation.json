@@ -1,0 +1,6 @@
+{
+  "combined_source_revision": "c6151d255367b0bb03ad03f1603ff5eb55372575",
+  "process_adapter_sha256": "0525d29c0849bec53ebff27135f305da3792a19fb2e84a965e59f927b04a4cd2",
+  "worker_sha256": "5dcddc0f5b4e901e93d4827bc547d55bd9b6b576ad4edaad5967fc0b45f6b816",
+  "capstone_checkout_head": "585a853dff45c21475fa375bf0bd27b6026ac834"
+}

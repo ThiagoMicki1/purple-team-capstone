@@ -1,0 +1,39 @@
+{
+  "base_revision": "4516e3a3789bd4527184dd2815b323e7e3825d79",
+  "created": [
+    {
+      "path": ".github/workflows/security-ci.yml",
+      "sha256": "f922e7821cc78da193347405012eb711d74a7af22e221ba36af781625ea2d537"
+    },
+    {
+      "path": ".github/workflows/security-release.yml",
+      "sha256": "f855c7e9d42deb12218cfb1bc29039d9ba4896baf31aba60cc26c42e140a9120"
+    },
+    {
+      "path": "ci/compose.ci.yaml",
+      "sha256": "ee427812a7ff1bb9ac885b7a2ec6f07ac2e247767b190274543dbb77819878b1"
+    },
+    {
+      "path": "ci/secure_release.py",
+      "sha256": "db1346590488343d07af9de0328dd6c0f865b234b32498e38e53808ac86f5392"
+    },
+    {
+      "path": "ci/security-policy.json",
+      "sha256": "c03c1f1209ab956008cfbc0b00774b8ab079f4578a9df2442964efb69495c5e4"
+    },
+    {
+      "path": "ci/security_ci.py",
+      "sha256": "a97f62eeb7a9cf86f0b018c29332ac62af63ae9e8f07c3f699809224f8f9ecfe"
+    },
+    {
+      "path": "ci/semgrep.yml",
+      "sha256": "44127d89e9f9bd3592738db3be4d04d32dc738f4e0a17eb412656bf4813662be"
+    }
+  ],
+  "proposal_digest": "1555536313069db92360db91d38c26c4912147ec1327fc7eb3432f0c4f718961",
+  "repository_id": "local:capstone-secure-ci-demo-20261204-06",
+  "reused": [],
+  "schema_version": "secure-ci-install/v1",
+  "simulation": true,
+  "target_root": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-secure-ci-demo-20261204-06"
+}

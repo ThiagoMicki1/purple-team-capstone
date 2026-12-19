@@ -1,0 +1,140 @@
+{
+  "networks": {
+    "edge": {
+      "driver": "bridge",
+      "driver_opts": {
+        "com.docker.network.bridge.gateway_mode_ipv4": "isolated"
+      },
+      "enable_ipv6": false,
+      "internal": true
+    },
+    "origin": {
+      "driver": "bridge",
+      "driver_opts": {
+        "com.docker.network.bridge.gateway_mode_ipv4": "isolated"
+      },
+      "enable_ipv6": false,
+      "internal": true
+    }
+  },
+  "services": {
+    "db": {
+      "dns": [
+        "127.0.0.1"
+      ],
+      "environment": {
+        "MARIADB_DATABASE": "catalog",
+        "MARIADB_PASSWORD": "purple-lab-db-password",
+        "MARIADB_ROOT_PASSWORD": "purple-lab-root-password",
+        "MARIADB_USER": "catalog"
+      },
+      "healthcheck": {
+        "interval": "3s",
+        "retries": 20,
+        "test": [
+          "CMD",
+          "healthcheck.sh",
+          "--connect",
+          "--innodb_initialized"
+        ],
+        "timeout": "3s"
+      },
+      "image": "mariadb:11.8.5",
+      "networks": [
+        "origin"
+      ],
+      "volumes": [
+        "wordpress-db:/var/lib/mysql"
+      ]
+    },
+    "purple-probe": {
+      "dns": [
+        "127.0.0.1"
+      ],
+      "entrypoint": [
+        "python",
+        "-B",
+        "-c",
+        "import http.client, sys, time\nfrom pathlib import Path\n\nassert all(line.split()[1] != '00000000' for line in Path('/proc/net/route').read_text().splitlines()[1:]), 'Edge gained a default route'\npath = sys.argv[-1]\nstatus = None\nfor _ in range(25):\n    connection = http.client.HTTPConnection(\"purple-proxy\", 80, timeout=1)\n    try:\n        connection.request(\"GET\", path)\n        status = connection.getresponse().status\n        if 200 <= status < 300:\n            break\n    except (OSError, http.client.HTTPException):\n        status = None\n    finally:\n        connection.close()\n    time.sleep(1)\nprint(status if status is not None else 0)\nsys.exit(0 if status is not None and 200 <= status < 300 else 1)\n",
+        "/wp-json/catalog/v1/health"
+      ],
+      "image": "docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177",
+      "networks": [
+        "edge"
+      ]
+    },
+    "purple-proxy": {
+      "depends_on": [
+        "web"
+      ],
+      "dns": [
+        "127.0.0.1"
+      ],
+      "image": "docker.io/library/nginx@sha256:0dcc88822d45581e65ae329f8be769762bf628d3b2bb7d2a077d4aa5c98b30e3",
+      "networks": [
+        "origin",
+        "edge"
+      ],
+      "volumes": [
+        "./nginx.conf:/etc/nginx/conf.d/default.conf:ro"
+      ]
+    },
+    "seed": {
+      "command": [
+        "sh",
+        "/seed.sh"
+      ],
+      "depends_on": {
+        "db": {
+          "condition": "service_healthy"
+        },
+        "web": {
+          "condition": "service_started"
+        }
+      },
+      "dns": [
+        "127.0.0.1"
+      ],
+      "environment": {
+        "WORDPRESS_DB_HOST": "db:3306",
+        "WORDPRESS_DB_NAME": "catalog",
+        "WORDPRESS_DB_PASSWORD": "purple-lab-db-password",
+        "WORDPRESS_DB_USER": "catalog"
+      },
+      "image": "purple-team/local/wordpress-seed:lab",
+      "networks": [
+        "origin"
+      ],
+      "volumes": [
+        "wordpress-files:/var/www/html"
+      ]
+    },
+    "web": {
+      "depends_on": {
+        "db": {
+          "condition": "service_healthy"
+        }
+      },
+      "dns": [
+        "127.0.0.1"
+      ],
+      "environment": {
+        "WORDPRESS_DB_HOST": "db:3306",
+        "WORDPRESS_DB_NAME": "catalog",
+        "WORDPRESS_DB_PASSWORD": "purple-lab-db-password",
+        "WORDPRESS_DB_USER": "catalog"
+      },
+      "image": "${PURPLE_TEAM_APP_IMAGE:-purple-team/local/wordpress-catalog:lab}",
+      "networks": [
+        "origin"
+      ],
+      "volumes": [
+        "wordpress-files:/var/www/html"
+      ]
+    }
+  },
+  "volumes": {
+    "wordpress-db": null,
+    "wordpress-files": null
+  }
+}

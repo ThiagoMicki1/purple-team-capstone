@@ -1,0 +1,377 @@
+{
+  "commands": [
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-manual-failed-defensive-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-manual-failed-defensive-20261204-01\\attempt-01\\staging.compose.yaml",
+        "config",
+        "--format",
+        "json"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-manual-failed-defensive-20261204-01-8qzui5fz",
+      "elapsed_seconds": 0.1375,
+      "exit_code": 0,
+      "output_retained": false,
+      "reason": "resolved Compose config contains ephemeral fixture secrets"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-manual-failed-defensive-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-manual-failed-defensive-20261204-01\\attempt-01\\staging.compose.yaml",
+        "config",
+        "--quiet"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-manual-failed-defensive-20261204-01-8qzui5fz",
+      "elapsed_seconds": 0.1361,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "ps",
+        "-aq",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-manual-failed-defensive-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0529,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "network",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-manual-failed-defensive-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0553,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "volume",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-manual-failed-defensive-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0547,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "load",
+        "--input",
+        "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\express-exp-express-20261204-01\\candidate.oci.tar"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 3.5855,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "Loaded image: purple-onboarding-express:release-cd8e42b5a3d2\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "inspect",
+        "--format",
+        "{{.Id}}",
+        "purple-onboarding-express:release-cd8e42b5a3d2"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.1229,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-manual-failed-defensive-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-manual-failed-defensive-20261204-01\\attempt-01\\staging.compose.yaml",
+        "up",
+        "-d",
+        "--wait",
+        "app"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-manual-failed-defensive-20261204-01-8qzui5fz",
+      "elapsed_seconds": 3.154,
+      "exit_code": 0,
+      "stderr_tail": " Network capstone-express-manual-failed-defensive-20261204-01_staging Creating \n Network capstone-express-manual-failed-defensive-20261204-01_staging Creating \n Network capstone-express-manual-failed-defensive-20261204-01_staging Created \n Network capstone-express-manual-failed-defensive-20261204-01_staging Created \n Container capstone-express-manual-failed-defensive-20261204-01-app-1 Creating \n Container capstone-express-manual-failed-defensive-20261204-01-app-1 Created \n Container capstone-express-manual-failed-defensive-20261204-01-app-1 Starting \n Container capstone-express-manual-failed-defensive-20261204-01-app-1 Started \n Container capstone-express-manual-failed-defensive-20261204-01-app-1 Waiting \n Container capstone-express-manual-failed-defensive-20261204-01-app-1 Healthy \n",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-manual-failed-defensive-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-manual-failed-defensive-20261204-01\\attempt-01\\staging.compose.yaml",
+        "ps",
+        "-q",
+        "app"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-manual-failed-defensive-20261204-01-8qzui5fz",
+      "elapsed_seconds": 0.1427,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "db2e3fac304e73dbd245fc04029732b2141e0252bcfef41e4fea9e68ed70ceee\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "container",
+        "inspect",
+        "--format",
+        "{{.Image}}",
+        "db2e3fac304e73dbd245fc04029732b2141e0252bcfef41e4fea9e68ed70ceee"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0537,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-manual-failed-defensive-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-manual-failed-defensive-20261204-01\\attempt-01\\staging.compose.yaml",
+        "exec",
+        "-T",
+        "app",
+        "node",
+        "-e",
+        "fetch('http://127.0.0.1:3000/health').then(async r => { const body=await r.json(); console.log(JSON.stringify({status:r.status,ready:body.ready})); if(!r.ok||body.ready!==true) process.exit(1); }).catch(e => { console.error(String(e)); process.exit(1); })"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-manual-failed-defensive-20261204-01-8qzui5fz",
+      "elapsed_seconds": 0.2659,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\"status\":200,\"ready\":true}\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "run",
+        "--rm",
+        "--network",
+        "none",
+        "-i",
+        "--env",
+        "PURPLE_FIXTURE_AUTH_MATERIAL",
+        "--entrypoint",
+        "node",
+        "purple-onboarding-express:release-cd8e42b5a3d2",
+        "--input-type=module",
+        "-"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.5493,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\"finding_id\":\"PT-BAC-001\",\"route\":\"/rest/basket/:id\",\"operation\":\"basket.read\",\"test_identity\":\"synthetic principals Alice and Bob\",\"results\":{\"alice_own\":200,\"alice_other\":403,\"bob_own\":200,\"bob_other\":403},\"passed\":true}\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-manual-failed-defensive-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-manual-failed-defensive-20261204-01\\attempt-01\\staging.compose.yaml",
+        "run",
+        "--rm",
+        "-T",
+        "--no-deps",
+        "defensive"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-manual-failed-defensive-20261204-01-8qzui5fz",
+      "elapsed_seconds": 0.4857,
+      "exit_code": 1,
+      "stderr_tail": " Container capstone-express-manual-failed-defensive-20261204-01-defensive-run-d0e46afdb6f2 Creating \n Container capstone-express-manual-failed-defensive-20261204-01-defensive-run-d0e46afdb6f2 Created \n\n",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "ps",
+        "-aq",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-manual-failed-defensive-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0585,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "db2e3fac304e\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "network",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-manual-failed-defensive-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0509,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "8e40ff240b17\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "volume",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-manual-failed-defensive-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0535,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-manual-failed-defensive-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-manual-failed-defensive-20261204-01\\attempt-01\\staging.compose.yaml",
+        "down",
+        "--volumes",
+        "--remove-orphans"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-manual-failed-defensive-20261204-01-8qzui5fz",
+      "elapsed_seconds": 3.5216,
+      "exit_code": 0,
+      "stderr_tail": " Container capstone-express-manual-failed-defensive-20261204-01-app-1 Stopping \n Container capstone-express-manual-failed-defensive-20261204-01-app-1 Stopped \n Container capstone-express-manual-failed-defensive-20261204-01-app-1 Removing \n Container capstone-express-manual-failed-defensive-20261204-01-app-1 Removed \n Network capstone-express-manual-failed-defensive-20261204-01_staging Removing \n Network capstone-express-manual-failed-defensive-20261204-01_staging Removed \n",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "inspect",
+        "--format",
+        "{{.Id}}",
+        "purple-onboarding-express:release-cd8e42b5a3d2"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0688,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "rm",
+        "purple-onboarding-express:release-cd8e42b5a3d2"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0553,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "Untagged: purple-onboarding-express:release-cd8e42b5a3d2\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "inspect",
+        "--format",
+        "{{.Id}}",
+        "purple-onboarding-express:release-cd8e42b5a3d2"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0814,
+      "exit_code": 1,
+      "stderr_tail": "Error response from daemon: No such image: purple-onboarding-express:release-cd8e42b5a3d2\n",
+      "stdout_tail": "\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "ps",
+        "-aq",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-manual-failed-defensive-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0817,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "network",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-manual-failed-defensive-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0811,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "volume",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-manual-failed-defensive-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0822,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    }
+  ],
+  "schema_version": "capstone-trial-command-log/v1",
+  "secrets_redacted": true
+}

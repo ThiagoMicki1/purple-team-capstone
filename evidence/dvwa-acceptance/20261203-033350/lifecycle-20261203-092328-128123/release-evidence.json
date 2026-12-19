@@ -1,0 +1,8 @@
+{
+  "finding_id": "DVWA-SQLI-001",
+  "baseline": "502ac150ce37c20ca6e04cab7c5ca959f315f2d0",
+  "fixed_revision": "aa6c6c623ed300d30af3adc51d9f35fa334da394",
+  "fixed_image_id": "sha256:a556f2863c7660c58c9b89d8e50622d9d278fb333f1a792fd385eb96b4a8f606",
+  "fix_checkout": "C:\\Users\\Thiago Micki\\School\\DVWA-Acceptance-Fix-20261203-092328-128123",
+  "passed": true
+}

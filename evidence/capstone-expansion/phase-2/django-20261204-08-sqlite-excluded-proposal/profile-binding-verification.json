@@ -1,0 +1,13 @@
+{
+  "schema_version": "capstone-django-profile-binding-verification/v1",
+  "prior_candidate_revision": "5a19beb3ce11e61eefb21c5fc72d52842238a9de",
+  "prior_release_image_reference": "purple-onboarding-express:release-5a19beb3ce11",
+  "prior_release_candidate_status": "held from use due wrong app_profile even though policy decision said eligible",
+  "root_cause": "policy_for defaulted app_profile to express-compose instead of preserving the discovered profile",
+  "fix": "policy_for now emits profile.get(app_profile, express-compose), with regression assertion",
+  "regression": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-6\\django-app-profile-regression.json",
+  "corrected_profile": "django-compose",
+  "corrected_image_reference": "purple-onboarding-django:release-36f2bccd9e00",
+  "corrected_release_decision": "eligible",
+  "target_fixture_modified": false
+}

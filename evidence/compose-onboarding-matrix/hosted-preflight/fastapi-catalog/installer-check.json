@@ -1,0 +1,53 @@
+{
+  "blocking_enabled": false,
+  "blocking_readiness": "not_assessed",
+  "catalog_response": {
+    "expected_contains": [
+      "Notebook",
+      "Desk Lamp",
+      "Water Bottle"
+    ],
+    "http_status": 200,
+    "matched_contains": [
+      "Notebook",
+      "Desk Lamp",
+      "Water Bottle"
+    ],
+    "passed": true,
+    "response_sha256": "031ed54b7de6220af7a02e032eda2b05fb62f0658e4169b713003dbbcccf8b6f",
+    "route": "/api/products"
+  },
+  "ci": "workflow_installed",
+  "ci_checkout_verified": false,
+  "cleanup": {
+    "containers_remaining": [],
+    "expected_volumes": [],
+    "networks_remaining": [],
+    "passed": true,
+    "project": "purple-3b4423ba88c9",
+    "volumes_before_teardown": [],
+    "volumes_remaining": []
+  },
+  "compose_sha256": "da38189e9c21bfea382a2612685fcc0b6f1d29ebc0b98e6eb93caa2d13d2bdcf",
+  "defensive_checks": "not_provided",
+  "defensive_image": null,
+  "expected_image_id": "sha256:20ed8c64fb968bd13391ce93e57db7656573cae1fb60c86aac3d04ef148c5758",
+  "health": "/health",
+  "http_status": 200,
+  "image_id_verified": true,
+  "isolated_bridges": [
+    "origin",
+    "edge"
+  ],
+  "isolated_startup": true,
+  "live_status": "prelaunch",
+  "monitoring_mode": "not_enabled",
+  "monitoring_readiness": "not_assessed",
+  "passed": true,
+  "port": 8000,
+  "proxy_access": true,
+  "revision": "3a5dd9cded0a52736e1c87ca6fc27920169cc2f4",
+  "running_image_id": "sha256:20ed8c64fb968bd13391ce93e57db7656573cae1fb60c86aac3d04ef148c5758",
+  "service": "web",
+  "teardown": true
+}

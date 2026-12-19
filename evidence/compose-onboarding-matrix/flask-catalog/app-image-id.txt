@@ -1,0 +1,4 @@
+$ docker image inspect --format {{.Id}} purple-team/local/flask-catalog:lab
+sha256:5664725f1babc96ea590323810a1ba7ccd372b30fffd709ad4fd13085c601391
+
+[exit_code=0]

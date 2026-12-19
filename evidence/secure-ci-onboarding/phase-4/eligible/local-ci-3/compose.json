@@ -1,0 +1,11 @@
+{
+  "check": "compose",
+  "checked_at_utc": "2026-12-03T22:45:05.809229+00:00",
+  "issues": [],
+  "policy_sha256": "811245d1429b7aaa2ca4e8479790d9e985cd72a1b5d687eb8b6ea0fb135a5375",
+  "pull_request_head": "e99b258c2b12f0198fadd0397fb07e6faaf2cdfd",
+  "result": "passed",
+  "revision": "e99b258c2b12f0198fadd0397fb07e6faaf2cdfd",
+  "tool": "docker compose",
+  "tool_version": "5.7.0"
+}

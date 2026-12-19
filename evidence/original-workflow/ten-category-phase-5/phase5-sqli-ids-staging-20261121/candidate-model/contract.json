@@ -1,0 +1,29 @@
+{
+  "configuration": {
+    "C": 1.0,
+    "analyzer": "char",
+    "class_weight": "balanced",
+    "classifier": "LogisticRegression",
+    "max_features": 50000,
+    "ngram_range": [
+      1,
+      5
+    ],
+    "random_state": 1729,
+    "sublinear_tf": true
+  },
+  "contract_version": "pt-sqli-value/1-dev",
+  "model_fingerprint": "0f846003ef78f75fdf808ecbc5bf7f8c3c3065e51ca7526ddcb4dfe6e7d895a6",
+  "model_sha256": "e81ba41663149d3d91b15ce285c4246b74e65618da553ebb8dbd94ce9d0280d5",
+  "preprocessing": "one decoded q value; parameter name discarded; UTF-8 bound 2048 bytes; empty value is no score",
+  "runtime_versions": {
+    "joblib": "1.5.3",
+    "numpy": "2.4.2",
+    "scikit-learn": "1.8.0"
+  },
+  "synthetic_benign_controls": 200,
+  "threshold": 0.5692707254805902,
+  "training_export_sha256": "34ecdde8fc9153419e1414377bce6408f0c124b7433feba8d317c5c14acdc88b",
+  "validation_export_sha256": "94b734e18cf9dd608cf9defbc117f5180e369bbcb57ba5e097383c68fc565bfc",
+  "vectorizer_sha256": "fc800ec997cd2e40ceb1a2430b05b6a96490b4ac8c0047de636cc79e859ae4d3"
+}

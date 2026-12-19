@@ -1,0 +1,168 @@
+{
+  "app_id": "web-124648b59f113b02",
+  "candidates": [
+    "web"
+  ],
+  "catalog_contains": [],
+  "catalog_route": null,
+  "compose_sha256": "124648b59f113b02387e0da21bb90a07c1b3d5e794502d6cd694c8f6475768c2",
+  "coverage": {
+    "app_hook": {
+      "enabled_only_with_ids_overlay": true,
+      "event": "WordPress REST post creation hook; test-only MU plugin mounted by IDS overlay",
+      "image": "purple-team/local/wordpress-catalog:phase5-sqli-json-profile-20261122",
+      "required": true,
+      "source_revision": "952c5387e9099cab904034f4c64fffe1a9382c37"
+    },
+    "categories": {
+      "broken_access_control": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "credential_stuffing": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "csrf": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "os_command_injection": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "path_traversal": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "sqli": {
+        "check": "check --ids verifies decoded app input, selected model, and redaction",
+        "enforcement": "monitor_only",
+        "missing_prerequisites": [],
+        "routes": [
+          "/wp-json/wp/v2/posts"
+        ],
+        "signal": "Signed WordPress REST after-insert hook forwards POST JSON body; frozen router extracts title and caps at 2,048 UTF-8 bytes",
+        "status": "configured"
+      },
+      "ssrf": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "unsafe_deserialization": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "unsafe_file_uploads": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "xss": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      }
+    },
+    "detectors": {
+      "sqli_router": "profile-router-sqli-v2; Juice Shop query selects B, VAmPI username path selects A, WordPress JSON title selects B; no-value requests fall back to A when request context exists"
+    },
+    "per_route": [
+      {
+        "alert_basis": "signed JSON title value",
+        "can_alert": [
+          "sqli"
+        ],
+        "input": "JSON field title",
+        "inspectable": [
+          "method",
+          "route",
+          "json:title"
+        ],
+        "method": "POST",
+        "mode": "monitor_only",
+        "needs_app_integration": [
+          "signed WordPress REST hook"
+        ],
+        "route": "/wp-json/wp/v2/posts"
+      }
+    ],
+    "telemetry_redaction": "No raw values, query strings, bodies, credentials, cookies, or client addresses are logged or retained."
+  },
+  "defensive_service": null,
+  "environment": "isolated-lab",
+  "files_added": 0,
+  "health": "/wp-json/catalog/v1/health",
+  "ids": {
+    "profile": "wordpress",
+    "routes": [
+      "/wp-json/wp/v2/posts"
+    ],
+    "test_route": null
+  },
+  "live_status": "prelaunch",
+  "next_action": "Review the isolated result. Confirm launch before any live action.",
+  "port": 80,
+  "service": "web"
+}

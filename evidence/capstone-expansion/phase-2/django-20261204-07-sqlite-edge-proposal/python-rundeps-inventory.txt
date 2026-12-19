@@ -1,0 +1,161 @@
+.python-rundeps-20261105.193119 depends on:
+so:libbz2.so.1
+so:libc.musl-x86_64.so.1
+so:libcrypto.so.3
+so:libffi.so.8
+so:libgdbm.so.6
+so:libgdbm_compat.so.4
+so:liblzma.so.5
+so:libncursesw.so.6
+so:libnsl.so.3
+so:libpanelw.so.6
+so:libreadline.so.8
+so:libsqlite3.so.0
+so:libssl.so.3
+so:libtirpc.so.3
+so:libuuid.so.1
+so:libz.so.1
+
+---
+ERROR: /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: Could not find owner package
+---
+	/lib/ld-musl-x86_64.so.1 (0x7972f50fb000)
+	libsqlite3.so.0 => /usr/lib/libsqlite3.so.0 (0x7972f4f42000)
+	libc.musl-x86_64.so.1 => /lib/ld-musl-x86_64.so.1 (0x7972f50fb000)
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyType_GetModuleByDef: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyLong_AsLongAndOverflow: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyMem_Malloc: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: _PyImport_GetModuleAttrString: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyModule_AddObjectRef: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyUnicode_AsUTF8AndSize: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyObject_GetAttr: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PySequence_GetItem: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyList_Size: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyIndex_Check: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyErr_ExceptionMatches: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyErr_SetRaisedException: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: _PyArg_BadArgument: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyNumber_AsSsize_t: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: _Py_IsInterpreterFinalizing: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyObject_VectorcallMethod: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyDict_GetItemWithError: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyErr_WarnFormat: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyUnicode_CompareWithASCIIString: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyObject_ClearWeakRefs: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyErr_SetString: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyUnicode_FromString: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyDict_SetItem: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyWeakref_GetObject: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PySys_Audit: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: _PyArg_CheckPositional: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyModuleDef_Init: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyLong_FromLong: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyErr_Occurred: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: _PyArg_UnpackKeywords: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyModule_AddStringConstant: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyType_GetModule: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyEval_RestoreThread: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: _PyLong_AsInt: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyUnicode_FSConverter: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyIter_Check: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyObject_Hash: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyBytes_FromStringAndSize: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyGILState_Ensure: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyObject_CallFinalizerFromDealloc: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyModule_AddType: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyModule_GetState: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyByteArray_FromStringAndSize: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyOS_snprintf: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyGILState_Release: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyCallable_Check: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyErr_WriteUnraisable: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyObject_GetItem: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyMem_Free: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyTuple_GetItem: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyObject_IsTrue: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyObject_GC_UnTrack: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyDict_New: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyTuple_Pack: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyErr_Clear: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyList_Append: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyThread_get_thread_ident: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: _PyErr_ChainExceptions1: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PySequence_Size: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyErr_GetRaisedException: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyObject_CallNoArgs: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: _PyErr_FormatFromCause: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyList_GetItem: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyList_New: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyEval_SaveThread: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyUnicode_InternFromString: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: _PyObject_LookupAttr: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyFloat_AsDouble: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyObject_GetIter: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: _Py_Dealloc: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyBuffer_IsContiguous: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyObject_RichCompare: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyErr_Format: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyBuffer_Release: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyObject_CallObject: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyBool_FromLong: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyObject_GetBuffer: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyType_IsSubtype: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyWeakref_NewRef: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyInterpreterState_Get: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyErr_NoMemory: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyModule_AddIntConstant: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyLong_FromUnsignedLong: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: _PyArg_ParseTuple_SizeT: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyBuffer_FillInfo: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyObject_CallOneArg: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: _PyArg_NoKeywords: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyObject_RichCompareBool: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyObject_SetAttrString: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyLong_FromLongLong: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyErr_Print: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyUnicode_FromStringAndSize: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyLong_AsLong: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyLong_AsLongLongAndOverflow: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyErr_SetObject: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyOS_mystrnicmp: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyIter_Next: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyObject_GC_Track: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyObject_CallMethodObjArgs: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyUnicode_Decode: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyFloat_FromDouble: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PySlice_AdjustIndices: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PySequence_Check: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: _PyObject_GC_New: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyTuple_New: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyObject_Vectorcall: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyObject_CheckBuffer: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PySlice_Unpack: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyType_FromModuleAndSpec: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyErr_NewException: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: _PyObject_CallFunction_SizeT: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: _Py_TrueStruct: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: _Py_NoneStruct: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyFloat_Type: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyUnicode_Type: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyExc_OverflowError: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: _Py_NotImplementedStruct: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: _Py_ctype_tolower: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyExc_UnicodeDecodeError: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyExc_DeprecationWarning: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyLong_Type: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyExc_ImportError: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyExc_ValueError: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyExc_TypeError: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: _Py_FalseStruct: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyExc_IndexError: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyTuple_Type: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyExc_AttributeError: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyExc_LookupError: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyByteArray_Type: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PySlice_Type: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyList_Type: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyDict_Type: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyExc_MemoryError: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyExc_Exception: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyBytes_Type: symbol not found
+Error relocating /usr/local/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-musl.so: PyObject_SelfIter: symbol not found

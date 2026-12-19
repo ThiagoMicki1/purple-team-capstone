@@ -1,0 +1,1 @@
+{"finding_id":"PT-BAC-001","route":"/rest/basket/:id","operation":"basket.read","test_identity":"synthetic principal alice; cross-owner request","status":403,"ids_status":204,"body_error":"forbidden","forwarded":true}

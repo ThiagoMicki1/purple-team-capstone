@@ -1,0 +1,16 @@
+{
+  "run_id": "20261203-033350",
+  "app_id": "dvwa-acceptance",
+  "finding_id": "DVWA-XSS-001",
+  "source_revision": "502ac150ce37c20ca6e04cab7c5ca959f315f2d0",
+  "image_id": "sha256:4cf9f5afac379747dcb466a8047194c4005f978b8ed0a93aecac15751c9d1185",
+  "baseline_report": "baseline-proxy-20261203-034825-563.json",
+  "baseline_report_sha256": "fe05557cbe2bfbad8c65d0ba6e4c55b3f478964c01470cff4647c4005c97bab6",
+  "check_sha256": "dad4a922638b4e24d182bca9f526fc6e26f4fdfcb5d368f032f9218feabe94c3",
+  "context": "HTML text in reflected greeting",
+  "assertion_passed": false,
+  "ordinary_text_cases": 2,
+  "escaped_text_cases": 0,
+  "positive_control_passed": true,
+  "result": "candidate_requires_review"
+}

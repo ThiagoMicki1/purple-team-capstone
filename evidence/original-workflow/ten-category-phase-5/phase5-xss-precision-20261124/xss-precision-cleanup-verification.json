@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "projects": [
+    {
+      "containers": 0,
+      "volumes": 0,
+      "networks": 0,
+      "project": "capstone-p5-xss-precision-20261124"
+    },
+    {
+      "containers": 0,
+      "volumes": 0,
+      "networks": 0,
+      "project": "p5-xss-defensive-ci-20261124"
+    },
+    {
+      "containers": 0,
+      "volumes": 0,
+      "networks": 0,
+      "project": "p5-xss-defensive-ci-rerun-20261124"
+    },
+    {
+      "containers": 0,
+      "volumes": 0,
+      "networks": 0,
+      "project": "purple-phase4-10148"
+    },
+    {
+      "containers": 0,
+      "volumes": 0,
+      "networks": 0,
+      "project": "purple-phase4-16064"
+    }
+  ]
+}

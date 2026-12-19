@@ -1,0 +1,44 @@
+{
+  "schema_version": "capstone-django-patch-application-attempts/v1",
+  "attempts": [
+    {
+      "number": 1,
+      "status": "check_failed_before_write",
+      "diagnosis": "Patch path was Dockerfile relative to source checkout; workspace-root apply could not resolve it.",
+      "target_modified": false
+    },
+    {
+      "number": 2,
+      "status": "check_failed_before_write",
+      "diagnosis": "--directory remapped to the approved fixture path, but CRLF patch context did not match the LF target under strict matching.",
+      "target_modified": false
+    },
+    {
+      "number": 3,
+      "status": "applied_but_post_hash_mismatch",
+      "diagnosis": "Whitespace-tolerant apply inserted CR characters from the CRLF patch into the LF target; resulting bytes did not match the reviewed proposed SHA.",
+      "target_modified": true,
+      "before_sha256": "9b2c8c456486ac3e08cfcb660f747d2f5d77ed2be0601ee70b1f9251e4004525",
+      "after_sha256": "445b54cc4b3c8ed777c1785437797b456d3bb2d99062700892850c35293cb000",
+      "expected_sha256": "7a4186f9856c70dc64d519d1493263d94d3e4a268af6caa3fe46997dfc139be5",
+      "resolution": "Removed only the extra final LF by writing bytes from the independently verified Dockerfile.proposed artifact; its SHA-256 equals the owner-approved proposed_target_sha256."
+    }
+  ],
+  "byte_comparison": {
+    "target_current_sha256": "445b54cc4b3c8ed777c1785437797b456d3bb2d99062700892850c35293cb000",
+    "patch_sha256": "434de99bb1e5903e735dbe28ee007b65f4ecd368e405b94129d74876c228d115",
+    "proposal_sha256": "7a4186f9856c70dc64d519d1493263d94d3e4a268af6caa3fe46997dfc139be5",
+    "expected_patch_sha256": "434de99bb1e5903e735dbe28ee007b65f4ecd368e405b94129d74876c228d115",
+    "expected_proposal_sha256": "7a4186f9856c70dc64d519d1493263d94d3e4a268af6caa3fe46997dfc139be5",
+    "target_current_sha256_after_git_apply": "445b54cc4b3c8ed777c1785437797b456d3bb2d99062700892850c35293cb000",
+    "normalized_target_equals_approved_proposal": false,
+    "normalized_target_sha256": "5266ecd0d8735a46b6f12da54af6fc4294bd0b321cd440207c5d625455dd8eec",
+    "normalization_only": false,
+    "normalized_target_equals_proposal_plus_final_lf": true,
+    "approved_proposal_sha256": "7a4186f9856c70dc64d519d1493263d94d3e4a268af6caa3fe46997dfc139be5",
+    "final_target_sha256": "7a4186f9856c70dc64d519d1493263d94d3e4a268af6caa3fe46997dfc139be5"
+  },
+  "next_action": "If normalized target bytes exactly equal the approved Dockerfile.proposed bytes and the proposal hash matches the request, write those exact proposed bytes to the one approved target and verify its SHA-256.",
+  "status": "resolved_exact_proposed_bytes",
+  "final_target_sha256": "7a4186f9856c70dc64d519d1493263d94d3e4a268af6caa3fe46997dfc139be5"
+}

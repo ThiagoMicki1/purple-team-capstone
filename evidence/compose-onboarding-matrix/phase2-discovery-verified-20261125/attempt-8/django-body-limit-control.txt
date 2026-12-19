@@ -1,0 +1,15 @@
+docker :  Container phase2-django-87bbb87e-configured-input-profile-probe-run-4601cc9a2b18 Creating 
+At C:\Users\Thiago Micki\School\Capstone\evidence\compose-onboarding-matrix\phase2-discovery-verified-20261125\run_phas
+e2_discovery_verified.ps1:42 char:9
++         docker @composeArgs run --rm --no-deps -T `
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Container phas...a2b18 Creating :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Container phase2-django-87bbb87e-configured-input-profile-probe-run-4601cc9a2b18 Created 
+Traceback (most recent call last):
+  File "/profile/configured_input_profile_probe.py", line 41, in <module>
+    assert result["scorer_status"] == (None if expected_scorer == "none" else expected_scorer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+

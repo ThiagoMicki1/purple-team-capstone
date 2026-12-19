@@ -1,0 +1,9 @@
+{"action": "arm", "finding_id": "JS-LOGIN-SQLI-001", "mode": "active", "previous": "ids", "time": "2026-11-18T22:11:32.660648+00:00"}
+{"action": "arm", "finding_id": "JS-SEARCH-XSS-001", "mode": "active", "previous": "ids", "time": "2026-11-18T22:11:33.192459+00:00"}
+{"action": "pr-pass", "control": "simulated_pr_pass", "evidence": "local Phase 2 regression only", "finding_id": "JS-LOGIN-SQLI-001", "mode": "active", "previous": "active", "time": "2026-11-18T22:11:33.707259+00:00"}
+{"action": "signal", "finding_id": "JS-LOGIN-SQLI-001", "mode": "active", "previous": "active", "signal": "eligible", "time": "2026-11-18T22:11:44.429627+00:00"}
+{"action": "signal", "finding_id": "JS-SEARCH-XSS-001", "mode": "active", "previous": "active", "signal": "eligible", "time": "2026-11-18T22:11:44.930341+00:00"}
+{"action": "retire", "finding_id": "JS-LOGIN-SQLI-001", "mode": "retired", "previous": "active", "running_image_id": "sha256:6fa80d5d31a3802d0182371ed6daac407555159577c29d23986dc623ca90472d", "tested_source_revision": "9df9ee38fbd97ac6fb8bbfda9f13388d9a5abff4", "time": "2026-11-18T22:12:10.601500+00:00"}
+{"action": "signal", "finding_id": "JS-SEARCH-XSS-001", "mode": "active", "previous": "active", "signal": "benign", "time": "2026-11-18T22:12:13.505258+00:00"}
+{"action": "signal", "finding_id": "JS-SEARCH-XSS-001", "mode": "active", "previous": "active", "signal": "eligible", "time": "2026-11-18T22:13:12.006731+00:00"}
+{"action": "signal", "finding_id": "JS-SEARCH-XSS-001", "mode": "active", "previous": "active", "signal": "benign", "time": "2026-11-18T22:13:14.238372+00:00"}

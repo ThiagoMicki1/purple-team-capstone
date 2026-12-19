@@ -1,0 +1,87 @@
+{
+  "checkout_sha": "5960fe0d01019b794858f9d5af58c1f95ecfbf79",
+  "eligible_fixture_by_finding": {
+    "JS-LOGIN-SQLI-001": false,
+    "JS-SEARCH-XSS-001": false
+  },
+  "events": {
+    "/api/Products": {
+      "classification": [],
+      "disposition": "forwarded",
+      "event": "decision",
+      "finding_id": "JS-LOGIN-SQLI-001",
+      "model_decision": {
+        "contract_version": 1,
+        "flags": {
+          "sqli": false,
+          "xss": false
+        },
+        "model_version": "v1-17914f353edfc958",
+        "scores": {
+          "sqli": 0.018472887936811292,
+          "xss": 0.019342635477473308
+        }
+      },
+      "model_version": "v1-17914f353edfc958",
+      "reason": "below_threshold",
+      "route": "/api/Products",
+      "source": "offline_model"
+    },
+    "/rest/products/search": {
+      "classification": [],
+      "disposition": "forwarded",
+      "event": "decision",
+      "finding_id": "JS-SEARCH-XSS-001",
+      "model_decision": {
+        "contract_version": 1,
+        "flags": {
+          "sqli": false,
+          "xss": false
+        },
+        "model_version": "v1-17914f353edfc958",
+        "scores": {
+          "sqli": 0.04796552765001481,
+          "xss": 0.03310646840982108
+        }
+      },
+      "model_version": "v1-17914f353edfc958",
+      "reason": "below_threshold",
+      "route": "/rest/products/search",
+      "source": "offline_model"
+    }
+  },
+  "http": {
+    "actual": {
+      "catalog": {
+        "media_type": "application/json",
+        "response_sha256": "2fd352b49fb7e98008981cad62618de941e54ba9958a2ecd5977f6bc13becd9e",
+        "status": 200
+      },
+      "search": {
+        "media_type": "application/json",
+        "response_sha256": "d7aa00dc54e132620658bf145f417b490e592abf6ddd36a6ba980bc4c98b0870",
+        "status": 200
+      },
+      "storefront": {
+        "media_type": "text/html",
+        "response_sha256": "1c40061dcfd594d53e03ed3d26c3d79c259cd351d0a02d0cdfd25d65aabb78d6",
+        "status": 200
+      }
+    },
+    "expected_statuses": [
+      200,
+      200,
+      200
+    ],
+    "stage": "model-decision"
+  },
+  "image_id": "sha256:669c171a88c7954c364ff2e697f44479856762be25690b686a0f33cc2ab9ea44",
+  "model_version": "v1-17914f353edfc958",
+  "ordinary_and_out_of_scope_passed": true,
+  "status": "UNVERIFIED",
+  "thresholds": {
+    "sqli": 0.20708153611682614,
+    "xss": 0.23780463217514838
+  },
+  "unverified_reason": "No approved inert fixture produced a true finding-family flag at the frozen threshold."
+}

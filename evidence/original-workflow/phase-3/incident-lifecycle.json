@@ -1,0 +1,106 @@
+[
+    {
+        "evidence":  {
+                         "classification":  [
+                                                "sqli"
+                                            ],
+                         "disposition":  "monitor_only",
+                         "event":  "detector_alert",
+                         "model_version":  "v1-17914f353edfc958",
+                         "route":  "/rest/products/search",
+                         "source":  "inert_test"
+                     },
+        "history":  [
+                        {
+                            "action":  "acknowledge",
+                            "note":  "Operator accepted the alert."
+                        }
+                    ],
+        "id":  "d2ee42dc9d344cceb5fb18ec9a4b470e",
+        "status":  "acknowledged"
+    },
+    {
+        "evidence":  {
+                         "classification":  [
+                                                "sqli"
+                                            ],
+                         "disposition":  "monitor_only",
+                         "event":  "detector_alert",
+                         "model_version":  "v1-17914f353edfc958",
+                         "route":  "/rest/products/search",
+                         "source":  "inert_test"
+                     },
+        "history":  [
+                        {
+                            "action":  "acknowledge",
+                            "note":  "Operator accepted the alert."
+                        },
+                        {
+                            "action":  "investigate",
+                            "note":  "Reviewed the redacted incident evidence."
+                        }
+                    ],
+        "id":  "d2ee42dc9d344cceb5fb18ec9a4b470e",
+        "status":  "investigated"
+    },
+    {
+        "evidence":  {
+                         "classification":  [
+                                                "sqli"
+                                            ],
+                         "disposition":  "monitor_only",
+                         "event":  "detector_alert",
+                         "model_version":  "v1-17914f353edfc958",
+                         "route":  "/rest/products/search",
+                         "source":  "inert_test"
+                     },
+        "history":  [
+                        {
+                            "action":  "acknowledge",
+                            "note":  "Operator accepted the alert."
+                        },
+                        {
+                            "action":  "investigate",
+                            "note":  "Reviewed the redacted incident evidence."
+                        },
+                        {
+                            "action":  "document",
+                            "note":  "Recorded the investigation in the lab."
+                        }
+                    ],
+        "id":  "d2ee42dc9d344cceb5fb18ec9a4b470e",
+        "status":  "documented"
+    },
+    {
+        "evidence":  {
+                         "classification":  [
+                                                "sqli"
+                                            ],
+                         "disposition":  "monitor_only",
+                         "event":  "detector_alert",
+                         "model_version":  "v1-17914f353edfc958",
+                         "route":  "/rest/products/search",
+                         "source":  "inert_test"
+                     },
+        "history":  [
+                        {
+                            "action":  "acknowledge",
+                            "note":  "Operator accepted the alert."
+                        },
+                        {
+                            "action":  "investigate",
+                            "note":  "Reviewed the redacted incident evidence."
+                        },
+                        {
+                            "action":  "document",
+                            "note":  "Recorded the investigation in the lab."
+                        },
+                        {
+                            "action":  "close",
+                            "note":  "Closed the lab incident."
+                        }
+                    ],
+        "id":  "d2ee42dc9d344cceb5fb18ec9a4b470e",
+        "status":  "closed"
+    }
+]

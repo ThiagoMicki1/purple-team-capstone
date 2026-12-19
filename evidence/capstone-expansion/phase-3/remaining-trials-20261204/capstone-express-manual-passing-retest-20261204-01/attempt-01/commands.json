@@ -1,0 +1,478 @@
+{
+  "commands": [
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-manual-passing-retest-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-manual-passing-retest-20261204-01\\attempt-01\\staging.compose.yaml",
+        "config",
+        "--format",
+        "json"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-manual-passing-retest-20261204-01-b6oy2e2e",
+      "elapsed_seconds": 0.2951,
+      "exit_code": 0,
+      "output_retained": false,
+      "reason": "resolved Compose config contains ephemeral fixture secrets"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-manual-passing-retest-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-manual-passing-retest-20261204-01\\attempt-01\\staging.compose.yaml",
+        "config",
+        "--quiet"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-manual-passing-retest-20261204-01-b6oy2e2e",
+      "elapsed_seconds": 0.2903,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "ps",
+        "-aq",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-manual-passing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.1156,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "network",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-manual-passing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.1209,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "volume",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-manual-passing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0815,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "load",
+        "--input",
+        "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\express-node22-scratch-20261204-01\\candidate.oci.tar"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 2.7875,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "Loaded image: purple-onboarding-express:release-81245882d012\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "inspect",
+        "--format",
+        "{{.Id}}",
+        "purple-onboarding-express:release-81245882d012"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.1298,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-manual-passing-retest-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-manual-passing-retest-20261204-01\\attempt-01\\staging.compose.yaml",
+        "up",
+        "-d",
+        "--wait",
+        "app"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-manual-passing-retest-20261204-01-b6oy2e2e",
+      "elapsed_seconds": 3.2033,
+      "exit_code": 0,
+      "stderr_tail": " Network capstone-express-manual-passing-retest-20261204-01_staging Creating \n Network capstone-express-manual-passing-retest-20261204-01_staging Creating \n Network capstone-express-manual-passing-retest-20261204-01_staging Created \n Network capstone-express-manual-passing-retest-20261204-01_staging Created \n Container capstone-express-manual-passing-retest-20261204-01-app-1 Creating \n Container capstone-express-manual-passing-retest-20261204-01-app-1 Created \n Container capstone-express-manual-passing-retest-20261204-01-app-1 Starting \n Container capstone-express-manual-passing-retest-20261204-01-app-1 Started \n Container capstone-express-manual-passing-retest-20261204-01-app-1 Waiting \n Container capstone-express-manual-passing-retest-20261204-01-app-1 Healthy \n",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-manual-passing-retest-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-manual-passing-retest-20261204-01\\attempt-01\\staging.compose.yaml",
+        "ps",
+        "-q",
+        "app"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-manual-passing-retest-20261204-01-b6oy2e2e",
+      "elapsed_seconds": 0.1415,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "e7ecd374a003279b515a74acb39f048df2cb447456f3b794616bc950791b3f56\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "container",
+        "inspect",
+        "--format",
+        "{{.Image}}",
+        "e7ecd374a003279b515a74acb39f048df2cb447456f3b794616bc950791b3f56"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0515,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-manual-passing-retest-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-manual-passing-retest-20261204-01\\attempt-01\\staging.compose.yaml",
+        "exec",
+        "-T",
+        "app",
+        "node",
+        "-e",
+        "fetch('http://127.0.0.1:3000/health').then(async r => { const body=await r.json(); console.log(JSON.stringify({status:r.status,ready:body.ready})); if(!r.ok||body.ready!==true) process.exit(1); }).catch(e => { console.error(String(e)); process.exit(1); })"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-manual-passing-retest-20261204-01-b6oy2e2e",
+      "elapsed_seconds": 0.2618,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\"status\":200,\"ready\":true}\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-manual-passing-retest-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-manual-passing-retest-20261204-01\\attempt-01\\staging.compose.yaml",
+        "run",
+        "--rm",
+        "-T",
+        "--no-deps",
+        "defensive"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-manual-passing-retest-20261204-01-b6oy2e2e",
+      "elapsed_seconds": 0.7403,
+      "exit_code": 0,
+      "stderr_tail": " Container capstone-express-manual-passing-retest-20261204-01-defensive-run-86ea2c42187e Creating \n Container capstone-express-manual-passing-retest-20261204-01-defensive-run-86ea2c42187e Created \n",
+      "stdout_tail": "TAP version 13\n# Subtest: health response omits the framework identification header\nok 1 - health response omits the framework identification header\n  ---\n  duration_ms: 54.584498\n  type: 'test'\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 1\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 233.36403\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "inspect",
+        "--format",
+        "{{.Id}}",
+        "purple-onboarding-express:release-81245882d012"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0666,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-manual-passing-retest-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-manual-passing-retest-20261204-01\\attempt-01\\staging.compose.yaml",
+        "ps",
+        "-q",
+        "app"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-manual-passing-retest-20261204-01-b6oy2e2e",
+      "elapsed_seconds": 0.1455,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "e7ecd374a003279b515a74acb39f048df2cb447456f3b794616bc950791b3f56\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "container",
+        "inspect",
+        "--format",
+        "{{.Image}}",
+        "e7ecd374a003279b515a74acb39f048df2cb447456f3b794616bc950791b3f56"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0517,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-manual-passing-retest-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-manual-passing-retest-20261204-01\\attempt-01\\staging.compose.yaml",
+        "exec",
+        "-T",
+        "app",
+        "node",
+        "-e",
+        "fetch('http://127.0.0.1:3000/health').then(async r => { const body=await r.json(); console.log(JSON.stringify({status:r.status,ready:body.ready})); if(!r.ok||body.ready!==true) process.exit(1); }).catch(e => { console.error(String(e)); process.exit(1); })"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-manual-passing-retest-20261204-01-b6oy2e2e",
+      "elapsed_seconds": 0.2651,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\"status\":200,\"ready\":true}\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "run",
+        "--rm",
+        "--network",
+        "none",
+        "-i",
+        "--env",
+        "PURPLE_FIXTURE_AUTH_MATERIAL",
+        "--entrypoint",
+        "node",
+        "purple-onboarding-express:release-81245882d012",
+        "--input-type=module",
+        "-"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.5453,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\"finding_id\":\"PT-BAC-001\",\"route\":\"/rest/basket/:id\",\"operation\":\"basket.read\",\"test_identity\":\"synthetic principals Alice and Bob\",\"results\":{\"alice_own\":200,\"alice_other\":403,\"bob_own\":200,\"bob_other\":403},\"passed\":true}\n"
+    },
+    {
+      "argv": [
+        "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\scripts\\sbom_monitor.py",
+        "close",
+        "--state",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-manual-passing-retest-20261204-01\\attempt-01\\finding-state.json",
+        "--finding-id",
+        "DEP-c06e147b6f64f7b72639",
+        "--release",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-manual-passing-retest-20261204-01\\attempt-01\\release-record.json",
+        "--approval",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-manual-passing-retest-20261204-01\\attempt-01\\owner-approval.json",
+        "--staging",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-manual-passing-retest-20261204-01\\attempt-01\\staging-record.json",
+        "--sbom",
+        "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\express-node22-scratch-20261204-01\\candidate.cdx.json",
+        "--scan-output",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-manual-passing-retest-20261204-01\\attempt-01\\replacement-grype-scan.json",
+        "--output",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-manual-passing-retest-20261204-01\\attempt-01\\closure.json",
+        "--grype",
+        "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\remaining-trials-tools\\grype.exe",
+        "--retest",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-manual-passing-retest-20261204-01\\attempt-01\\pt-bac-001-retest.json"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 11.1859,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\"advisory_id\": \"CVE-2025-60876\", \"closed_at_utc\": \"2026-12-04T22:32:28.582294+00:00\", \"finding_id\": \"DEP-c06e147b6f64f7b72639\", \"output\": \"C:\\\\Users\\\\Thiago Micki\\\\School\\\\Capstone\\\\evidence\\\\capstone-expansion\\\\phase-3\\\\remaining-trials-20261204\\\\capstone-express-manual-passing-retest-20261204-01\\\\attempt-01\\\\closure.json\", \"pt_bac_001_retest\": {\"finding_id\": \"PT-BAC-001\", \"image_manifest_digest\": \"sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78\", \"passed\": true, \"project\": \"capstone-express-manual-passing-retest-20261204-01\", \"results\": {\"alice_other\": 403, \"alice_own\": 200, \"bob_other\": 403, \"bob_own\": 200}}, \"replacement_deployment_id\": \"2400b10917cb1e8fa57edf608ca365c90d5590ce1beeaaeb9a5575b97f67daeb\", \"replacement_image_manifest_digest\": \"sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78\", \"replacement_release_digest\": \"77c9fa96769d87f8279a61e9d723a48be641c5eaa12eebd84d65778dcfaf0269\", \"replacement_scan_id\": \"0c8fa13321ec4d59be70cd1c0e4c7df5\", \"result\": \"closed\", \"retest_sha256\": \"322f389d49542ab89574839a1a26121c341dc781546af671a9a627ed1a31fbc8\", \"scan_output\": \"C:\\\\Users\\\\Thiago Micki\\\\School\\\\Capstone\\\\evidence\\\\capstone-expansion\\\\phase-3\\\\remaining-trials-20261204\\\\capstone-express-manual-passing-retest-20261204-01\\\\attempt-01\\\\replacement-grype-scan.json\", \"schema_version\": \"capstone-sbom-closure/v1\"}\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "ps",
+        "-aq",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-manual-passing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.083,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "e7ecd374a003\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "network",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-manual-passing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0583,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "50d09eab67cb\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "volume",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-manual-passing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0522,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-manual-passing-retest-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-manual-passing-retest-20261204-01\\attempt-01\\staging.compose.yaml",
+        "down",
+        "--volumes",
+        "--remove-orphans"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-manual-passing-retest-20261204-01-b6oy2e2e",
+      "elapsed_seconds": 3.6,
+      "exit_code": 0,
+      "stderr_tail": " Container capstone-express-manual-passing-retest-20261204-01-app-1 Stopping \n Container capstone-express-manual-passing-retest-20261204-01-app-1 Stopped \n Container capstone-express-manual-passing-retest-20261204-01-app-1 Removing \n Container capstone-express-manual-passing-retest-20261204-01-app-1 Removed \n Network capstone-express-manual-passing-retest-20261204-01_staging Removing \n Network capstone-express-manual-passing-retest-20261204-01_staging Removed \n",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "inspect",
+        "--format",
+        "{{.Id}}",
+        "purple-onboarding-express:release-81245882d012"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0723,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "rm",
+        "purple-onboarding-express:release-81245882d012"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.1242,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "Untagged: purple-onboarding-express:release-81245882d012\nDeleted: sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "inspect",
+        "--format",
+        "{{.Id}}",
+        "purple-onboarding-express:release-81245882d012"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.089,
+      "exit_code": 1,
+      "stderr_tail": "Error response from daemon: No such image: purple-onboarding-express:release-81245882d012\n",
+      "stdout_tail": "\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "ps",
+        "-aq",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-manual-passing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0855,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "network",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-manual-passing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0852,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "volume",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-manual-passing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0911,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    }
+  ],
+  "schema_version": "capstone-trial-command-log/v1",
+  "secrets_redacted": true
+}

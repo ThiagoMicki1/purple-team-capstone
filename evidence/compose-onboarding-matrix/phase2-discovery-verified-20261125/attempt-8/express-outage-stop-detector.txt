@@ -1,0 +1,9 @@
+docker :  Container phase2-express-bbeaa389-detector-1 Stopping 
+At C:\Users\Thiago Micki\School\Capstone\evidence\compose-onboarding-matrix\phase2-discovery-verified-20261125\run_phas
+e2_discovery_verified.ps1:160 char:17
++                 docker @composeArgs stop detector
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Container phas...tor-1 Stopping :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Container phase2-express-bbeaa389-detector-1 Stopped 

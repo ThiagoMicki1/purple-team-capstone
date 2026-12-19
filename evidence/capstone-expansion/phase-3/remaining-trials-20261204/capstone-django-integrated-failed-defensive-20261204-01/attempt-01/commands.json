@@ -1,0 +1,416 @@
+{
+  "commands": [
+    {
+      "argv": [
+        "docker",
+        "ps",
+        "-aq",
+        "--filter",
+        "label=com.docker.compose.project=capstone-django-integrated-failed-defensive-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0513,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "network",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-django-integrated-failed-defensive-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0502,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "volume",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-django-integrated-failed-defensive-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0536,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "load",
+        "--input",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-django-integrated-failed-defensive-20261204-01\\attempt-01\\candidate.oci.tar"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-django-integrated-failed-defensive-20261204-01-4m997emc",
+      "elapsed_seconds": 1.6784,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "Loaded image: purple-onboarding-django:release-f34a82c0caa9\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "inspect",
+        "--format",
+        "{{.Id}}",
+        "purple-onboarding-django:release-f34a82c0caa9"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-django-integrated-failed-defensive-20261204-01-4m997emc",
+      "elapsed_seconds": 0.145,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-django-integrated-failed-defensive-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-django-integrated-failed-defensive-20261204-01\\attempt-01\\staging.compose.yaml",
+        "config",
+        "--format",
+        "json"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-django-integrated-failed-defensive-20261204-01-4m997emc",
+      "elapsed_seconds": 0.2422,
+      "exit_code": 0,
+      "output_retained": false,
+      "reason": "resolved Compose config contains ephemeral fixture secrets"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-django-integrated-failed-defensive-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-django-integrated-failed-defensive-20261204-01\\attempt-01\\staging.compose.yaml",
+        "config",
+        "--quiet"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-django-integrated-failed-defensive-20261204-01-4m997emc",
+      "elapsed_seconds": 0.156,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-django-integrated-failed-defensive-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-django-integrated-failed-defensive-20261204-01\\attempt-01\\staging.compose.yaml",
+        "ps",
+        "-q"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-django-integrated-failed-defensive-20261204-01-4m997emc",
+      "elapsed_seconds": 0.1369,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-django-integrated-failed-defensive-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-django-integrated-failed-defensive-20261204-01\\attempt-01\\staging.compose.yaml",
+        "up",
+        "-d",
+        "--wait",
+        "app"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-django-integrated-failed-defensive-20261204-01-4m997emc",
+      "elapsed_seconds": 5.7475,
+      "exit_code": 0,
+      "stderr_tail": " Network capstone-django-integrated-failed-defensive-20261204-01_staging Creating \n Volume capstone-django-integrated-failed-defensive-20261204-01_pgdata Creating \n Network capstone-django-integrated-failed-defensive-20261204-01_staging Creating \n Volume capstone-django-integrated-failed-defensive-20261204-01_pgdata Creating \n Volume capstone-django-integrated-failed-defensive-20261204-01_pgdata Created \n Volume capstone-django-integrated-failed-defensive-20261204-01_pgdata Created \n Network capstone-django-integrated-failed-defensive-20261204-01_staging Created \n Network capstone-django-integrated-failed-defensive-20261204-01_staging Created \n Container capstone-django-integrated-failed-defensive-20261204-01-db-1 Creating \n Container capstone-django-integrated-failed-defensive-20261204-01-db-1 Created \n Container capstone-django-integrated-failed-defensive-20261204-01-app-1 Creating \n Container capstone-django-integrated-failed-defensive-20261204-01-app-1 Created \n Container capstone-django-integrated-failed-defensive-20261204-01-db-1 Starting \n Container capstone-django-integrated-failed-defensive-20261204-01-db-1 Started \n Container capstone-django-integrated-failed-defensive-20261204-01-db-1 Waiting \n Container capstone-django-integrated-failed-defensive-20261204-01-db-1 Healthy \n Container capstone-django-integrated-failed-defensive-20261204-01-app-1 Starting \n Container capstone-django-integrated-failed-defensive-20261204-01-app-1 Started \n Container capstone-django-integrated-failed-defensive-20261204-01-db-1 Waiting \n Container capstone-django-integrated-failed-defensive-20261204-01-app-1 Waiting \n Container capstone-django-integrated-failed-defensive-20261204-01-db-1 Healthy \n Container capstone-django-integrated-failed-defensive-20261204-01-app-1 Healthy \n",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-django-integrated-failed-defensive-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-django-integrated-failed-defensive-20261204-01\\attempt-01\\staging.compose.yaml",
+        "ps",
+        "-q",
+        "app"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-django-integrated-failed-defensive-20261204-01-4m997emc",
+      "elapsed_seconds": 0.1512,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "cd30d27200406fef4c857251ec5ddee51a30c4023489747b47afa066c6568cb7\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "container",
+        "inspect",
+        "--format",
+        "{{.Image}}",
+        "cd30d27200406fef4c857251ec5ddee51a30c4023489747b47afa066c6568cb7"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-django-integrated-failed-defensive-20261204-01-4m997emc",
+      "elapsed_seconds": 0.0529,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-django-integrated-failed-defensive-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-django-integrated-failed-defensive-20261204-01\\attempt-01\\staging.compose.yaml",
+        "exec",
+        "-T",
+        "app",
+        "python",
+        "-B",
+        "-c",
+        "import json,urllib.request; request=urllib.request.Request('http://127.0.0.1:8000/healthz',headers={'Host':'web'}); response=urllib.request.urlopen(request,timeout=3); assert json.load(response).get('postgres_ready') is True"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-django-integrated-failed-defensive-20261204-01-4m997emc",
+      "elapsed_seconds": 0.249,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-django-integrated-failed-defensive-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-django-integrated-failed-defensive-20261204-01\\attempt-01\\staging.compose.yaml",
+        "run",
+        "--rm",
+        "-T",
+        "--no-deps",
+        "defensive"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-django-integrated-failed-defensive-20261204-01-4m997emc",
+      "elapsed_seconds": 1.9973,
+      "exit_code": 1,
+      "stderr_tail": " Image purple-secure-ci/django-test:78af39483a19 Pulling \n Image purple-secure-ci/django-test:78af39483a19 pull access denied for purple-secure-ci/django-test, repository does not exist or may require 'docker login' \n Image purple-secure-ci/django-test:78af39483a19 Building \n Image purple-secure-ci/django-test:78af39483a19 Built \n Container capstone-django-integrated-failed-defensive-20261204-01-defensive-run-f22b0f93395f Creating \n Container capstone-django-integrated-failed-defensive-20261204-01-defensive-run-f22b0f93395f Created \n\n",
+      "stdout_tail": "#1 [internal] load local bake definitions\n#1 reading from stdin 859B done\n#1 DONE 0.0s\n\n#2 [internal] load build definition from Dockerfile.test\n#2 transferring dockerfile: 195B 0.0s done\n#2 WARN: InvalidDefaultArgInFrom: Default value for ARG ${APP_IMAGE} results in empty or invalid base image name (line 2)\n#2 DONE 0.0s\n\n#3 [internal] load metadata for docker.io/library/purple-onboarding-django:release-f34a82c0caa9\n#3 DONE 0.0s\n\n#4 [internal] load .dockerignore\n#4 transferring context: 2B done\n#4 DONE 0.0s\n\n#5 [internal] load build context\n#5 transferring context: 46B done\n#5 DONE 0.0s\n\n#6 [1/2] FROM docker.io/library/purple-onboarding-django:release-f34a82c0caa9@sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee\n#6 resolve docker.io/library/purple-onboarding-django:release-f34a82c0caa9@sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee 0.0s done\n#6 DONE 0.0s\n\n#7 [2/2] COPY django_defensive_test.py /ci/django_defensive_test.py\n#7 CACHED\n\n#8 exporting to image\n#8 exporting layers done\n#8 exporting manifest sha256:cb23c3abd9c01bd382313a19576d7edbfc751816e4f1bf2beddccb6f6b03c2fd 0.0s done\n#8 exporting config sha256:c7cfa759bf5947bf666e8547ce5f279eb5612f8b4da823e26e27cb104d5db69c\n#8 exporting config sha256:c7cfa759bf5947bf666e8547ce5f279eb5612f8b4da823e26e27cb104d5db69c 0.0s done\n#8 exporting attestation manifest sha256:3d69083ed57c640afd097d2ef353e40a5ad36695ec36808c48e1b5bd1d9098ee 0.0s done\n#8 exporting manifest list sha256:70e7cf2de6bf2740506f76cc81519b8cbf6940d55f46822995dd223a77732978 0.0s done\n#8 naming to docker.io/purple-secure-ci/django-test:78af39483a19 done\n#8 unpacking to docker.io/purple-secure-ci/django-test:78af39483a19 0.0s done\n#8 DONE 0.1s\n\n#9 resolving provenance for metadata file\n#9 DONE 0.0s\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "run",
+        "--rm",
+        "--network",
+        "none",
+        "-i",
+        "--env",
+        "DB_HOST",
+        "--env",
+        "DB_PASSWORD",
+        "--env",
+        "PURPLE_FIXTURE_AUTH_MATERIAL",
+        "--entrypoint",
+        "python",
+        "purple-onboarding-django:release-f34a82c0caa9",
+        "-B",
+        "-"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 1.2171,
+      "exit_code": 0,
+      "stderr_tail": "Forbidden: /rest/basket/other\nForbidden: /rest/basket/own\n",
+      "stdout_tail": "{\"finding_id\": \"PT-BAC-001\", \"operation\": \"basket.read\", \"passed\": true, \"results\": {\"alice_other\": 403, \"alice_own\": 200, \"bob_other\": 403, \"bob_own\": 200}, \"route\": \"/rest/basket/:id\", \"test_identity\": \"synthetic principals Alice and Bob\"}\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "inspect",
+        "--format",
+        "{{.Id}}",
+        "purple-secure-ci/django-test:78af39483a19"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-django-integrated-failed-defensive-20261204-01-4m997emc",
+      "elapsed_seconds": 0.0797,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "sha256:70e7cf2de6bf2740506f76cc81519b8cbf6940d55f46822995dd223a77732978\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "rm",
+        "purple-secure-ci/django-test:78af39483a19"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-django-integrated-failed-defensive-20261204-01-4m997emc",
+      "elapsed_seconds": 0.099,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "Untagged: purple-secure-ci/django-test:78af39483a19\nDeleted: sha256:70e7cf2de6bf2740506f76cc81519b8cbf6940d55f46822995dd223a77732978\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-django-integrated-failed-defensive-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-django-integrated-failed-defensive-20261204-01\\attempt-01\\staging.compose.yaml",
+        "down",
+        "--volumes",
+        "--remove-orphans"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-django-integrated-failed-defensive-20261204-01-4m997emc",
+      "elapsed_seconds": 3.9669,
+      "exit_code": 0,
+      "stderr_tail": " Container capstone-django-integrated-failed-defensive-20261204-01-app-1 Stopping \n Container capstone-django-integrated-failed-defensive-20261204-01-app-1 Stopped \n Container capstone-django-integrated-failed-defensive-20261204-01-app-1 Removing \n Container capstone-django-integrated-failed-defensive-20261204-01-app-1 Removed \n Container capstone-django-integrated-failed-defensive-20261204-01-db-1 Stopping \n Container capstone-django-integrated-failed-defensive-20261204-01-db-1 Stopped \n Container capstone-django-integrated-failed-defensive-20261204-01-db-1 Removing \n Container capstone-django-integrated-failed-defensive-20261204-01-db-1 Removed \n Volume capstone-django-integrated-failed-defensive-20261204-01_pgdata Removing \n Network capstone-django-integrated-failed-defensive-20261204-01_staging Removing \n Volume capstone-django-integrated-failed-defensive-20261204-01_pgdata Removed \n Network capstone-django-integrated-failed-defensive-20261204-01_staging Removed \n",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-django-integrated-failed-defensive-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-django-integrated-failed-defensive-20261204-01\\attempt-01\\staging.compose.yaml",
+        "ps",
+        "-q"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-django-integrated-failed-defensive-20261204-01-4m997emc",
+      "elapsed_seconds": 0.1366,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "ps",
+        "-aq",
+        "--filter",
+        "label=com.docker.compose.project=capstone-django-integrated-failed-defensive-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0497,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "network",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-django-integrated-failed-defensive-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0477,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "volume",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-django-integrated-failed-defensive-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0532,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "inspect",
+        "--format",
+        "{{.Id}}",
+        "purple-secure-ci/django-test:78af39483a19"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0494,
+      "exit_code": 1,
+      "stderr_tail": "Error response from daemon: No such image: purple-secure-ci/django-test:78af39483a19\n",
+      "stdout_tail": "\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "ps",
+        "-aq",
+        "--filter",
+        "label=com.docker.compose.project=capstone-django-integrated-failed-defensive-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0487,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "network",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-django-integrated-failed-defensive-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0483,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "volume",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-django-integrated-failed-defensive-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0489,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    }
+  ],
+  "schema_version": "capstone-trial-command-log/v1",
+  "secrets_redacted": true
+}

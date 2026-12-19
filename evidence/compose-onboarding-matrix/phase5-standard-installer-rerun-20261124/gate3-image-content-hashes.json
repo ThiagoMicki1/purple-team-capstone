@@ -1,0 +1,18 @@
+{
+  "tag": "purple-team/offline-ids:juice-shop-sqli-xss-v1-20261124-gate3",
+  "image_id": "sha256:0a780ec24886b1d1184c0b9705e7566b05cc2ed74c53116db1d5e9b6e3a28528",
+  "base_image": "pinned local Detector base from existing Dockerfile",
+  "source_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+  "content_sha256": {
+    "ids": "0e2a687b6e94517d1f52bfd6850619c977d3ed2eb2a3cc5af2a47fbcf6b75b60",
+    "sqli_router_runtime": "efd747efcd33243868540511fda4041c2de2e8625d12543ebc4f2f1bb0c8648f",
+    "xss_candidate_runtime": "f839335641e986d9a04a23f4f6b90dc96a929eb4c3763ef4279519411def671c",
+    "demo": "66f2bd25c0171c109addf4256135dea7d9f8e2489140b8a46f7806057f7a7bc3",
+    "gate": "2ccfec7114c8b71225ae4cb7064f83354dc0094192a65de6247764da413fbc73",
+    "input_profiles": "bb4b064ba63103162d309c212e0e6514852be07e9ee60dbe2f4408bc44e002c4"
+  },
+  "working_tree_dirty": true,
+  "installer_script_sha256": "2a6498b050cdd4f6b8d45ad84fa188130604ce624b7b3229eb7c2fbc2405a77b",
+  "dockerfile_sha256": "444cf1ae1f0b23c972e1420e94fed0f8741945ea5517aae0a2b40cf923454ffc",
+  "base_image_id": "sha256:444d5a13e9713bb8885cd6933d6b8c8e03ec23154bcb7da201999d5798093b29"
+}

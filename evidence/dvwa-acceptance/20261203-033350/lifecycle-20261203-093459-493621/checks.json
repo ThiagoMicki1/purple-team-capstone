@@ -1,0 +1,142 @@
+[
+  {
+    "check": "monitoring recorder forwards",
+    "expected": 200,
+    "observed": 200
+  },
+  {
+    "check": "approved simulated decision denied at the proxy",
+    "expected": 403,
+    "observed": 403
+  },
+  {
+    "check": "ordinary recorder control forwards with gate active",
+    "expected": 200,
+    "observed": 200
+  },
+  {
+    "check": "ordinary DVWA page forwards with gate active",
+    "expected": 200,
+    "observed": 200
+  },
+  {
+    "check": "XSS recorder forwards before its gate is active",
+    "expected": 200,
+    "observed": 200
+  },
+  {
+    "check": "approved simulated XSS decision denied at the proxy",
+    "expected": 403,
+    "observed": 403
+  },
+  {
+    "check": "ordinary XSS recorder control forwards with both gates active",
+    "expected": 200,
+    "observed": 200
+  },
+  {
+    "check": "recorder outage produces scoped unavailability",
+    "expected": 503,
+    "observed": 503
+  },
+  {
+    "check": "DVWA stays reachable during recorder outage",
+    "expected": 200,
+    "observed": 200
+  },
+  {
+    "check": "gate state survives recorder recovery",
+    "expected": 403,
+    "observed": 403
+  },
+  {
+    "check": "missing retest keeps the gate active",
+    "expected": 403,
+    "observed": 403
+  },
+  {
+    "check": "failed retest keeps the gate active",
+    "expected": 403,
+    "observed": 403
+  },
+  {
+    "check": "wrong revision keeps the gate active",
+    "expected": 403,
+    "observed": 403
+  },
+  {
+    "check": "passing retest on old deployment keeps the gate active",
+    "expected": 403,
+    "observed": 403
+  },
+  {
+    "check": "gate stays active before ordinary-use evidence",
+    "expected": 403,
+    "observed": 403
+  },
+  {
+    "check": "ordinary DVWA page works on the fixed deployment",
+    "expected": 200,
+    "observed": 200
+  },
+  {
+    "check": "matching running fix retires the gate",
+    "expected": 200,
+    "observed": 200
+  },
+  {
+    "check": "monitoring persists across recorder restart",
+    "expected": 200,
+    "observed": 200
+  },
+  {
+    "check": "retiring SQLi leaves the XSS gate active",
+    "expected": 403,
+    "observed": 403
+  },
+  {
+    "check": "passing XSS retest keeps gate active on old deployment",
+    "expected": 403,
+    "observed": 403
+  },
+  {
+    "check": "ordinary DVWA page works with both fixes",
+    "expected": 200,
+    "observed": 200
+  },
+  {
+    "check": "matching running XSS fix retires only its gate",
+    "expected": 200,
+    "observed": 200
+  },
+  {
+    "check": "XSS-only rollback restores its gate",
+    "expected": 403,
+    "observed": 403
+  },
+  {
+    "check": "XSS-only rollback leaves SQLi in monitoring",
+    "expected": 200,
+    "observed": 200
+  },
+  {
+    "check": "ordinary DVWA page works after XSS-only rollback",
+    "expected": 200,
+    "observed": 200
+  },
+  {
+    "check": "rollback restores the controlled gate",
+    "expected": 403,
+    "observed": 403
+  },
+  {
+    "check": "full rollback keeps the XSS gate active",
+    "expected": 403,
+    "observed": 403
+  },
+  {
+    "check": "ordinary DVWA page works after rollback",
+    "expected": 200,
+    "observed": 200
+  }
+]

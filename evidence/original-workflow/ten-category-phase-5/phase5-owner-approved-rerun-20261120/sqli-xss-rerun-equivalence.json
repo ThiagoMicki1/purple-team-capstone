@@ -1,0 +1,8 @@
+{
+  "same_data_hash": true,
+  "same_model": true,
+  "same_thresholds": true,
+  "same_sqli_counts": true,
+  "same_xss_counts": true,
+  "same_rule_groups": true
+}

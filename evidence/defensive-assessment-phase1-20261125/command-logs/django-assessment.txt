@@ -1,0 +1,1 @@
+{"app": "django", "report": "evidence/defensive-assessment-phase1-20261125/django-assessment-release.json", "result_counts": {"confirmed_finding": 0, "not_run": 4, "scanner_candidate": 3, "successful_check": 7}, "source_and_traffic_configuration_unchanged": true}

@@ -1,0 +1,28 @@
+{
+  "blocking_enabled": false,
+  "blocking_readiness": "not_assessed",
+  "ci": "workflow_installed",
+  "ci_checkout_verified": false,
+  "compose_sha256": "623db87be9c326fe4fc77c7eb6f0054ec0ebe8261b64d8d285815ce14eb06f44",
+  "defensive_checks": "failed",
+  "error": "App-provided defensive check failed",
+  "expected_image_id": null,
+  "health": "/",
+  "http_status": 200,
+  "image_id_verified": null,
+  "isolated_bridges": [
+    "origin",
+    "edge"
+  ],
+  "isolated_startup": true,
+  "live_status": "prelaunch",
+  "monitoring_mode": "not_enabled",
+  "monitoring_readiness": "not_assessed",
+  "passed": false,
+  "port": 3000,
+  "proxy_access": true,
+  "revision": "7a843621f70639bf1bdf61b69df48e1c7c6f45b2",
+  "running_image_id": "sha256:547bd3fef4a6d7e25e131da68f454e6dc4a59d281f8793df6853e6796c9bbf58",
+  "service": "shop",
+  "teardown": true
+}

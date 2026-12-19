@@ -1,0 +1,30 @@
+{
+  "schema_version": "capstone-django-manual-comparison-stage-approval-request/v1",
+  "status": "pending_owner_approval",
+  "prepared_at_utc": "2026-12-04T20:43:20.0259701Z",
+  "action": "stage_exact_eligible_local_image_for_manual_clean_release_cell",
+  "method": "manual",
+  "repository_id": "local:capstone-secure-ci-django-django-20261204-09",
+  "source_revision": "f34a82c0caa9d6a7afe732d2a48b7a6ee27fd24e",
+  "release_digest": "f9968399fa4f14f157b3d076648932076d0348bc7d6cf012e9c5ca661141e4b9",
+  "release_record_sha256": "f5f32812ca6594e39cadeb3936bed2cc1ab82d0615f87b89fa5287d84245dc92",
+  "archive_sha256": "fd8fb0a4165ffbd6fc698af14df70f00f0ce57fa7b9094c17561107b2585d9a7",
+  "image_manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "image_config_digest": "sha256:146e98b43f35446b2f55ae71fe1030ae3d14e51448c6e592cfd80638adefbf59",
+  "docker_image_id": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "compose_project": "capstone-django-manual-20261204-01",
+  "approval_scope": [
+    "One additional disposable local Compose project for the Django manual clean-release comparison cell; the earlier approval covered the integrated project only.",
+    "Use only the exact release digest, archive, manifest and config listed in this request.",
+    "No published ports; app and database use an internal network; test runner uses network_mode none.",
+    "Verify running image identity, DB-backed health and independent PT-BAC-001, then remove the project and verify zero containers, networks and volumes.",
+    "No registry push, GitHub action, target-app patch, runtime gate activation, or other project."
+  ],
+  "staging_performed": false,
+  "user_action_required": "Approve this exact additional manual comparison stage.",
+  "stage_release_record_path": "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\django-django-20261204-09\\release-record.json",
+  "archive_path": "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\django-django-20261204-09\\candidate.oci.tar",
+  "sbom_path": "evidence/capstone-expansion/phase-2/django-20261204-09/candidate.cdx.json",
+  "sbom_sha256": "15b5413d42ae443b05a538ad12b50890ca68a4c02f3f4a6f61b52d3e9f6fbcae",
+  "security_policy_sha256": "299d5cdb836c5d058c2a8eeeca963033dc5b7f98320f269db32f8628601d2ea6"
+}

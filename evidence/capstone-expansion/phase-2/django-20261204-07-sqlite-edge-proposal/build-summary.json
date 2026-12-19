@@ -1,0 +1,8 @@
+{
+  "exit_code": 0,
+  "started": "2026-12-04T18:41:55.7638184Z",
+  "finished": "2026-12-04T18:42:10.4095901Z",
+  "elapsed_seconds": 14.646,
+  "work_context": "C:\\Users\\THIAGO~1\\AppData\\Local\\Temp\\capstone-django-sqlite-edge-20261204-01",
+  "image": "capstone-django-sqlite-edge-candidate:20261204-01"
+}

@@ -1,0 +1,9 @@
+
+docker : Error response from daemon: No such image: purple-team/url-first-reference:independent-operator
+At C:\Users\Thiago Micki\School\Capstone\evidence\compose-onboarding-matrix\phase3-url-first-20261124\independent-opera
+tor\follow-guide.ps1:110 char:55
++ ... age-removed' { docker image inspect --format '{{.Id}}' $image } -Allo ...
++                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Error response ...endent-operator:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

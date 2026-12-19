@@ -1,0 +1,33 @@
+{
+  "schema_version": "capstone-django-manual-stage-preflight/v1",
+  "verified_at_utc": "2026-12-04T20:57:24.6360893Z",
+  "request_path": "evidence\\capstone-expansion\\phase-2\\django-20261204-09\\manual-stage-approval-request.pending.json",
+  "request_sha256": "1d1b1d0cffd4c96a6d6c70873911f2e2ec35a677875f3e791e3f0f0eef168032",
+  "request_status": "pending_owner_approval",
+  "release_record_path": "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\django-django-20261204-09\\release-record.json",
+  "release_record_sha256": "f5f32812ca6594e39cadeb3936bed2cc1ab82d0615f87b89fa5287d84245dc92",
+  "expected_release_record_sha256": "f5f32812ca6594e39cadeb3936bed2cc1ab82d0615f87b89fa5287d84245dc92",
+  "archive_path": "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\django-django-20261204-09\\candidate.oci.tar",
+  "archive_sha256": "fd8fb0a4165ffbd6fc698af14df70f00f0ce57fa7b9094c17561107b2585d9a7",
+  "expected_archive_sha256": "fd8fb0a4165ffbd6fc698af14df70f00f0ce57fa7b9094c17561107b2585d9a7",
+  "release_digest": "f9968399fa4f14f157b3d076648932076d0348bc7d6cf012e9c5ca661141e4b9",
+  "expected_release_digest": "f9968399fa4f14f157b3d076648932076d0348bc7d6cf012e9c5ca661141e4b9",
+  "source_revision": "f34a82c0caa9d6a7afe732d2a48b7a6ee27fd24e",
+  "expected_source_revision": "f34a82c0caa9d6a7afe732d2a48b7a6ee27fd24e",
+  "image_manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "expected_image_manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "image_config_digest": "sha256:146e98b43f35446b2f55ae71fe1030ae3d14e51448c6e592cfd80638adefbf59",
+  "expected_image_config_digest": "sha256:146e98b43f35446b2f55ae71fe1030ae3d14e51448c6e592cfd80638adefbf59",
+  "docker_image_reference": "purple-onboarding-django:release-f34a82c0caa9",
+  "docker_image_id": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "expected_docker_image_id": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "sbom_sha256": "15b5413d42ae443b05a538ad12b50890ca68a4c02f3f4a6f61b52d3e9f6fbcae",
+  "target_dockerfile_sha256": "7a4186f9856c70dc64d519d1493263d94d3e4a268af6caa3fe46997dfc139be5",
+  "compose_project": "capstone-django-manual-20261204-01",
+  "project_empty": {
+    "networks": true,
+    "volumes": true,
+    "containers": true
+  },
+  "result": "passed_before_manual_stage"
+}

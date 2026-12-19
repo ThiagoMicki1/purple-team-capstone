@@ -1,0 +1,404 @@
+{
+  "app_source_revision": "502ac150ce37c20ca6e04cab7c5ca959f315f2d0",
+  "checks": {
+    "all_eight_benign_requests_returned_200": true,
+    "correlation_ids_match_proxy_and_detector": false,
+    "decoded_value_bytes_and_2048_byte_cap_match": true,
+    "frozen_model_branch_and_fallback_match": true,
+    "monitor_only_and_overlay_hash_match": true,
+    "one_model_scored_each_request": true,
+    "raw_values_absent_from_events_and_proxy_request_lines": true,
+    "trusted_profile_not_client_overridden": true
+  },
+  "event_count_observed": 8,
+  "input_contract": "NGINX trusted $arg_id; UTF-8 form decode; 2048-byte router cap; A fallback for missing/empty values with route context",
+  "labeled_sql_injection_records_sent": false,
+  "profile": "dvwa_sqli_query_id",
+  "proxy_route_log_rows_for_test_requests": 28,
+  "raw_values_logged": false,
+  "requests": [
+    {
+      "app_page_loaded": true,
+      "case": "missing_id",
+      "classification": [],
+      "disposition": "monitor_only",
+      "event_found": true,
+      "expected_input_bytes": 0,
+      "expected_selected_model": "A",
+      "input_available": false,
+      "input_bytes": 0,
+      "model_sha256": "05a49b0bf0c70fa289b976010aa61b1c9ddf0902eb485c852f37dd229f5c2828",
+      "model_version": "v1-17914f353edfc958",
+      "profile": "dvwa_sqli_query_id",
+      "profile_overlay_sha256": "87fe9b402fac88a30fd598b6583b4ae002fbf3c2084eb490a5a575bb6ee28e2d",
+      "proxy_rows": [
+        {
+          "method": "GET",
+          "path": "/__purple_dvwa_score",
+          "request_id": "da3aeb2d408147db86e81613167b60b4",
+          "route": "/vulnerabilities/sqli/",
+          "status": 204
+        },
+        {
+          "method": "GET",
+          "path": "/vulnerabilities/sqli/",
+          "request_id": "da3aeb2d408147db86e81613167b60b4",
+          "route": "/vulnerabilities/sqli/",
+          "status": 200
+        }
+      ],
+      "request_id": "da3aeb2d408147db86e81613167b60b4",
+      "request_id_present": true,
+      "score": 0.021007177318856197,
+      "selected_model": "A",
+      "status": 200,
+      "threshold": 0.20708153611682614
+    },
+    {
+      "case": "numeric_id",
+      "classification": [],
+      "client_routing_headers_supplied": false,
+      "disposition": "monitor_only",
+      "event_found": true,
+      "expected_input_bytes": 1,
+      "expected_selected_model": "B",
+      "input_available": true,
+      "input_bytes": 1,
+      "model_sha256": "e8f8e610ae56f9d9169b1a8bff582ec9c22bf27738e0659408a3716839d76f76",
+      "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+      "profile": "dvwa_sqli_query_id",
+      "profile_overlay_sha256": "87fe9b402fac88a30fd598b6583b4ae002fbf3c2084eb490a5a575bb6ee28e2d",
+      "proxy_rows": [
+        {
+          "method": "GET",
+          "path": "/__purple_dvwa_score",
+          "request_id": "68a1d22468d3446381b45bd1fcd2a1d6",
+          "route": "/vulnerabilities/sqli/",
+          "status": 204
+        },
+        {
+          "method": "GET",
+          "path": "/vulnerabilities/sqli/",
+          "request_id": "68a1d22468d3446381b45bd1fcd2a1d6",
+          "route": "/vulnerabilities/sqli/",
+          "status": 200
+        }
+      ],
+      "request_id": "68a1d22468d3446381b45bd1fcd2a1d6",
+      "request_id_present": true,
+      "score": 0.29363394872266,
+      "selected_model": "B",
+      "status": 200,
+      "threshold": 0.35786529154200997
+    },
+    {
+      "case": "percent_encoded_numeric",
+      "classification": [],
+      "client_routing_headers_supplied": false,
+      "disposition": "monitor_only",
+      "event_found": true,
+      "expected_input_bytes": 1,
+      "expected_selected_model": "B",
+      "input_available": true,
+      "input_bytes": 1,
+      "model_sha256": "e8f8e610ae56f9d9169b1a8bff582ec9c22bf27738e0659408a3716839d76f76",
+      "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+      "profile": "dvwa_sqli_query_id",
+      "profile_overlay_sha256": "87fe9b402fac88a30fd598b6583b4ae002fbf3c2084eb490a5a575bb6ee28e2d",
+      "proxy_rows": [
+        {
+          "method": "GET",
+          "path": "/__purple_dvwa_score",
+          "request_id": "8581864def23441f8e2cb9776cca3185",
+          "route": "/vulnerabilities/sqli/",
+          "status": 204
+        },
+        {
+          "method": "GET",
+          "path": "/vulnerabilities/sqli/",
+          "request_id": "8581864def23441f8e2cb9776cca3185",
+          "route": "/vulnerabilities/sqli/",
+          "status": 302
+        },
+        {
+          "method": "GET",
+          "path": "/__purple_dvwa_score",
+          "request_id": "8581864def23441f8e2cb9776cca3185",
+          "route": "",
+          "status": 204
+        },
+        {
+          "method": "GET",
+          "path": "/vulnerabilities/sqli/index.php",
+          "request_id": "8581864def23441f8e2cb9776cca3185",
+          "route": "",
+          "status": 200
+        }
+      ],
+      "request_id": "8581864def23441f8e2cb9776cca3185",
+      "request_id_present": true,
+      "score": 0.29363394872266,
+      "selected_model": "B",
+      "status": 200,
+      "threshold": 0.35786529154200997
+    },
+    {
+      "case": "unicode_id",
+      "classification": [],
+      "client_routing_headers_supplied": false,
+      "disposition": "monitor_only",
+      "event_found": true,
+      "expected_input_bytes": 2,
+      "expected_selected_model": "B",
+      "input_available": true,
+      "input_bytes": 2,
+      "model_sha256": "e8f8e610ae56f9d9169b1a8bff582ec9c22bf27738e0659408a3716839d76f76",
+      "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+      "profile": "dvwa_sqli_query_id",
+      "profile_overlay_sha256": "87fe9b402fac88a30fd598b6583b4ae002fbf3c2084eb490a5a575bb6ee28e2d",
+      "proxy_rows": [
+        {
+          "method": "GET",
+          "path": "/__purple_dvwa_score",
+          "request_id": "b5f6e83a8e3546d3887729ccda04b521",
+          "route": "/vulnerabilities/sqli/",
+          "status": 204
+        },
+        {
+          "method": "GET",
+          "path": "/vulnerabilities/sqli/",
+          "request_id": "b5f6e83a8e3546d3887729ccda04b521",
+          "route": "/vulnerabilities/sqli/",
+          "status": 302
+        },
+        {
+          "method": "GET",
+          "path": "/__purple_dvwa_score",
+          "request_id": "b5f6e83a8e3546d3887729ccda04b521",
+          "route": "",
+          "status": 204
+        },
+        {
+          "method": "GET",
+          "path": "/vulnerabilities/sqli/index.php",
+          "request_id": "b5f6e83a8e3546d3887729ccda04b521",
+          "route": "",
+          "status": 200
+        }
+      ],
+      "request_id": "b5f6e83a8e3546d3887729ccda04b521",
+      "request_id_present": true,
+      "score": 0.1441050480272967,
+      "selected_model": "B",
+      "status": 200,
+      "threshold": 0.35786529154200997
+    },
+    {
+      "case": "plus_encoded_id",
+      "classification": [],
+      "client_routing_headers_supplied": false,
+      "disposition": "monitor_only",
+      "event_found": true,
+      "expected_input_bytes": 3,
+      "expected_selected_model": "B",
+      "input_available": true,
+      "input_bytes": 3,
+      "model_sha256": "e8f8e610ae56f9d9169b1a8bff582ec9c22bf27738e0659408a3716839d76f76",
+      "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+      "profile": "dvwa_sqli_query_id",
+      "profile_overlay_sha256": "87fe9b402fac88a30fd598b6583b4ae002fbf3c2084eb490a5a575bb6ee28e2d",
+      "proxy_rows": [
+        {
+          "method": "GET",
+          "path": "/__purple_dvwa_score",
+          "request_id": "5b4768e7f58d43698409156b76ec18a1",
+          "route": "/vulnerabilities/sqli/",
+          "status": 204
+        },
+        {
+          "method": "GET",
+          "path": "/vulnerabilities/sqli/",
+          "request_id": "5b4768e7f58d43698409156b76ec18a1",
+          "route": "/vulnerabilities/sqli/",
+          "status": 302
+        },
+        {
+          "method": "GET",
+          "path": "/__purple_dvwa_score",
+          "request_id": "5b4768e7f58d43698409156b76ec18a1",
+          "route": "",
+          "status": 204
+        },
+        {
+          "method": "GET",
+          "path": "/vulnerabilities/sqli/index.php",
+          "request_id": "5b4768e7f58d43698409156b76ec18a1",
+          "route": "",
+          "status": 200
+        }
+      ],
+      "request_id": "5b4768e7f58d43698409156b76ec18a1",
+      "request_id_present": true,
+      "score": 0.2935404492255226,
+      "selected_model": "B",
+      "status": 200,
+      "threshold": 0.35786529154200997
+    },
+    {
+      "case": "empty_id",
+      "classification": [],
+      "client_routing_headers_supplied": false,
+      "disposition": "monitor_only",
+      "event_found": true,
+      "expected_input_bytes": 0,
+      "expected_selected_model": "A",
+      "input_available": false,
+      "input_bytes": 0,
+      "model_sha256": "05a49b0bf0c70fa289b976010aa61b1c9ddf0902eb485c852f37dd229f5c2828",
+      "model_version": "v1-17914f353edfc958",
+      "profile": "dvwa_sqli_query_id",
+      "profile_overlay_sha256": "87fe9b402fac88a30fd598b6583b4ae002fbf3c2084eb490a5a575bb6ee28e2d",
+      "proxy_rows": [
+        {
+          "method": "GET",
+          "path": "/__purple_dvwa_score",
+          "request_id": "f639860792134118adfc7f47b679396a",
+          "route": "/vulnerabilities/sqli/",
+          "status": 204
+        },
+        {
+          "method": "GET",
+          "path": "/vulnerabilities/sqli/",
+          "request_id": "f639860792134118adfc7f47b679396a",
+          "route": "/vulnerabilities/sqli/",
+          "status": 302
+        },
+        {
+          "method": "GET",
+          "path": "/__purple_dvwa_score",
+          "request_id": "f639860792134118adfc7f47b679396a",
+          "route": "",
+          "status": 204
+        },
+        {
+          "method": "GET",
+          "path": "/vulnerabilities/sqli/index.php",
+          "request_id": "f639860792134118adfc7f47b679396a",
+          "route": "",
+          "status": 200
+        }
+      ],
+      "request_id": "f639860792134118adfc7f47b679396a",
+      "request_id_present": true,
+      "score": 0.021007177318856197,
+      "selected_model": "A",
+      "status": 200,
+      "threshold": 0.20708153611682614
+    },
+    {
+      "case": "long_numeric_id",
+      "classification": [],
+      "client_routing_headers_supplied": false,
+      "disposition": "monitor_only",
+      "event_found": true,
+      "expected_input_bytes": 2048,
+      "expected_selected_model": "B",
+      "input_available": true,
+      "input_bytes": 2048,
+      "model_sha256": "e8f8e610ae56f9d9169b1a8bff582ec9c22bf27738e0659408a3716839d76f76",
+      "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+      "profile": "dvwa_sqli_query_id",
+      "profile_overlay_sha256": "87fe9b402fac88a30fd598b6583b4ae002fbf3c2084eb490a5a575bb6ee28e2d",
+      "proxy_rows": [
+        {
+          "method": "GET",
+          "path": "/__purple_dvwa_score",
+          "request_id": "50f4f2e4b05546b3955b84cd8ca0bede",
+          "route": "/vulnerabilities/sqli/",
+          "status": 204
+        },
+        {
+          "method": "GET",
+          "path": "/vulnerabilities/sqli/",
+          "request_id": "50f4f2e4b05546b3955b84cd8ca0bede",
+          "route": "/vulnerabilities/sqli/",
+          "status": 302
+        },
+        {
+          "method": "GET",
+          "path": "/__purple_dvwa_score",
+          "request_id": "50f4f2e4b05546b3955b84cd8ca0bede",
+          "route": "",
+          "status": 204
+        },
+        {
+          "method": "GET",
+          "path": "/vulnerabilities/sqli/index.php",
+          "request_id": "50f4f2e4b05546b3955b84cd8ca0bede",
+          "route": "",
+          "status": 200
+        }
+      ],
+      "request_id": "50f4f2e4b05546b3955b84cd8ca0bede",
+      "request_id_present": true,
+      "score": 0.20752997440278584,
+      "selected_model": "B",
+      "status": 200,
+      "threshold": 0.35786529154200997
+    },
+    {
+      "case": "client_profile_spoof",
+      "classification": [],
+      "client_routing_headers_supplied": true,
+      "disposition": "monitor_only",
+      "event_found": true,
+      "expected_input_bytes": 1,
+      "expected_selected_model": "B",
+      "input_available": true,
+      "input_bytes": 1,
+      "model_sha256": "e8f8e610ae56f9d9169b1a8bff582ec9c22bf27738e0659408a3716839d76f76",
+      "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+      "profile": "dvwa_sqli_query_id",
+      "profile_overlay_sha256": "87fe9b402fac88a30fd598b6583b4ae002fbf3c2084eb490a5a575bb6ee28e2d",
+      "proxy_rows": [
+        {
+          "method": "GET",
+          "path": "/__purple_dvwa_score",
+          "request_id": "1deeb37b345140ae9847d7ec5424bc28",
+          "route": "/vulnerabilities/sqli/",
+          "status": 204
+        },
+        {
+          "method": "GET",
+          "path": "/vulnerabilities/sqli/",
+          "request_id": "1deeb37b345140ae9847d7ec5424bc28",
+          "route": "/vulnerabilities/sqli/",
+          "status": 302
+        },
+        {
+          "method": "GET",
+          "path": "/__purple_dvwa_score",
+          "request_id": "1deeb37b345140ae9847d7ec5424bc28",
+          "route": "",
+          "status": 204
+        },
+        {
+          "method": "GET",
+          "path": "/vulnerabilities/sqli/index.php",
+          "request_id": "1deeb37b345140ae9847d7ec5424bc28",
+          "route": "",
+          "status": 200
+        }
+      ],
+      "request_id": "1deeb37b345140ae9847d7ec5424bc28",
+      "request_id_present": true,
+      "score": 0.2818901077187988,
+      "selected_model": "B",
+      "status": 200,
+      "threshold": 0.35786529154200997
+    }
+  ],
+  "source_revision_verified_from_checkout": "502ac150ce37c20ca6e04cab7c5ca959f315f2d0",
+  "staging_mode": "isolated; monitor-only; lab gate disabled",
+  "status": "FAIL"
+}

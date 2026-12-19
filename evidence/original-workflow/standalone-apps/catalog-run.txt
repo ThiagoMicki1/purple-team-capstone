@@ -1,0 +1,25 @@
+Local Git root: C:/Users/Thiago Micki/School/Sample Catalog
+Input commit before installing tooling: 273d965428d0c4a0783c0863b113eb066b9b13a0
+Inspect #1: python -B <shared-installer> inspect --compose compose.purple-lab.yaml --status prelaunch
+Inspect found web:3000/health, prelaunch.
+Install #1: python -B <shared-installer> install --compose compose.purple-lab.yaml --status prelaunch --confirm-lab-inputs
+Install added 6 files.
+Inspect #2: python -B <shared-installer> inspect --compose compose.purple-lab.yaml --status prelaunch
+Inspect found web:3000/health, prelaunch.
+Install #2: python -B <shared-installer> install --compose compose.purple-lab.yaml --status prelaunch --confirm-lab-inputs
+Install added 0 files.
+Original compose.yaml preserved: 9B0CB2C04CD250F1B796210712F83446633C3C7EC2525238C2956D0ADC50AEBC
+.purple-team/compose.json 8481BB8FE9252C77BAED2D26C3B83B592B4DA005D5DE8C30B7FCE3B6096D324D
+.purple-team/lab.env C08AA57255FBBCBF69EB9B7E339E73641F28C7D08AD1E851E78182F636AA6316
+.purple-team/nginx.conf 1A3101E84C375132EB38A44741952F3FAAE49D96F396EE8D0D81DCC73F3AB103
+.purple-team/onboard.py 0801D07675DE19FECF23CBDC4E5620CDF9FAA90D740F9B73A9BD76A54B0B68CD
+.purple-team/onboarding.json 0D52E2D0C04F0B7A44C109CA4117C1B753037B4B7E332ABFDEB8C5E5D76E7E18
+.github/workflows/purple-team-compose.yml 8F7D49BE64024B5E972BFD7D1998D522AD00DBFAE658A0ECE99068A7D3A32F21
+Workflow validated: push and pull_request, read-only contents, no persisted checkout credentials, shared check, revision-named report.
+Tested local revision with workflow: 77fae19f759de10f7d43ca324fa3c715bd40142b
+Built image ID: sha256:66b02640e58d68d6defab93fdbb55de01930a64642338b74530847319b748bc8
+Command (local): python -B .purple-team/onboard.py check
+Verified HTTP 200, revision, image ID and teardown in 7.61 s. CI checkout check: False.
+Command (ci-replay): python -B .purple-team/onboard.py check
+Verified HTTP 200, revision, image ID and teardown in 7.54 s. CI checkout check: True.
+Clean Git status after verification. No hosted CI execution.

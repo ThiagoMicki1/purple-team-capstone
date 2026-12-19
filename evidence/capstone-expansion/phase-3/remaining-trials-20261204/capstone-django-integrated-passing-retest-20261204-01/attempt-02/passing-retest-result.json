@@ -1,0 +1,62 @@
+{
+  "advisory_id": "CAPSTONE-SYNTHETIC-DJANGO-COMPARISON-PT-BAC-001",
+  "changed_findings": [
+    "CAPSTONE-SYNTHETIC-DJANGO-COMPARISON-PT-BAC-001"
+  ],
+  "closure": {
+    "path": "closure.json",
+    "sha256": "79e50bbc2926b0f10f406fd02c0b8a9b413d104517e509f2eb66f4563ed8c1a1"
+  },
+  "expected": "fresh pinned Grype scan and exact-image independent retest close only the intended isolated finding",
+  "finding_id": "CAPSTONE-SYNTHETIC-DJANGO-COMPARISON-PT-BAC-001",
+  "finding_state_after_sha256": "1e16d73d5e4af5d5d4b97936fce550be7602fb6f34a65ac118e85d74796712f2",
+  "finding_state_before_sha256": "e7c63fef08b32f4eaf06ea5753956b887e6c5fca5f56cded703b3d4d558e0a85",
+  "finding_status_after": "closed",
+  "observed": {
+    "advisory_id": "CAPSTONE-SYNTHETIC-DJANGO-COMPARISON-PT-BAC-001",
+    "closed_at_utc": "2026-12-04T22:35:40.402250+00:00",
+    "finding_id": "CAPSTONE-SYNTHETIC-DJANGO-COMPARISON-PT-BAC-001",
+    "output": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-django-integrated-passing-retest-20261204-01\\attempt-02\\closure.json",
+    "pt_bac_001_retest": {
+      "finding_id": "PT-BAC-001",
+      "image_manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+      "passed": true,
+      "project": "capstone-django-integrated-passing-retest-20261204-01",
+      "results": {
+        "alice_other": 403,
+        "alice_own": 200,
+        "bob_other": 403,
+        "bob_own": 200
+      }
+    },
+    "replacement_deployment_id": "8fa4f67b5bae11a1b216d129795ad7072e65559767e1e5fbae63a6ef905b8288",
+    "replacement_image_manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+    "replacement_release_digest": "f9968399fa4f14f157b3d076648932076d0348bc7d6cf012e9c5ca661141e4b9",
+    "replacement_scan_id": "021f13ab526d4c3094ab4bd7a2ce7ec6",
+    "result": "closed",
+    "retest_sha256": "3cc80f08de126e7f742756774c4f95ab35ce39879682c6ec05f5ee4138a7141f",
+    "scan_output": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-django-integrated-passing-retest-20261204-01\\attempt-02\\replacement-grype-scan.json",
+    "schema_version": "capstone-sbom-closure/v1"
+  },
+  "passed": true,
+  "scan": {
+    "database": {
+      "age_hours": 16.227,
+      "built_at_utc": "2026-12-04T06:21:49+00:00",
+      "schema": 6,
+      "valid": true,
+      "version": "v6.1.10"
+    },
+    "match_count": 21,
+    "path": "replacement-grype-scan.json",
+    "scanner": {
+      "expected_version": "0.121.3",
+      "name": "Grype",
+      "version": "0.121.3"
+    },
+    "sha256": "91475da3ec2e26368b2110f61ba93fa9d02938f41b3cef0bd1a9b4ba91f1818b",
+    "source": "grype",
+    "target_advisory_absent": true
+  },
+  "schema_version": "capstone-passing-retest-compose-trial/v1"
+}

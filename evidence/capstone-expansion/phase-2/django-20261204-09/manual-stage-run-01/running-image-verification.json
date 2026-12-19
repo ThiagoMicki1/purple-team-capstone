@@ -1,0 +1,21 @@
+{
+  "schema_version": "capstone-manual-running-image-verification/v1",
+  "project": "capstone-django-manual-20261204-01",
+  "app_container_id": "011a2b26a2a21673489c3aaf8002e5f31b57f890c615617e17fc7ecf3037a6fa",
+  "db_container_id": "485842691ea0a3c6e026d3f29f46f4177226c0d35a8bc92e3df8e11336ea1c90",
+  "expected_manifest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "app_container_image_id": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "app_bindings": "{}",
+  "app_health": "healthy",
+  "db_container_image_id": "sha256:81e77a4833487b8132fe4b00bedd39dc3f74b8641e387f19312a48f7de218c2e",
+  "db_bindings": "{}",
+  "db_health": "healthy",
+  "network": "capstone-django-manual-20261204-01_staging",
+  "network_internal": "true",
+  "no_published_ports": true,
+  "passed": true,
+  "started_at_utc": "2026-12-04T21:03:01.1262327Z",
+  "finished_at_utc": "2026-12-04T21:03:01.6380751Z",
+  "process_wall_seconds": 0.512,
+  "operator_action": "Manual app/database image, health, network and port inspection."
+}

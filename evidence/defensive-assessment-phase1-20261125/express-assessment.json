@@ -1,0 +1,166 @@
+{
+  "app": "express",
+  "checks": [
+    {
+      "affected_location": "purple-onboarding-express:phase2-input-profiles-20261124",
+      "app": "express",
+      "category": "assessment_integrity",
+      "evidence_source": "SHA-256 comparison of copied app/test source in the pinned image against the assessed workspace files.",
+      "id": "image-source-binding",
+      "image_id": "sha256:bb0ee15dd7a7318cf0d17770320cca978a8ff14f8d2b7792216e01568e8b80f3",
+      "observed": {
+        "source_matches": false
+      },
+      "result": "scanner_candidate",
+      "severity": "high",
+      "source_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+      "source_snapshot_sha256": "644ddeb779b6e521a575ec0da153cdd397dbb267dc91ead59c114556bdd69cc7",
+      "suggested_remediation": "Rebuild or explicitly review the image when source hashes differ."
+    },
+    {
+      "affected_location": "tests/compose-onboarding/express",
+      "app": "express",
+      "category": "assessment_integrity",
+      "evidence_source": "SHA-256 before/after comparison of the declared source, test, Dockerfile, and Compose files.",
+      "id": "read-only-snapshot",
+      "image_id": "sha256:bb0ee15dd7a7318cf0d17770320cca978a8ff14f8d2b7792216e01568e8b80f3",
+      "result": "successful_check",
+      "severity": "info",
+      "source_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+      "source_snapshot_sha256": "644ddeb779b6e521a575ec0da153cdd397dbb267dc91ead59c114556bdd69cc7",
+      "suggested_remediation": "Investigate any changed app or traffic configuration files."
+    },
+    {
+      "affected_location": "tests/compose-onboarding/express/compose.yaml",
+      "app": "express",
+      "category": "configuration",
+      "evidence_source": "Docker Compose config validation; resolved output withheld.",
+      "id": "compose-config",
+      "image_id": "sha256:bb0ee15dd7a7318cf0d17770320cca978a8ff14f8d2b7792216e01568e8b80f3",
+      "result": "successful_check",
+      "severity": "info",
+      "source_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+      "source_snapshot_sha256": "644ddeb779b6e521a575ec0da153cdd397dbb267dc91ead59c114556bdd69cc7",
+      "suggested_remediation": "Correct the Compose configuration before onboarding."
+    },
+    {
+      "affected_location": "express",
+      "app": "express",
+      "category": "configuration_and_secrets",
+      "evidence_source": "Local detect-secrets scan with network verification disabled; no candidate found.",
+      "id": "secret-scan",
+      "image_id": "sha256:bb0ee15dd7a7318cf0d17770320cca978a8ff14f8d2b7792216e01568e8b80f3",
+      "result": "successful_check",
+      "severity": "info",
+      "source_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+      "source_snapshot_sha256": "644ddeb779b6e521a575ec0da153cdd397dbb267dc91ead59c114556bdd69cc7",
+      "suggested_remediation": "Continue scanning scoped source and configuration files."
+    },
+    {
+      "affected_location": "purple-onboarding-express:phase2-input-profiles-20261124",
+      "app": "express",
+      "category": "dependency_and_image_advisory",
+      "evidence_source": "Grype Application:         grype\nVersion:             0.114.0\nBuildDate:           2026-06-05T16:10:04Z\nGitCommit:           ef8e65adb2dec760f1f923e635da4c7696d3c295\nGitDescription:      v0.114.0\nPlatform:            windows/amd64\nGoVersion:           go1.26.3\nCompiler:            gc\nSyft Version:        v1.45.1\nSupported DB Schema: 6; Local Grype advisory database is invalid or stale; database metadata: {'schemaVersion': 'v6.1.9', 'built': '2026-08-24T06:22:13Z', 'valid': False}.",
+      "id": "image-advisory-scan",
+      "image_id": "sha256:bb0ee15dd7a7318cf0d17770320cca978a8ff14f8d2b7792216e01568e8b80f3",
+      "result": "not_run",
+      "severity": "unrated",
+      "source_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+      "source_snapshot_sha256": "644ddeb779b6e521a575ec0da153cdd397dbb267dc91ead59c114556bdd69cc7",
+      "suggested_remediation": "Refresh advisory data only through the approved local process, then rerun."
+    },
+    {
+      "affected_location": "tests/compose-onboarding/express",
+      "app": "express",
+      "category": "dependency_and_image_advisory",
+      "evidence_source": "No package lock or standalone dependency manifest is present in the reference fixture.",
+      "id": "dependency-manifest-scan",
+      "image_id": "sha256:bb0ee15dd7a7318cf0d17770320cca978a8ff14f8d2b7792216e01568e8b80f3",
+      "result": "not_run",
+      "severity": "unrated",
+      "source_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+      "source_snapshot_sha256": "644ddeb779b6e521a575ec0da153cdd397dbb267dc91ead59c114556bdd69cc7",
+      "suggested_remediation": "Add a reviewed lockfile if manifest-level advisory resolution is required."
+    },
+    {
+      "affected_location": "/health",
+      "app": "express",
+      "category": "reviewed_app_defensive_check",
+      "evidence_source": "Existing Express health.test.mjs in the pinned image; output contains status only.",
+      "id": "health-check",
+      "image_id": "sha256:bb0ee15dd7a7318cf0d17770320cca978a8ff14f8d2b7792216e01568e8b80f3",
+      "observed": {
+        "status": "passed"
+      },
+      "result": "successful_check",
+      "severity": "info",
+      "source_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+      "source_snapshot_sha256": "644ddeb779b6e521a575ec0da153cdd397dbb267dc91ead59c114556bdd69cc7",
+      "suggested_remediation": "Keep the health response and framework-header regression check."
+    },
+    {
+      "affected_location": "/rest/basket/:id",
+      "app": "express",
+      "category": "reviewed_app_defensive_check",
+      "evidence_source": "Image-pinned defensive check did not meet its expected result; process output withheld.",
+      "id": "PT-BAC-001-check",
+      "image_id": "sha256:bb0ee15dd7a7318cf0d17770320cca978a8ff14f8d2b7792216e01568e8b80f3",
+      "observed": {
+        "status": "failed"
+      },
+      "result": "scanner_candidate",
+      "severity": "high",
+      "source_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+      "source_snapshot_sha256": "644ddeb779b6e521a575ec0da153cdd397dbb267dc91ead59c114556bdd69cc7",
+      "suggested_remediation": "Review the failed defensive check against the app revision before proposing a fix."
+    },
+    {
+      "affected_location": "express",
+      "app": "express",
+      "category": "static_source_analysis",
+      "evidence_source": "Local Semgrep rules; no configured pattern matched.",
+      "id": "static-analysis",
+      "image_id": "sha256:bb0ee15dd7a7318cf0d17770320cca978a8ff14f8d2b7792216e01568e8b80f3",
+      "result": "successful_check",
+      "severity": "info",
+      "source_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+      "source_snapshot_sha256": "644ddeb779b6e521a575ec0da153cdd397dbb267dc91ead59c114556bdd69cc7",
+      "suggested_remediation": "Keep the local rule set scoped and review it as coverage changes."
+    }
+  ],
+  "image": {
+    "actual_id": "sha256:bb0ee15dd7a7318cf0d17770320cca978a8ff14f8d2b7792216e01568e8b80f3",
+    "expected_id": "sha256:bb0ee15dd7a7318cf0d17770320cca978a8ff14f8d2b7792216e01568e8b80f3",
+    "identity_matches": true,
+    "reference": "purple-onboarding-express:phase2-input-profiles-20261124",
+    "source_files_match_workspace": false,
+    "source_files_sha256": {
+      "app.mjs": "979d3ac626ea6c6299c7ad93988f3dd274f6458fc292a182a82a4feaa388d967",
+      "health.test.mjs": "64cf4d77f94b2c420ceb8ad8d42c642e8655a1a90e221f01a39e42989f7ea943"
+    }
+  },
+  "redaction": {
+    "credentials": false,
+    "raw_secrets": false,
+    "raw_source_lines": false,
+    "request_values": false,
+    "scanner_output": "normalized before reporting"
+  },
+  "report_path": "evidence/defensive-assessment-phase1-20261125/express-assessment.json",
+  "repository_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+  "result_counts": {
+    "confirmed_finding": 0,
+    "not_run": 2,
+    "scanner_candidate": 2,
+    "successful_check": 5
+  },
+  "schema_version": "purple-team-assessment/v1",
+  "source_and_traffic_configuration_unchanged": true,
+  "source_file_sha256": {
+    "tests/compose-onboarding/express/Dockerfile": "d77698d5c7a32070958bf44d77a579c163a735136b5883fc6cc7de94ec313819",
+    "tests/compose-onboarding/express/app.mjs": "5b8fdeb8fcb7579423f13a9f637dd189b1614f7e1c4ecb5b286e3891bd40aee3",
+    "tests/compose-onboarding/express/compose.yaml": "5780fc8e716621be947b38e22bda6cd8ce374eacc48e41375513ad4c395a122b",
+    "tests/compose-onboarding/express/health.test.mjs": "64cf4d77f94b2c420ceb8ad8d42c642e8655a1a90e221f01a39e42989f7ea943"
+  },
+  "source_snapshot_sha256": "644ddeb779b6e521a575ec0da153cdd397dbb267dc91ead59c114556bdd69cc7"
+}

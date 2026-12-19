@@ -1,0 +1,25 @@
+{
+  "schema_version": "capstone-sbom-later-advisory-replay-result/v1",
+  "classification": "synthetic redacted replay; not a real advisory or Grype detection",
+  "original_real_scan_02_utc": "2026-12-04T04:54:07.738349-05:00",
+  "synthetic_published_at_utc": "2026-12-04T18:55:49.0856167Z",
+  "replay_first_scan_time_utc": "2026-12-04T13:55:49.225281-05:00",
+  "replay_source": "redacted_replay",
+  "first_result": "replayed",
+  "first_scan_opened": [
+    "DEP-79fec4961aa72f2bf9aa"
+  ],
+  "repeat_result": "replayed",
+  "repeat_updated": [
+    "DEP-79fec4961aa72f2bf9aa"
+  ],
+  "synthetic_finding_id": "DEP-79fec4961aa72f2bf9aa",
+  "observations": 2,
+  "status": "open",
+  "first_source": "redacted_replay",
+  "last_source": "redacted_replay",
+  "advisory_to_alert_seconds": -0.086,
+  "real_finding_count": 1,
+  "state_file": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\later-advisory-replay-20261204-01\\state.json",
+  "closure": "not run; requires an approved replacement image"
+}

@@ -1,0 +1,37 @@
+{
+    "responses":  {
+                      "baseline":  {
+                                       "status":  200,
+                                       "media_type":  "application/json",
+                                       "nosniff":  true,
+                                       "response_sha256":  "03a2e09d83073c246d438b6cb62fc508506ee471c16b6c06d9815644e5ab4033"
+                                   },
+                      "ids":  {
+                                  "status":  200,
+                                  "media_type":  "application/json",
+                                  "nosniff":  true,
+                                  "response_sha256":  "03a2e09d83073c246d438b6cb62fc508506ee471c16b6c06d9815644e5ab4033"
+                              },
+                      "detector_stopped":  {
+                                               "status":  200,
+                                               "media_type":  "application/json",
+                                               "nosniff":  true,
+                                               "response_sha256":  "03a2e09d83073c246d438b6cb62fc508506ee471c16b6c06d9815644e5ab4033"
+                                           },
+                      "rolled_back":  {
+                                          "status":  200,
+                                          "media_type":  "application/json",
+                                          "nosniff":  true,
+                                          "response_sha256":  "03a2e09d83073c246d438b6cb62fc508506ee471c16b6c06d9815644e5ab4033"
+                                      },
+                      "restored_ids":  {
+                                           "status":  200,
+                                           "media_type":  "application/json",
+                                           "nosniff":  true,
+                                           "response_sha256":  "03a2e09d83073c246d438b6cb62fc508506ee471c16b6c06d9815644e5ab4033"
+                                       }
+                  },
+    "rollback_seconds":  2.783,
+    "restore_seconds":  5.005,
+    "unchanged_origin":  true
+}

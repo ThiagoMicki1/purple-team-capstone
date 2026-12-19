@@ -1,0 +1,14 @@
+{
+  "benign": 105,
+  "boundary_controls": 1,
+  "boundary_target_utf8_bytes": 2048,
+  "calibration_v2_sha256": "fdca532b3d3bbfc8a4a2c1198bc5e262031c5479d954d6a74329d6fafb5905d5",
+  "fit_exact_and_template_overlap": 0,
+  "input_calibration_sha256": "9e954f7b6241b0540c927f6ec6ba84997f484ede35f4b317229a6ce62eaf6ade",
+  "original_holdouts_opened": false,
+  "positives": 264,
+  "previous_failed_final_exact_and_template_overlap": 0,
+  "raw_value_logged": false,
+  "rows": 369,
+  "status": "PASS_KNOWN_BOUNDARY_ADDED_TO_CALIBRATION"
+}

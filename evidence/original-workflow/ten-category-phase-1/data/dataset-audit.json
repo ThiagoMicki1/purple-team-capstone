@@ -1,0 +1,75 @@
+{
+  "status": "blocked_for_model_development",
+  "dataset_candidates": [
+    {
+      "name": "HttpParamsDataset",
+      "source": "https://github.com/Morzeux/HttpParamsDataset",
+      "revision": "926670a710283f87c05b554680facf3f9530548c",
+      "collection_method": "HTTPS download of README.md, LICENSE, and payload_full.csv at the pinned public Git commit; raw public files were retained outside the project in %TEMP%/capstone-ten-cat-audit-a37fb9eee3324f8a88bb110e228c938e. Only metadata, counts, hashes, and the audit script are stored in project evidence.",
+      "license": "Repository states MIT; license coverage for the attributed upstream payload sources was not established.",
+      "files": {
+        "payload_full.csv": {
+          "sha256": "a4e62ba13435ad3dd583c5790db2175629020fc41c56e1b26baa02a9ae45f03d",
+          "schema": ["payload", "length", "attack_type", "label"],
+          "rows": 31067,
+          "rows_by_attack_type": {
+            "norm": 19304,
+            "sqli": 10852,
+            "xss": 532,
+            "cmdi": 89,
+            "path-traversal": 290
+          },
+          "rows_by_binary_label": {"anom": 11763, "norm": 19304}
+        },
+        "README.md": {"sha256": "a456b425b9b78449bccb5b5953b96ea1f6449763d7e16d8050b850cff9531cb8"},
+        "LICENSE": {"sha256": "bf7e07e81bc00bfc421ec164c57bacf1ed15917c2d48843a5bf1a0c1a6de8b46"}
+      },
+      "label_definitions_and_collection": "The repository labels individual HTTP parameter values as normal, SQLi, XSS, command injection, or path traversal. Its README attributes benign values to CSIC2010, SQLi to sqlmap, XSS to xssya, and command/path-traversal samples to Vega Scanner and FuzzDB. The README's rough total conflicts with the verified row counts, which sum to 31,067.",
+      "checks": {
+        "malformed_rows": 0,
+        "empty_payload_rows": 0,
+        "normalized_exact_duplicate_rows_over_first": 0,
+        "normalized_keys_with_conflicting_attack_types": 0,
+      "near_duplicate_groups": "not computed; no split may be frozen from this candidate",
+        "privacy_screen": {
+          "email_like_matches": 1788,
+          "bearer_like_matches": 0,
+          "aws_key_like_matches": 0,
+          "private_ipv4_matches": 0,
+          "raw_values_printed": false,
+          "limitation": "Limited pattern screen only; email-like matches need review and do not establish that the strings identify people."
+        }
+      },
+      "runtime_fit": {
+        "deployed_signal": "GET on an allowlisted fixed path with an empty body; query parameters, request bodies, headers, credentials, cookies, and client addresses are omitted.",
+        "dataset_signal": "One isolated parameter value with no method, route, request body position, or application context.",
+        "matches": false,
+        "disposition": "Do not train or create splits for this detector. The small publisher-reported CMDi support (89 rows) and unresolved source rights also need review."
+      }
+    },
+    {
+      "name": "Multi-Class Web Attack Dataset baseline",
+      "source": "https://data.mendeley.com/datasets/zhzd5j9ffy/2",
+      "version": 2,
+      "doi": "10.17632/zhzd5j9ffy.2",
+      "license": "CC BY 4.0",
+      "archive_sha256_from_existing_redacted_audit": "d3b3509555924de6e1d37522806f2debd97ea6659e8254a95ad98d19c28a24d6",
+      "baseline_rows_from_existing_redacted_audit": 25736,
+      "publisher_labels": {"0": "Normal", "1": "XSS", "2": "SQLi", "3": "command injection", "4": "local file inclusion", "5": "SSRF"},
+      "runtime_fit": "No. The published request fields are method, URL, and payload plus derived features; the deployed mirror sees only GET and a fixed path with empty body.",
+      "path_traversal": "Not labeled as path traversal. LFI alone does not establish path traversal coverage.",
+      "new_category_counts": "Not present in redacted project evidence. The raw file and private split artifacts were not reopened.",
+      "disposition": "Metadata-only review; blocked by runtime input mismatch and unavailable redacted support counts."
+    }
+  ],
+  "split_freeze": {
+    "status": "not_frozen",
+    "reason": "Neither reviewed candidate matches the detector's approved signal. Freezing splits would imply a training-ready input that the proxy does not observe.",
+    "before_any_future_training": "Resolve the signal gap, review upstream data rights and near duplicates, then freeze new grouped train/validation/test manifests before fitting."
+  },
+  "training_started": false,
+  "original_capstone_holdouts_accessed": false,
+  "audit_script": "evidence/original-workflow/ten-category-phase-1/data/audit_external_dataset.py",
+  "audit_output": "evidence/original-workflow/ten-category-phase-1/data/audit-script-output.json",
+  "temporary_public_data_location": "%TEMP%/capstone-ten-cat-audit-a37fb9eee3324f8a88bb110e228c938e"
+}

@@ -1,0 +1,25 @@
+{
+  "phase": "1",
+  "status": "passed",
+  "scope": "approval-scope regression",
+  "shared_workspace_git_root": "C:/Users/Thiago Micki/School/Capstone",
+  "shared_workspace_head": "585a853dff45c21475fa375bf0bd27b6026ac834",
+  "isolated_snapshot_revision": "13c16df11fa8a555928135ca26b5a72f8cdfd3b7",
+  "command": "python -B -m unittest tests.test_secure_ci_onboard tests.test_secure_ci_policy",
+  "exit_code": 0,
+  "tests_run": 25,
+  "failures": 0,
+  "skips": 0,
+  "changed_files": [
+    "scripts/secure_ci_onboard.py",
+    "tests/test_secure_ci_onboard.py"
+  ],
+  "sha256": {
+    "tests/test_secure_ci_onboard.py": "1edd9f62ae299f6f7239e2f38827a0d9848680c9ef536f90f768d414ba79d6aa",
+    "scripts/secure_ci_onboard.py": "e592a10eac685a49fd07954e21a98225baeee413d7edbe38bf492dfaef91f427"
+  },
+  "expected": "Proposal write scope, preview additions and first-install writes are identical; an existing verified workflow under another filename is read-only; stale reuse and changed templates/dependencies are rejected.",
+  "observed": "25 onboarding and release-policy tests passed from the shared workspace. The custom-name workflow remained unchanged, no default workflow was created, reapply added zero files, and rollback preserved the reused workflow.",
+  "hosted_actions": "not run",
+  "holdout_access": "none"
+}

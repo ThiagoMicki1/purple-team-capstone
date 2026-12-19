@@ -1,0 +1,91 @@
+{
+  "application_profile": "VAmPI GET username path parameter; SQLite-backed raw username query",
+  "benign_controls_from_source": 0,
+  "eligible_independent_positive_count": null,
+  "exact_duplicate_extra_rows": 1,
+  "known_source_overlap_upper_bound": {
+    "broad_scan": {
+      "mendeley_named_exports": {
+        "exact_rows": 5,
+        "exact_test_values": 5,
+        "exports": {
+          "source": "Multi-Class Web Attack Dataset v2; approved named development exports",
+          "train_sha256": "34ecdde8fc9153419e1414377bce6408f0c124b7433feba8d317c5c14acdc88b",
+          "validation_sha256": "94b734e18cf9dd608cf9defbc117f5180e369bbcb57ba5e097383c68fc565bfc"
+        },
+        "near_rows": 131,
+        "near_test_values": 16
+      },
+      "superviz26_full_members": {
+        "exact_rows": 0,
+        "exact_test_values": 0,
+        "near_rows": 9825,
+        "near_test_values": 5,
+        "rows_scanned": 33914037,
+        "source_archive_sha256": "9f19d1bb675a81d3baacc66f7d783c00f626cd5ad2297b049cfefe93ce2a6cc5"
+      }
+    },
+    "broad_sql_injection_file_overlap_conflict_rows": 20,
+    "reason": "Runtime-compatible pool is below the 120-positive minimum before overlap removal.",
+    "runtime_subset_rescanned": false
+  },
+  "normalized_duplicate_extra_rows": 27,
+  "normalized_unique_values_before_known_source_overlap": 69,
+  "original_capstone_holdouts_opened": false,
+  "raw_values_persisted": false,
+  "rows_after_profile_context_and_privacy_filters": 96,
+  "rows_by_section": {
+    "Advanced UNION attacks": 5,
+    "Advanced boolean-based blind": 3,
+    "Alternative operators": 4,
+    "Basic SQL injection": 13,
+    "Bitwise operations": 2,
+    "Boolean-based blind SQL injection": 4,
+    "Case variation bypass": 4,
+    "Char function": 3,
+    "Comment bypass": 4,
+    "Comment injection": 4,
+    "Conditional responses": 2,
+    "Database enumeration": 3,
+    "Encoding bypass": 5,
+    "Error-based SQL injection": 4,
+    "Hex encoding": 2,
+    "Obfuscation techniques": 6,
+    "Routed SQL injection (through application)": 1,
+    "SQLite": 2,
+    "Space bypass": 7,
+    "Stacked queries": 3,
+    "String functions exploitation": 3,
+    "Time-based blind SQL injection": 5,
+    "Union-based SQL injection": 7
+  },
+  "runtime_compatible_section_filter": [
+    "Cookie-based SQL injection",
+    "DNS exfiltration (MySQL)",
+    "Database-specific payloads",
+    "Error-based data extraction",
+    "File operations",
+    "HTTP Header injection",
+    "JSON-based SQL injection",
+    "LDAP + SQL combined",
+    "MSSQL",
+    "MSSQL advanced",
+    "MSSQL xp_dirtree",
+    "Mass assignment attacks via SQL",
+    "MySQL",
+    "MySQL advanced",
+    "NoSQL injection",
+    "Oracle",
+    "Oracle UTL_HTTP",
+    "Oracle advanced",
+    "Out-of-band exploitation",
+    "PostgreSQL",
+    "PostgreSQL advanced",
+    "Privilege escalation attempts",
+    "Second-order SQL injection",
+    "XML-based SQL injection"
+  ],
+  "source_commit": "584cde3844d341e73cb7387e0eba73275d15d6d1",
+  "source_file_sha256": "7c1b5fa23dfaa008bcab3a68118663871c21f2c88777d7c3f69fc165e87e0411",
+  "verdict": "BLOCKED: fewer than 120 normalized unique runtime-compatible positives before overlap removal; no benign controls or observed app outcomes."
+}

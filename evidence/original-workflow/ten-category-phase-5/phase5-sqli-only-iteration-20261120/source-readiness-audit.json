@@ -1,0 +1,126 @@
+{
+  "scope": "SQL injection only; offline dataset and deployed-input readiness audit",
+  "decision": "BLOCKED_BEFORE_FIT",
+  "workspace_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+  "fit_or_score_performed": false,
+  "new_split_frozen": false,
+  "independent_final_opened": false,
+  "original_capstone_holdouts_opened": false,
+  "historical_crs_evaluation_opened": false,
+  "xss_fit_tune_score_or_artifact_change": false,
+  "raw_request_values_emitted": false,
+  "input_contract_review": {
+    "proposed_version": "pt-sqli-value/1",
+    "feature": "one decoded, app-approved user value; Juice Shop SQLi profile is q after the app's existing truncation",
+    "metadata_only": ["app_id", "environment", "route_id", "profile_id", "source_revision"],
+    "excluded_from_model_features": ["app_id", "environment", "route_id", "parameter_name", "method", "headers", "credentials", "cookies", "response"],
+    "current_frozen_runtime_contract": {
+      "fields": ["method", "target", "body"],
+      "utf8_byte_bounds": {"method": 32, "target": 2048, "body": 8192},
+      "baseline_model_version": "v1-17914f353edfc958"
+    },
+    "gap": "No input-only candidate preprocessor is installed in the IDS runtime. The current signed profile is Juice Shop search only; other apps have no verified SQLi input profile."
+  },
+  "source_candidates": [
+    {
+      "name": "Superviz26-SQL v2",
+      "url": "https://zenodo.org/records/21068333",
+      "doi": "10.5281/zenodo.21068333",
+      "license": "CC BY 4.0",
+      "provenance": "Synthetic SQL queries generated from four MySQL database schemas; SQLMap campaigns target simulated vulnerable HTTP endpoints.",
+      "official_domain_counts": {
+        "OurAirports": {"normal": 3352696, "attack": 336281},
+        "Sakila": {"normal": 10599527, "attack": 1068249},
+        "AdventureWorks": {"normal": 13073150, "attack": 1315456},
+        "Oracle_HR": {"normal": 3785340, "attack": 383338}
+      },
+      "input_match": "Has a user_inputs field without the SQL template, but these are generated database-query inputs, not values captured from approved web-app input controls or ordinary search traffic.",
+      "label_quality": "Normal statements were syntax-checked in MySQL. SQLMap rows were not independently validated; the authors remove contradictory full-query labels and note SQLMap sometimes emits non-malicious probes.",
+      "groups_and_overlap": "Rows carry query_template_id, attack_id, and domain metadata. Redundancy is acknowledged. Domain A is reused unchanged from Superviz25-SQL; no raw-row duplicate or overlap audit was run because the source is not suitable as app-attributed data.",
+      "privacy": "Datasheet states no confidential content.",
+      "app_identity": "The four units are database/schema domains, not identified web applications with app input profiles.",
+      "disposition": "Do not fit or use for the app-level final; metadata confirms it cannot supply the required whole-app holdout or ordinary app input controls."
+    },
+    {
+      "name": "ML Based WAF-mitmproxy: csv and log files v2",
+      "url": "https://doi.org/10.6084/m9.figshare.26583526.v2",
+      "license": "CC BY 4.0 at the Figshare record",
+      "provenance": "Paper describes attack payloads sourced from SecLists, Offensive-Payloads, PayloadsAllTheThings, payloadbox, danielmiessler, and omurugur; attacks were simulated against four training/reference websites. The publication does not provide per-row upstream-source attribution or per-app SQLi support counts.",
+      "input_match": "Request-feature CSV/log material, not a verified single decoded user-value field matching pt-sqli-value/1.",
+      "label_quality": "Attack/benign labels derive from the authors' parsed crawler and attack logs; no independent per-row SQLi adjudication is published.",
+      "groups_and_overlap": "The named upstream attack-list sources include SecLists, whose lineage is excluded from an independent final. No row-level source tags are published to remove that overlap reliably.",
+      "privacy": "Public-page crawler data; row-level privacy audit not performed because source failed lineage/runtime readiness.",
+      "app_identity": "Four target apps are named, but the published aggregate does not establish positive and benign counts per app for SQLi, so no whole-app positive holdout can be frozen from metadata.",
+      "disposition": "Not eligible for independent final; not downloaded or used for fitting."
+    },
+    {
+      "name": "SQLPsdem repository",
+      "url": "https://github.com/KLSEHB/SQLPsdem",
+      "license": "No dataset license found in repository metadata or README",
+      "provenance": "Repository describes request collection and SQLMap attacks across 12 web apps.",
+      "input_match": "Potential app-specific HTTP requests, but no audited, minimal decoded-value export or per-row app/input manifest was established.",
+      "label_quality": "Describes SQLMap testing and result extraction; raw archive contents and per-record SQLi outcomes were not audited.",
+      "groups_and_overlap": "Multi-part app archives are listed, but group/source manifests and lineage overlap are not established.",
+      "privacy": "Archive contents not downloaded or inspected.",
+      "app_identity": "Twelve apps are claimed, but reuse rights are unresolved.",
+      "disposition": "Reject before download or fitting because reuse rights are not established."
+    },
+    {
+      "name": "SR-BH 2020",
+      "url": "https://doi.org/10.7910/DVN/OGOIXX",
+      "license": "CC0 1.0",
+      "provenance": "12-day WordPress honeypot capture with manual and semi-automated ModSecurity-label correction.",
+      "input_match": "Full HTTP requests can be projected to values, but it is one WordPress app/profile rather than multi-app search input.",
+      "label_quality": "Published 2026 analysis reports that about 22% of CAPEC-66-labeled rows lack SQL syntax and benign rows also contain attack-like syntax. Label noise is too high for the agreed confirmatory labels without a separate verified relabeling protocol.",
+      "groups_and_overlap": "Single-app source; no whole-app cross-app split is possible.",
+      "privacy": "Public research dataset; raw privacy re-audit not performed in this SQLi-only pass.",
+      "app_identity": "WordPress only.",
+      "disposition": "Not eligible for the cross-app final."
+    },
+    {
+      "name": "BCCC-SFU-SQLInj-2023",
+      "url": "https://www.yorku.ca/research/bccc/ucs-technical/cybersecurity-datasets-cds/sql-injection-attack-bccc-sfu-sqlinj-2023/",
+      "license": "No reuse license identified on the source page",
+      "provenance": "11,012 adversarial SQL queries generated from a Kaggle malicious-SQL dataset.",
+      "input_match": "SQL query payloads, not app-attributed HTTP user values.",
+      "label_quality": "Positive-only generated samples; no ordinary benign controls.",
+      "groups_and_overlap": "Inherited Kaggle lineage; no app groups.",
+      "privacy": "No app/user data indicated on the source page; no raw data downloaded.",
+      "app_identity": "None.",
+      "disposition": "Not eligible for cross-app fitting or final evaluation."
+    },
+    {
+      "name": "Mendeley Normal & Malicious SQLi v1 (existing model lineage)",
+      "url": "https://data.mendeley.com/datasets/sx84kj3xfz/1",
+      "license": "Record states CC BY 4.0; paper describes aggregated Kaggle sources whose terms and per-row lineage were not verified.",
+      "provenance": "Existing frozen-model parent corpus; query-only with no app attribution.",
+      "input_match": "Projected values, not captured approved app input values.",
+      "label_quality": "Prior audit found exact cross-label conflicts and no per-row subtype/source adjudication.",
+      "groups_and_overlap": "Prior audit found overlap with the current model's development lineage; unsuitable as a fresh independent source.",
+      "privacy": "Prior screen flagged email-like strings and long digit runs; raw rows were not revisited.",
+      "app_identity": "None.",
+      "disposition": "Keep only as the historical frozen-model baseline; no new fit or final score."
+    }
+  ],
+  "candidate_comparison": {
+    "input_only_character_candidate_fit": false,
+    "xgboost_attempted": false,
+    "xgboost_installed": false,
+    "rule_or_model_combination_attempted": false,
+    "selection_or_threshold_tuning": false,
+    "reason": "Every available rights-screened candidate failed app-profile, app-attribution, or label-readiness requirements before a fresh grouped split could be frozen. Fitting against the old Mendeley-derived development exports would violate the dataset gate and would not permit an app holdout."
+  },
+  "historical_results_unchanged": {
+    "independent_juice_shop_sqli": {"detections": 42, "positives": 120, "benign_false_alerts": 34, "benign_controls": 100, "status": "FAIL"},
+    "previous_development_only_input_representation": "route/key-free request-text character model; no app IDs or positive group of 20; not this turn's input-only value candidate",
+    "original_capstone_holdouts_or_historical_crs_data_opened": false
+  },
+  "staging": {
+    "candidate_image_built": false,
+    "ids_check_run": false,
+    "blocking_enabled": false,
+    "live_routing_or_publishing_changed": false,
+    "reason": "No eligible frozen input-only candidate exists and no second app has an approved SQLi input profile."
+  },
+  "exact_blocker": "No rights-cleared source currently supplies verified SQLi labels on actual user-input values across several identified web apps, ordinary technical/search controls for those apps, and a whole-app development holdout plus a source-independent cross-app final. Therefore no fresh grouped split can be frozen without misrepresenting synthetic database domains, assigning unverified app identity, or reusing the known source lineage."
+}

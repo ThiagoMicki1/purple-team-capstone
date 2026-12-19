@@ -1,0 +1,1 @@
+Python compile passed: tests/compose-onboarding/django/app.py, evidence/compose-onboarding-matrix/phase4-app-aware-events-20261124/run_phase4_framework_events.py

@@ -1,0 +1,4 @@
+$ docker image inspect --format {{.Id}} purple-team/local/nextjs-catalog:lab
+sha256:95d953cea479f3b9d5c454812f6c8b4d005f7fc3ded0636092952124213c78ab
+
+[exit_code=0]

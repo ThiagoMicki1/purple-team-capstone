@@ -1,0 +1,8 @@
+{
+  "exit_code": 0,
+  "started": "2026-12-04T18:46:24.9650443Z",
+  "finished": "2026-12-04T18:46:39.1586879Z",
+  "elapsed_seconds": 14.194,
+  "work_context": "C:\\Users\\THIAGO~1\\AppData\\Local\\Temp\\capstone-django-sqlite-excluded-20261204-01",
+  "image": "capstone-django-sqlite-excluded-candidate:20261204-01"
+}

@@ -1,0 +1,2391 @@
+{
+  "baseline_scan": {
+    "blocking_findings": [
+      {
+        "advisory_id": "CVE-2023-50387",
+        "fix_versions": [],
+        "package": "systemd",
+        "severity": "High",
+        "version": "257.13-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2023-50868",
+        "fix_versions": [],
+        "package": "systemd",
+        "severity": "High",
+        "version": "257.13-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2025-57833",
+        "fix_versions": [
+          "4.2.24",
+          "5.1.12",
+          "5.2.6"
+        ],
+        "package": "django",
+        "severity": "High",
+        "version": "5.2"
+      },
+      {
+        "advisory_id": "GHSA-6w2r-r2m5-xq5w",
+        "fix_versions": [
+          "5.2.6"
+        ],
+        "package": "django",
+        "severity": "High",
+        "version": "5.2"
+      },
+      {
+        "advisory_id": "GHSA-frmv-pr5f-9mcr",
+        "fix_versions": [
+          "5.2.8"
+        ],
+        "package": "django",
+        "severity": "Critical",
+        "version": "5.2"
+      },
+      {
+        "advisory_id": "GHSA-mwm9-4648-f68q",
+        "fix_versions": [
+          "5.2.11"
+        ],
+        "package": "django",
+        "severity": "High",
+        "version": "5.2"
+      },
+      {
+        "advisory_id": "CVE-2017-12424",
+        "fix_versions": [],
+        "package": "shadow",
+        "severity": "Critical",
+        "version": "1:4.17.4-2"
+      },
+      {
+        "advisory_id": "CVE-2017-12424",
+        "fix_versions": [],
+        "package": "shadow",
+        "severity": "Critical",
+        "version": "1:4.17.4-2"
+      },
+      {
+        "advisory_id": "GHSA-qw25-v68c-qjf3",
+        "fix_versions": [
+          "5.2.8"
+        ],
+        "package": "django",
+        "severity": "High",
+        "version": "5.2"
+      },
+      {
+        "advisory_id": "CVE-2022-4899",
+        "fix_versions": [],
+        "package": "libzstd",
+        "severity": "High",
+        "version": "1.5.7+dfsg-1"
+      },
+      {
+        "advisory_id": "GHSA-wvqv-fj8w-qmhm",
+        "fix_versions": [
+          "5.2.17"
+        ],
+        "package": "django",
+        "severity": "High",
+        "version": "5.2"
+      },
+      {
+        "advisory_id": "CVE-2019-3843",
+        "fix_versions": [],
+        "package": "systemd",
+        "severity": "High",
+        "version": "257.13-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2019-3843",
+        "fix_versions": [],
+        "package": "systemd",
+        "severity": "High",
+        "version": "257.13-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2019-3844",
+        "fix_versions": [],
+        "package": "systemd",
+        "severity": "High",
+        "version": "257.13-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2019-3844",
+        "fix_versions": [],
+        "package": "systemd",
+        "severity": "High",
+        "version": "257.13-1~deb13u1"
+      },
+      {
+        "advisory_id": "GHSA-gvg8-93h5-g6qq",
+        "fix_versions": [
+          "5.2.11"
+        ],
+        "package": "django",
+        "severity": "High",
+        "version": "5.2"
+      },
+      {
+        "advisory_id": "GHSA-933h-hp56-hf7m",
+        "fix_versions": [
+          "5.2.13"
+        ],
+        "package": "django",
+        "severity": "High",
+        "version": "5.2"
+      },
+      {
+        "advisory_id": "GHSA-8p8v-wh79-9r56",
+        "fix_versions": [
+          "5.2.12"
+        ],
+        "package": "django",
+        "severity": "High",
+        "version": "5.2"
+      },
+      {
+        "advisory_id": "CVE-2014-9114",
+        "fix_versions": [],
+        "package": "util-linux",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-124709",
+        "fix_versions": [],
+        "package": "libssl3t64",
+        "severity": "High",
+        "version": "3.5.9-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-124709",
+        "fix_versions": [
+          "3.5.10",
+          "4.0.4",
+          "4.1.1"
+        ],
+        "package": "openssl",
+        "severity": "High",
+        "version": "3.5.9"
+      },
+      {
+        "advisory_id": "CVE-2026-124709",
+        "fix_versions": [],
+        "package": "openssl",
+        "severity": "High",
+        "version": "3.5.9-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-124709",
+        "fix_versions": [],
+        "package": "openssl-provider-legacy",
+        "severity": "High",
+        "version": "3.5.9-1~deb13u1"
+      },
+      {
+        "advisory_id": "GHSA-hpr9-3m2g-3j9p",
+        "fix_versions": [
+          "5.2.7"
+        ],
+        "package": "django",
+        "severity": "High",
+        "version": "5.2"
+      },
+      {
+        "advisory_id": "CVE-2026-41992",
+        "fix_versions": [],
+        "package": "gzip",
+        "severity": "High",
+        "version": "1.13"
+      },
+      {
+        "advisory_id": "CVE-2026-95619",
+        "fix_versions": [],
+        "package": "gcc-14",
+        "severity": "High",
+        "version": "14.2.0-19"
+      },
+      {
+        "advisory_id": "CVE-2026-95619",
+        "fix_versions": [
+          "14.4.0-3"
+        ],
+        "package": "gcc-14",
+        "severity": "High",
+        "version": "14.2.0-19"
+      },
+      {
+        "advisory_id": "CVE-2026-95619",
+        "fix_versions": [
+          "14.4.0-3"
+        ],
+        "package": "gcc-14",
+        "severity": "High",
+        "version": "14.2.0-19"
+      },
+      {
+        "advisory_id": "CVE-2026-95619",
+        "fix_versions": [],
+        "package": "gcc-14-base",
+        "severity": "High",
+        "version": "14.2.0-19"
+      },
+      {
+        "advisory_id": "CVE-2026-95619",
+        "fix_versions": [],
+        "package": "libgcc-s1",
+        "severity": "High",
+        "version": "14.2.0-19"
+      },
+      {
+        "advisory_id": "CVE-2026-95619",
+        "fix_versions": [],
+        "package": "libstdc++6",
+        "severity": "High",
+        "version": "14.2.0-19"
+      },
+      {
+        "advisory_id": "CVE-2025-69720",
+        "fix_versions": [],
+        "package": "libncursesw6",
+        "severity": "High",
+        "version": "6.5+20250216-2"
+      },
+      {
+        "advisory_id": "CVE-2025-69720",
+        "fix_versions": [],
+        "package": "libtinfo6",
+        "severity": "High",
+        "version": "6.5+20250216-2"
+      },
+      {
+        "advisory_id": "CVE-2025-69720",
+        "fix_versions": [],
+        "package": "ncurses-base",
+        "severity": "High",
+        "version": "6.5+20250216-2"
+      },
+      {
+        "advisory_id": "CVE-2025-69720",
+        "fix_versions": [],
+        "package": "ncurses-bin",
+        "severity": "High",
+        "version": "6.5+20250216-2"
+      },
+      {
+        "advisory_id": "CVE-2026-82560",
+        "fix_versions": [],
+        "package": "perl-base",
+        "severity": "High",
+        "version": "5.40.1-6+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-9538",
+        "fix_versions": [],
+        "package": "perl-base",
+        "severity": "High",
+        "version": "5.40.1-6+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-107494",
+        "fix_versions": [],
+        "package": "libssl3t64",
+        "severity": "High",
+        "version": "3.5.9-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-107494",
+        "fix_versions": [
+          "3.5.10",
+          "4.0.4",
+          "4.1.1"
+        ],
+        "package": "openssl",
+        "severity": "High",
+        "version": "3.5.9"
+      },
+      {
+        "advisory_id": "CVE-2026-107494",
+        "fix_versions": [],
+        "package": "openssl",
+        "severity": "High",
+        "version": "3.5.9-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-107494",
+        "fix_versions": [],
+        "package": "openssl-provider-legacy",
+        "severity": "High",
+        "version": "3.5.9-1~deb13u1"
+      },
+      {
+        "advisory_id": "GHSA-mvfq-ggxm-9mc5",
+        "fix_versions": [
+          "5.2.13"
+        ],
+        "package": "django",
+        "severity": "High",
+        "version": "5.2"
+      },
+      {
+        "advisory_id": "CVE-2026-95692",
+        "fix_versions": [],
+        "package": "libssl3t64",
+        "severity": "High",
+        "version": "3.5.9-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-95692",
+        "fix_versions": [
+          "3.5.10",
+          "4.0.4",
+          "4.1.1"
+        ],
+        "package": "openssl",
+        "severity": "High",
+        "version": "3.5.9"
+      },
+      {
+        "advisory_id": "CVE-2026-95692",
+        "fix_versions": [],
+        "package": "openssl",
+        "severity": "High",
+        "version": "3.5.9-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-95692",
+        "fix_versions": [],
+        "package": "openssl-provider-legacy",
+        "severity": "High",
+        "version": "3.5.9-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-102010",
+        "fix_versions": [
+          "14.4.0-3"
+        ],
+        "package": "gcc-14",
+        "severity": "High",
+        "version": "14.2.0-19"
+      },
+      {
+        "advisory_id": "CVE-2026-102010",
+        "fix_versions": [
+          "14.4.0-3"
+        ],
+        "package": "gcc-14",
+        "severity": "High",
+        "version": "14.2.0-19"
+      },
+      {
+        "advisory_id": "CVE-2026-102010",
+        "fix_versions": [],
+        "package": "gcc-14",
+        "severity": "High",
+        "version": "14.2.0-19"
+      },
+      {
+        "advisory_id": "CVE-2026-102010",
+        "fix_versions": [],
+        "package": "gcc-14-base",
+        "severity": "High",
+        "version": "14.2.0-19"
+      },
+      {
+        "advisory_id": "CVE-2026-102010",
+        "fix_versions": [],
+        "package": "libgcc-s1",
+        "severity": "High",
+        "version": "14.2.0-19"
+      },
+      {
+        "advisory_id": "CVE-2026-102010",
+        "fix_versions": [],
+        "package": "libstdc++6",
+        "severity": "High",
+        "version": "14.2.0-19"
+      },
+      {
+        "advisory_id": "CVE-2026-107496",
+        "fix_versions": [],
+        "package": "libssl3t64",
+        "severity": "High",
+        "version": "3.5.9-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-107496",
+        "fix_versions": [
+          "1.0.2zt",
+          "1.1.1zk",
+          "3.0.24",
+          "3.5.10",
+          "4.0.4",
+          "4.1.1"
+        ],
+        "package": "openssl",
+        "severity": "High",
+        "version": "3.5.9"
+      },
+      {
+        "advisory_id": "CVE-2026-107496",
+        "fix_versions": [],
+        "package": "openssl",
+        "severity": "High",
+        "version": "3.5.9-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-107496",
+        "fix_versions": [],
+        "package": "openssl-provider-legacy",
+        "severity": "High",
+        "version": "3.5.9-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2016-2779",
+        "fix_versions": [],
+        "package": "util-linux",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2016-2779",
+        "fix_versions": [],
+        "package": "util-linux",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-121482",
+        "fix_versions": [],
+        "package": "libssl3t64",
+        "severity": "High",
+        "version": "3.5.9-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-121482",
+        "fix_versions": [
+          "3.5.10",
+          "4.0.4",
+          "4.1.1"
+        ],
+        "package": "openssl",
+        "severity": "High",
+        "version": "3.5.9"
+      },
+      {
+        "advisory_id": "CVE-2026-121482",
+        "fix_versions": [],
+        "package": "openssl",
+        "severity": "High",
+        "version": "3.5.9-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-121482",
+        "fix_versions": [],
+        "package": "openssl-provider-legacy",
+        "severity": "High",
+        "version": "3.5.9-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-84786",
+        "fix_versions": [],
+        "package": "libssl3t64",
+        "severity": "High",
+        "version": "3.5.9-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-84786",
+        "fix_versions": [
+          "1.1.1zk",
+          "3.0.24",
+          "3.5.10",
+          "4.0.4",
+          "4.1.1"
+        ],
+        "package": "openssl",
+        "severity": "High",
+        "version": "3.5.9"
+      },
+      {
+        "advisory_id": "CVE-2026-84786",
+        "fix_versions": [],
+        "package": "openssl",
+        "severity": "High",
+        "version": "3.5.9-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-84786",
+        "fix_versions": [],
+        "package": "openssl-provider-legacy",
+        "severity": "High",
+        "version": "3.5.9-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-95691",
+        "fix_versions": [],
+        "package": "libssl3t64",
+        "severity": "High",
+        "version": "3.5.9-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-95691",
+        "fix_versions": [
+          "3.5.10",
+          "4.0.4",
+          "4.1.1"
+        ],
+        "package": "openssl",
+        "severity": "High",
+        "version": "3.5.9"
+      },
+      {
+        "advisory_id": "CVE-2026-95691",
+        "fix_versions": [],
+        "package": "openssl",
+        "severity": "High",
+        "version": "3.5.9-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-95691",
+        "fix_versions": [],
+        "package": "openssl-provider-legacy",
+        "severity": "High",
+        "version": "3.5.9-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-119379",
+        "fix_versions": [],
+        "package": "libsqlite3-0",
+        "severity": "High",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "advisory_id": "CVE-2026-84243",
+        "fix_versions": [],
+        "package": "libc-bin",
+        "severity": "High",
+        "version": "2.41-12+deb13u5"
+      },
+      {
+        "advisory_id": "CVE-2026-84243",
+        "fix_versions": [],
+        "package": "libc6",
+        "severity": "High",
+        "version": "2.41-12+deb13u5"
+      },
+      {
+        "advisory_id": "CVE-2026-88823",
+        "fix_versions": [],
+        "package": "libssl3t64",
+        "severity": "High",
+        "version": "3.5.9-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-88823",
+        "fix_versions": [
+          "3.5.10",
+          "4.0.4",
+          "4.1.1"
+        ],
+        "package": "openssl",
+        "severity": "High",
+        "version": "3.5.9"
+      },
+      {
+        "advisory_id": "CVE-2026-88823",
+        "fix_versions": [],
+        "package": "openssl",
+        "severity": "High",
+        "version": "3.5.9-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-88823",
+        "fix_versions": [],
+        "package": "openssl-provider-legacy",
+        "severity": "High",
+        "version": "3.5.9-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-78408",
+        "fix_versions": [],
+        "package": "bsdutils",
+        "severity": "High",
+        "version": "1:2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-78408",
+        "fix_versions": [],
+        "package": "libblkid1",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-78408",
+        "fix_versions": [],
+        "package": "liblastlog2-2",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-78408",
+        "fix_versions": [],
+        "package": "libmount1",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-78408",
+        "fix_versions": [],
+        "package": "libsmartcols1",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-78408",
+        "fix_versions": [],
+        "package": "libuuid1",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-78408",
+        "fix_versions": [],
+        "package": "login",
+        "severity": "High",
+        "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-78408",
+        "fix_versions": [],
+        "package": "mount",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-78408",
+        "fix_versions": [],
+        "package": "util-linux",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-119374",
+        "fix_versions": [],
+        "package": "libsqlite3-0",
+        "severity": "High",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "advisory_id": "CVE-2026-76642",
+        "fix_versions": [],
+        "package": "bsdutils",
+        "severity": "High",
+        "version": "1:2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-76642",
+        "fix_versions": [],
+        "package": "libblkid1",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-76642",
+        "fix_versions": [],
+        "package": "liblastlog2-2",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-76642",
+        "fix_versions": [],
+        "package": "libmount1",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-76642",
+        "fix_versions": [],
+        "package": "libsmartcols1",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-76642",
+        "fix_versions": [],
+        "package": "libuuid1",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-76642",
+        "fix_versions": [],
+        "package": "login",
+        "severity": "High",
+        "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-76642",
+        "fix_versions": [],
+        "package": "mount",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-76642",
+        "fix_versions": [],
+        "package": "util-linux",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-78409",
+        "fix_versions": [],
+        "package": "bsdutils",
+        "severity": "High",
+        "version": "1:2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-78409",
+        "fix_versions": [],
+        "package": "libblkid1",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-78409",
+        "fix_versions": [],
+        "package": "liblastlog2-2",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-78409",
+        "fix_versions": [],
+        "package": "libmount1",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-78409",
+        "fix_versions": [],
+        "package": "libsmartcols1",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-78409",
+        "fix_versions": [],
+        "package": "libuuid1",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-78409",
+        "fix_versions": [],
+        "package": "login",
+        "severity": "High",
+        "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-78409",
+        "fix_versions": [],
+        "package": "mount",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-78409",
+        "fix_versions": [],
+        "package": "util-linux",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-119373",
+        "fix_versions": [],
+        "package": "libsqlite3-0",
+        "severity": "High",
+        "version": "3.46.1-7+deb13u2"
+      },
+      {
+        "advisory_id": "CVE-2026-40558",
+        "fix_versions": [],
+        "package": "perl-base",
+        "severity": "Unknown",
+        "version": "5.40.1-6+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-78410",
+        "fix_versions": [],
+        "package": "bsdutils",
+        "severity": "High",
+        "version": "1:2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-78410",
+        "fix_versions": [],
+        "package": "libblkid1",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-78410",
+        "fix_versions": [],
+        "package": "liblastlog2-2",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-78410",
+        "fix_versions": [],
+        "package": "libmount1",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-78410",
+        "fix_versions": [],
+        "package": "libsmartcols1",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-78410",
+        "fix_versions": [],
+        "package": "libuuid1",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-78410",
+        "fix_versions": [],
+        "package": "login",
+        "severity": "High",
+        "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-78410",
+        "fix_versions": [],
+        "package": "mount",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-78410",
+        "fix_versions": [],
+        "package": "util-linux",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-53615",
+        "fix_versions": [
+          "2.42-1"
+        ],
+        "package": "util-linux",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-53615",
+        "fix_versions": [
+          "2.42-1"
+        ],
+        "package": "util-linux",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-53615",
+        "fix_versions": [],
+        "package": "util-linux",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-53615",
+        "fix_versions": [],
+        "package": "util-linux",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-120666",
+        "fix_versions": [],
+        "package": "libssl3t64",
+        "severity": "Unknown",
+        "version": "3.5.9-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-120666",
+        "fix_versions": [],
+        "package": "openssl",
+        "severity": "Unknown",
+        "version": "3.5.9-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-120666",
+        "fix_versions": [],
+        "package": "openssl-provider-legacy",
+        "severity": "Unknown",
+        "version": "3.5.9-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-53613",
+        "fix_versions": [
+          "2.42.2-1"
+        ],
+        "package": "util-linux",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-53613",
+        "fix_versions": [
+          "2.42.2-1"
+        ],
+        "package": "util-linux",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-53613",
+        "fix_versions": [],
+        "package": "util-linux",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-53613",
+        "fix_versions": [],
+        "package": "util-linux",
+        "severity": "High",
+        "version": "2.41.5-0+deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-107493",
+        "fix_versions": [],
+        "package": "libssl3t64",
+        "severity": "High",
+        "version": "3.5.9-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-107493",
+        "fix_versions": [
+          "1.0.2zt",
+          "1.1.1zk",
+          "3.0.24",
+          "3.5.10",
+          "4.0.4",
+          "4.1.1"
+        ],
+        "package": "openssl",
+        "severity": "High",
+        "version": "3.5.9"
+      },
+      {
+        "advisory_id": "CVE-2026-107493",
+        "fix_versions": [],
+        "package": "openssl",
+        "severity": "High",
+        "version": "3.5.9-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-107493",
+        "fix_versions": [],
+        "package": "openssl-provider-legacy",
+        "severity": "High",
+        "version": "3.5.9-1~deb13u1"
+      },
+      {
+        "advisory_id": "CVE-2026-54369",
+        "fix_versions": [],
+        "package": "libacl1",
+        "severity": "High",
+        "version": "2.3.2-2+b1"
+      },
+      {
+        "advisory_id": "CVE-2026-54370",
+        "fix_versions": [],
+        "package": "libacl1",
+        "severity": "High",
+        "version": "2.3.2-2+b1"
+      }
+    ],
+    "database_built_at_utc": "2026-12-04T06:21:49Z",
+    "grype_version": "0.121.3",
+    "match_count": 461,
+    "report_sha256": "ff04d324717c72d5091e553821f0e88cf86c97ec8a1d978aa9183c267957b7e6",
+    "severity_counts": {
+      "Critical": 3,
+      "High": 126,
+      "Low": 51,
+      "Medium": 150,
+      "Negligible": 127,
+      "Unknown": 4
+    }
+  },
+  "disposable_candidates": [
+    {
+      "base": "python:3.12-alpine3.24@sha256:a61cbd76a882645de7f91423329fe43a67eed60d7da24f9e5331414bb3618b20",
+      "eligible": false,
+      "evidence": "phase-2/django-20261204-03-alpine-proposal-build.txt",
+      "name": "alpine-pinned-django-5.2.20-no-os-upgrade",
+      "scan": {
+        "blocking_findings": [
+          {
+            "advisory_id": "CVE-2026-119586",
+            "fix_versions": [],
+            "package": "sqlite-libs",
+            "severity": "High",
+            "version": "3.53.4-r0"
+          },
+          {
+            "advisory_id": "CVE-2026-112314",
+            "fix_versions": [
+              "1.22.3-r0"
+            ],
+            "package": "krb5-libs",
+            "severity": "High",
+            "version": "1.22.2-r1"
+          },
+          {
+            "advisory_id": "CVE-2026-119079",
+            "fix_versions": [
+              "1.22.3-r0"
+            ],
+            "package": "krb5-libs",
+            "severity": "High",
+            "version": "1.22.2-r1"
+          },
+          {
+            "advisory_id": "CVE-2026-112320",
+            "fix_versions": [
+              "1.22.3-r0"
+            ],
+            "package": "krb5-libs",
+            "severity": "High",
+            "version": "1.22.2-r1"
+          },
+          {
+            "advisory_id": "CVE-2026-112321",
+            "fix_versions": [
+              "1.22.3-r0"
+            ],
+            "package": "krb5-libs",
+            "severity": "High",
+            "version": "1.22.2-r1"
+          },
+          {
+            "advisory_id": "CVE-2026-112322",
+            "fix_versions": [
+              "1.22.3-r0"
+            ],
+            "package": "krb5-libs",
+            "severity": "High",
+            "version": "1.22.2-r1"
+          },
+          {
+            "advisory_id": "CVE-2026-112323",
+            "fix_versions": [
+              "1.22.3-r0"
+            ],
+            "package": "krb5-libs",
+            "severity": "High",
+            "version": "1.22.2-r1"
+          },
+          {
+            "advisory_id": "CVE-2026-40355",
+            "fix_versions": [
+              "1.22.3-r0"
+            ],
+            "package": "krb5-libs",
+            "severity": "High",
+            "version": "1.22.2-r1"
+          },
+          {
+            "advisory_id": "CVE-2026-40356",
+            "fix_versions": [
+              "1.22.3-r0"
+            ],
+            "package": "krb5-libs",
+            "severity": "High",
+            "version": "1.22.2-r1"
+          },
+          {
+            "advisory_id": "CVE-2026-140044",
+            "fix_versions": [
+              "1.37.0-r32"
+            ],
+            "package": "busybox",
+            "severity": "High",
+            "version": "1.37.0-r31"
+          },
+          {
+            "advisory_id": "CVE-2026-140044",
+            "fix_versions": [
+              "1.37.0-r32"
+            ],
+            "package": "busybox-binsh",
+            "severity": "High",
+            "version": "1.37.0-r31"
+          },
+          {
+            "advisory_id": "CVE-2026-140044",
+            "fix_versions": [
+              "1.37.0-r32"
+            ],
+            "package": "ssl_client",
+            "severity": "High",
+            "version": "1.37.0-r31"
+          },
+          {
+            "advisory_id": "CVE-2026-124709",
+            "fix_versions": [
+              "3.5.9-r2"
+            ],
+            "package": "libcrypto3",
+            "severity": "High",
+            "version": "3.5.9-r0"
+          },
+          {
+            "advisory_id": "CVE-2026-124709",
+            "fix_versions": [
+              "3.5.9-r2"
+            ],
+            "package": "libssl3",
+            "severity": "High",
+            "version": "3.5.9-r0"
+          },
+          {
+            "advisory_id": "CVE-2026-107494",
+            "fix_versions": [
+              "3.5.10-r0"
+            ],
+            "package": "libcrypto3",
+            "severity": "High",
+            "version": "3.5.9-r0"
+          },
+          {
+            "advisory_id": "CVE-2026-107494",
+            "fix_versions": [
+              "3.5.10-r0"
+            ],
+            "package": "libssl3",
+            "severity": "High",
+            "version": "3.5.9-r0"
+          },
+          {
+            "advisory_id": "CVE-2026-4738",
+            "fix_versions": [
+              "1.4-r0"
+            ],
+            "package": "zlib",
+            "severity": "Critical",
+            "version": "1.3.2-r1"
+          },
+          {
+            "advisory_id": "CVE-2026-95692",
+            "fix_versions": [
+              "3.5.9-r1"
+            ],
+            "package": "libcrypto3",
+            "severity": "High",
+            "version": "3.5.9-r0"
+          },
+          {
+            "advisory_id": "CVE-2026-95692",
+            "fix_versions": [
+              "3.5.9-r1"
+            ],
+            "package": "libssl3",
+            "severity": "High",
+            "version": "3.5.9-r0"
+          },
+          {
+            "advisory_id": "CVE-2026-107778",
+            "fix_versions": [
+              "1.22.3-r0"
+            ],
+            "package": "krb5-libs",
+            "severity": "High",
+            "version": "1.22.2-r1"
+          },
+          {
+            "advisory_id": "CVE-2026-107496",
+            "fix_versions": [
+              "3.5.9-r1"
+            ],
+            "package": "libcrypto3",
+            "severity": "High",
+            "version": "3.5.9-r0"
+          },
+          {
+            "advisory_id": "CVE-2026-107496",
+            "fix_versions": [
+              "3.5.9-r1"
+            ],
+            "package": "libssl3",
+            "severity": "High",
+            "version": "3.5.9-r0"
+          },
+          {
+            "advisory_id": "CVE-2026-121482",
+            "fix_versions": [
+              "3.5.10-r0"
+            ],
+            "package": "libcrypto3",
+            "severity": "High",
+            "version": "3.5.9-r0"
+          },
+          {
+            "advisory_id": "CVE-2026-121482",
+            "fix_versions": [
+              "3.5.10-r0"
+            ],
+            "package": "libssl3",
+            "severity": "High",
+            "version": "3.5.9-r0"
+          },
+          {
+            "advisory_id": "CVE-2026-84786",
+            "fix_versions": [
+              "3.5.10-r0"
+            ],
+            "package": "libcrypto3",
+            "severity": "High",
+            "version": "3.5.9-r0"
+          },
+          {
+            "advisory_id": "CVE-2026-84786",
+            "fix_versions": [
+              "3.5.10-r0"
+            ],
+            "package": "libssl3",
+            "severity": "High",
+            "version": "3.5.9-r0"
+          },
+          {
+            "advisory_id": "CVE-2026-95691",
+            "fix_versions": [
+              "3.5.9-r1"
+            ],
+            "package": "libcrypto3",
+            "severity": "High",
+            "version": "3.5.9-r0"
+          },
+          {
+            "advisory_id": "CVE-2026-95691",
+            "fix_versions": [
+              "3.5.9-r1"
+            ],
+            "package": "libssl3",
+            "severity": "High",
+            "version": "3.5.9-r0"
+          },
+          {
+            "advisory_id": "CVE-2026-119379",
+            "fix_versions": [],
+            "package": "sqlite-libs",
+            "severity": "High",
+            "version": "3.53.4-r0"
+          },
+          {
+            "advisory_id": "CVE-2026-88823",
+            "fix_versions": [
+              "3.5.9-r1"
+            ],
+            "package": "libcrypto3",
+            "severity": "High",
+            "version": "3.5.9-r0"
+          },
+          {
+            "advisory_id": "CVE-2026-88823",
+            "fix_versions": [
+              "3.5.9-r1"
+            ],
+            "package": "libssl3",
+            "severity": "High",
+            "version": "3.5.9-r0"
+          },
+          {
+            "advisory_id": "CVE-2026-119374",
+            "fix_versions": [],
+            "package": "sqlite-libs",
+            "severity": "High",
+            "version": "3.53.4-r0"
+          },
+          {
+            "advisory_id": "CVE-2026-119373",
+            "fix_versions": [],
+            "package": "sqlite-libs",
+            "severity": "High",
+            "version": "3.53.4-r0"
+          },
+          {
+            "advisory_id": "CVE-2026-120666",
+            "fix_versions": [
+              "3.5.10-r0"
+            ],
+            "package": "libcrypto3",
+            "severity": "Unknown",
+            "version": "3.5.9-r0"
+          },
+          {
+            "advisory_id": "CVE-2026-120666",
+            "fix_versions": [
+              "3.5.10-r0"
+            ],
+            "package": "libssl3",
+            "severity": "Unknown",
+            "version": "3.5.9-r0"
+          },
+          {
+            "advisory_id": "CVE-2026-107493",
+            "fix_versions": [
+              "3.5.9-r2"
+            ],
+            "package": "libcrypto3",
+            "severity": "High",
+            "version": "3.5.9-r0"
+          },
+          {
+            "advisory_id": "CVE-2026-107493",
+            "fix_versions": [
+              "3.5.9-r2"
+            ],
+            "package": "libssl3",
+            "severity": "High",
+            "version": "3.5.9-r0"
+          },
+          {
+            "advisory_id": "CVE-2026-107364",
+            "fix_versions": [
+              "1.22.3-r0"
+            ],
+            "package": "krb5-libs",
+            "severity": "Unknown",
+            "version": "1.22.2-r1"
+          },
+          {
+            "advisory_id": "CVE-2026-107884",
+            "fix_versions": [
+              "1.22.3-r0"
+            ],
+            "package": "krb5-libs",
+            "severity": "Unknown",
+            "version": "1.22.2-r1"
+          },
+          {
+            "advisory_id": "CVE-2026-111423",
+            "fix_versions": [
+              "1.22.3-r0"
+            ],
+            "package": "krb5-libs",
+            "severity": "Unknown",
+            "version": "1.22.2-r1"
+          },
+          {
+            "advisory_id": "CVE-2026-118380",
+            "fix_versions": [
+              "1.22.3-r0"
+            ],
+            "package": "krb5-libs",
+            "severity": "Unknown",
+            "version": "1.22.2-r1"
+          },
+          {
+            "advisory_id": "CVE-2026-71199",
+            "fix_versions": [
+              "1.22.3-r0"
+            ],
+            "package": "krb5-libs",
+            "severity": "Unknown",
+            "version": "1.22.2-r1"
+          },
+          {
+            "advisory_id": "CVE-2026-71200",
+            "fix_versions": [
+              "1.22.3-r0"
+            ],
+            "package": "krb5-libs",
+            "severity": "Unknown",
+            "version": "1.22.2-r1"
+          }
+        ],
+        "database_built_at_utc": "2026-12-04T06:21:49Z",
+        "grype_version": "0.121.3",
+        "match_count": 87,
+        "report_sha256": "55d312a9f58a62d5276a7cd19dd6222f564b004f3d1e7fc7339001771a4c7a34",
+        "severity_counts": {
+          "Critical": 1,
+          "High": 34,
+          "Low": 4,
+          "Medium": 38,
+          "Negligible": 2,
+          "Unknown": 8
+        }
+      }
+    },
+    {
+      "base": "python:3.12-alpine3.24@sha256:a61cbd76a882645de7f91423329fe43a67eed60d7da24f9e5331414bb3618b20",
+      "defensive_test": "passed",
+      "defensive_test_evidence": "phase-2/django-20261204-04-alpine-upgrade-proposal-defensive-result.json",
+      "eligible": false,
+      "name": "alpine-pinned-django-5.2.20-with-apk-upgrade",
+      "remaining_blocker": "four High sqlite-libs advisories; no fix versions in the scan",
+      "scan": {
+        "blocking_findings": [
+          {
+            "advisory_id": "CVE-2026-119586",
+            "fix_versions": [],
+            "package": "sqlite-libs",
+            "severity": "High",
+            "version": "3.53.4-r0"
+          },
+          {
+            "advisory_id": "CVE-2026-119379",
+            "fix_versions": [],
+            "package": "sqlite-libs",
+            "severity": "High",
+            "version": "3.53.4-r0"
+          },
+          {
+            "advisory_id": "CVE-2026-119374",
+            "fix_versions": [],
+            "package": "sqlite-libs",
+            "severity": "High",
+            "version": "3.53.4-r0"
+          },
+          {
+            "advisory_id": "CVE-2026-119373",
+            "fix_versions": [],
+            "package": "sqlite-libs",
+            "severity": "High",
+            "version": "3.53.4-r0"
+          }
+        ],
+        "database_built_at_utc": "2026-12-04T06:21:49Z",
+        "grype_version": "0.121.3",
+        "match_count": 34,
+        "report_sha256": "84bb37aebb5186c790eca30243c0dc3df61087c7bb9dcf7ce39028f59a797263",
+        "severity_counts": {
+          "High": 4,
+          "Low": 4,
+          "Medium": 24,
+          "Negligible": 2
+        }
+      }
+    },
+    {
+      "defensive_test": "passed",
+      "eligible": false,
+      "evidence": "phase-2/django-20261204-05-sqlite-removal-proposal-build.txt",
+      "name": "alpine-upgrade-then-remove-sqlite-libs",
+      "scan": {
+        "blocking_findings": [
+          {
+            "advisory_id": "CVE-2026-119586",
+            "fix_versions": [],
+            "package": "sqlite-libs",
+            "severity": "High",
+            "version": "3.53.4-r0"
+          },
+          {
+            "advisory_id": "CVE-2026-119379",
+            "fix_versions": [],
+            "package": "sqlite-libs",
+            "severity": "High",
+            "version": "3.53.4-r0"
+          },
+          {
+            "advisory_id": "CVE-2026-119374",
+            "fix_versions": [],
+            "package": "sqlite-libs",
+            "severity": "High",
+            "version": "3.53.4-r0"
+          },
+          {
+            "advisory_id": "CVE-2026-119373",
+            "fix_versions": [],
+            "package": "sqlite-libs",
+            "severity": "High",
+            "version": "3.53.4-r0"
+          }
+        ],
+        "database_built_at_utc": "2026-12-04T06:21:49Z",
+        "grype_version": "0.121.3",
+        "match_count": 34,
+        "report_sha256": "6036dec9ca877de8fd682872e5eabc23a94f01930e1e63ddf26f7cca332405f8",
+        "severity_counts": {
+          "High": 4,
+          "Low": 4,
+          "Medium": 24,
+          "Negligible": 2
+        }
+      },
+      "sqlite_libraries_present_after_apk_del": true
+    },
+    {
+      "base": "python:3.12-slim@sha256:4a68d3169325c47e1bafbb86425220f03fbdff6f079a419e8d39407183288217",
+      "diagnostic": "first combined stdout/stderr output retained as grype-combined-output.txt; separated rerun parsed successfully",
+      "eligible": false,
+      "evidence": "phase-2/django-20261204-06-debian-upgrade-proposal-build.txt",
+      "name": "debian-pinned-python-with-apt-upgrade-and-django-5.2.20",
+      "scan": {
+        "blocking_findings": [
+          {
+            "advisory_id": "CVE-2023-50387",
+            "fix_versions": [],
+            "package": "systemd",
+            "severity": "High",
+            "version": "257.13-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2023-50868",
+            "fix_versions": [],
+            "package": "systemd",
+            "severity": "High",
+            "version": "257.13-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2017-12424",
+            "fix_versions": [],
+            "package": "shadow",
+            "severity": "Critical",
+            "version": "1:4.17.4-2+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2017-12424",
+            "fix_versions": [],
+            "package": "shadow",
+            "severity": "Critical",
+            "version": "1:4.17.4-2+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2022-4899",
+            "fix_versions": [],
+            "package": "libzstd",
+            "severity": "High",
+            "version": "1.5.7+dfsg-1+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2019-3843",
+            "fix_versions": [],
+            "package": "systemd",
+            "severity": "High",
+            "version": "257.13-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2019-3843",
+            "fix_versions": [],
+            "package": "systemd",
+            "severity": "High",
+            "version": "257.13-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2019-3844",
+            "fix_versions": [],
+            "package": "systemd",
+            "severity": "High",
+            "version": "257.13-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2019-3844",
+            "fix_versions": [],
+            "package": "systemd",
+            "severity": "High",
+            "version": "257.13-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2014-9114",
+            "fix_versions": [],
+            "package": "util-linux",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-124709",
+            "fix_versions": [],
+            "package": "libssl3t64",
+            "severity": "High",
+            "version": "3.5.10-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-124709",
+            "fix_versions": [],
+            "package": "openssl",
+            "severity": "High",
+            "version": "3.5.10-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-124709",
+            "fix_versions": [],
+            "package": "openssl-provider-legacy",
+            "severity": "High",
+            "version": "3.5.10-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-41992",
+            "fix_versions": [],
+            "package": "gzip",
+            "severity": "High",
+            "version": "1.13"
+          },
+          {
+            "advisory_id": "CVE-2026-95619",
+            "fix_versions": [],
+            "package": "gcc-14",
+            "severity": "High",
+            "version": "14.2.0-19"
+          },
+          {
+            "advisory_id": "CVE-2026-95619",
+            "fix_versions": [
+              "14.4.0-3"
+            ],
+            "package": "gcc-14",
+            "severity": "High",
+            "version": "14.2.0-19"
+          },
+          {
+            "advisory_id": "CVE-2026-95619",
+            "fix_versions": [
+              "14.4.0-3"
+            ],
+            "package": "gcc-14",
+            "severity": "High",
+            "version": "14.2.0-19"
+          },
+          {
+            "advisory_id": "CVE-2026-95619",
+            "fix_versions": [],
+            "package": "gcc-14-base",
+            "severity": "High",
+            "version": "14.2.0-19"
+          },
+          {
+            "advisory_id": "CVE-2026-95619",
+            "fix_versions": [],
+            "package": "libgcc-s1",
+            "severity": "High",
+            "version": "14.2.0-19"
+          },
+          {
+            "advisory_id": "CVE-2026-95619",
+            "fix_versions": [],
+            "package": "libstdc++6",
+            "severity": "High",
+            "version": "14.2.0-19"
+          },
+          {
+            "advisory_id": "CVE-2025-69720",
+            "fix_versions": [],
+            "package": "libncursesw6",
+            "severity": "High",
+            "version": "6.5+20250216-2"
+          },
+          {
+            "advisory_id": "CVE-2025-69720",
+            "fix_versions": [],
+            "package": "libtinfo6",
+            "severity": "High",
+            "version": "6.5+20250216-2"
+          },
+          {
+            "advisory_id": "CVE-2025-69720",
+            "fix_versions": [],
+            "package": "ncurses-base",
+            "severity": "High",
+            "version": "6.5+20250216-2"
+          },
+          {
+            "advisory_id": "CVE-2025-69720",
+            "fix_versions": [],
+            "package": "ncurses-bin",
+            "severity": "High",
+            "version": "6.5+20250216-2"
+          },
+          {
+            "advisory_id": "CVE-2026-82560",
+            "fix_versions": [],
+            "package": "perl-base",
+            "severity": "High",
+            "version": "5.40.1-6+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-9538",
+            "fix_versions": [],
+            "package": "perl-base",
+            "severity": "High",
+            "version": "5.40.1-6+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-107494",
+            "fix_versions": [],
+            "package": "libssl3t64",
+            "severity": "High",
+            "version": "3.5.10-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-107494",
+            "fix_versions": [],
+            "package": "openssl",
+            "severity": "High",
+            "version": "3.5.10-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-107494",
+            "fix_versions": [],
+            "package": "openssl-provider-legacy",
+            "severity": "High",
+            "version": "3.5.10-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-95692",
+            "fix_versions": [],
+            "package": "libssl3t64",
+            "severity": "High",
+            "version": "3.5.10-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-95692",
+            "fix_versions": [],
+            "package": "openssl",
+            "severity": "High",
+            "version": "3.5.10-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-95692",
+            "fix_versions": [],
+            "package": "openssl-provider-legacy",
+            "severity": "High",
+            "version": "3.5.10-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-102010",
+            "fix_versions": [
+              "14.4.0-3"
+            ],
+            "package": "gcc-14",
+            "severity": "High",
+            "version": "14.2.0-19"
+          },
+          {
+            "advisory_id": "CVE-2026-102010",
+            "fix_versions": [
+              "14.4.0-3"
+            ],
+            "package": "gcc-14",
+            "severity": "High",
+            "version": "14.2.0-19"
+          },
+          {
+            "advisory_id": "CVE-2026-102010",
+            "fix_versions": [],
+            "package": "gcc-14",
+            "severity": "High",
+            "version": "14.2.0-19"
+          },
+          {
+            "advisory_id": "CVE-2026-102010",
+            "fix_versions": [],
+            "package": "gcc-14-base",
+            "severity": "High",
+            "version": "14.2.0-19"
+          },
+          {
+            "advisory_id": "CVE-2026-102010",
+            "fix_versions": [],
+            "package": "libgcc-s1",
+            "severity": "High",
+            "version": "14.2.0-19"
+          },
+          {
+            "advisory_id": "CVE-2026-102010",
+            "fix_versions": [],
+            "package": "libstdc++6",
+            "severity": "High",
+            "version": "14.2.0-19"
+          },
+          {
+            "advisory_id": "CVE-2026-107496",
+            "fix_versions": [],
+            "package": "libssl3t64",
+            "severity": "High",
+            "version": "3.5.10-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-107496",
+            "fix_versions": [],
+            "package": "openssl",
+            "severity": "High",
+            "version": "3.5.10-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-107496",
+            "fix_versions": [],
+            "package": "openssl-provider-legacy",
+            "severity": "High",
+            "version": "3.5.10-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2016-2779",
+            "fix_versions": [],
+            "package": "util-linux",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2016-2779",
+            "fix_versions": [],
+            "package": "util-linux",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-121482",
+            "fix_versions": [],
+            "package": "libssl3t64",
+            "severity": "High",
+            "version": "3.5.10-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-121482",
+            "fix_versions": [],
+            "package": "openssl",
+            "severity": "High",
+            "version": "3.5.10-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-121482",
+            "fix_versions": [],
+            "package": "openssl-provider-legacy",
+            "severity": "High",
+            "version": "3.5.10-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-84786",
+            "fix_versions": [],
+            "package": "libssl3t64",
+            "severity": "High",
+            "version": "3.5.10-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-84786",
+            "fix_versions": [],
+            "package": "openssl",
+            "severity": "High",
+            "version": "3.5.10-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-84786",
+            "fix_versions": [],
+            "package": "openssl-provider-legacy",
+            "severity": "High",
+            "version": "3.5.10-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-95691",
+            "fix_versions": [],
+            "package": "libssl3t64",
+            "severity": "High",
+            "version": "3.5.10-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-95691",
+            "fix_versions": [],
+            "package": "openssl",
+            "severity": "High",
+            "version": "3.5.10-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-95691",
+            "fix_versions": [],
+            "package": "openssl-provider-legacy",
+            "severity": "High",
+            "version": "3.5.10-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-119379",
+            "fix_versions": [],
+            "package": "libsqlite3-0",
+            "severity": "High",
+            "version": "3.46.1-7+deb13u2"
+          },
+          {
+            "advisory_id": "CVE-2026-84243",
+            "fix_versions": [],
+            "package": "libc-bin",
+            "severity": "High",
+            "version": "2.41-12+deb13u5"
+          },
+          {
+            "advisory_id": "CVE-2026-84243",
+            "fix_versions": [],
+            "package": "libc6",
+            "severity": "High",
+            "version": "2.41-12+deb13u5"
+          },
+          {
+            "advisory_id": "CVE-2026-88823",
+            "fix_versions": [],
+            "package": "libssl3t64",
+            "severity": "High",
+            "version": "3.5.10-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-88823",
+            "fix_versions": [],
+            "package": "openssl",
+            "severity": "High",
+            "version": "3.5.10-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-88823",
+            "fix_versions": [],
+            "package": "openssl-provider-legacy",
+            "severity": "High",
+            "version": "3.5.10-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-78408",
+            "fix_versions": [],
+            "package": "bsdutils",
+            "severity": "High",
+            "version": "1:2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-78408",
+            "fix_versions": [],
+            "package": "libblkid1",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-78408",
+            "fix_versions": [],
+            "package": "liblastlog2-2",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-78408",
+            "fix_versions": [],
+            "package": "libmount1",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-78408",
+            "fix_versions": [],
+            "package": "libsmartcols1",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-78408",
+            "fix_versions": [],
+            "package": "libuuid1",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-78408",
+            "fix_versions": [],
+            "package": "login",
+            "severity": "High",
+            "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-78408",
+            "fix_versions": [],
+            "package": "mount",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-78408",
+            "fix_versions": [],
+            "package": "util-linux",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-119374",
+            "fix_versions": [],
+            "package": "libsqlite3-0",
+            "severity": "High",
+            "version": "3.46.1-7+deb13u2"
+          },
+          {
+            "advisory_id": "CVE-2026-76642",
+            "fix_versions": [],
+            "package": "bsdutils",
+            "severity": "High",
+            "version": "1:2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-76642",
+            "fix_versions": [],
+            "package": "libblkid1",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-76642",
+            "fix_versions": [],
+            "package": "liblastlog2-2",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-76642",
+            "fix_versions": [],
+            "package": "libmount1",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-76642",
+            "fix_versions": [],
+            "package": "libsmartcols1",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-76642",
+            "fix_versions": [],
+            "package": "libuuid1",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-76642",
+            "fix_versions": [],
+            "package": "login",
+            "severity": "High",
+            "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-76642",
+            "fix_versions": [],
+            "package": "mount",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-76642",
+            "fix_versions": [],
+            "package": "util-linux",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-78409",
+            "fix_versions": [],
+            "package": "bsdutils",
+            "severity": "High",
+            "version": "1:2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-78409",
+            "fix_versions": [],
+            "package": "libblkid1",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-78409",
+            "fix_versions": [],
+            "package": "liblastlog2-2",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-78409",
+            "fix_versions": [],
+            "package": "libmount1",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-78409",
+            "fix_versions": [],
+            "package": "libsmartcols1",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-78409",
+            "fix_versions": [],
+            "package": "libuuid1",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-78409",
+            "fix_versions": [],
+            "package": "login",
+            "severity": "High",
+            "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-78409",
+            "fix_versions": [],
+            "package": "mount",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-78409",
+            "fix_versions": [],
+            "package": "util-linux",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-119373",
+            "fix_versions": [],
+            "package": "libsqlite3-0",
+            "severity": "High",
+            "version": "3.46.1-7+deb13u2"
+          },
+          {
+            "advisory_id": "CVE-2026-40558",
+            "fix_versions": [],
+            "package": "perl-base",
+            "severity": "Unknown",
+            "version": "5.40.1-6+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-78410",
+            "fix_versions": [],
+            "package": "bsdutils",
+            "severity": "High",
+            "version": "1:2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-78410",
+            "fix_versions": [],
+            "package": "libblkid1",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-78410",
+            "fix_versions": [],
+            "package": "liblastlog2-2",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-78410",
+            "fix_versions": [],
+            "package": "libmount1",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-78410",
+            "fix_versions": [],
+            "package": "libsmartcols1",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-78410",
+            "fix_versions": [],
+            "package": "libuuid1",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-78410",
+            "fix_versions": [],
+            "package": "login",
+            "severity": "High",
+            "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-78410",
+            "fix_versions": [],
+            "package": "mount",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-78410",
+            "fix_versions": [],
+            "package": "util-linux",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-53615",
+            "fix_versions": [
+              "2.42-1"
+            ],
+            "package": "util-linux",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-53615",
+            "fix_versions": [
+              "2.42-1"
+            ],
+            "package": "util-linux",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-53615",
+            "fix_versions": [],
+            "package": "util-linux",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-53615",
+            "fix_versions": [],
+            "package": "util-linux",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-120666",
+            "fix_versions": [],
+            "package": "libssl3t64",
+            "severity": "Unknown",
+            "version": "3.5.10-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-120666",
+            "fix_versions": [],
+            "package": "openssl",
+            "severity": "Unknown",
+            "version": "3.5.10-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-120666",
+            "fix_versions": [],
+            "package": "openssl-provider-legacy",
+            "severity": "Unknown",
+            "version": "3.5.10-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-53613",
+            "fix_versions": [],
+            "package": "util-linux",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-53613",
+            "fix_versions": [
+              "2.42.2-1"
+            ],
+            "package": "util-linux",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-53613",
+            "fix_versions": [],
+            "package": "util-linux",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-53613",
+            "fix_versions": [
+              "2.42.2-1"
+            ],
+            "package": "util-linux",
+            "severity": "High",
+            "version": "2.41.5-0+deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-107493",
+            "fix_versions": [],
+            "package": "libssl3t64",
+            "severity": "High",
+            "version": "3.5.10-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-107493",
+            "fix_versions": [],
+            "package": "openssl",
+            "severity": "High",
+            "version": "3.5.10-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-107493",
+            "fix_versions": [],
+            "package": "openssl-provider-legacy",
+            "severity": "High",
+            "version": "3.5.10-1~deb13u1"
+          },
+          {
+            "advisory_id": "CVE-2026-54369",
+            "fix_versions": [],
+            "package": "libacl1",
+            "severity": "High",
+            "version": "2.3.2-2+b1"
+          },
+          {
+            "advisory_id": "CVE-2026-54370",
+            "fix_versions": [],
+            "package": "libacl1",
+            "severity": "High",
+            "version": "2.3.2-2+b1"
+          }
+        ],
+        "database_built_at_utc": "2026-12-04T06:21:49Z",
+        "grype_version": "0.121.3",
+        "match_count": 407,
+        "report_sha256": "4d6298f4a90c83e5306a68a9f32dae110be532a890e88f282a2c92ef31c24b51",
+        "severity_counts": {
+          "Critical": 2,
+          "High": 107,
+          "Low": 34,
+          "Medium": 133,
+          "Negligible": 127,
+          "Unknown": 4
+        }
+      }
+    }
+  ],
+  "exact_image_staging": "not run; no eligible Django release",
+  "holdout_access": "none",
+  "image_archive_sha256": "c0846d9b6272d3d8b1b5d588f3ee2e4ebd314677701b8e231d681ab78a9b720b",
+  "image_manifest_digest": "sha256:fa74301cbe3dca894da664ea3f13d8cd385bb476a46ae075d4a4f61f3698743b",
+  "initial_failed_attempt": {
+    "correction": "Moved the tool environment to a separate temporary directory, then reran as django-20261204-02.",
+    "diagnosis": "The demo placed the pinned detect-secrets tool virtual environment inside the required empty release output directory; the release runner correctly rejected the non-empty directory.",
+    "followup": "The fresh rerun passed all five local CI checks and produced the Grype-held candidate.",
+    "preserved_evidence": "evidence/capstone-expansion/phase-2/django-20261204-01/release-run.stdout.txt",
+    "result": "failed before candidate output",
+    "run_id": "django-20261204-01"
+  },
+  "local_ci": {
+    "compose": "passed",
+    "required": "passed",
+    "secrets": "passed",
+    "semgrep": "passed",
+    "unit": "passed"
+  },
+  "release_decision": "held",
+  "release_digest": "43765f5c3dd7f28f02b48ab2339e1b769accd04bf1e728572bcb269f9822cab7",
+  "release_record_sha256": "86bf61b5995f48f1040d64a203e2a97543a1e6ba796490e9110f066a6e4d5d34",
+  "schema_version": "capstone-expansion-django-candidate-evaluation/v1",
+  "source_revision": "f3bc3caa7f2206dfba4e718aa66089e88a6bb179",
+  "source_run": "django-20261204-02",
+  "target_app_patch_applied": false
+}

@@ -1,0 +1,113 @@
+{
+    "status":  "PASS",
+    "scope":  "Parameterized-query benign regression and fixed-model IDS handoff; isolated monitor-only staging",
+    "source_revision":  "57ffbd0982e2f8d7583bccbbe690446b1d2c911c",
+    "app_image":  "purple-team/juice-shop-phase5-sqli-parameterized-search:ab63d9bf0122",
+    "app_image_id":  "sha256:c13f1bf1466770179670ddbf59bca887439d09046815792033500c6ecf3c0160",
+    "base_app_image_id":  "sha256:f34f94e810c61d6b96330832101795174c038093123617c49aae81be3a208daf",
+    "local_patch_id":  "sqli-param-ab63d9bf0122",
+    "search_module_sha256":  "ab63d9bf0122683b9ecdf70b53e937b81e31716474b99175820d02b40c15478c",
+    "detector_image":  "purple-team/offline-ids-phase5-score-input:244fafd667a43063be9a981ea3bfb7aa1a973a68",
+    "detector_image_id":  "sha256:e0537cf92a25197c96456f4c6ffee0579889ed3ac67de670fd10dd544dffce83",
+    "frozen_model":  "v1-17914f353edfc958",
+    "old_threshold":  0.20708153611682614,
+    "input_only_fingerprint":  "0f846003ef78f75fdf808ecbc5bf7f8c3c3065e51ca7526ddcb4dfe6e7d895a6",
+    "input_only_threshold":  0.56927072548059021,
+    "signed_input_events":  6,
+    "route_only_events":  8,
+    "input_only_no_score_cases":  2,
+    "benign_alert_counts":  {
+                                "old_frozen":  0,
+                                "input_only":  0,
+                                "either":  0
+                            },
+    "unique_alert_counts":  {
+                                "old_only":  0,
+                                "new_only":  0,
+                                "both":  0
+                            },
+    "raw_search_values_in_ids_log":  false,
+    "cases":  [
+                  {
+                      "case":  "plain",
+                      "http_status":  200,
+                      "old_alert":  false,
+                      "input_only_scored":  true,
+                      "input_only_alert":  false,
+                      "either_alert":  false,
+                      "overlap":  "neither",
+                      "decoded_handoff_matches_expected":  true
+                  },
+                  {
+                      "case":  "apostrophe",
+                      "http_status":  200,
+                      "old_alert":  false,
+                      "input_only_scored":  true,
+                      "input_only_alert":  false,
+                      "either_alert":  false,
+                      "overlap":  "neither",
+                      "decoded_handoff_matches_expected":  true
+                  },
+                  {
+                      "case":  "escaped_apostrophe",
+                      "http_status":  200,
+                      "old_alert":  false,
+                      "input_only_scored":  true,
+                      "input_only_alert":  false,
+                      "either_alert":  false,
+                      "overlap":  "neither",
+                      "decoded_handoff_matches_expected":  true
+                  },
+                  {
+                      "case":  "unicode",
+                      "http_status":  200,
+                      "old_alert":  false,
+                      "input_only_scored":  true,
+                      "input_only_alert":  false,
+                      "either_alert":  false,
+                      "overlap":  "neither",
+                      "decoded_handoff_matches_expected":  true
+                  },
+                  {
+                      "case":  "cpp_technical",
+                      "http_status":  200,
+                      "old_alert":  false,
+                      "input_only_scored":  true,
+                      "input_only_alert":  false,
+                      "either_alert":  false,
+                      "overlap":  "neither",
+                      "decoded_handoff_matches_expected":  true
+                  },
+                  {
+                      "case":  "http_technical",
+                      "http_status":  200,
+                      "old_alert":  false,
+                      "input_only_scored":  true,
+                      "input_only_alert":  false,
+                      "either_alert":  false,
+                      "overlap":  "neither",
+                      "decoded_handoff_matches_expected":  true
+                  },
+                  {
+                      "case":  "empty_q",
+                      "http_status":  200,
+                      "old_alert":  false,
+                      "input_only_scored":  false,
+                      "input_only_alert":  null,
+                      "either_alert":  false,
+                      "overlap":  "neither",
+                      "decoded_handoff_matches_expected":  false
+                  },
+                  {
+                      "case":  "missing_q",
+                      "http_status":  200,
+                      "old_alert":  false,
+                      "input_only_scored":  false,
+                      "input_only_alert":  null,
+                      "either_alert":  false,
+                      "overlap":  "neither",
+                      "decoded_handoff_matches_expected":  false
+                  }
+              ],
+    "cleanup_verified":  true
+}

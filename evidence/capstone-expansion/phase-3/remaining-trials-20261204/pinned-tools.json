@@ -1,0 +1,24 @@
+{
+  "installed_at_utc": "2026-12-04T22:17:47.042785+00:00",
+  "passed": true,
+  "platform": "windows-amd64",
+  "policy_sha256": "0881b2fafc8faec623b4a146818ab3205d97898b0bf192a79dc8c2bcbeae88ea",
+  "schema_version": "capstone-pinned-sbom-tools-installation/v1",
+  "source": "secure_release.install_tools; official archive SHA-256 and binary version verified",
+  "tools": {
+    "grype": {
+      "path": "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\remaining-trials-tools\\grype.exe",
+      "sha256": "05e7faff2354b7e125ad4bd481a4a9ac967325c49f5331dfcffac7e98a3e262d"
+    },
+    "syft": {
+      "path": "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\remaining-trials-tools\\syft.exe",
+      "sha256": "5c9d2ba5affae29c3c5ba5796ad28fc72780189fafcb893544325902a298b17e"
+    }
+  },
+  "versions": {
+    "detect-secrets": "1.5.0",
+    "grype": "0.121.3",
+    "semgrep": "1.173.0",
+    "syft": "1.57.2"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "schema_version": "capstone-manual-pt-bac001-attempt/v1",
+  "attempt": 3,
+  "status": "probe_import_failed_before_http_requests",
+  "expected": "Run the independent script from the approved app root.",
+  "actual": "Working directory /app and app.py were confirmed, but Python set sys.path[0] to /tmp because the script file is copied there; import app still failed before requests.",
+  "compose_or_finding_state_changed": false,
+  "diagnosis": "Add PYTHONPATH=/app while executing the saved script from /tmp.",
+  "next_action": "Run with docker exec -w /app -e PYTHONPATH=/app and verify four responses."
+}

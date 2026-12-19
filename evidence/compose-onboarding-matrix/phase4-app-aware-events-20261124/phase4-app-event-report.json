@@ -1,0 +1,129 @@
+{
+  "commands": [
+    {
+      "argv": [
+        "git",
+        "init",
+        "-q"
+      ],
+      "exit_code": 0,
+      "name": "express-git-init"
+    },
+    {
+      "argv": [
+        "git",
+        "add",
+        "--all"
+      ],
+      "exit_code": 0,
+      "name": "express-git-add"
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "core.autocrlf=false",
+        "-c",
+        "user.name=Purple Team Test",
+        "-c",
+        "user.email=purple-team-local@example.invalid",
+        "commit",
+        "-q",
+        "-m",
+        "isolated express app-event fixture"
+      ],
+      "exit_code": 0,
+      "name": "express-git-commit"
+    },
+    {
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit_code": 0,
+      "name": "express-revision"
+    },
+    {
+      "argv": [
+        "docker",
+        "build",
+        "--pull=false",
+        "--file",
+        "Dockerfile.phase2",
+        "--tag",
+        "purple-team/phase4-express:9664f8a1bd8f",
+        "."
+      ],
+      "exit_code": 0,
+      "name": "express-build-app"
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "inspect",
+        "--format",
+        "{{.Id}}",
+        "purple-team/phase4-express:9664f8a1bd8f"
+      ],
+      "exit_code": 0,
+      "name": "express-image-id"
+    },
+    {
+      "argv": [
+        "docker",
+        "run",
+        "--rm",
+        "--entrypoint",
+        "node",
+        "purple-team/phase4-express:9664f8a1bd8f",
+        "--test",
+        "health.test.mjs"
+      ],
+      "exit_code": 0,
+      "name": "express-app-regression"
+    },
+    {
+      "argv": [
+        "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\scripts\\onboard_compose.py",
+        "inspect",
+        "--compose",
+        "compose.yaml",
+        "--status",
+        "prelaunch",
+        "--service",
+        "web",
+        "--port",
+        "3000",
+        "--health",
+        "/health",
+        "--ids-route",
+        "/",
+        "--ids-test-route",
+        "/",
+        "--ids-input-profiles",
+        "input-profiles.json"
+      ],
+      "exit_code": 1,
+      "name": "express-inspect"
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "rm",
+        "purple-team/phase4-express:9664f8a1bd8f"
+      ],
+      "exit_code": 0,
+      "name": "express-remove-app-image"
+    }
+  ],
+  "detector_image_id": "sha256:35b69258112f35dfc0afa2d0a4126c74cdf95b96ac0b5a9ba4aaa9f6d6a13472",
+  "error": "express-inspect exited 1; see express-inspect.txt",
+  "frameworks": {},
+  "run_id": "9664f8a1bd8f43bbad7d784fb678988f",
+  "status": "FAIL"
+}

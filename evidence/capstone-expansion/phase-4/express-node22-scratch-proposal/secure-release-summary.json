@@ -1,0 +1,11 @@
+{
+  "exit_code": 0,
+  "started_utc": "2026-12-04T19:07:26.2196681+00:00",
+  "finished_utc": "2026-12-04T19:08:05.3006919+00:00",
+  "elapsed_seconds": 39.081,
+  "candidate_revision": "81245882d0120db5ecc377635f430bd65ca35dea",
+  "artifact_path": "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\express-node22-scratch-20261204-01",
+  "syft_version": "1.57.2",
+  "grype_version": "0.121.3",
+  "checkout_clean_after_run": true
+}

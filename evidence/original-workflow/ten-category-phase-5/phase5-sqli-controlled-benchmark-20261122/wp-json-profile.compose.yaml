@@ -1,0 +1,59 @@
+services:
+  web:
+    image: purple-team/local/wordpress-catalog:phase5-sqli-json-profile-20261122
+    environment:
+      WP_ENVIRONMENT_TYPE: local
+      PURPLE_TEST_SECRET: ${PURPLE_TEST_SECRET:?required}
+      PURPLE_APP_SOURCE_REVISION: ${PURPLE_APP_SOURCE_REVISION:?required}
+    volumes:
+      - type: bind
+        source: C:/Users/Thiago Micki/School/Capstone/evidence/original-workflow/ten-category-phase-5/phase5-sqli-controlled-benchmark-20261122/wp-json-profile-input.php
+        target: /var/www/html/wp-content/mu-plugins/wp-json-profile-input.php
+        read_only: true
+  seed:
+    environment:
+      WP_ENVIRONMENT_TYPE: local
+  sqli-scorer:
+    image: purple-team/offline-ids-phase5-score-input:244fafd667a43063be9a981ea3bfb7aa1a973a68
+    platform: linux/amd64
+    entrypoint: ["python", "-B", "/profile/wp_profile_adapter.py"]
+    environment:
+      PYTHONPATH: /protection:/runtime
+      PURPLE_TEST_SECRET: ${PURPLE_TEST_SECRET:?required}
+      PURPLE_APP_SOURCE_REVISION: ${PURPLE_APP_SOURCE_REVISION:?required}
+    volumes:
+      - type: bind
+        source: C:/Users/Thiago Micki/School/Capstone/evidence/original-workflow/ten-category-phase-5/phase5-sqli-controlled-benchmark-20261122/wp_profile_adapter.py
+        target: /profile/wp_profile_adapter.py
+        read_only: true
+      - type: bind
+        source: C:/Users/Thiago Micki/School/Capstone/evidence/original-workflow/ten-category-phase-5/phase5-sqli-superviz26-ids-staging-20261121/candidate-package-v1
+        target: /sqli-candidate
+        read_only: true
+    expose: ["9000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:9000/ready', timeout=1).close()"]
+      interval: 2s
+      timeout: 2s
+      retries: 15
+  wp-profile-client:
+    image: docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177
+    entrypoint: ["python", "-B"]
+    command: ["/profile/exercise_wp_json_profile.py"]
+    environment:
+      WP_PROFILE_URL: http://web
+      WP_PROFILE_USER: catalog-admin
+      WP_PROFILE_PASSWORD: ${WP_PROFILE_PASSWORD:-}
+      WP_PROFILE_REPORT: /output/wp-json-profile-http-report.json
+      PURPLE_APP_SOURCE_REVISION: ${PURPLE_APP_SOURCE_REVISION:?required}
+    volumes:
+      - type: bind
+        source: C:/Users/Thiago Micki/School/Capstone/evidence/original-workflow/ten-category-phase-5/phase5-sqli-controlled-benchmark-20261122/exercise_wp_json_profile.py
+        target: /profile/exercise_wp_json_profile.py
+        read_only: true
+      - type: bind
+        source: C:/Users/Thiago Micki/School/Capstone/evidence/original-workflow/ten-category-phase-5/phase5-sqli-controlled-benchmark-20261122/wp-json-profile-http-report.json
+        target: /output/wp-json-profile-http-report.json
+networks:
+  default:
+    internal: true

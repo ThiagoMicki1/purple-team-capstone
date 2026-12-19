@@ -1,0 +1,26 @@
+[
+  {
+    "project": "purple-fbe539383b63",
+    "containers": [],
+    "networks": [],
+    "volumes": []
+  },
+  {
+    "project": "purple-phase5-standard-finalb-20261125",
+    "containers": [],
+    "networks": [],
+    "volumes": []
+  },
+  {
+    "project": "purple-phase5-gate-diagnostic-20261125",
+    "containers": [],
+    "networks": [],
+    "volumes": []
+  },
+  {
+    "project": "purple-phase5-startup-diagnostic",
+    "containers": [],
+    "networks": [],
+    "volumes": []
+  }
+]

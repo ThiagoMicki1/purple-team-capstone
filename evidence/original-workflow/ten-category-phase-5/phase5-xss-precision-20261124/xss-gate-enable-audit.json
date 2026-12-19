@@ -1,0 +1,1 @@
+{"time": "2026-11-24T07:30:56.140642+00:00", "action": "enable", "app_id": "capstone-juice-shop", "environment": "isolated-lab", "route": "/purple-fixtures/display", "category": "xss", "rule_version": "fixture-gate-v1", "finding_id": "PT-XSS-001", "previous": "ids", "mode": "active", "approval": "owner-approved-phase-4-lab"}

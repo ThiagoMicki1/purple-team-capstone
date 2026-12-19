@@ -1,0 +1,1 @@
+{"candidate": "pt-ddos-flow-logreg-synthetic-v1", "model": {"benign_window_fpr": 0.0, "precision": 1.0, "warm_p95_ms": 0.19050499999999998, "window_recall": 1.0}, "model_gate_eligible_for_controlled_lab_alert": true, "rate_rule": {"benign_window_fpr": 0.005555555555555556, "precision": 0.9122807017543859, "window_recall": 0.3466666666666667}, "test_scored_once": true}

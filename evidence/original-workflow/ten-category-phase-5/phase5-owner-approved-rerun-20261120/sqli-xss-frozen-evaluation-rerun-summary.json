@@ -1,0 +1,13 @@
+{
+  "command": "docker run --rm --network none --read-only --tmpfs /tmp -e PYTHONPATH=/runtime:/protection --mount <eval JSONL>:/eval/phase5-sqli-xss-eval-v1.jsonl:ro --mount <scorer>:/evidence/score_phase5_eval.py:ro --workdir /protection --entrypoint python sha256:e0537cf92a25197c96456f4c6ffee0579889ed3ac67de670fd10dd544dffce83 -B /evidence/score_phase5_eval.py",
+  "exit_code": 0,
+  "status": "FAIL",
+  "rows": 440,
+  "data_hash": "486c9ee761ecb171401ead8a07eda5a191e42e585407315bacd28aaea2267c1d",
+  "model": "v1-17914f353edfc958",
+  "unchanged_thresholds": true,
+  "sqli_true_positives": "42/120",
+  "sqli_false_alerts": "34/100",
+  "xss_true_positives": "92/120",
+  "xss_false_alerts": "7/100"
+}

@@ -1,0 +1,37 @@
+{
+  "deployments": {
+    "054fe84c68c0e632948ba768b57d18ec4f340acbb65bf6fb5fbef132bacf62cd": {
+      "image_manifest_digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+      "release_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+      "sbom_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  "findings": {
+    "CAPSTONE-SYNTHETIC-DJANGO-COMPARISON-PT-BAC-001": {
+      "advisory_id": "CAPSTONE-SYNTHETIC-DJANGO-COMPARISON-PT-BAC-001",
+      "components": [
+        {
+          "fix_versions": [],
+          "name": ".python-runtime-keep",
+          "purl": "pkg:apk/alpine/.python-runtime-keep@20261204.184628?arch=noarch&distro=alpine-3.24.4",
+          "type": "library",
+          "version": "20261204.184628"
+        }
+      ],
+      "deployment_id": "054fe84c68c0e632948ba768b57d18ec4f340acbb65bf6fb5fbef132bacf62cd",
+      "finding_id": "CAPSTONE-SYNTHETIC-DJANGO-COMPARISON-PT-BAC-001",
+      "first_seen_utc": "2026-12-04T22:35:08.650264+00:00",
+      "first_source": "synthetic_comparison_control",
+      "image_manifest_digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+      "last_seen_utc": "2026-12-04T22:35:08.650264+00:00",
+      "last_source": "synthetic_comparison_control",
+      "observations": 1,
+      "release_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+      "repository_id": "local:capstone-secure-ci-django-django-20261204-09",
+      "severity": "Medium",
+      "source_revision": "synthetic-comparison-control",
+      "status": "open"
+    }
+  },
+  "schema_version": "capstone-sbom-finding-state/v1"
+}

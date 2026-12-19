@@ -1,0 +1,6 @@
+{
+  "tested_updated_detector_image_id": "sha256:1a7e49ecb79dc567f6c9b989c8d356d2c1f94790e7f8461517222e9334e8092d",
+  "restored_default_detector_image_id": "sha256:444d5a13e9713bb8885cd6933d6b8c8e03ec23154bcb7da201999d5798093b29",
+  "original_default_detector_image_id": "sha256:444d5a13e9713bb8885cd6933d6b8c8e03ec23154bcb7da201999d5798093b29",
+  "status": "PASS"
+}

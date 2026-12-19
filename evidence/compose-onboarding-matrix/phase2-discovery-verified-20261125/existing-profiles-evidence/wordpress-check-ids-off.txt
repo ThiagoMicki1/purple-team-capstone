@@ -1,0 +1,206 @@
+{
+  "app_id": "web-124648b59f113b02",
+  "app_image": "purple-team/local/wordpress-catalog:phase5-sqli-json-profile-20261122",
+  "app_image_expected_id": "sha256:86c6c5f08956d3cfef88c638e1f52d3fb8c8e3062c352f8cc4876437d6595246",
+  "app_profile": "wordpress",
+  "app_source_revision": "952c5387e9099cab904034f4c64fffe1a9382c37",
+  "app_url": null,
+  "blocking_enabled": false,
+  "blocking_readiness": "not_assessed",
+  "catalog_response": null,
+  "ci": "workflow_installed",
+  "ci_checkout_verified": false,
+  "cleanup": {
+    "containers_remaining": [],
+    "expected_volumes": [
+      "purple-9d9c45cc18fb_wordpress-db",
+      "purple-9d9c45cc18fb_wordpress-files"
+    ],
+    "networks_remaining": [],
+    "passed": true,
+    "project": "purple-9d9c45cc18fb",
+    "volumes_before_teardown": [
+      "purple-9d9c45cc18fb_wordpress-db",
+      "purple-9d9c45cc18fb_wordpress-files"
+    ],
+    "volumes_remaining": []
+  },
+  "compose_sha256": "124648b59f113b02387e0da21bb90a07c1b3d5e794502d6cd694c8f6475768c2",
+  "coverage": {
+    "app_hook": {
+      "enabled_only_with_ids_overlay": true,
+      "event": "WordPress REST post creation hook; test-only MU plugin mounted by IDS overlay",
+      "image": "purple-team/local/wordpress-catalog:phase5-sqli-json-profile-20261122",
+      "required": true,
+      "source_revision": "952c5387e9099cab904034f4c64fffe1a9382c37"
+    },
+    "categories": {
+      "broken_access_control": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "credential_stuffing": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "csrf": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "os_command_injection": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "path_traversal": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "sqli": {
+        "check": "check --ids verifies decoded app input, selected model, and redaction",
+        "enforcement": "monitor_only",
+        "missing_prerequisites": [],
+        "routes": [
+          "/wp-json/wp/v2/posts"
+        ],
+        "signal": "Signed WordPress REST after-insert hook forwards POST JSON body; frozen router extracts title and caps at 2,048 UTF-8 bytes",
+        "status": "configured"
+      },
+      "ssrf": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "unsafe_deserialization": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "unsafe_file_uploads": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "xss": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      }
+    },
+    "detectors": {
+      "sqli_router": "profile-router-sqli-v2; Juice Shop query selects B, VAmPI username path selects A, WordPress JSON title selects B; no-value requests fall back to A when request context exists"
+    },
+    "per_route": [
+      {
+        "alert_basis": "signed JSON title value",
+        "can_alert": [
+          "sqli"
+        ],
+        "input": "JSON field title",
+        "inspectable": [
+          "method",
+          "route",
+          "json:title"
+        ],
+        "method": "POST",
+        "mode": "monitor_only",
+        "needs_app_integration": [
+          "signed WordPress REST hook"
+        ],
+        "route": "/wp-json/wp/v2/posts"
+      }
+    ],
+    "telemetry_redaction": "No raw values, query strings, bodies, credentials, cookies, or client addresses are logged or retained."
+  },
+  "defensive_checks": "not_provided",
+  "defensive_image": null,
+  "environment": "isolated-lab",
+  "expected_image_id": "sha256:86c6c5f08956d3cfef88c638e1f52d3fb8c8e3062c352f8cc4876437d6595246",
+  "health": "/wp-json/catalog/v1/health",
+  "http_status": 200,
+  "image_id_verified": true,
+  "isolated_bridges": [
+    "edge",
+    "origin"
+  ],
+  "isolated_startup": true,
+  "live_status": "prelaunch",
+  "monitoring_mode": "not_enabled",
+  "monitoring_readiness": "not_assessed",
+  "passed": true,
+  "port": 80,
+  "profile_seed": "passed; disposable WordPress data initialized",
+  "proxy_access": true,
+  "revision": "30f7e62a123c35af88b3601f485348f8cc05fffb",
+  "running_image_id": "sha256:86c6c5f08956d3cfef88c638e1f52d3fb8c8e3062c352f8cc4876437d6595246",
+  "runtime_images": {
+    "probe": {
+      "image_id": "sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177",
+      "reference": "purple-team/local/python-pinned:05a994d2344e"
+    },
+    "proxy": {
+      "image_id": "sha256:0dcc88822d45581e65ae329f8be769762bf628d3b2bb7d2a077d4aa5c98b30e3",
+      "reference": "purple-team/local/nginx-pinned:0dcc88822d45"
+    }
+  },
+  "service": "web",
+  "teardown": true
+}

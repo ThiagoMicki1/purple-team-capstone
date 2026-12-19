@@ -1,0 +1,8 @@
+{
+  "schema_version": "capstone-stage-negative-control-attempt/v1",
+  "attempt": 2,
+  "result": "not run",
+  "exception": "PowerShell patch locator did not match the exact line-continuation bytes",
+  "diagnosis": "No self-check code was modified by the failed text replacement.",
+  "retry": "Rewrite the evidence-only self-check with the explicit archive_identity fixture patch."
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": "express-approved-replacement-post-stage-retest/v1",
+  "started_at_utc": "2026-12-04T20:06:27.0226482Z",
+  "elapsed_ms": 876,
+  "project": "secure-staging",
+  "app_container_id": "6abbc01f35fa",
+  "running_container_inspect": "{\"Status\":\"healthy\",\"FailingStreak\":0,\"Log\":[{\"Start\":\"2026-12-04T20:06:17.58275396Z\",\"End\":\"2026-12-04T20:06:17.700934276Z\",\"ExitCode\":0,\"Output\":\"\"},{\"Start\":\"2026-12-04T20:06:19.701948105Z\",\"End\":\"2026-12-04T20:06:19.825718798Z\",\"ExitCode\":0,\"Output\":\"\"},{\"Start\":\"2026-12-04T20:06:21.826414506Z\",\"End\":\"2026-12-04T20:06:21.941353403Z\",\"ExitCode\":0,\"Output\":\"\"},{\"Start\":\"2026-12-04T20:06:23.942389509Z\",\"End\":\"2026-12-04T20:06:24.060272637Z\",\"ExitCode\":0,\"Output\":\"\"},{\"Start\":\"2026-12-04T20:06:26.061004214Z\",\"End\":\"2026-12-04T20:06:26.175885097Z\",\"ExitCode\":0,\"Output\":\"\"}]} {} sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+  "health_exit_code": 0,
+  "health_output": "{\"status\":200,\"body\":\"{\\\"ready\\\":true}\"}",
+  "pt_bac_script_sha256": "a2f8e9c7bbadcec443e141ba0fae72242367a71edf9daca52b0de6b9feb95abe",
+  "pt_bac_exit_code": 0,
+  "pt_bac_output": "{\"finding_id\":\"PT-BAC-001\",\"route\":\"/rest/basket/:id\",\"operation\":\"basket.read\",\"test_identity\":\"synthetic principals alice and bob\",\"results\":{\"alice_own\":200,\"alice_other\":403,\"bob_own\":200,\"bob_other\":403},\"passed\":true}",
+  "pt_bac_runner_image_id": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+  "pt_bac_runner_network_mode": "none",
+  "operator_actions": [
+    "Confirm exact release, approval request, archive and image identity.",
+    "Run staged-container localhost health request.",
+    "Run PT-BAC-001 in a disposable same-image container with synthetic test-only fixture key and network mode none."
+  ]
+}

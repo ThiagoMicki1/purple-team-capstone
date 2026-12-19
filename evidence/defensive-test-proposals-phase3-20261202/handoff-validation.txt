@@ -1,0 +1,1 @@
+PASS: CI summary, assessment tool/revision binding, coverage states, cleanup, and report links

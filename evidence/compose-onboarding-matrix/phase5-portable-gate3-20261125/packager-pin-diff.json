@@ -1,0 +1,13 @@
+{
+  "existing_packager_sha256": "5ee7128674c69f191d394aba2c37b84dcc4b7a00ceb70ed74b14e0b28a1abf04",
+  "gate3_packager_sha256": "b470a8d5822e24299c6d9cc844e475550fff78b3fa898b32971ecfdd3ee7871c",
+  "removed_pins": {
+    "purple-team/offline-ids:juice-shop-sqli-xss-v1-20261124": "sha256:b5819ce4e768312593904bfd8ee970f5eea69344f03a7b48c56e37a8c3be3866"
+  },
+  "added_pins": {
+    "purple-team/offline-ids:juice-shop-sqli-xss-v1-20261124-gate3": "sha256:0a780ec24886b1d1184c0b9705e7566b05cc2ed74c53116db1d5e9b6e3a28528"
+  },
+  "unchanged_pin_count": 9,
+  "all_common_pins_unchanged": true,
+  "passed": true
+}

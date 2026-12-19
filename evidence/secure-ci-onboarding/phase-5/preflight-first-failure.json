@@ -1,0 +1,12 @@
+{
+  "check": "staging Compose preflight",
+  "expected": "preview configuration generated and parsed without starting containers",
+  "observed": "failed with FileNotFoundError because the preview output folder had not been created",
+  "diagnosis": "the production stage function creates its output folder before generating Compose; the preflight harness called the helper directly without that setup",
+  "next_action": "create the dedicated preview folder and retry; no Docker staging command was run",
+  "resolution": {
+    "result": "passed_on_retry",
+    "evidence": "phase-5/staging-preflight.json",
+    "containers_started": false
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "category": "xss",
+  "finding": "PT-XSS-001",
+  "route": "/purple-fixtures/display",
+  "model_sha256": "700aec00d810ccdc9b6e7790566d91076c161ced1715033c088af244dcb31ef5",
+  "model_fingerprint": "86664e7f60734b0d4e4bb1084ad9b7c8242bacc68c995f684febb399c3bedff5",
+  "threshold": 0.7574261506846934,
+  "incident_count": 2,
+  "checks": [
+    {
+      "mode": "active",
+      "request_id": "2dc77a305e2217246817dab3b35718a4",
+      "http_status": 403,
+      "recorder_calls": 0,
+      "model_events": [
+        {
+          "event": "detector_alert",
+          "request_id": "2dc77a305e2217246817dab3b35718a4",
+          "finding_id": "PT-XSS-001",
+          "route": "/purple-fixtures/display",
+          "categories": [
+            "xss"
+          ],
+          "classification": [
+            "xss"
+          ],
+          "source": "offline_model",
+          "decision_source": null,
+          "disposition": "blocked",
+          "enforcement_outcome": "blocked",
+          "reason": "offline_model_gate_block",
+          "model_version": "p5-xss-decoded-q-char-v1-20261124",
+          "model_sha256": "700aec00d810ccdc9b6e7790566d91076c161ced1715033c088af244dcb31ef5",
+          "model_fingerprint": "86664e7f60734b0d4e4bb1084ad9b7c8242bacc68c995f684febb399c3bedff5",
+          "router_version": null,
+          "selected_model": null,
+          "input_profile": null,
+          "models_scored": null,
+          "scores": {
+            "sqli": 0.0,
+            "xss": 0.8851886545276458
+          },
+          "threshold": 0.7574261506846934,
+          "score": 0.8851886545276458
+        }
+      ],
+      "passed": true
+    },
+    {
+      "mode": "monitor",
+      "request_id": "7e8a9fdab32536aab89dd408478b142c",
+      "http_status": 200,
+      "recorder_calls": 1,
+      "model_events": [
+        {
+          "event": "detector_alert",
+          "request_id": "7e8a9fdab32536aab89dd408478b142c",
+          "finding_id": "PT-XSS-001",
+          "route": "/purple-fixtures/display",
+          "categories": [
+            "xss"
+          ],
+          "classification": [
+            "xss"
+          ],
+          "source": "offline_model",
+          "decision_source": null,
+          "disposition": "forwarded",
+          "enforcement_outcome": "forwarded",
+          "reason": "offline_model_monitoring",
+          "model_version": "p5-xss-decoded-q-char-v1-20261124",
+          "model_sha256": "700aec00d810ccdc9b6e7790566d91076c161ced1715033c088af244dcb31ef5",
+          "model_fingerprint": "86664e7f60734b0d4e4bb1084ad9b7c8242bacc68c995f684febb399c3bedff5",
+          "router_version": null,
+          "selected_model": null,
+          "input_profile": null,
+          "models_scored": null,
+          "scores": {
+            "sqli": 0.0,
+            "xss": 0.8851886545276458
+          },
+          "threshold": 0.7574261506846934,
+          "score": 0.8851886545276458
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "raw_values_in_summary": false
+}

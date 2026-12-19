@@ -1,0 +1,9 @@
+ Container capstone-clamav-upload-1f98d24-checks-run-0315e884959a Creating 
+ Container capstone-clamav-upload-1f98d24-checks-run-0315e884959a Created 
+Traceback (most recent call last):
+  File "/evidence/clamav-upload-e2e.py", line 125, in <module>
+    main()
+  File "/evidence/clamav-upload-e2e.py", line 60, in main
+    raise AssertionError("Real ClamAV did not detect EICAR in JPEG scan data")
+AssertionError: Real ClamAV did not detect EICAR in JPEG scan data
+System.Management.Automation.RemoteException

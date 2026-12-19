@@ -1,0 +1,3 @@
+# Attempt 8 diagnostic
+
+Express completed all profile, outage/recovery, body-limit, rollback, and cleanup checks. Django completed its ordinary profile and outage/recovery checks. The 8 KiB body boundary reached the Django adapter, which returned HTTP 200; its `urllib` wrapper maps the detector's HTTP 400 validation rejection to status `0`. The runner incorrectly expected `400` in the app response header, so the probe assertion stopped before capturing the detector rejection log. The probe now records the response before asserting, expects the adapter's observed status `0`, and separately checks for the detector's redacted validation-rejection event. This is an adapter behavior note, not a supported-field score.

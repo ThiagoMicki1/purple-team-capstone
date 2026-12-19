@@ -1,0 +1,4 @@
+error while interpolating services.detector.environment.PURPLE_TEAM_APP_EVENT_SECRET: required variable PURPLE_TEAM_EVENT_SECRET is missing a value: temporary event signing key is required
+error while interpolating services.detector.environment.PURPLE_TEAM_SOURCE_REVISION: required variable PURPLE_TEAM_SOURCE_REVISION is missing a value: checked app revision is required
+error while interpolating services.web.environment.PURPLE_TEAM_EVENT_SECRET: required variable PURPLE_TEAM_EVENT_SECRET is missing a value: temporary event signing key is required
+error while interpolating services.web.environment.PURPLE_TEAM_SOURCE_REVISION: required variable PURPLE_TEAM_SOURCE_REVISION is missing a value: checked app revision is required

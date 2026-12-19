@@ -1,0 +1,129 @@
+{
+  "cases": [
+    {
+      "benign": 100,
+      "false_alerts_by_benign_input_group": {},
+      "fn": 37,
+      "fp": 0,
+      "manifest_sha256": "a50853e971f08ac2e700e21d93655e97317bcb9770a4adc4678de8c5e0d572cb",
+      "name": "original_frozen_baseline",
+      "positive_group_recall": {
+        "XSS Injection/1 - XSS Filter Bypass.md": {
+          "n": 60,
+          "recall": 0.5833333333333334,
+          "tp": 35
+        },
+        "XSS Injection/2 - XSS Polyglot.md": {
+          "n": 20,
+          "recall": 1.0,
+          "tp": 20
+        },
+        "XSS Injection/5 - XSS in Angular.md": {
+          "n": 40,
+          "recall": 0.7,
+          "tp": 28
+        }
+      },
+      "positives": 120,
+      "raw_values_read_or_emitted": false,
+      "rows": 220,
+      "score_sha256": "cd65329c09d85f97b156f5fa9b670537ad15555889f5daa9f9bf7499e9279ef1",
+      "score_to_label_and_threshold_alignment": "PASS",
+      "source": null,
+      "source_attribution": "public documentation source plus synthetic benign controls",
+      "source_label_semantics": {
+        "benign": "synthetic ordinary-search controls; not observed user traffic",
+        "xss": "public XSS documentation code-example attack intent; not verified app execution"
+      },
+      "threshold": 0.23780463217514838,
+      "tn": 100,
+      "tp": 83
+    },
+    {
+      "benign": 100,
+      "false_alerts_by_benign_input_group": {
+        "apostrophe_text": 4,
+        "near_limit_prose": 3,
+        "ordinary_text": 3,
+        "technical_text": 20,
+        "unicode_text": 5
+      },
+      "fn": 0,
+      "fp": 35,
+      "manifest_sha256": "1412fda61781aa9cb8d7d33390f5f3a4a0ddefcf71a4d72fa7e5c62a63dcd0a0",
+      "name": "latest_calibrated_candidate",
+      "positive_group_recall": {
+        "encoded_or_obfuscated": {
+          "n": 24,
+          "recall": 1.0,
+          "tp": 24
+        },
+        "event_handler": {
+          "n": 24,
+          "recall": 1.0,
+          "tp": 24
+        },
+        "javascript_uri": {
+          "n": 24,
+          "recall": 1.0,
+          "tp": 24
+        },
+        "markup_or_script": {
+          "n": 24,
+          "recall": 1.0,
+          "tp": 24
+        },
+        "other_malicious": {
+          "n": 24,
+          "recall": 1.0,
+          "tp": 24
+        }
+      },
+      "positives": 120,
+      "raw_values_read_or_emitted": false,
+      "rows": 220,
+      "score_sha256": "db0fc32660139e1933513179c8fc0df5d562c42a26d67c22aa45f1e0510a856d",
+      "score_to_label_and_threshold_alignment": "PASS",
+      "source": {
+        "bytes": 19129118,
+        "dataset": "XSSDataSets/Payloads.csv",
+        "dataset_sha256": "e2066cf19015c5169330487bd86f0803042b3fe0da287ac39798852d52fab5cb",
+        "encoding": "cp1252",
+        "license": "MIT",
+        "license_sha256": "d25f0796d0e5586618091edd9e29e61a5f65f4dc9b68424211a5065992ad00b1",
+        "repo": "fmereani/Cross-Site-Scripting-XSS",
+        "revision": "17241cafedba2833d8206934c06fcaa0184289e5"
+      },
+      "source_attribution": "single public corpus; no per-row source beyond repository/file",
+      "source_label_semantics": "repository labels Malicious/Benign; cited paper describes manual labels, but no row-level execution outcome or app attribution is supplied",
+      "threshold": 0.12230724995156012,
+      "tn": 65,
+      "tp": 120
+    }
+  ],
+  "diagnosis": {
+    "dominant_input_cluster": "technical_text produced 20/20 false alerts in the latest set; ordinary 3/20, apostrophe 4/20, Unicode 5/20, near-limit prose 3/20.",
+    "encoding_and_length": "PASS for projected xss_search contract; both scorer and app target use encodeURIComponent-compatible UTF-8 percent encoding, with a 2,048-byte target cap. The detector sees encoded request context; the app decodes q once.",
+    "false_alert_discrepancy": "Control mix differs: the original final used synthetic ordinary controls (0/100 alerts); the later public-corpus final included source-derived technical-text controls (20/20 alerts), plus 15 alerts in other benign groups.",
+    "label_limit": "Public corpus records are repository-labelled Malicious/Benign; the cited paper describes manual labels, but there are no per-record execution outcomes or app attribution.",
+    "metric_alignment": "PASS; every redacted record ID, label and group matched the frozen manifest, and each detected flag matched score >= frozen threshold.",
+    "source_cluster": "The latest final has one public CSV source and no per-row app/source attribution; source-specific generalization cannot be measured."
+  },
+  "failed_final_rows_reused": false,
+  "holdouts_opened": false,
+  "input_contract": {
+    "empty_scored": true,
+    "missing_non_string_and_over_cap_no_score": true,
+    "profile": "Juice Shop xss_search",
+    "query_value_decoded_before_detector": false,
+    "query_value_decoded_by_app": true,
+    "scorer_fields": [
+      "method=GET",
+      "encoded target=/search?q=encodeURIComponent(value)",
+      "empty body"
+    ],
+    "staging_evidence_reused": "phase5-xss-controlled-20261123/xss-input-handoff-verification-final.json",
+    "target_utf8_cap": 2048
+  },
+  "raw_values_read_or_emitted": false
+}

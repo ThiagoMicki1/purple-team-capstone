@@ -1,0 +1,81 @@
+Command: docker compose --project-name capstone-phase4-followup-d20d -f lab/compose.yaml -f lab/compose.ids.yaml -f lab/compose.phase4.yaml -f lab/compose.isolated.yaml -f lab/compose.checks.yaml up -d --build app proxy detector
+ Image purple-team/offline-ids:v1-17914f353edfc958 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 658B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Detector.Dockerfile
+#2 transferring dockerfile: 1.19kB done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 750B done
+#4 DONE 0.0s
+
+#5 [1/7] FROM docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177
+#5 resolve docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177 0.0s done
+#5 DONE 0.0s
+
+#6 [4/7] COPY lab/protection/ids.py lab/protection/runtime.py lab/protection/gate.py lab/protection/demo.py /protection/
+#6 CACHED
+
+#7 [2/7] COPY requirements-detector.txt /tmp/requirements-detector.txt
+#7 CACHED
+
+#8 [3/7] RUN python -m pip install --disable-pip-version-check --no-cache-dir -r /tmp/requirements-detector.txt
+#8 CACHED
+
+#9 [6/7] COPY evidence/phase-3/frozen.json /frozen.json
+#9 CACHED
+
+#10 [5/7] COPY scripts/offline_detector.py /runtime/offline_detector.py
+#10 CACHED
+
+#11 [7/7] COPY evidence/phase-3/default/shared/ /bundle/
+#11 CACHED
+
+#12 exporting to image
+#12 exporting layers done
+#12 exporting manifest sha256:a562c0d5889ce201a894af930c05f7e984798e92f2bd55b1ac728288fb73f8bd done
+#12 exporting config sha256:ee007f1a8328ceb7fa7974177f2c712b6f1ea3d362f8f09fed6bda7383ab41a3 done
+#12 exporting attestation manifest sha256:778340ad318f30f06afa47644bbd8c4aa5880aedcba9b6317a443ffc64e89d8f 0.0s done
+#12 exporting manifest list sha256:816c8b305ffb9fcb78283b899615d2104149be1b67eed07a5b768c766803f39e
+#12 exporting manifest list sha256:816c8b305ffb9fcb78283b899615d2104149be1b67eed07a5b768c766803f39e 0.0s done
+#12 naming to docker.io/purple-team/offline-ids:v1-17914f353edfc958 done
+#12 unpacking to docker.io/purple-team/offline-ids:v1-17914f353edfc958 0.0s done
+#12 DONE 0.1s
+
+#13 resolving provenance for metadata file
+#13 DONE 0.0s
+ Image purple-team/offline-ids:v1-17914f353edfc958 Built 
+ Network capstone-phase4-followup-d20d_app-events Creating 
+ Network capstone-phase4-followup-d20d_app-events Creating 
+ Network capstone-phase4-followup-d20d_edge Creating 
+ Network capstone-phase4-followup-d20d_edge Creating 
+ Network capstone-phase4-followup-d20d_origin Creating 
+ Network capstone-phase4-followup-d20d_origin Creating 
+ Volume capstone-phase4-followup-d20d_ids-state Creating 
+ Volume capstone-phase4-followup-d20d_ids-state Creating 
+ Volume capstone-phase4-followup-d20d_ids-state Created 
+ Volume capstone-phase4-followup-d20d_ids-state Created 
+ Network capstone-phase4-followup-d20d_origin Created 
+ Network capstone-phase4-followup-d20d_origin Created 
+ Network capstone-phase4-followup-d20d_app-events Created 
+ Network capstone-phase4-followup-d20d_app-events Created 
+ Container capstone-phase4-followup-d20d-app-1 Creating 
+ Network capstone-phase4-followup-d20d_edge Created 
+ Network capstone-phase4-followup-d20d_edge Created 
+ Container capstone-phase4-followup-d20d-detector-1 Creating 
+ Container capstone-phase4-followup-d20d-app-1 Created 
+ Container capstone-phase4-followup-d20d-proxy-1 Creating 
+ Container capstone-phase4-followup-d20d-detector-1 Created 
+ Container capstone-phase4-followup-d20d-proxy-1 Created 
+ Container capstone-phase4-followup-d20d-app-1 Starting 
+ Container capstone-phase4-followup-d20d-detector-1 Starting 
+ Container capstone-phase4-followup-d20d-app-1 Started 
+ Container capstone-phase4-followup-d20d-proxy-1 Starting 
+ Container capstone-phase4-followup-d20d-detector-1 Started 
+ Container capstone-phase4-followup-d20d-proxy-1 Started 

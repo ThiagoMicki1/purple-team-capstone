@@ -1,0 +1,11 @@
+{
+  "command": "docker compose up -d --wait app",
+  "project": "capstone-express-manual-20261204-01",
+  "started_at_utc": "2026-12-04T18:25:37.3653938Z",
+  "finished_at_utc": "2026-12-04T18:25:40.4359280Z",
+  "process_wall_seconds": 3.067,
+  "exit_code": 0,
+  "output": " Network capstone-express-manual-20261204-01_staging Creating \n Network capstone-express-manual-20261204-01_staging Creating \n Network capstone-express-manual-20261204-01_staging Created \n Network capstone-express-manual-20261204-01_staging Created \n Container capstone-express-manual-20261204-01-app-1 Creating \n Container capstone-express-manual-20261204-01-app-1 Created \n Container capstone-express-manual-20261204-01-app-1 Starting \n Container capstone-express-manual-20261204-01-app-1 Started \n Container capstone-express-manual-20261204-01-app-1 Waiting \n Container capstone-express-manual-20261204-01-app-1 Healthy ",
+  "state": "running",
+  "operator_action": "One human-started manual staging command; Compose started the approved app image."
+}

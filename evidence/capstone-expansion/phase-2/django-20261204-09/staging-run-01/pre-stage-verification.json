@@ -1,0 +1,40 @@
+{
+  "schema_version": "capstone-django-stage-preflight/v1",
+  "status": "passed_before_staging",
+  "verified_at_utc": "2026-12-04T20:29:38.5071573Z",
+  "request_path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-2\\django-20261204-09\\exact-image-staging-approval-request.pending.json",
+  "request_sha256": "eeaa900693125008db90a60da9ea853a948279dad2ba16d5c4dfacefc7a4f010",
+  "approval_path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-2\\django-20261204-09\\staging-run-01\\owner-approval.json",
+  "approval_sha256": "c19d1447535e22e57c6351d30de1786de4ef0a2d0853a03768b5b5a3beb25d1d",
+  "release_record_sha256": "f5f32812ca6594e39cadeb3936bed2cc1ab82d0615f87b89fa5287d84245dc92",
+  "expected_release_record_sha256": "f5f32812ca6594e39cadeb3936bed2cc1ab82d0615f87b89fa5287d84245dc92",
+  "archive_sha256": "fd8fb0a4165ffbd6fc698af14df70f00f0ce57fa7b9094c17561107b2585d9a7",
+  "expected_archive_sha256": "fd8fb0a4165ffbd6fc698af14df70f00f0ce57fa7b9094c17561107b2585d9a7",
+  "patched_target_sha256": "7a4186f9856c70dc64d519d1493263d94d3e4a268af6caa3fe46997dfc139be5",
+  "expected_patched_target_sha256": "7a4186f9856c70dc64d519d1493263d94d3e4a268af6caa3fe46997dfc139be5",
+  "disposable_target_sha256": "7a4186f9856c70dc64d519d1493263d94d3e4a268af6caa3fe46997dfc139be5",
+  "image_manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "docker_image_id": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "config_digest": "sha256:146e98b43f35446b2f55ae71fe1030ae3d14e51448c6e592cfd80638adefbf59",
+  "sbom_sha256": "15b5413d42ae443b05a538ad12b50890ca68a4c02f3f4a6f61b52d3e9f6fbcae",
+  "stage_tool_sha256": "719d46af9959a8aa8aed452570055b3db8af134a9b7099fb9ce52ab70bbd3102",
+  "expected_stage_tool_sha256": "719d46af9959a8aa8aed452570055b3db8af134a9b7099fb9ce52ab70bbd3102",
+  "django_test_dockerfile_sha256": "bdc18377f59d867ca31cc41c8ca9109424e94109bcfc398a14aaea0bb2c502d6",
+  "expected_django_test_dockerfile_sha256": "bdc18377f59d867ca31cc41c8ca9109424e94109bcfc398a14aaea0bb2c502d6",
+  "django_defensive_test_sha256": "38e6ac64fba63a2a72fc44a5a814c4f10c8c9dd4f1c9e3e8df317fad679bc6c8",
+  "expected_django_defensive_test_sha256": "38e6ac64fba63a2a72fc44a5a814c4f10c8c9dd4f1c9e3e8df317fad679bc6c8",
+  "project": "secure-staging",
+  "project_previously_empty": {
+    "volumes": true,
+    "networks": true,
+    "containers": true
+  },
+  "scope": [
+    "One disposable local Compose project.",
+    "No published host ports; app and database are on an internal network.",
+    "Django test runner uses network_mode none.",
+    "Verify exact running image manifest, DB-backed health and independent PT-BAC-001, then tear down and verify zero containers, networks and volumes.",
+    "No registry push, GitHub action, gate activation, or additional project."
+  ],
+  "staging_performed": false
+}

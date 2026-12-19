@@ -1,0 +1,1248 @@
+﻿diff --git a/lib/profileImageUrlPolicy.ts b/lib/profileImageUrlPolicy.ts
+new file mode 100644
+index 0000000..1d9905a
+--- /dev/null
++++ b/lib/profileImageUrlPolicy.ts
+@@ -0,0 +1,52 @@
++import fileType from 'file-type'
++
++const MAX_IMAGE_BYTES = 200000
++const ALLOWED_HOST = 'cataas.com'
++
++export function approvedProfileImageUrl (input: unknown) {
++  if (typeof input !== 'string') return undefined
++  try {
++    const url = new URL(input)
++    if (url.protocol !== 'https:' || url.hostname !== ALLOWED_HOST || url.username !== '' || url.password !== '' || url.port !== '') {
++      return undefined
++    }
++    return url
++  } catch {
++    return undefined
++  }
++}
++
++export async function fetchProfileImage (url: URL, transport: typeof fetch = fetch) {
++  if (approvedProfileImageUrl(url.href) === undefined) throw new Error('Profile image destination is not permitted')
++  const response = await transport(url, { redirect: 'manual', signal: AbortSignal.timeout(3000) })
++  const length = response.headers.get('content-length')
++  if (!response.ok || !response.body || response.redirected || (length !== null && Number(length) > MAX_IMAGE_BYTES)) {
++    throw new Error('Remote image response rejected')
++  }
++
++  const reader = response.body.getReader()
++  const chunks: Uint8Array[] = []
++  let size = 0
++  try {
++    while (true) {
++      const { done, value } = await reader.read()
++      if (done) break
++      size += value.byteLength
++      if (size > MAX_IMAGE_BYTES) {
++        await reader.cancel()
++        throw new Error('Remote image response exceeded the size limit')
++      }
++      chunks.push(value)
++    }
++  } catch (error) {
++    await reader.cancel().catch(() => {})
++    throw error
++  }
++
++  const buffer = Buffer.concat(chunks, size)
++  const detected = await fileType.fromBuffer(buffer)
++  if (detected === undefined || !['image/jpeg', 'image/png', 'image/gif', 'image/webp'].includes(detected.mime)) {
++    throw new Error('Remote response is not a supported image')
++  }
++  return { buffer, ext: detected.ext }
++}
+\ No newline at end of file
+diff --git a/lib/purpleTeamEvents.ts b/lib/purpleTeamEvents.ts
+new file mode 100644
+index 0000000..e48d601
+--- /dev/null
++++ b/lib/purpleTeamEvents.ts
+@@ -0,0 +1,55 @@
++/*
++ * Copyright (c) 2014-2025 Bjoern Kimminich & the OWASP Juice Shop contributors.
++ * SPDX-License-Identifier: MIT
++ */
++
++import { createHmac } from 'node:crypto'
++
++const events = {
++  'PT-PATH-TRAVERSAL-001': { category: 'path_traversal', route: '/ftp/:file', operation: 'file.read', ruleVersion: 'juice-shop-policy-v1' },
++  'PT-BAC-001': { category: 'broken_access_control', route: '/rest/basket/:id', operation: 'basket.read', ruleVersion: 'juice-shop-policy-v1' },
++  'PT-CSRF-001': { category: 'csrf', route: '/profile', operation: 'profile.update', ruleVersion: 'juice-shop-policy-v2' },
++  'PT-CSRF-002': { category: 'csrf', route: '/profile/image/file', operation: 'profile.image_file_upload', ruleVersion: 'juice-shop-policy-v3' },
++  'PT-CSRF-003': { category: 'csrf', route: '/profile/image/url', operation: 'profile.image_url_upload', ruleVersion: 'juice-shop-policy-v3' },
++  'PT-CSRF-004': { category: 'csrf', route: '/dataerasure', operation: 'privacy.erase_request', ruleVersion: 'juice-shop-policy-v3' },
++  'PT-SSRF-001': { category: 'ssrf', route: '/profile/image/url', operation: 'profile.image_url_fetch', ruleVersion: 'juice-shop-policy-v1' },
++  'PT-UPLOAD-001': { category: 'unsafe_file_upload', route: '/rest/memories', operation: 'memory.image_upload', ruleVersion: 'juice-shop-policy-v1' },
++  'PT-UPLOAD-002': { category: 'unsafe_file_upload', route: '/profile/image/file', operation: 'profile.image_file_upload', ruleVersion: 'juice-shop-policy-v1' },
++  'PT-UPLOAD-003': { category: 'unsafe_file_upload', route: '/file-upload', operation: 'legacy.upload_reject', ruleVersion: 'juice-shop-policy-v1' },
++  'PT-LOGIN-RATE-001': { category: 'login_abuse', route: '/rest/user/login', operation: 'auth.login_rate_limit', ruleVersion: 'juice-shop-policy-v1' },
++  'PT-UNSAFE-DESERIALIZATION-001': { category: 'unsafe_deserialization', route: '/file-upload', operation: 'deserialize.reject', ruleVersion: 'juice-shop-policy-v2' }
++} as const
++
++export async function reportPolicyDenial (findingId: keyof typeof events) {
++  const secret = process.env.PURPLE_TEAM_EVENT_SECRET
++  if (!secret || secret.length < 32) return false
++
++  const { category, route, operation, ruleVersion } = events[findingId]
++  const event = {
++    app_id: process.env.PURPLE_TEAM_APP_ID ?? 'juice-shop',
++    environment: process.env.PURPLE_TEAM_ENVIRONMENT ?? 'isolated-lab',
++    category,
++    route,
++    operation,
++    finding_id: findingId,
++    source_revision: process.env.PURPLE_TEAM_SOURCE_REVISION ?? 'unverified',
++    decision: 'deny',
++    rule_version: ruleVersion,
++    timestamp: new Date().toISOString()
++  }
++  const body = JSON.stringify(event)
++  const signature = createHmac('sha256', secret).update(body).digest('hex')
++
++  try {
++    const response = await fetch('http://detector:9000/app-event', {
++      method: 'POST',
++      headers: { 'Content-Type': 'application/json', 'X-Purple-Signature': signature },
++      body,
++      signal: AbortSignal.timeout(500)
++    })
++    return response.status === 204
++  } catch {
++    // The app's own policy denial must still complete if telemetry is unavailable.
++    return false
++  }
++}
+diff --git a/lib/requestOrigin.ts b/lib/requestOrigin.ts
+new file mode 100644
+index 0000000..f6330c6
+--- /dev/null
++++ b/lib/requestOrigin.ts
+@@ -0,0 +1,18 @@
++/*
++ * Copyright (c) 2014-2025 Bjoern Kimminich & the OWASP Juice Shop contributors.
++ * SPDX-License-Identifier: MIT
++ */
++
++import { type Request } from 'express'
++
++export function isSameOriginRequest (req: Pick<Request, 'get' | 'protocol'>) {
++  const source = req.get('origin') ?? req.get('referer')
++  const host = req.get('host')
++  if (!source || !host) return false
++
++  try {
++    return new URL(source).origin === new URL(req.protocol + '://' + host).origin
++  } catch {
++    return false
++  }
++}
+diff --git a/lib/uploadPolicy.ts b/lib/uploadPolicy.ts
+new file mode 100644
+index 0000000..c1e2b80
+--- /dev/null
++++ b/lib/uploadPolicy.ts
+@@ -0,0 +1,40 @@
++import type { Request } from 'express'
++import fileType from 'file-type'
++
++import { reportPolicyDenial } from './purpleTeamEvents'
++
++type UploadFinding = 'PT-UPLOAD-001' | 'PT-UPLOAD-002'
++type ScanResult = 'clean' | 'deny' | 'unavailable'
++
++export async function inspectSafeImage (req: Request, findingId: UploadFinding) {
++  const buffer = req.file?.buffer
++  let detected
++  try {
++    detected = buffer === undefined ? undefined : await fileType.fromBuffer(buffer)
++  } catch {
++    detected = undefined
++  }
++
++  if (buffer === undefined || detected === undefined || !['image/jpeg', 'image/png'].includes(detected.mime)) {
++    await reportPolicyDenial(findingId).catch(() => false)
++    return { ok: false as const, status: 415 as const }
++  }
++
++  const scanner = req.app.locals.uploadScanner as ((value: Buffer) => Promise<ScanResult>) | undefined
++  if (scanner === undefined) {
++    await reportPolicyDenial(findingId).catch(() => false)
++    return { ok: false as const, status: 503 as const }
++  }
++
++  let decision: ScanResult
++  try {
++    decision = await scanner(buffer)
++  } catch {
++    decision = 'unavailable'
++  }
++  if (decision !== 'clean') {
++    await reportPolicyDenial(findingId).catch(() => false)
++    return { ok: false as const, status: decision === 'deny' ? 422 as const : 503 as const }
++  }
++  return { ok: true as const, buffer, ext: detected.ext }
++}
+diff --git a/routes/basket.ts b/routes/basket.ts
+index 8e8989a..5f19d96 100644
+--- a/routes/basket.ts
++++ b/routes/basket.ts
+@@ -11,15 +11,21 @@ import * as challengeUtils from '../lib/challengeUtils'
+ import * as utils from '../lib/utils'
+ import * as security from '../lib/insecurity'
+ import { challenges } from '../data/datacache'
++import { reportPolicyDenial } from '../lib/purpleTeamEvents'
+ 
+ export function retrieveBasket () {
+   return (req: Request, res: Response, next: NextFunction) => {
+     const id = req.params.id
+     BasketModel.findOne({ where: { id }, include: [{ model: ProductModel, paranoid: false, as: 'Products' }] })
+-      .then((basket: BasketModel | null) => {
++      .then(async (basket: BasketModel | null) => {
++        const user = security.authenticatedUsers.from(req)
++        if (basket && user?.data.id !== basket.UserId) {
++          const gateBlocked = await reportPolicyDenial('PT-BAC-001')
++          res.status(403).json({ error: gateBlocked ? 'Policy gate blocked access' : 'Access denied' })
++          return
++        }
+         /* jshint eqeqeq:false */
+         challengeUtils.solveIf(challenges.basketAccessChallenge, () => {
+-          const user = security.authenticatedUsers.from(req)
+           return user && id && id !== 'undefined' && id !== 'null' && id !== 'NaN' && user.bid && user?.bid != parseInt(id, 10) // eslint-disable-line eqeqeq
+         })
+         if (((basket?.Products) != null) && basket.Products.length > 0) {
+diff --git a/routes/dataErasure.ts b/routes/dataErasure.ts
+index d666e11..c6395a6 100644
+--- a/routes/dataErasure.ts
++++ b/routes/dataErasure.ts
+@@ -12,6 +12,8 @@ import * as challengeUtils from '../lib/challengeUtils'
+ import { challenges } from '../data/datacache'
+ import * as security from '../lib/insecurity'
+ import { UserModel } from '../models/user'
++import { isSameOriginRequest } from '../lib/requestOrigin'
++import { reportPolicyDenial } from '../lib/purpleTeamEvents'
+ 
+ const router = express.Router()
+ 
+@@ -57,6 +59,11 @@ router.post('/', async (req: Request<Record<string, unknown>, Record<string, unk
+     next(new Error('Blocked illegal activity by ' + req.socket.remoteAddress))
+     return
+   }
++  if (!isSameOriginRequest(req)) {
++    await reportPolicyDenial('PT-CSRF-004').catch(() => false)
++    res.status(403).json({ error: 'Cross-origin request blocked' })
++    return
++  }
+ 
+   try {
+     await PrivacyRequestModel.create({
+diff --git a/routes/fileServer.ts b/routes/fileServer.ts
+index 5ee8a7f..107ebca 100644
+--- a/routes/fileServer.ts
++++ b/routes/fileServer.ts
+@@ -4,39 +4,84 @@
+  */
+ 
+ import path from 'node:path'
++import fs from 'node:fs'
+ import { type Request, type Response, type NextFunction } from 'express'
+ 
+ import * as utils from '../lib/utils'
+ import * as security from '../lib/insecurity'
+ import { challenges } from '../data/datacache'
+ import * as challengeUtils from '../lib/challengeUtils'
++import { reportPolicyDenial } from '../lib/purpleTeamEvents'
++
++export function resolvePublicFile (root: string, file: string) {
++  const publicRoot = path.resolve(root)
++  const resolved = path.resolve(publicRoot, file)
++  const relative = path.relative(publicRoot, resolved)
++  return !relative || relative === '..' || relative.startsWith(`..${path.sep}`) || path.isAbsolute(relative)
++    ? undefined
++    : resolved
++}
+ 
+ export function servePublicFiles () {
+-  return ({ params, query }: Request, res: Response, next: NextFunction) => {
++  return async ({ params }: Request, res: Response, next: NextFunction) => {
+     const file = params.file
+ 
+-    if (!file.includes('/')) {
+-      verify(file, res, next)
++    if (!file.includes('/') && !file.includes('\\')) {
++      await verify(file, res, next)
+     } else {
+-      res.status(403)
+-      next(new Error('File names cannot contain forward slashes!'))
++      await denyPath(res, next, file.includes('/') ? 'File names cannot contain forward slashes!' : 'File names cannot contain path separators!')
+     }
+   }
+ 
+-  function verify (file: string, res: Response, next: NextFunction) {
++  async function verify (file: string, res: Response, next: NextFunction) {
+     if (file && (endsWithAllowlistedFileType(file) || (file === 'incident-support.kdbx'))) {
+       file = security.cutOffPoisonNullByte(file)
+ 
++      const root = path.resolve('ftp')
++      const resolved = resolvePublicFile(root, file)
++      if (!resolved) {
++        await denyPath(res, next, 'File selection is outside the public directory!')
++        return
++      }
++
+       challengeUtils.solveIf(challenges.directoryListingChallenge, () => { return file.toLowerCase() === 'acquisitions.md' })
+       verifySuccessfulPoisonNullByteExploit(file)
+ 
+-      res.sendFile(path.resolve('ftp/', file))
++      let publicRoot: string
++      let actual = resolved
++      try {
++        publicRoot = await fs.promises.realpath(root)
++        try {
++          actual = await fs.promises.realpath(resolved)
++        } catch (error) {
++          if ((error as NodeJS.ErrnoException).code !== 'ENOENT') throw error
++        }
++      } catch (error) {
++        next(error as Error)
++        return
++      }
++      const canonical = resolvePublicFile(publicRoot, actual)
++      if (!canonical) {
++        await denyPath(res, next, 'File selection is outside the public directory!')
++        return
++      }
++      res.sendFile(canonical)
+     } else {
+       res.status(403)
+       next(new Error('Only .md and .pdf files are allowed!'))
+     }
+   }
+ 
++  async function denyPath (res: Response, next: NextFunction, message: string) {
++    if (await reportPolicyDenial('PT-PATH-TRAVERSAL-001')) {
++      res.status(403)
++      next(new Error('Policy gate blocked file access'))
++      return
++    }
++    res.status(403)
++    next(new Error(message))
++  }
++
+   function verifySuccessfulPoisonNullByteExploit (file: string) {
+     challengeUtils.solveIf(challenges.easterEggLevelOneChallenge, () => { return file.toLowerCase() === 'eastere.gg' })
+     challengeUtils.solveIf(challenges.forgottenDevBackupChallenge, () => { return file.toLowerCase() === 'package.json.bak' })
+diff --git a/routes/fileUpload.ts b/routes/fileUpload.ts
+index 7253fd3..c3d51c9 100644
+--- a/routes/fileUpload.ts
++++ b/routes/fileUpload.ts
+@@ -3,18 +3,17 @@
+  * SPDX-License-Identifier: MIT
+  */
+ 
+-import os from 'node:os'
+-import fs from 'node:fs'
+-import vm from 'node:vm'
+-import path from 'node:path'
+-import yaml from 'js-yaml'
+-import libxml from 'libxmljs2'
+-import unzipper from 'unzipper'
+ import { type NextFunction, type Request, type Response } from 'express'
+ 
+ import * as challengeUtils from '../lib/challengeUtils'
+ import { challenges } from '../data/datacache'
+ import * as utils from '../lib/utils'
++import { reportPolicyDenial } from '../lib/purpleTeamEvents'
++
++async function rejectSerializedUpload (res: Response) {
++  await reportPolicyDenial('PT-UNSAFE-DESERIALIZATION-001').catch(() => false)
++  return res.status(410).json({ error: 'B2B customer complaints via file upload have been deprecated for security reasons' })
++}
+ 
+ function ensureFileIsPassed ({ file }: Request, res: Response, next: NextFunction) {
+   if (file != null) {
+@@ -24,37 +23,12 @@ function ensureFileIsPassed ({ file }: Request, res: Response, next: NextFunctio
+   }
+ }
+ 
+-function handleZipFileUpload ({ file }: Request, res: Response, next: NextFunction) {
++async function handleZipFileUpload ({ file }: Request, res: Response, next: NextFunction) {
+   if (utils.endsWith(file?.originalname.toLowerCase(), '.zip')) {
+-    if (((file?.buffer) != null) && utils.isChallengeEnabled(challenges.fileWriteChallenge)) {
+-      const buffer = file.buffer
+-      const filename = file.originalname.toLowerCase()
+-      const tempFile = path.join(os.tmpdir(), filename)
+-      fs.open(tempFile, 'w', function (err, fd) {
+-        if (err != null) { next(err) }
+-        fs.write(fd, buffer, 0, buffer.length, null, function (err) {
+-          if (err != null) { next(err) }
+-          fs.close(fd, function () {
+-            fs.createReadStream(tempFile)
+-              .pipe(unzipper.Parse())
+-              .on('entry', function (entry: any) {
+-                const fileName = entry.path
+-                const absolutePath = path.resolve('uploads/complaints/' + fileName)
+-                challengeUtils.solveIf(challenges.fileWriteChallenge, () => { return absolutePath === path.resolve('ftp/legal.md') })
+-                if (absolutePath.includes(path.resolve('.'))) {
+-                  entry.pipe(fs.createWriteStream('uploads/complaints/' + fileName).on('error', function (err) { next(err) }))
+-                } else {
+-                  entry.autodrain()
+-                }
+-              }).on('error', function (err: unknown) { next(err) })
+-          })
+-        })
+-      })
+-    }
+-    res.status(204).end()
+-  } else {
+-    next()
++    await reportPolicyDenial('PT-UPLOAD-003').catch(() => false)
++    return res.status(415).json({ error: 'File type is not supported' })
+   }
++  return next()
+ }
+ 
+ function checkUploadSize ({ file }: Request, res: Response, next: NextFunction) {
+@@ -72,68 +46,16 @@ function checkFileType ({ file }: Request, res: Response, next: NextFunction) {
+   next()
+ }
+ 
+-function handleXmlUpload ({ file }: Request, res: Response, next: NextFunction) {
+-  if (utils.endsWith(file?.originalname.toLowerCase(), '.xml')) {
+-    challengeUtils.solveIf(challenges.deprecatedInterfaceChallenge, () => { return true })
+-    if (((file?.buffer) != null) && utils.isChallengeEnabled(challenges.deprecatedInterfaceChallenge)) { // XXE attacks in Docker/Heroku containers regularly cause "segfault" crashes
+-      const data = file.buffer.toString()
+-      try {
+-        const sandbox = { libxml, data }
+-        vm.createContext(sandbox)
+-        const xmlDoc = vm.runInContext('libxml.parseXml(data, { noblanks: true, noent: true, nocdata: true })', sandbox, { timeout: 2000 })
+-        const xmlString = xmlDoc.toString(false)
+-        challengeUtils.solveIf(challenges.xxeFileDisclosureChallenge, () => { return (utils.matchesEtcPasswdFile(xmlString) || utils.matchesSystemIniFile(xmlString)) })
+-        res.status(410)
+-        next(new Error('B2B customer complaints via file upload have been deprecated for security reasons: ' + utils.trunc(xmlString, 400) + ' (' + file.originalname + ')'))
+-      } catch (err: any) { // TODO: Remove any
+-        if (utils.contains(err.message, 'Script execution timed out')) {
+-          if (challengeUtils.notSolved(challenges.xxeDosChallenge)) {
+-            challengeUtils.solve(challenges.xxeDosChallenge)
+-          }
+-          res.status(503)
+-          next(new Error('Sorry, we are temporarily not available! Please try again later.'))
+-        } else {
+-          res.status(410)
+-          next(new Error('B2B customer complaints via file upload have been deprecated for security reasons: ' + err.message + ' (' + file.originalname + ')'))
+-        }
+-      }
+-    } else {
+-      res.status(410)
+-      next(new Error('B2B customer complaints via file upload have been deprecated for security reasons (' + file?.originalname + ')'))
+-    }
+-  }
+-  next()
++async function handleXmlUpload ({ file }: Request, res: Response, next: NextFunction) {
++  if (!utils.endsWith(file?.originalname.toLowerCase(), '.xml')) return next()
++  return rejectSerializedUpload(res)
+ }
+ 
+-function handleYamlUpload ({ file }: Request, res: Response, next: NextFunction) {
++async function handleYamlUpload ({ file }: Request, res: Response) {
+   if (utils.endsWith(file?.originalname.toLowerCase(), '.yml') || utils.endsWith(file?.originalname.toLowerCase(), '.yaml')) {
+-    challengeUtils.solveIf(challenges.deprecatedInterfaceChallenge, () => { return true })
+-    if (((file?.buffer) != null) && utils.isChallengeEnabled(challenges.deprecatedInterfaceChallenge)) {
+-      const data = file.buffer.toString()
+-      try {
+-        const sandbox = { yaml, data }
+-        vm.createContext(sandbox)
+-        const yamlString = vm.runInContext('JSON.stringify(yaml.load(data))', sandbox, { timeout: 2000 })
+-        res.status(410)
+-        next(new Error('B2B customer complaints via file upload have been deprecated for security reasons: ' + utils.trunc(yamlString, 400) + ' (' + file.originalname + ')'))
+-      } catch (err: any) { // TODO: Remove any
+-        if (utils.contains(err.message, 'Invalid string length') || utils.contains(err.message, 'Script execution timed out')) {
+-          if (challengeUtils.notSolved(challenges.yamlBombChallenge)) {
+-            challengeUtils.solve(challenges.yamlBombChallenge)
+-          }
+-          res.status(503)
+-          next(new Error('Sorry, we are temporarily not available! Please try again later.'))
+-        } else {
+-          res.status(410)
+-          next(new Error('B2B customer complaints via file upload have been deprecated for security reasons: ' + err.message + ' (' + file.originalname + ')'))
+-        }
+-      }
+-    } else {
+-      res.status(410)
+-      next(new Error('B2B customer complaints via file upload have been deprecated for security reasons (' + file?.originalname + ')'))
+-    }
++    return rejectSerializedUpload(res)
+   }
+-  res.status(204).end()
++  return res.status(204).end()
+ }
+ 
+ export {
+@@ -143,4 +65,4 @@ export {
+   checkFileType,
+   handleXmlUpload,
+   handleYamlUpload
+-}
++}
+\ No newline at end of file
+diff --git a/routes/memory.ts b/routes/memory.ts
+index b93b393..b7e0976 100644
+--- a/routes/memory.ts
++++ b/routes/memory.ts
+@@ -3,19 +3,35 @@
+  * SPDX-License-Identifier: MIT
+  */
+ 
++import fs from 'node:fs/promises'
++import path from 'node:path'
++import { randomUUID } from 'node:crypto'
+ import { type Request, type Response, type NextFunction } from 'express'
+ import { MemoryModel } from '../models/memory'
+ import { UserModel } from '../models/user'
++import { inspectSafeImage } from '../lib/uploadPolicy'
+ 
+ export function addMemory () {
+   return async (req: Request, res: Response, next: NextFunction) => {
+-    const record = {
+-      caption: req.body.caption,
+-      imagePath: 'assets/public/images/uploads/' + req.file?.filename,
+-      UserId: req.body.UserId
++    const image = await inspectSafeImage(req, 'PT-UPLOAD-001')
++    if (!image.ok) {
++      return res.status(image.status).json({ error: 'Memory image upload was rejected' })
++    }
++
++    const filename = randomUUID() + '.' + image.ext
++    const filePath = path.resolve('frontend/dist/frontend/assets/public/images/uploads', filename)
++    try {
++      await fs.writeFile(filePath, image.buffer, { flag: 'wx' })
++      const memory = await MemoryModel.create({
++        caption: req.body.caption,
++        imagePath: 'assets/public/images/uploads/' + filename,
++        UserId: req.body.UserId
++      })
++      return res.status(200).json({ status: 'success', data: memory })
++    } catch (error) {
++      await fs.unlink(filePath).catch(() => {})
++      next(error)
+     }
+-    const memory = await MemoryModel.create(record)
+-    res.status(200).json({ status: 'success', data: memory })
+   }
+ }
+ 
+diff --git a/routes/profileImageFileUpload.ts b/routes/profileImageFileUpload.ts
+index 6c8229a..992ad76 100644
+--- a/routes/profileImageFileUpload.ts
++++ b/routes/profileImageFileUpload.ts
+@@ -4,55 +4,46 @@
+  */
+ 
+ import fs from 'node:fs/promises'
++import path from 'node:path'
++import { randomUUID } from 'node:crypto'
+ import { type Request, type Response, type NextFunction } from 'express'
+-import fileType from 'file-type'
+ 
+-import logger from '../lib/logger'
+-import * as utils from '../lib/utils'
+ import { UserModel } from '../models/user'
+ import * as security from '../lib/insecurity'
++import { isSameOriginRequest } from '../lib/requestOrigin'
++import { reportPolicyDenial } from '../lib/purpleTeamEvents'
++import { inspectSafeImage } from '../lib/uploadPolicy'
+ 
+ export function profileImageFileUpload () {
+   return async (req: Request, res: Response, next: NextFunction) => {
+-    const file = req.file
+-    const buffer = file?.buffer
+-    if (buffer === undefined) {
+-      res.status(500)
+-      next(new Error('Illegal file type'))
+-      return
+-    }
+-    const uploadedFileType = await fileType.fromBuffer(buffer)
+-    if (uploadedFileType === undefined) {
+-      res.status(500)
+-      next(new Error('Illegal file type'))
+-      return
+-    }
+-    if (uploadedFileType === null || !utils.startsWith(uploadedFileType.mime, 'image')) {
+-      res.status(415)
+-      next(new Error(`Profile image upload does not accept this file type${uploadedFileType ? (': ' + uploadedFileType.mime) : '.'}`))
+-      return
+-    }
+     const loggedInUser = security.authenticatedUsers.get(req.cookies.token)
+     if (!loggedInUser) {
+       next(new Error('Blocked illegal activity by ' + req.socket.remoteAddress))
+       return
+     }
++    if (!isSameOriginRequest(req)) {
++      await reportPolicyDenial('PT-CSRF-002').catch(() => false)
++      return res.status(403).json({ error: 'Cross-origin request blocked' })
++    }
+ 
+-    const filePath = `frontend/dist/frontend/assets/public/images/uploads/${loggedInUser.data.id}.${uploadedFileType.ext}`
+-    try {
+-      await fs.writeFile(filePath, buffer)
+-    } catch (err) {
+-      logger.warn('Error writing file: ' + (err instanceof Error ? err.message : String(err)))
++    const image = await inspectSafeImage(req, 'PT-UPLOAD-002')
++    if (!image.ok) {
++      return res.status(image.status).json({ error: 'Profile image upload was rejected' })
+     }
+ 
++    const filename = loggedInUser.data.id + '-' + randomUUID() + '.' + image.ext
++    const filePath = path.resolve('frontend/dist/frontend/assets/public/images/uploads', filename)
+     try {
++      await fs.writeFile(filePath, image.buffer, { flag: 'wx' })
+       const user = await UserModel.findByPk(loggedInUser.data.id)
+-      if (user != null) {
+-        await user.update({ profileImage: `assets/public/images/uploads/${loggedInUser.data.id}.${uploadedFileType.ext}` })
+-      }
++      if (user === null) throw new Error('Profile owner no longer exists')
++      await user.update({ profileImage: 'assets/public/images/uploads/' + filename })
+     } catch (error) {
++      await fs.unlink(filePath).catch(() => {})
+       next(error)
++      return
+     }
++
+     res.location(process.env.BASE_PATH + '/profile')
+     res.redirect(process.env.BASE_PATH + '/profile')
+   }
+diff --git a/routes/profileImageUrlUpload.ts b/routes/profileImageUrlUpload.ts
+index 5d6e2fa..0686cd4 100644
+--- a/routes/profileImageUrlUpload.ts
++++ b/routes/profileImageUrlUpload.ts
+@@ -3,48 +3,59 @@
+  * SPDX-License-Identifier: MIT
+  */
+ 
+-import fs from 'node:fs'
+-import { Readable } from 'node:stream'
+-import { finished } from 'node:stream/promises'
++import fs from 'node:fs/promises'
++import path from 'node:path'
++import { randomUUID } from 'node:crypto'
+ import { type Request, type Response, type NextFunction } from 'express'
+ 
+ import * as security from '../lib/insecurity'
+ import { UserModel } from '../models/user'
+-import * as utils from '../lib/utils'
+-import logger from '../lib/logger'
++import { isSameOriginRequest } from '../lib/requestOrigin'
++import { reportPolicyDenial } from '../lib/purpleTeamEvents'
++import { approvedProfileImageUrl, fetchProfileImage } from '../lib/profileImageUrlPolicy'
+ 
+ export function profileImageUrlUpload () {
+   return async (req: Request, res: Response, next: NextFunction) => {
+     if (req.body.imageUrl !== undefined) {
+-      const url = req.body.imageUrl
+-      if (url.match(/(.)*solve\/challenges\/server-side(.)*/) !== null) req.app.locals.abused_ssrf_bug = true
+       const loggedInUser = security.authenticatedUsers.get(req.cookies.token)
+-      if (loggedInUser) {
+-        try {
+-          const response = await fetch(url)
+-          if (!response.ok || !response.body) {
+-            throw new Error('url returned a non-OK status code or an empty body')
+-          }
+-          const ext = ['jpg', 'jpeg', 'png', 'svg', 'gif'].includes(url.split('.').slice(-1)[0].toLowerCase()) ? url.split('.').slice(-1)[0].toLowerCase() : 'jpg'
+-          const fileStream = fs.createWriteStream(`frontend/dist/frontend/assets/public/images/uploads/${loggedInUser.data.id}.${ext}`, { flags: 'w' })
+-          await finished(Readable.fromWeb(response.body as any).pipe(fileStream))
+-          await UserModel.findByPk(loggedInUser.data.id).then(async (user: UserModel | null) => { return await user?.update({ profileImage: `/assets/public/images/uploads/${loggedInUser.data.id}.${ext}` }) }).catch((error: Error) => { next(error) })
+-        } catch (error) {
+-          try {
+-            const user = await UserModel.findByPk(loggedInUser.data.id)
+-            await user?.update({ profileImage: url })
+-            logger.warn(`Error retrieving user profile image: ${utils.getErrorMessage(error)}; using image link directly`)
+-          } catch (error) {
+-            next(error)
+-            return
+-          }
+-        }
+-      } else {
++      if (!loggedInUser) {
+         next(new Error('Blocked illegal activity by ' + req.socket.remoteAddress))
+         return
+       }
++      if (!isSameOriginRequest(req)) {
++        await reportPolicyDenial('PT-CSRF-003').catch(() => false)
++        return res.status(403).json({ error: 'Cross-origin request blocked' })
++      }
++
++      const url = approvedProfileImageUrl(req.body.imageUrl)
++      if (url === undefined) {
++        await reportPolicyDenial('PT-SSRF-001').catch(() => false)
++        return res.status(403).json({ error: 'Profile image destination is not permitted' })
++      }
++
++      let image
++      try {
++        const transport = (req.app.locals.profileImageTransport as typeof fetch | undefined) ?? fetch
++        image = await fetchProfileImage(url, transport)
++      } catch {
++        await reportPolicyDenial('PT-SSRF-001').catch(() => false)
++        return res.status(502).json({ error: 'Profile image could not be fetched' })
++      }
++
++      const filename = loggedInUser.data.id + '-' + randomUUID() + '.' + image.ext
++      const filePath = path.resolve('frontend/dist/frontend/assets/public/images/uploads', filename)
++      try {
++        await fs.writeFile(filePath, image.buffer, { flag: 'wx' })
++        const user = await UserModel.findByPk(loggedInUser.data.id)
++        if (user === null) throw new Error('Profile owner no longer exists')
++        await user.update({ profileImage: '/assets/public/images/uploads/' + filename })
++      } catch (error) {
++        await fs.unlink(filePath).catch(() => {})
++        next(error)
++        return
++      }
+     }
+     res.location(process.env.BASE_PATH + '/profile')
+     res.redirect(process.env.BASE_PATH + '/profile')
+   }
+-}
++}
+\ No newline at end of file
+diff --git a/routes/updateUserProfile.ts b/routes/updateUserProfile.ts
+index 8fd7d7c..9ae26fa 100644
+--- a/routes/updateUserProfile.ts
++++ b/routes/updateUserProfile.ts
+@@ -5,11 +5,11 @@
+ 
+ import { type Request, type Response, type NextFunction } from 'express'
+ 
+-import * as challengeUtils from '../lib/challengeUtils'
+-import { challenges } from '../data/datacache'
+ import * as security from '../lib/insecurity'
+ import { UserModel } from '../models/user'
+ import * as utils from '../lib/utils'
++import { reportPolicyDenial } from '../lib/purpleTeamEvents'
++import { isSameOriginRequest } from '../lib/requestOrigin'
+ 
+ export function updateUserProfile () {
+   return async (req: Request, res: Response, next: NextFunction) => {
+@@ -27,11 +27,10 @@ export function updateUserProfile () {
+         return
+       }
+ 
+-      challengeUtils.solveIf(challenges.csrfChallenge, () => {
+-        return ((req.headers.origin?.includes('://htmledit.squarefree.com')) ??
+-          (req.headers.referer?.includes('://htmledit.squarefree.com'))) &&
+-          req.body.username !== user.username
+-      })
++      if (!isSameOriginRequest(req)) {
++        await reportPolicyDenial('PT-CSRF-001').catch(() => false)
++        return res.status(403).json({ error: 'Cross-origin request blocked' })
++      }
+ 
+       const savedUser = await user.update({ username: req.body.username })
+       const userWithStatus = utils.queryResultToJson(savedUser)
+diff --git a/server.ts b/server.ts
+index c58efa5..cc3a897 100644
+--- a/server.ts
++++ b/server.ts
+@@ -30,6 +30,7 @@ import { IpFilter } from 'express-ipfilter'
+ import securityTxt from 'express-security.txt'
+ import { rateLimit } from 'express-rate-limit'
+ import { getStream } from 'file-stream-rotator'
++import { reportPolicyDenial } from './lib/purpleTeamEvents'
+ import type { Request, Response, NextFunction } from 'express'
+ 
+ import { sequelize } from './models'
+@@ -127,6 +128,11 @@ import { continueCode, continueCodeFindIt, continueCodeFixIt } from './routes/co
+ import { ensureFileIsPassed, handleZipFileUpload, checkUploadSize, checkFileType, handleXmlUpload, handleYamlUpload } from './routes/fileUpload'
+ 
+ const app = express()
++if (process.env.NODE_ENV === 'test') {
++  const testImage = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+/n9sAAAAASUVORK5CYII=', 'base64')
++  app.locals.uploadScanner = async () => 'clean'
++  app.locals.profileImageTransport = async () => new Response(Uint8Array.from(testImage), { status: 200, headers: { 'content-type': 'image/png' } })
++}
+ const server = new http.Server(app)
+ 
+ // errorhandler requires us from overwriting a string property on it's module which is a big no-no with esmodules :/
+@@ -186,6 +192,14 @@ restoreOverwrittenFilesWithOriginals().then(() => {
+   app.use(helmet.frameguard())
+   // app.use(helmet.xssFilter()); // = no protection from persisted XSS via RESTful API
+   app.disable('x-powered-by')
++  if (process.env.PURPLE_TEAM_SOURCE_REVISION) {
++    app.get('/__purple_revision', (_req: Request, res: Response) => {
++      res.json({
++        source_revision: process.env.PURPLE_TEAM_SOURCE_REVISION,
++        image_id: process.env.PURPLE_TEAM_APP_IMAGE_ID ?? null
++      })
++    })
++  }
+   app.use(featurePolicy({
+     features: {
+       payment: ["'self'"]
+@@ -304,7 +318,16 @@ restoreOverwrittenFilesWithOriginals().then(() => {
+   app.post('/file-upload', uploadToMemory.single('file'), ensureFileIsPassed, metrics.observeFileUploadMetricsMiddleware(), checkUploadSize, checkFileType, handleZipFileUpload, handleXmlUpload, handleYamlUpload)
+   app.post('/profile/image/file', uploadToMemory.single('file'), ensureFileIsPassed, metrics.observeFileUploadMetricsMiddleware(), profileImageFileUpload())
+   app.post('/profile/image/url', uploadToMemory.single('file'), profileImageUrlUpload())
+-  app.post('/rest/memories', uploadToDisk.single('image'), ensureFileIsPassed, security.appendUserId(), metrics.observeFileUploadMetricsMiddleware(), addMemory())
++  app.post('/rest/memories', uploadToMemory.single('image'), ensureFileIsPassed, security.appendUserId(), metrics.observeFileUploadMetricsMiddleware(), addMemory())
++  app.use(async (error: Error, req: Request, res: Response, next: NextFunction) => {
++    if (!(error instanceof multer.MulterError) || error.code !== 'LIMIT_FILE_SIZE') return next(error)
++    const findingId = req.path === '/rest/memories' ? 'PT-UPLOAD-001'
++      : req.path === '/profile/image/file' ? 'PT-UPLOAD-002'
++        : req.path === '/file-upload' ? 'PT-UPLOAD-003' : undefined
++    if (findingId === undefined) return next(error)
++    await reportPolicyDenial(findingId).catch(() => false)
++    return res.status(413).json({ error: 'Uploaded file exceeds the size limit' })
++  })
+ 
+   app.use(bodyParser.text({ type: '*/*' }))
+   app.use(function jsonParser (req: Request, res: Response, next: NextFunction) {
+@@ -334,11 +357,10 @@ restoreOverwrittenFilesWithOriginals().then(() => {
+ 
+   // vuln-code-snippet start resetPasswordMortyChallenge
+   /* Rate limiting */
+-  app.enable('trust proxy')
++  app.set('trust proxy', 1)
+   app.use('/rest/user/reset-password', rateLimit({
+     windowMs: 5 * 60 * 1000,
+-    max: 100,
+-    keyGenerator ({ headers, ip }: { headers: any, ip: any }) { return headers['X-Forwarded-For'] ?? ip } // vuln-code-snippet vuln-line resetPasswordMortyChallenge
++    max: 100
+   }))
+   // vuln-code-snippet end resetPasswordMortyChallenge
+ 
+@@ -586,7 +608,17 @@ restoreOverwrittenFilesWithOriginals().then(() => {
+   }
+ 
+   /* Custom Restful API */
+-  app.post('/rest/user/login', login())
++  app.post('/rest/user/login', rateLimit({
++    windowMs: 5 * 60 * 1000,
++    max: 20,
++    skipSuccessfulRequests: true,
++    standardHeaders: true,
++    legacyHeaders: false,
++    handler: async (_req, res) => {
++      await reportPolicyDenial('PT-LOGIN-RATE-001').catch(() => false)
++      return res.status(429).json({ error: 'Too many failed login attempts' })
++    }
++  }), login())
+   app.get('/rest/user/change-password', changePassword())
+   app.post('/rest/user/reset-password', resetPassword())
+   app.get('/rest/user/security-question', securityQuestion())
+@@ -674,31 +706,6 @@ restoreOverwrittenFilesWithOriginals().then(() => {
+ })
+ 
+ const uploadToMemory = multer({ storage: multer.memoryStorage(), limits: { fileSize: 200000 } })
+-const mimeTypeMap: any = {
+-  'image/png': 'png',
+-  'image/jpeg': 'jpg',
+-  'image/jpg': 'jpg'
+-}
+-const uploadToDisk = multer({
+-  storage: multer.diskStorage({
+-    destination: (req: Request, file: any, cb: any) => {
+-      const isValid = mimeTypeMap[file.mimetype]
+-      let error: Error | null = new Error('Invalid mime type')
+-      if (isValid) {
+-        error = null
+-      }
+-      cb(error, path.resolve('frontend/dist/frontend/assets/public/images/uploads/'))
+-    },
+-    filename: (req: Request, file: any, cb: any) => {
+-      const name = security.sanitizeFilename(file.originalname)
+-        .toLowerCase()
+-        .split(' ')
+-        .join('-')
+-      const ext = mimeTypeMap[file.mimetype]
+-      cb(null, name + '-' + Date.now() + '.' + ext)
+-    }
+-  })
+-})
+ 
+ const expectedModels = ['Address', 'Basket', 'BasketItem', 'Captcha', 'Card', 'Challenge', 'Complaint', 'Delivery', 'Feedback', 'ImageCaptcha', 'Memory', 'PrivacyRequestModel', 'Product', 'Quantity', 'Recycle', 'SecurityAnswer', 'SecurityQuestion', 'User', 'Wallet', 'Hint']
+ while (!expectedModels.every(model => Object.keys(sequelize.models).includes(model))) {
+diff --git a/test/api/fileUploadSpec.ts b/test/api/fileUploadSpec.ts
+index 3ca342f..30b5e8c 100644
+--- a/test/api/fileUploadSpec.ts
++++ b/test/api/fileUploadSpec.ts
+@@ -101,7 +101,7 @@ describe('/file-upload', () => {
+         body: form
+       })
+         .expect('status', 410)
+-        .expect('bodyContains', 'Detected an entity reference loop')
++        .expect('json', { error: 'B2B customer complaints via file upload have been deprecated for security reasons' })
+     })
+ 
+     it('POST file type XML with Quadratic Blowup attack', () => {
+@@ -156,27 +156,27 @@ describe('/file-upload', () => {
+ 
+     // @ts-expect-error FIXME form.getHeaders() is not found
+     return frisby.post(URL + '/file-upload', { headers: { 'Content-Type': form.getHeaders()['content-type'] }, body: form })
+-      .expect('status', 500)
++      .expect('status', 413)
+   })
+ 
+-  it('POST zip file with directory traversal payload', () => {
++  it('POST zip file with directory traversal payload is rejected', () => {
+     const file = path.resolve(__dirname, '../files/arbitraryFileWrite.zip')
+     const form = frisby.formData()
+     form.append('file', fs.createReadStream(file) as unknown as Blob) // casting to blob as the frisby types are wrong and wont accept the fileStream type
+ 
+     // @ts-expect-error FIXME form.getHeaders() is not found
+     return frisby.post(URL + '/file-upload', { headers: { 'Content-Type': form.getHeaders()['content-type'] }, body: form })
+-      .expect('status', 204)
++      .expect('status', 415)
+   })
+ 
+-  it('POST zip file with password protection', () => {
++  it('POST zip file with password-protected zip file is rejected', () => {
+     const file = path.resolve(__dirname, '../files/passwordProtected.zip')
+     const form = frisby.formData()
+     form.append('file', fs.createReadStream(file) as unknown as Blob) // casting to blob as the frisby types are wrong and wont accept the fileStream type
+ 
+     // @ts-expect-error FIXME form.getHeaders() is not found
+     return frisby.post(URL + '/file-upload', { headers: { 'Content-Type': form.getHeaders()['content-type'] }, body: form })
+-      .expect('status', 204)
++      .expect('status', 415)
+   })
+ 
+   xit('POST valid file with tampered content length', () => { // FIXME Fails on CI/CD pipeline
+diff --git a/test/api/memoryApiSpec.ts b/test/api/memoryApiSpec.ts
+index 1160b8b..54e2a90 100644
+--- a/test/api/memoryApiSpec.ts
++++ b/test/api/memoryApiSpec.ts
+@@ -74,7 +74,7 @@ describe('/rest/memories', () => {
+           },
+           body: form
+         })
+-          .expect('status', 500)
++          .expect('status', 415)
+       })
+   })
+ 
+diff --git a/test/api/profileImageUploadSpec.ts b/test/api/profileImageUploadSpec.ts
+index bdfc9bf..37549a1 100644
+--- a/test/api/profileImageUploadSpec.ts
++++ b/test/api/profileImageUploadSpec.ts
+@@ -30,6 +30,7 @@ describe('/profile/image/file', () => {
+         return frisby.post(`${URL}/profile/image/file`, {
+           headers: {
+             Cookie: `token=${jsonLogin.authentication.token}`,
++            Origin: 'http://localhost:3000',
+             // @ts-expect-error FIXME form.getHeaders() is not found
+             'Content-Type': form.getHeaders()['content-type']
+           },
+@@ -57,15 +58,16 @@ describe('/profile/image/file', () => {
+         return frisby.post(`${URL}/profile/image/file`, {
+           headers: {
+             Cookie: `token=${jsonLogin.authentication.token}`,
++            Origin: 'http://localhost:3000',
+             // @ts-expect-error FIXME form.getHeaders() is not found
+             'Content-Type': form.getHeaders()['content-type']
+           },
+           body: form
+         })
+           .expect('status', 415)
+-          .expect('header', 'content-type', /text\/html/)
+-          .expect('bodyContains', `<h1>${config.get<string>('application.name')} (Express`)
+-          .expect('bodyContains', 'Error: Profile image upload does not accept this file type')
++          .expect('header', 'content-type', /application\/json/)
++          .expect('json', { error: 'Profile image upload was rejected' })
++
+       })
+   })
+ 
+@@ -88,7 +90,7 @@ describe('/profile/image/file', () => {
+ describe('/profile/image/url', () => {
+   it('POST profile image URL valid for image available online', () => {
+     const form = frisby.formData()
+-    form.append('imageUrl', 'cataas.com/cat')
++    form.append('imageUrl', 'https://cataas.com/cat')
+ 
+     return frisby.post(`${REST_URL}/user/login`, {
+       headers: jsonHeader,
+@@ -102,6 +104,7 @@ describe('/profile/image/url', () => {
+         return frisby.post(`${URL}/profile/image/url`, {
+           headers: {
+             Cookie: `token=${jsonLogin.authentication.token}`,
++            Origin: 'http://localhost:3000',
+             // @ts-expect-error FIXME form.getHeaders() is not found
+             'Content-Type': form.getHeaders()['content-type']
+           },
+@@ -112,7 +115,7 @@ describe('/profile/image/url', () => {
+       })
+   })
+ 
+-  it('POST profile image URL redirects even for invalid image URL', () => {
++  it('POST profile image URL from a disallowed host is rejected', () => {
+     const form = frisby.formData()
+     form.append('imageUrl', 'https://notanimage.here/100/100')
+ 
+@@ -128,19 +131,20 @@ describe('/profile/image/url', () => {
+         return frisby.post(`${URL}/profile/image/url`, {
+           headers: {
+             Cookie: `token=${jsonLogin.authentication.token}`,
++            Origin: 'http://localhost:3000',
+             // @ts-expect-error FIXME form.getHeaders() is not found
+             'Content-Type': form.getHeaders()['content-type']
+           },
+           body: form,
+           redirect: 'manual'
+         })
+-          .expect('status', 302)
++          .expect('status', 403)
+       })
+   })
+ 
+   xit('POST profile image URL forbidden for anonymous user', () => { // FIXME runs into "socket hang up"
+     const form = frisby.formData()
+-    form.append('imageUrl', 'cataas.com/cat')
++    form.append('imageUrl', 'https://cataas.com/cat')
+ 
+     return frisby.post(`${URL}/profile/image/url`, {
+       // @ts-expect-error FIXME form.getHeaders() is not found
+diff --git a/test/server/fileServerSpec.ts b/test/server/fileServerSpec.ts
+index 8c80d52..5e7df9f 100644
+--- a/test/server/fileServerSpec.ts
++++ b/test/server/fileServerSpec.ts
+@@ -27,93 +27,93 @@ describe('fileServer', () => {
+     })
+   })
+ 
+-  it('should serve PDF files from folder /ftp', () => {
++  it('should serve PDF files from folder /ftp', async () => {
+     req.params.file = 'test.pdf'
+ 
+-    servePublicFiles()(req, res, next)
++    await servePublicFiles()(req, res, next)
+ 
+     expect(res.sendFile).to.have.been.calledWith(sinon.match(/ftp[/\\]test\.pdf/))
+   })
+ 
+-  it('should serve Markdown files from folder /ftp', () => {
++  it('should serve Markdown files from folder /ftp', async () => {
+     req.params.file = 'test.md'
+ 
+-    servePublicFiles()(req, res, next)
++    await servePublicFiles()(req, res, next)
+ 
+     expect(res.sendFile).to.have.been.calledWith(sinon.match(/ftp[/\\]test\.md/))
+   })
+ 
+-  it('should serve incident-support.kdbx files from folder /ftp', () => {
++  it('should serve incident-support.kdbx files from folder /ftp', async () => {
+     req.params.file = 'incident-support.kdbx'
+ 
+-    servePublicFiles()(req, res, next)
++    await servePublicFiles()(req, res, next)
+ 
+     expect(res.sendFile).to.have.been.calledWith(sinon.match(/ftp[/\\]incident-support\.kdbx/))
+   })
+ 
+-  it('should raise error for slashes in filename', () => {
++  it('should raise error for slashes in filename', async () => {
+     req.params.file = '../../../../nice.try'
+ 
+-    servePublicFiles()(req, res, next)
++    await servePublicFiles()(req, res, next)
+ 
+     expect(res.sendFile).to.have.not.been.calledWith(sinon.match.any)
+     expect(next).to.have.been.calledWith(sinon.match.instanceOf(Error))
+   })
+ 
+-  it('should raise error for disallowed file type', () => {
++  it('should raise error for disallowed file type', async () => {
+     req.params.file = 'nice.try'
+ 
+-    servePublicFiles()(req, res, next)
++    await servePublicFiles()(req, res, next)
+ 
+     expect(res.sendFile).to.have.not.been.calledWith(sinon.match.any)
+     expect(next).to.have.been.calledWith(sinon.match.instanceOf(Error))
+   })
+ 
+-  it('should solve "directoryListingChallenge" when requesting acquisitions.md', () => {
++  it('should solve "directoryListingChallenge" when requesting acquisitions.md', async () => {
+     challenges.directoryListingChallenge = { solved: false, save } as unknown as Challenge
+     req.params.file = 'acquisitions.md'
+ 
+-    servePublicFiles()(req, res, next)
++    await servePublicFiles()(req, res, next)
+ 
+     expect(res.sendFile).to.have.been.calledWith(sinon.match(/ftp[/\\]acquisitions\.md/))
+     expect(challenges.directoryListingChallenge.solved).to.equal(true)
+   })
+ 
+-  it('should solve "easterEggLevelOneChallenge" when requesting eastere.gg with Poison Null Byte attack', () => {
++  it('should solve "easterEggLevelOneChallenge" when requesting eastere.gg with Poison Null Byte attack', async () => {
+     challenges.easterEggLevelOneChallenge = { solved: false, save } as unknown as Challenge
+     req.params.file = 'eastere.gg%00.md'
+ 
+-    servePublicFiles()(req, res, next)
++    await servePublicFiles()(req, res, next)
+ 
+     expect(res.sendFile).to.have.been.calledWith(sinon.match(/ftp[/\\]eastere\.gg/))
+     expect(challenges.easterEggLevelOneChallenge.solved).to.equal(true)
+   })
+ 
+-  it('should solve "forgottenDevBackupChallenge" when requesting package.json.bak with Poison Null Byte attack', () => {
++  it('should solve "forgottenDevBackupChallenge" when requesting package.json.bak with Poison Null Byte attack', async () => {
+     challenges.forgottenDevBackupChallenge = { solved: false, save } as unknown as Challenge
+     req.params.file = 'package.json.bak%00.md'
+ 
+-    servePublicFiles()(req, res, next)
++    await servePublicFiles()(req, res, next)
+ 
+     expect(res.sendFile).to.have.been.calledWith(sinon.match(/ftp[/\\]package\.json\.bak/))
+     expect(challenges.forgottenDevBackupChallenge.solved).to.equal(true)
+   })
+ 
+-  it('should solve "forgottenBackupChallenge" when requesting coupons_2013.md.bak with Poison Null Byte attack', () => {
++  it('should solve "forgottenBackupChallenge" when requesting coupons_2013.md.bak with Poison Null Byte attack', async () => {
+     challenges.forgottenBackupChallenge = { solved: false, save } as unknown as Challenge
+     req.params.file = 'coupons_2013.md.bak%00.md'
+ 
+-    servePublicFiles()(req, res, next)
++    await servePublicFiles()(req, res, next)
+ 
+     expect(res.sendFile).to.have.been.calledWith(sinon.match(/ftp[/\\]coupons_2013\.md\.bak/))
+     expect(challenges.forgottenBackupChallenge.solved).to.equal(true)
+   })
+ 
+-  it('should solve "misplacedSignatureFileChallenge" when requesting suspicious_errors.yml with Poison Null Byte attack', () => {
++  it('should solve "misplacedSignatureFileChallenge" when requesting suspicious_errors.yml with Poison Null Byte attack', async () => {
+     challenges.misplacedSignatureFileChallenge = { solved: false, save } as unknown as Challenge
+     req.params.file = 'suspicious_errors.yml%00.md'
+ 
+-    servePublicFiles()(req, res, next)
++    await servePublicFiles()(req, res, next)
+ 
+     expect(res.sendFile).to.have.been.calledWith(sinon.match(/ftp[/\\]suspicious_errors\.yml/))
+     expect(challenges.misplacedSignatureFileChallenge.solved).to.equal(true)
+diff --git a/test/server/profileImageUrlPolicySpec.ts b/test/server/profileImageUrlPolicySpec.ts
+new file mode 100644
+index 0000000..b459917
+--- /dev/null
++++ b/test/server/profileImageUrlPolicySpec.ts
+@@ -0,0 +1,64 @@
++/*
++ * Copyright (c) 2014-2025 Bjoern Kimminich & the OWASP Juice Shop contributors.
++ * SPDX-License-Identifier: MIT
++ */
++
++import chai from 'chai'
++import { approvedProfileImageUrl, fetchProfileImage } from '../../lib/profileImageUrlPolicy'
++
++const expect = chai.expect
++const png = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+/n9sAAAAASUVORK5CYII=', 'base64')
++
++async function rejects (promise: Promise<unknown>) {
++  try {
++    await promise
++  } catch {
++    return
++  }
++  throw new Error('Expected the promise to reject')
++}
++
++describe('profileImageUrlPolicy', () => {
++  it('permits only HTTPS on the fixed image host before transport', async () => {
++    let calls = 0
++    const transport = (async () => {
++      calls++
++      return new Response(png)
++    }) as typeof fetch
++    expect(approvedProfileImageUrl('https://cataas.com/cats/image.png')).to.not.equal(undefined)
++    for (const value of [
++      'http://cataas.com/image.png',
++      'https://attacker.invalid/image.png',
++      'https://user@cataas.com/image.png',
++      'https://cataas.com:8443/image.png',
++      'http://127.0.0.1:3000/',
++      'file:///etc/passwd'
++    ]) {
++      await rejects(fetchProfileImage(new URL(value), transport))
++    }
++    expect(calls).to.equal(0)
++  })
++
++  it('uses manual redirects and a timeout, then sniffs image bytes', async () => {
++    let options: RequestInit | undefined
++    const transport = (async (_url: URL | RequestInfo, init?: RequestInit) => {
++      options = init
++      return new Response(png, { status: 200, headers: { 'content-type': 'text/plain' } })
++    }) as typeof fetch
++    const result = await fetchProfileImage(new URL('https://cataas.com/image.png'), transport)
++    expect(result.ext).to.equal('png')
++    expect(result.buffer).to.deep.equal(png)
++    expect(options?.redirect).to.equal('manual')
++    expect(options?.signal).to.be.instanceOf(AbortSignal)
++  })
++
++  it('rejects redirects, oversized bodies and non-image responses', async () => {
++    const redirected = (async () => new Response(null, { status: 302, headers: { location: 'http://127.0.0.1/' } })) as typeof fetch
++    const oversized = (async () => new Response(new Uint8Array(200001))) as typeof fetch
++    const text = (async () => new Response('not an image')) as typeof fetch
++    const url = new URL('https://cataas.com/image.png')
++    await rejects(fetchProfileImage(url, redirected))
++    await rejects(fetchProfileImage(url, oversized))
++    await rejects(fetchProfileImage(url, text))
++  })
++})
+\ No newline at end of file
+diff --git a/test/server/uploadPolicySpec.ts b/test/server/uploadPolicySpec.ts
+new file mode 100644
+index 0000000..26dfdec
+--- /dev/null
++++ b/test/server/uploadPolicySpec.ts
+@@ -0,0 +1,45 @@
++/*
++ * Copyright (c) 2014-2025 Bjoern Kimminich & the OWASP Juice Shop contributors.
++ * SPDX-License-Identifier: MIT
++ */
++
++import chai from 'chai'
++import type { Request } from 'express'
++import { inspectSafeImage } from '../../lib/uploadPolicy'
++
++const expect = chai.expect
++const png = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+/n9sAAAAASUVORK5CYII=', 'base64')
++
++function upload (scanner?: (buffer: Buffer) => Promise<'clean' | 'deny' | 'unavailable'>) {
++  return {
++    file: { buffer: png, mimetype: 'text/plain', originalname: 'spoofed.txt' },
++    app: { locals: scanner === undefined ? {} : { uploadScanner: scanner } }
++  } as unknown as Request
++}
++
++describe('uploadPolicy', () => {
++  it('accepts sniffed PNG bytes only after a clean scanner result', async () => {
++    const result = await inspectSafeImage(upload(async () => 'clean'), 'PT-UPLOAD-001')
++    expect(result).to.have.property('ext', 'png')
++    expect(result.ok).to.equal(true)
++  })
++
++  it('rejects spoofed content before invoking the scanner', async () => {
++    let calls = 0
++    const req = upload(async () => {
++      calls++
++      return 'clean'
++    })
++    req.file!.buffer = Buffer.from('not an image')
++    const result = await inspectSafeImage(req, 'PT-UPLOAD-001')
++    expect(result).to.deep.equal({ ok: false, status: 415 })
++    expect(calls).to.equal(0)
++  })
++
++  it('fails closed when the scanner denies, is unavailable, throws, or is missing', async () => {
++    expect(await inspectSafeImage(upload(async () => 'deny'), 'PT-UPLOAD-001')).to.deep.equal({ ok: false, status: 422 })
++    expect(await inspectSafeImage(upload(async () => 'unavailable'), 'PT-UPLOAD-001')).to.deep.equal({ ok: false, status: 503 })
++    expect(await inspectSafeImage(upload(async () => { throw new Error('offline') }), 'PT-UPLOAD-001')).to.deep.equal({ ok: false, status: 503 })
++    expect(await inspectSafeImage(upload(), 'PT-UPLOAD-001')).to.deep.equal({ ok: false, status: 503 })
++  })
++})

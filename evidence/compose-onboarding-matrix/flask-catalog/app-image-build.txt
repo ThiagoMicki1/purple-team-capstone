@@ -1,0 +1,49 @@
+$ docker build --label org.opencontainers.image.revision=643017db223be7fb140dcb7e62e6b86244a8ff90 --tag purple-team/local/flask-catalog:lab .
+
+[stderr]
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 202B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.13-slim
+#2 DONE 0.1s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 63B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 63B done
+#4 DONE 0.0s
+
+#5 [1/5] FROM docker.io/library/python:3.13-slim@sha256:e48f59cdba69a3cbd9ed2cf0f348d90d45a8d350d98134cf1070bc106ee9ed90
+#5 resolve docker.io/library/python:3.13-slim@sha256:e48f59cdba69a3cbd9ed2cf0f348d90d45a8d350d98134cf1070bc106ee9ed90 0.0s done
+#5 DONE 0.0s
+
+#6 [4/5] RUN pip install --no-cache-dir -r requirements.txt
+#6 CACHED
+
+#7 [2/5] WORKDIR /app
+#7 CACHED
+
+#8 [3/5] COPY requirements.txt ./
+#8 CACHED
+
+#9 [5/5] COPY app.py ./
+#9 CACHED
+
+#10 exporting to image
+#10 exporting layers done
+#10 exporting manifest sha256:0eecfb92d0095beac11ae5dba2ab3a931a670038d5779051e5f75e95a476e500 done
+#10 exporting config sha256:619c1ae1d9ba478e6e9cc97fb3fd256e2b16dc81a55f875260e3c5de6ea39975 done
+#10 exporting attestation manifest sha256:5419d831ce96a1ca38e7036cd96e67e292851a6b1b470521463ff7e5d2ab432a 0.0s done
+#10 exporting manifest list sha256:5664725f1babc96ea590323810a1ba7ccd372b30fffd709ad4fd13085c601391 0.0s done
+#10 naming to docker.io/purple-team/local/flask-catalog:lab done
+#10 unpacking to docker.io/purple-team/local/flask-catalog:lab done
+#10 DONE 0.1s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/y6qi11t90bwtwwocbhko1wd92
+
+[exit_code=0]

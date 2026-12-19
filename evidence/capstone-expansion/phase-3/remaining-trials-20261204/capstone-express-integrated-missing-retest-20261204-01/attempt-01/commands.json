@@ -1,0 +1,416 @@
+{
+  "commands": [
+    {
+      "argv": [
+        "docker",
+        "ps",
+        "-aq",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-integrated-missing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0539,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "network",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-integrated-missing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0536,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "volume",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-integrated-missing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0505,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "load",
+        "--input",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-integrated-missing-retest-20261204-01\\attempt-01\\candidate.oci.tar"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-integrated-missing-retest-20261204-01-u1aaasje",
+      "elapsed_seconds": 2.2853,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "Loaded image: purple-onboarding-express:release-81245882d012\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "inspect",
+        "--format",
+        "{{.Id}}",
+        "purple-onboarding-express:release-81245882d012"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-integrated-missing-retest-20261204-01-u1aaasje",
+      "elapsed_seconds": 0.1388,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-integrated-missing-retest-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-integrated-missing-retest-20261204-01\\attempt-01\\staging.compose.yaml",
+        "config",
+        "--format",
+        "json"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-integrated-missing-retest-20261204-01-u1aaasje",
+      "elapsed_seconds": 0.2275,
+      "exit_code": 0,
+      "output_retained": false,
+      "reason": "resolved Compose config contains ephemeral fixture secrets"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-integrated-missing-retest-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-integrated-missing-retest-20261204-01\\attempt-01\\staging.compose.yaml",
+        "config",
+        "--quiet"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-integrated-missing-retest-20261204-01-u1aaasje",
+      "elapsed_seconds": 0.1455,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-integrated-missing-retest-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-integrated-missing-retest-20261204-01\\attempt-01\\staging.compose.yaml",
+        "ps",
+        "-q"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-integrated-missing-retest-20261204-01-u1aaasje",
+      "elapsed_seconds": 0.1387,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-integrated-missing-retest-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-integrated-missing-retest-20261204-01\\attempt-01\\staging.compose.yaml",
+        "up",
+        "-d",
+        "--wait",
+        "app"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-integrated-missing-retest-20261204-01-u1aaasje",
+      "elapsed_seconds": 2.9257,
+      "exit_code": 0,
+      "stderr_tail": " Network capstone-express-integrated-missing-retest-20261204-01_staging Creating \n Network capstone-express-integrated-missing-retest-20261204-01_staging Creating \n Network capstone-express-integrated-missing-retest-20261204-01_staging Created \n Network capstone-express-integrated-missing-retest-20261204-01_staging Created \n Container capstone-express-integrated-missing-retest-20261204-01-app-1 Creating \n Container capstone-express-integrated-missing-retest-20261204-01-app-1 Created \n Container capstone-express-integrated-missing-retest-20261204-01-app-1 Starting \n Container capstone-express-integrated-missing-retest-20261204-01-app-1 Started \n Container capstone-express-integrated-missing-retest-20261204-01-app-1 Waiting \n Container capstone-express-integrated-missing-retest-20261204-01-app-1 Healthy \n",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-integrated-missing-retest-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-integrated-missing-retest-20261204-01\\attempt-01\\staging.compose.yaml",
+        "ps",
+        "-q",
+        "app"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-integrated-missing-retest-20261204-01-u1aaasje",
+      "elapsed_seconds": 0.1487,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "eb69da52e04b691157b382901dd61b40832a837b8f1ae666ae30a66cf1711015\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "container",
+        "inspect",
+        "--format",
+        "{{.Image}}",
+        "eb69da52e04b691157b382901dd61b40832a837b8f1ae666ae30a66cf1711015"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-integrated-missing-retest-20261204-01-u1aaasje",
+      "elapsed_seconds": 0.0523,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-integrated-missing-retest-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-integrated-missing-retest-20261204-01\\attempt-01\\staging.compose.yaml",
+        "exec",
+        "-T",
+        "app",
+        "node",
+        "-e",
+        "fetch('http://127.0.0.1:3000/health').then(async r => { if (!r.ok || !(await r.json()).ready) process.exit(1); }).catch(() => process.exit(1))"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-integrated-missing-retest-20261204-01-u1aaasje",
+      "elapsed_seconds": 0.2685,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-integrated-missing-retest-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-integrated-missing-retest-20261204-01\\attempt-01\\staging.compose.yaml",
+        "run",
+        "--rm",
+        "-T",
+        "--no-deps",
+        "defensive"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-integrated-missing-retest-20261204-01-u1aaasje",
+      "elapsed_seconds": 0.7435,
+      "exit_code": 0,
+      "stderr_tail": " Container capstone-express-integrated-missing-retest-20261204-01-defensive-run-f6a92215e9f5 Creating \n Container capstone-express-integrated-missing-retest-20261204-01-defensive-run-f6a92215e9f5 Created \n",
+      "stdout_tail": "TAP version 13\n# Subtest: health response omits the framework identification header\nok 1 - health response omits the framework identification header\n  ---\n  duration_ms: 61.567616\n  type: 'test'\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 1\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 238.661265\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "ps",
+        "-aq",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-integrated-missing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0559,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "eb69da52e04b\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "network",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-integrated-missing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0536,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "9f7a052e0ca8\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "volume",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-integrated-missing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0638,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "ps",
+        "-aq",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-integrated-missing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0582,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "eb69da52e04b\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "network",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-integrated-missing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0498,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "9f7a052e0ca8\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "volume",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-integrated-missing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0505,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "-p",
+        "capstone-express-integrated-missing-retest-20261204-01",
+        "-f",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-integrated-missing-retest-20261204-01\\attempt-01\\staging.compose.yaml",
+        "down",
+        "--volumes",
+        "--remove-orphans"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-express-integrated-missing-retest-20261204-01-u1aaasje",
+      "elapsed_seconds": 3.5658,
+      "exit_code": 0,
+      "stderr_tail": " Container capstone-express-integrated-missing-retest-20261204-01-app-1 Stopping \n Container capstone-express-integrated-missing-retest-20261204-01-app-1 Stopped \n Container capstone-express-integrated-missing-retest-20261204-01-app-1 Removing \n Container capstone-express-integrated-missing-retest-20261204-01-app-1 Removed \n Network capstone-express-integrated-missing-retest-20261204-01_staging Removing \n Network capstone-express-integrated-missing-retest-20261204-01_staging Removed \n",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "inspect",
+        "--format",
+        "{{.Id}}",
+        "purple-onboarding-express:release-81245882d012"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.067,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "rm",
+        "purple-onboarding-express:release-81245882d012"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.1756,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "Untagged: purple-onboarding-express:release-81245882d012\nDeleted: sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "inspect",
+        "--format",
+        "{{.Id}}",
+        "purple-onboarding-express:release-81245882d012"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0888,
+      "exit_code": 1,
+      "stderr_tail": "Error response from daemon: No such image: purple-onboarding-express:release-81245882d012\n",
+      "stdout_tail": "\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "ps",
+        "-aq",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-integrated-missing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0853,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "network",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-integrated-missing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0813,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "volume",
+        "ls",
+        "-q",
+        "--filter",
+        "label=com.docker.compose.project=capstone-express-integrated-missing-retest-20261204-01"
+      ],
+      "cwd": "C:\\Users\\Thiago Micki\\School\\Capstone",
+      "elapsed_seconds": 0.0802,
+      "exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": ""
+    }
+  ],
+  "schema_version": "capstone-trial-command-log/v1",
+  "secrets_redacted": true
+}

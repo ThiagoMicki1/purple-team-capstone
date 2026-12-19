@@ -1,0 +1,26 @@
+{
+  "schema_version": "secure-ci-hosted-ci-merge/v1",
+  "repository": "ThiagoMicki1/capstone-secure-ci-integration-20261204",
+  "pull_request": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/pull/1",
+  "pr_number": 1,
+  "source_head": "3e5fb8af2c97e35bb7f12dd7c2a895e651cf51be",
+  "premerge_base": "0c51743fb6453f04ef7066e1123588d004181d6c",
+  "fresh_pr_run_id": 47299211521,
+  "fresh_pr_run_url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47299211521",
+  "fresh_pr_run_head": "3e5fb8af2c97e35bb7f12dd7c2a895e651cf51be",
+  "fresh_pr_run_conclusion": "success",
+  "files": [
+    ".github/workflows/security-ci.yml",
+    ".github/workflows/security-release.yml",
+    "ci/compose.ci.yaml",
+    "ci/secure_release.py",
+    "ci/security_ci.py",
+    "ci/security-policy.json",
+    "ci/semgrep.yml"
+  ],
+  "merge_commit": "8fcf49c06517ae4632693abf2a64460fa8197344",
+  "main_revision": "8fcf49c06517ae4632693abf2a64460fa8197344",
+  "merged_at": "2026-12-04T08:38:52Z",
+  "trusted_release_workflow_available_on_main": true,
+  "result": "passed"
+}

@@ -1,0 +1,7 @@
+{
+  "finding_id": "DVWA-XSS-001",
+  "review_sha256": "70da6da98fc196fe3f5e986c9ef97af8f08dbf6d7bd76863a6ea0c0b444374fa",
+  "patch_sha256": "c358872bfde137c547b6adaa18b044dbca998e1940139e39499def0091db21fc",
+  "recorder_approval": "Owner approved the local XSS recorder with a simulated decision",
+  "fix_approval": "Owner approved the XSS patch in a separate local DVWA checkout"
+}

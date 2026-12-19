@@ -1,0 +1,17 @@
+{
+  "schema_version": "capstone-missing-retest-gate-verification/v1",
+  "status": "passed",
+  "expected": "hold before scan and preserve open finding when no independent PT-BAC-001 retest is supplied",
+  "actual_output": "{\"reason\": \"an independent PT-BAC-001 retest is required for closure\", \"result\": \"failed\"}",
+  "exit_code": 1,
+  "state_before_sha256": "6a691cdb3f25728e030a5af43a0ea4cea2a95ac5a081dff019f466a710a57971",
+  "state_after_sha256": "6a691cdb3f25728e030a5af43a0ea4cea2a95ac5a081dff019f466a710a57971",
+  "finding_status_after": "open",
+  "state_unchanged": true,
+  "scan_created": false,
+  "closure_created": false,
+  "started_at_utc": "2026-12-04T21:34:08.1095901+00:00",
+  "finished_at_utc": "2026-12-04T21:34:08.2183124+00:00",
+  "process_wall_seconds": 0.109,
+  "passed": true
+}

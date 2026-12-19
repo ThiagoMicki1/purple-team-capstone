@@ -1,0 +1,44 @@
+[
+  {
+    "name": "compile",
+    "command": "python -B -m py_compile scripts/assess_compose.py tests/test_assess_compose.py",
+    "expected": "exit 0",
+    "actual": "exit 0",
+    "evidence": "command-logs/compile.txt"
+  },
+  {
+    "name": "unit-tests",
+    "command": "python -B -m unittest -v tests/test_assess_compose.py",
+    "expected": "4 tests pass",
+    "actual": "exit 0; 4 tests pass",
+    "evidence": "command-logs/unit-tests.txt"
+  },
+  {
+    "name": "semgrep-validation",
+    "command": "semgrep scan --validate --config scripts/security_assessment_rules.yml --disable-version-check",
+    "expected": "4 local rules validate",
+    "actual": "exit 0; Configuration is valid - found 0 configuration error(s), and 4 rule(s).\r\n",
+    "evidence": "command-logs/semgrep-validation.txt"
+  },
+  {
+    "name": "express-assessment",
+    "command": "python -B scripts/assess_compose.py express --output evidence/defensive-assessment-phase1-20261125/express-assessment-release.json",
+    "expected": "schema v2, source/config unchanged, report redacted",
+    "actual": "exit 0; {\"app\": \"express\", \"report\": \"evidence/defensive-assessment-phase1-20261125/express-assessment-release.json\", \"result_counts\": {\"confirmed_finding\": 0, \"not_run\": 4, \"scanner_candidate\": 1, \"successful_check\": 9}, \"source_and_traffic_configuration_unchanged\": true}\r\n",
+    "evidence": "command-logs/express-assessment.txt"
+  },
+  {
+    "name": "django-assessment",
+    "command": "python -B scripts/assess_compose.py django --output evidence/defensive-assessment-phase1-20261125/django-assessment-release.json",
+    "expected": "schema v2, source/config unchanged, report redacted",
+    "actual": "exit 0; {\"app\": \"django\", \"report\": \"evidence/defensive-assessment-phase1-20261125/django-assessment-release.json\", \"result_counts\": {\"confirmed_finding\": 0, \"not_run\": 4, \"scanner_candidate\": 3, \"successful_check\": 7}, \"source_and_traffic_configuration_unchanged\": true}\r\n",
+    "evidence": "command-logs/django-assessment.txt"
+  },
+  {
+    "name": "report-validation",
+    "command": "python -B evidence/defensive-assessment-phase1-20261125/validate_final_reports.py",
+    "expected": "reports bind revisions/images, redact values, and temporary resources are absent",
+    "actual": "exit 0; {\"reports\": {\"django\": {\"counts\": {\"confirmed_finding\": 0, \"not_run\": 4, \"scanner_candidate\": 3, \"successful_check\": 7}, \"sha256\": \"c8fd1ce70aa26efda6467625be72638e052837a8a8d299186c92a7d75fef47f5\"}, \"express\": {\"counts\": {\"confirmed_finding\": 0, \"not_run\": 4, \"scanner_candidate\": 1, \"successful_check\": 9}, \"sha256\": \"126ebc2432bc936d7e249455e2152683633015de1267abc024a6c1b1d1c9e94b\"}}, \"validation\": \"PASS\"}\r\n",
+    "evidence": "command-logs/report-validation.txt; report-validation.json"
+  }
+]

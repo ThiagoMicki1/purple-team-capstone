@@ -1,0 +1,15 @@
+{
+    "result":  "passed",
+    "temporary_assessment_images":  [
+
+                                    ],
+    "temporary_assessment_containers":  [
+
+                                        ],
+    "pinned_candidate":  {
+                             "reference":  "purple-onboarding-express:phase2-assessment-reviewed-20261125",
+                             "expected_id":  "sha256:b198262b406b1613ac60b6d8e0e518dd39f437521f8648e5414951ec2bdc90b1",
+                             "actual_id":  "sha256:b198262b406b1613ac60b6d8e0e518dd39f437521f8648e5414951ec2bdc90b1",
+                             "identity_matches":  true
+                         }
+}

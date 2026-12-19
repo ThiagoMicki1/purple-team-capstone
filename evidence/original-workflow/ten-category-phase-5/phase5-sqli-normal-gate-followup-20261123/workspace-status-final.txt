@@ -1,0 +1,47 @@
+ M .github/workflows/defensive-checks.yml
+ M README.md
+ M lab/Detector.Dockerfile
+ M lab/Detector.Dockerfile.dockerignore
+ M lab/checks/checks.py
+ M lab/protection/demo.py
+?? docs/compose-onboarding.md
+?? docs/original-workflow-gates.md
+?? docs/original-workflow-ids.md
+?? docs/original-workflow-onboarding.md
+?? docs/original-workflow-plan.md
+?? docs/original-workflow-progress.md
+?? docs/original-workflow-runbook.md
+?? docs/phase-4-live-ids-handoff.md
+?? docs/sqli-dataset-maintainer-request-draft.md
+?? docs/sqli-nm-aist-maintainer-request-draft.md
+?? docs/ten-category-clean-run.md
+?? docs/ten-category-coverage-matrix.md
+?? docs/ten-category-defense-plan.md
+?? evidence/compose-onboarding-matrix/
+?? evidence/original-workflow/
+?? lab/checks/__pycache__/
+?? lab/checks/phase2_checks.py
+?? lab/checks/phase4_checks.py
+?? lab/checks/phase5_sqli_search_regression.py
+?? lab/checks/process_adapter.py
+?? lab/checks/process_adapter_worker.py
+?? lab/compose.gate.yaml
+?? lab/compose.ids.yaml
+?? lab/compose.isolated.yaml
+?? lab/compose.phase2.yaml
+?? lab/compose.phase3.yaml
+?? lab/compose.phase4.yaml
+?? lab/gate/
+?? lab/nginx.ids.conf
+?? lab/onboarding.env
+?? lab/phase4/
+?? lab/protection/__pycache__/
+?? lab/protection/gate.py
+?? lab/protection/ids.py
+?? lab/protection/runtime.py
+?? lab/protection/sqli_router_runtime.py
+?? lab/protection/verify_ids.py
+?? scripts/__pycache__/
+?? scripts/onboard_compose.py
+?? scripts/verify_gate.ps1
+?? tests/

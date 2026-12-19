@@ -1,0 +1,41 @@
+{
+  "candidate_counts_by_family": {
+    "boolean_blind": 9370,
+    "error_based": 2970,
+    "inline_query": 30,
+    "union_query": 7200
+  },
+  "eligible_counts_after_overlap_exclusions": {
+    "boolean_blind": 9370,
+    "error_based": 2970,
+    "inline_query": 30,
+    "union_query": 6927
+  },
+  "failure": "Insufficient distinct reviewed rows for time_blind: 0/24",
+  "overlap_exclusions": {
+    "mendeley_or_synthetic_dev_near": 273
+  },
+  "raw_values_serialized": false,
+  "scoring_performed": false,
+  "selected_counts_at_failure": {
+    "boolean_blind": 24,
+    "error_based": 24,
+    "inline_query": 24
+  },
+  "source_archive_sha256": "34423fb54bd77e6f5180c28d69a607f8c92eba1d04bab8915b0715c7dae944b2",
+  "status": "BLOCKED_BEFORE_SCORING",
+  "superviz_development_overlap_audit": {
+    "archive_md5": "9fd0668bd5c229b1e63771d9d50972bd",
+    "archive_sha256": "9f19d1bb675a81d3baacc66f7d783c00f626cd5ad2297b049cfefe93ce2a6cc5",
+    "exact_match_count": 0,
+    "held_out_AdventureWorks_member_opened": false,
+    "near_match_count": 0,
+    "raw_values_serialized": false,
+    "rows_scanned": 19525431,
+    "training_and_calibration_domain_members_scanned": [
+      "superviz26-full/OHR.csv",
+      "superviz26-full/OurAirports.csv",
+      "superviz26-full/sakila.csv"
+    ]
+  }
+}

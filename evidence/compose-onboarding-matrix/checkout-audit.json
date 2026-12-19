@@ -1,0 +1,128 @@
+{
+  "all_passed": true,
+  "checkouts": [
+    {
+      "app": "nextjs-catalog",
+      "branch": "purple-team/local-onboarding",
+      "configured_remotes": [],
+      "git_root": "C:\\Users\\Thiago Micki\\School\\Purple Team Test Apps\\nextjs-catalog",
+      "local_commit_files": [
+        "lab/compose.purple-team.yaml"
+      ],
+      "normal_compose_unchanged": true,
+      "revision": "f4b53ea81ef654f14266ea6e567e309f25cd297c",
+      "tracked_worktree_clean": true,
+      "uncommitted_files": [
+        "?? .github/workflows/purple-team-compose.yml",
+        "?? .purple-team/compose.json",
+        "?? .purple-team/lab.env",
+        "?? .purple-team/nginx.conf",
+        "?? .purple-team/onboard.py",
+        "?? .purple-team/onboarding.json"
+      ]
+    },
+    {
+      "app": "fastapi-catalog",
+      "branch": "purple-team/local-onboarding",
+      "configured_remotes": [],
+      "git_root": "C:\\Users\\Thiago Micki\\School\\Purple Team Test Apps\\fastapi-catalog",
+      "local_commit_files": [
+        "lab/compose.purple-team.yaml"
+      ],
+      "normal_compose_unchanged": true,
+      "revision": "71230d7f2a32e420a2f075b8d715b43175e49ccd",
+      "tracked_worktree_clean": true,
+      "uncommitted_files": [
+        "?? .github/workflows/purple-team-compose.yml",
+        "?? .purple-team/compose.json",
+        "?? .purple-team/lab.env",
+        "?? .purple-team/nginx.conf",
+        "?? .purple-team/onboard.py",
+        "?? .purple-team/onboarding.json"
+      ]
+    },
+    {
+      "app": "flask-catalog",
+      "branch": "purple-team/local-onboarding",
+      "configured_remotes": [],
+      "git_root": "C:\\Users\\Thiago Micki\\School\\Purple Team Test Apps\\flask-catalog",
+      "local_commit_files": [
+        "lab/compose.purple-team.yaml"
+      ],
+      "normal_compose_unchanged": true,
+      "revision": "643017db223be7fb140dcb7e62e6b86244a8ff90",
+      "tracked_worktree_clean": true,
+      "uncommitted_files": [
+        "?? .github/workflows/purple-team-compose.yml",
+        "?? .purple-team/compose.json",
+        "?? .purple-team/lab.env",
+        "?? .purple-team/nginx.conf",
+        "?? .purple-team/onboard.py",
+        "?? .purple-team/onboarding.json"
+      ]
+    },
+    {
+      "app": "aspnet-catalog",
+      "branch": "purple-team/local-onboarding",
+      "configured_remotes": [],
+      "git_root": "C:\\Users\\Thiago Micki\\School\\Purple Team Test Apps\\aspnet-catalog",
+      "local_commit_files": [
+        "lab/compose.purple-team.yaml"
+      ],
+      "normal_compose_unchanged": true,
+      "revision": "cd9c3f3c675c9faa73767efa539846a190460fee",
+      "tracked_worktree_clean": true,
+      "uncommitted_files": [
+        "?? .github/workflows/purple-team-compose.yml",
+        "?? .purple-team/compose.json",
+        "?? .purple-team/lab.env",
+        "?? .purple-team/nginx.conf",
+        "?? .purple-team/onboard.py",
+        "?? .purple-team/onboarding.json"
+      ]
+    },
+    {
+      "app": "springboot-catalog",
+      "branch": "purple-team/local-onboarding",
+      "configured_remotes": [],
+      "git_root": "C:\\Users\\Thiago Micki\\School\\Purple Team Test Apps\\springboot-catalog",
+      "local_commit_files": [
+        "lab/compose.purple-team.yaml"
+      ],
+      "normal_compose_unchanged": true,
+      "revision": "1b0fa76132a48c2ecbfb3d29b17d07f5c712e249",
+      "tracked_worktree_clean": true,
+      "uncommitted_files": [
+        "?? .github/workflows/purple-team-compose.yml",
+        "?? .purple-team/compose.json",
+        "?? .purple-team/lab.env",
+        "?? .purple-team/nginx.conf",
+        "?? .purple-team/onboard.py",
+        "?? .purple-team/onboarding.json"
+      ]
+    },
+    {
+      "app": "wordpress-catalog",
+      "branch": "purple-team/local-onboarding",
+      "configured_remotes": [],
+      "git_root": "C:\\Users\\Thiago Micki\\School\\Purple Team Test Apps\\wordpress-catalog",
+      "local_commit_files": [
+        "lab/Dockerfile.seed",
+        "lab/compose.purple-team.yaml",
+        "lab/seed-before-web.sh"
+      ],
+      "normal_compose_unchanged": true,
+      "revision": "f582a134ca79ddf9c49c37f05bdf7f2f3a7b0472",
+      "tracked_worktree_clean": true,
+      "uncommitted_files": [
+        "?? .github/workflows/purple-team-compose.yml",
+        "?? .purple-team/compose.json",
+        "?? .purple-team/lab.env",
+        "?? .purple-team/nginx.conf",
+        "?? .purple-team/onboard.py",
+        "?? .purple-team/onboarding.json"
+      ]
+    }
+  ],
+  "count": 6
+}

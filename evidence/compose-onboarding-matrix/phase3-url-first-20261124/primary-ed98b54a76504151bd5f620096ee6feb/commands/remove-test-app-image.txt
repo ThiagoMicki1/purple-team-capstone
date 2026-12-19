@@ -1,0 +1,9 @@
+docker : Error response from daemon: No such image: 
+purple-team/url-first-reference:phase3-ed98b54a76504151bd5f620096ee6feb
+At C:\Users\Thiago 
+Micki\School\Capstone\evidence\compose-onboarding-matrix\phase3-url-first-20261124\run_url_first_lab.ps1:107 char:51
++ ... mand 'remove-test-app-image' { docker image rm --force $image } -Allo ...
++                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Error response ...d5f620096ee6feb:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

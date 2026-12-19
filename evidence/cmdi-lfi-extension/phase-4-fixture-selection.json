@@ -1,0 +1,21 @@
+{
+  "fixtures": {
+    "benign": {
+      "expected_family": "benign",
+      "input_sha256": "0001c299f5715f97c3cf9e6d435d3c78d0840c1bbec14f41c14855da77615056"
+    },
+    "os_command_injection": {
+      "expected_family": "os_command_injection",
+      "input_sha256": "0735c7eb2447efa0025679c100002e259e2dd2c26b54e644303a02a3a9766f16"
+    },
+    "path_traversal": {
+      "expected_family": "path_traversal",
+      "input_sha256": "007f3b439a97722c23a5b18edf98816d4365a77910507b048c6405b6e829f765"
+    }
+  },
+  "model_version": "cmdi-lfi-v2-b85d4c2e277d6ec3",
+  "private_fixture_file_sha256": "bd723c02ff91c3108e3305b6a35ce7a2413716c1efe5f701e44301d16fe1c49f",
+  "private_fixture_path": "CapstoneCmdiLfiExtension/gate-fixtures/phase4-predeclared/inputs.json",
+  "selection": "lowest SHA-256 of the model-visible request projection among family-only positives and benign rows",
+  "source": "named validation export"
+}

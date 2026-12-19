@@ -1,0 +1,82 @@
+Juice Shop gate retirement from hosted evidence — Phase 3 preflight
+Date: 2026-11-18 local / 2026-11-19 UTC hosted run
+
+Scope and roots
+  Capstone root: C:\Users\Thiago Micki\School\Capstone
+  Capstone revision: 585a853dff45c21475fa375bf0bd27b6026ac834
+  Juice Shop root: C:\Users\Thiago Micki\School\Juice Shop Purple Team
+  Juice Shop origin: https://github.com/ThiagoMicki1/juice-shop-purple-team.git
+  Juice Shop checkout: b27525b911b8bbf9f7b83131149197e2461d2964
+  Commands: git rev-parse --show-toplevel; git rev-parse HEAD; git remote get-url origin; git status --short
+Actual: roots and origin matched; app worktree was clean before the local workflow patch. No app source or normal compose.yaml changed.
+  gh pr view 1 --repo ThiagoMicki1/juice-shop-purple-team --json number,state,isDraft,headRefName,headRefOid,baseRefName,url
+Actual: draft PR #1 remains open on ci/juice-shop-phase1-hosted at b27525b...; a push to that branch would also trigger its pull_request workflows.
+
+Retrieve and verify the existing hosted push artifact (read-only):
+  gh run view 44432838637 --repo ThiagoMicki1/juice-shop-purple-team --json databaseId,headSha,headBranch,event,status,conclusion,workflowName,url,createdAt,updatedAt
+  gh api repos/ThiagoMicki1/juice-shop-purple-team/actions/runs/44432838637/artifacts
+  gh run download 44432838637 --repo ThiagoMicki1/juice-shop-purple-team --dir evidence/original-workflow/juice-shop-gate-phase-3/hosted-push-44432838637
+Expected: successful push, checkout b27525b..., report with both findings passed, blocking disabled, tested image ID, HTTP 200, teardown.
+Actual: run 44432838637 completed successfully for push/head b27525b...; its sole artifact was purple-team-b27525b... (artifact ID 14488790267, zip digest sha256:bbda612571d9fe81617e89b531d95bbe1112a7e2e8b08ef28e070552a27f3aa5). The artifact contained only purple-team-report.json, whose SHA-256 is 27ebb977041e0f19ed8416537e82980a8e9b569785ba8c7d4dcda832830f9ca6. The report shows both JS findings successful, blocking_enabled=false, checkout b27525b..., expected and running image ID sha256:5188241372abe0edd0f594079d7c66e6fbd6bf41d591fb6b70499e91efe4310e, HTTP 200, teardown=true.
+
+Retrieve the successful PR artifact as a negative control:
+  gh run view 44434202040 --repo ThiagoMicki1/juice-shop-purple-team --json databaseId,headSha,headBranch,event,status,conclusion,workflowName,url,createdAt,updatedAt
+  gh api repos/ThiagoMicki1/juice-shop-purple-team/actions/runs/44434202040/artifacts
+  gh run download 44434202040 --repo ThiagoMicki1/juice-shop-purple-team --dir evidence/original-workflow/juice-shop-gate-phase-3/hosted-pr-44434202040
+Expected: a successful PR report is not a deployed push release.
+Actual: run 44434202040 was pull_request with merge checkout 35113fa... and PR head b27525b...; its report passed both checks and recorded HTTP 200 and teardown, but it was a different checkout/image (sha256:7eb21952daa7ed978ebab63548b2582a36c02b132be5bbe13fb18ac4217ed3d2). Its single artifact was also report-only. The gate transition was not run.
+
+Build the exact hosted checkout locally with the same Dockerfile arguments:
+  docker build --build-arg VCS_REF=b27525b911b8bbf9f7b83131149197e2461d2964 --build-arg CYCLONEDX_NPM_VERSION=6.0.1 --tag purple-team/juice-shop:b27525b911b8bbf9f7b83131149197e2461d2964 .
+  docker image inspect --format '{{.Id}} {{json .Config.Labels}}' purple-team/juice-shop:b27525b911b8bbf9f7b83131149197e2461d2964
+Expected: image revision label b27525b... and exact ID matches the hosted report.
+Actual: revision label matched b27525b..., but local image ID was sha256:a25f1f4ece7c7ef149157c4ad91b6540b969b3badd7e9db8377fed7305f27bab on Docker Engine 29.7.2 / BuildKit v0.32.2. It did not match hosted ID sha256:518824.... The local image was 149,793,734 bytes. The hosted Actions artifact did not include an image archive.
+
+Run the existing isolated onboarding check against the local build, first expecting the hosted ID and then the local ID:
+  $env:PURPLE_TEAM_APP_IMAGE='purple-team/juice-shop:b27525b911b8bbf9f7b83131149197e2461d2964'
+  $env:PURPLE_TEAM_EXPECTED_IMAGE_ID='sha256:5188241372abe0edd0f594079d7c66e6fbd6bf41d591fb6b70499e91efe4310e'
+  python -B .purple-team/onboard.py check
+  $env:PURPLE_TEAM_EXPECTED_IMAGE_ID='sha256:a25f1f4ece7c7ef149157c4ad91b6540b969b3badd7e9db8377fed7305f27bab'
+  python -B .purple-team/onboard.py check
+Actual: expecting the hosted ID exited 1 despite HTTP 200, with image_id_verified=false and teardown=true. Expecting the local build ID exited 0 with HTTP 200, image_id_verified=true and teardown=true. Reports: hosted-image-id-mismatch.json and local-image-id-match.json.
+
+Prepare a local, unpushed workflow change to export the exact push image:
+  File: C:\Users\Thiago Micki\School\Juice Shop Purple Team\.github\workflows\juice-shop-purple-team.yml
+  git diff --check
+  Parse with PyYAML; run bash -n on added shell blocks; simulate PR, complete push, and push-with-missing-image outcomes using Git Bash.
+Actual: YAML and shell syntax passed; local branch simulation showed the PR path can pass without an image artifact, a complete push passes, and a push missing its image artifact exits 1. Permissions remain contents:read. The push-only image artifact has a SHA in the report and a one-day retention setting.
+  gh workflow list --all --repo ThiagoMicki1/juice-shop-purple-team
+  gh api repos/ThiagoMicki1/juice-shop-purple-team/actions/permissions
+Actual: the two Purple Team workflows are active; all 11 inherited workflows, including Release Pipeline and automation workflows, remain disabled_manually. Actions were already enabled; no setting was changed.
+
+Harness corrections: PowerShell initially treated Docker stderr progress as a terminating error; rerunning with non-terminating native stderr completed the build. The first image inspect template had a quoting error; the JSON-label format corrected it. The first shell-branch smoke test used the WSL bash shim, which did not pass Windows environment variables; rerunning with C:\Program Files\Git\bin\bash.exe passed.
+
+Open gate: the report is trusted, but the exact image it tested is unavailable in the local Docker daemon, so the local check correctly refused that expected ID. The existing Capstone gate module is for PT-SQLI-001/PT-XSS-001 recorder fixtures, not the Juice Shop JS findings. No Juice Shop gate transition, incident, or rollback claim is made. No push, hosted rerun, Actions setting change, live routing, blocking, production probe, holdout access, or staging access occurred.
+
+
+### Owner-approved Phase 3 completion — hosted evidence and local gate proof
+Date: 2026-11-19 UTC
+
+Expected: one successful app-specific push run and PR run, plus the shared Compose push and PR runs; reports bind the checkout to the image that started, show HTTP 200 through the isolated proxy, and show successful teardown. Local negative evidence must leave both gates unchanged; the verified release may retire only its matching finding; rollback and teardown must pass.
+
+Commands and checks performed:
+  Juice Shop root: git rev-parse --show-toplevel; git status --short; git remote -v
+  Push authorized workflow change: git push origin HEAD:refs/heads/ci/juice-shop-phase1-hosted
+  Review draft PR state: gh pr list --repo ThiagoMicki1/juice-shop-purple-team --state all --json number,url,state,isDraft,headRefName,headRefOid,title
+  Review hosted run state: gh run view 44443853604 --repo ThiagoMicki1/juice-shop-purple-team --json databaseId,event,status,conclusion,headSha,url,workflowName; gh run view 44443859909 --repo ThiagoMicki1/juice-shop-purple-team --json databaseId,event,status,conclusion,headSha,url,workflowName; gh run view 44443853553 --repo ThiagoMicki1/juice-shop-purple-team --json databaseId,event,status,conclusion,headSha,url,workflowName; gh run view 44443859870 --repo ThiagoMicki1/juice-shop-purple-team --json databaseId,event,status,conclusion,headSha,url,workflowName
+  Retrieve push report and image archive: gh run download 44443853604 --repo ThiagoMicki1/juice-shop-purple-team --dir evidence/original-workflow/juice-shop-gate-phase-3/hosted-push-44443853604
+  Retrieve PR report: gh run download 44443859909 --repo ThiagoMicki1/juice-shop-purple-team --dir evidence/original-workflow/juice-shop-gate-phase-3/hosted-pr-44443859909
+  Retrieve generic Compose reports with gh run download 44443853553 and 44443859870 into the matching hosted-compose-push-44443853553 and hosted-compose-pr-44443859870 evidence directories.
+  Validate saved run/report/image metadata: evidence/original-workflow/juice-shop-gate-phase-3/phase3-final-verification.json
+  Run trust-rule self-check: python -B evidence/original-workflow/juice-shop-gate-phase-3/juice_gate_selfcheck.py
+  Run complete isolated proxy, gate, incident, rollback, and cleanup proof: powershell -NoProfile -ExecutionPolicy Bypass -File evidence/original-workflow/juice-shop-gate-phase-3/phase3-gate-run.ps1 -EvidenceDirectory evidence/original-workflow/juice-shop-gate-phase-3/local-lab
+
+Actual: commit 5960fe0d01019b794858f9d5af58c1f95ecfbf79 is pushed; draft PR #1 remains open. All four named runs completed successfully. App push and PR runs passed both JS defensive regressions. Each report records HTTP 200 via proxy and teardown=true. The push archive SHA-256 is 058acdb8830b804e4663eb66ae394e71cc07a3d67b0c1fc12471994ea5f723ce and its config digest matches the hosted expected image ID.
+
+Local actual: the different prior image returned HTTP 200 on ordinary routes but failed release verification (exit 1), leaving SQLi and XSS gated. PR, controlled failed, stale, and wrong-revision evidence were rejected with both gates unchanged. With the verified push image running, only JS-LOGIN-SQLI-001 moved gate to IDS; JS-SEARCH-XSS-001 remained gate. A controlled IDS alert created open incident b6931ba80411439c9b93692235bf3353. Rollback re-armed both gates. Final Compose teardown exited 0 and left zero project containers, networks, or volumes.
+
+Evidence: ../juice-shop-gate-phase-3/phase3-final-verification.json; ../juice-shop-gate-phase-3/gate-selfcheck.json; ../juice-shop-gate-phase-3/local-lab/matrix.json; ../juice-shop-gate-phase-3/local-lab/negative-evidence.json; ../juice-shop-gate-phase-3/local-lab/retirement.json; ../juice-shop-gate-phase-3/local-lab/incidents.json; ../juice-shop-gate-phase-3/local-lab/rollback-http.json; ../juice-shop-gate-phase-3/local-lab/teardown.json.
+
+Harness corrections: the first path calculation stopped before resource creation; expected nonzero mismatch handling was made explicit after PowerShell converted native stderr to a terminating error; the probe stage map was corrected for the wrong-image case. The final complete run passed after these targeted fixes. Intermediate failure transcripts remain in local-lab.
+
+Open gate: none for Phase 3. Phase 4 has not started and still requires explicit approval. No live routing, production probe, blocking change, or holdout/staging access occurred.

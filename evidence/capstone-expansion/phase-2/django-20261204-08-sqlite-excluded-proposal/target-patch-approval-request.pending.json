@@ -1,0 +1,46 @@
+{
+  "schema_version": "capstone-django-target-patch-approval-request/v1",
+  "status": "pending_owner_approval",
+  "action": "apply_reviewed_Dockerfile_patch_to_checked_in_fixture",
+  "target_path": "tests/compose-onboarding/django/Dockerfile",
+  "current_target_sha256": "9b2c8c456486ac3e08cfcb660f747d2f5d77ed2be0601ee70b1f9251e4004525",
+  "proposed_sha256": "7a4186f9856c70dc64d519d1493263d94d3e4a268af6caa3fe46997dfc139be5",
+  "patch_path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-2\\django-20261204-08-sqlite-excluded-proposal\\target-dockerfile-proposal.patch",
+  "patch_sha256": "434de99bb1e5903e735dbe28ee007b65f4ecd368e405b94129d74876c228d115",
+  "patch_check": {
+    "checkout": "C:\\Users\\THIAGO~1\\AppData\\Local\\Temp\\capstone-django-dockerfile-patch-check-20261204-01",
+    "source_sha256_before": "9b2c8c456486ac3e08cfcb660f747d2f5d77ed2be0601ee70b1f9251e4004525",
+    "source_sha256_after": "9b2c8c456486ac3e08cfcb660f747d2f5d77ed2be0601ee70b1f9251e4004525",
+    "exit_code": 0,
+    "target_fixture_modified": false
+  },
+  "corrected_release": {
+    "app_profile": "django-compose",
+    "candidate_revision": "36f2bccd9e00406f08f5cd95b7a5bf76906a615f",
+    "release_digest": "0e1024dd96c39fba5f63f4470335f75b2789dfa5b609f879c07ed558f8123c97",
+    "image_manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+    "image_reference": "purple-onboarding-django:release-36f2bccd9e00",
+    "decision": "eligible",
+    "checks": {
+      "build": "passed",
+      "compose": "passed",
+      "image_test": "passed",
+      "secrets": "passed",
+      "semgrep": "passed"
+    },
+    "severity_counts": {
+      "Critical": 0,
+      "High": 0,
+      "Low": 3,
+      "Medium": 18,
+      "Negligible": 2,
+      "Unknown": 0
+    },
+    "runtime_probe": "passed on exact candidate manifest sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee; DB-backed health and PT-BAC-001 passed; no ports; internal network; zero containers, networks, volumes; no target staging approval or stage record",
+    "archive_sha256": "cf2f3265b3a3cb7aa2ec8b5cad8b97e3cb82817232e9af6f011aa83e0e55065d",
+    "config_digest": "sha256:146e98b43f35446b2f55ae71fe1030ae3d14e51448c6e592cfd80638adefbf59"
+  },
+  "requested_scope": "apply only this exact Dockerfile patch to the checked-in fixture, then rebuild and reverify from the resulting target source in a disposable checkout; no image staging or registry push is authorized by this request",
+  "target_fixture_modified": false,
+  "staging_performed": false
+}

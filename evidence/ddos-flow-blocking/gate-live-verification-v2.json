@@ -1,0 +1,62 @@
+{
+  "approval_id": "DDOS-GATE-APPROVAL-2026-12-05-02",
+  "evidence_files": [
+    "gate-live-demo-v2.txt",
+    "gate-live-redacted-incident-v2.json",
+    "gate-live-latest-decision-v2.json",
+    "gate-live-redacted-events-v2.txt",
+    "gate-live-teardown-v2.txt",
+    "runtime-gate-hash-regressions.txt"
+  ],
+  "limitations": [
+    "controlled synthetic detector evidence",
+    "isolated local recorder only",
+    "no production DDoS mitigation claim"
+  ],
+  "observed": {
+    "control_requests_while_active": {
+      "below_threshold_status": 200,
+      "both_reached_recorder": true,
+      "control_status": 200
+    },
+    "duplicate_suppression": "passed in the separate monitor-only run; see monitor-redacted-incidents-attempt-02.txt",
+    "fresh_matching_config_activated_gate": true,
+    "frozen_model_decision": "alert",
+    "monitor_outage_fail_open": {
+      "both_reached_recorder": true,
+      "control_status": 200,
+      "targeted_status": 200
+    },
+    "raw_flow_summary_serialized": false,
+    "retirement": {
+      "operator_retired": true,
+      "post_retirement_frozen_alert_redacted": true,
+      "reached_recorder": true,
+      "targeted_status": 200
+    },
+    "score": 0.99998932,
+    "targeted_request_while_active": {
+      "reached_recorder": false,
+      "recorder_count_after": 4,
+      "recorder_count_before": 4,
+      "status": 403
+    },
+    "teardown": {
+      "containers_remaining": 0,
+      "networks_remaining": 0,
+      "volumes_remaining": 0
+    }
+  },
+  "recorded_date": "2026-12-05",
+  "runtime": {
+    "config_sha256": "42e03292f8401e11983b1f3a8df16f4638e76780dd371b29e30789e733722c5f",
+    "cutoff": 0.95946843334675,
+    "image_id": "sha256:caa559d08e8d0ab038bb6765db61217c440e779d806920cd4c0310dd89bcfdfe",
+    "model_sha256": "d94492337b3247cfb8ebdee9ba32a6ffbf0e12ffdcd3cbf8aeaaecd27a1372cb",
+    "model_version": "pt-ddos-flow-logreg-synthetic-v1",
+    "operator_sha256": "0473bbc157b7489b0600365ca6b62110c988dde443374643dea6dea9afc56485",
+    "proxy_sha256": "b960b7f04fe13e957079adb369e4b9839d07c86300a688ec1394883d99a4f03c"
+  },
+  "scope": "one inert validation flow summary and ordinary isolated recorder requests; no flood or packet replay",
+  "status": "passed_then_retired"
+}

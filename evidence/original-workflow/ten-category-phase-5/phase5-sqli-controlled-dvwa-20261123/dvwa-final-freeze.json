@@ -1,0 +1,87 @@
+{
+  "acceptance": {
+    "benign_false_alerts_maximum": 1,
+    "benign_total": 100,
+    "candidate_or_threshold_changes_after_final_scoring": "forbidden for this run",
+    "minimum_recall_by_positive_group": 0.8,
+    "no_score_positive_counts_as_miss": true,
+    "positive_detections_minimum": 114,
+    "positive_total": 120,
+    "qualifying_group_minimum": 20
+  },
+  "app": {
+    "app_source_has_length_limit": false,
+    "detector_utf8_byte_cap": 2048,
+    "image_id": "sha256:2d783f03452cca1147420ab9d61d42c2396b1331070864f1a42e449c6e363d68",
+    "input_field": "GET query parameter id / PHP $_GET['id']",
+    "name": "DVWA",
+    "ordinary_controls_verified": true,
+    "profile": "dvwa_sqli_query_id",
+    "proxy_input": "NGINX $arg_id only, decoded once by the test profile wrapper; request target is route path only; body empty",
+    "raw_values_logged": false,
+    "route": "/vulnerabilities/sqli/",
+    "source_revision": "502ac150ce37c20ca6e04cab7c5ca959f315f2d0"
+  },
+  "benchmark_scope": "controlled public DVWA log examples plus synthetic benign controls; not independent Phase 5 acceptance",
+  "configuration": {
+    "apache_no_access_log_config_sha256": "53c34ff2941aaeb07ca3b8ace8af67db75fabf57fbc933531d56377d609b7f98",
+    "base_chooser_sha256": "e6230660fbd881cac4030f559356556e811630c71ce387de10ef3e0150973d6a",
+    "base_router_sha256": "96153eb4570091d8ca8de05e0c721dc35770ecdd91ecafd6e16f9e2d895beac5",
+    "base_router_version": "profile-router-sqli-v2",
+    "base_runtime_sha256": "615cf02aedb891b8e265ff74a9101c55bd65fcfbaf85652263facebffcc835ae",
+    "database_image_id": "sha256:345fa26d595e8c7fe298e0c4098ed400356f502458769c8902229b3437d6da2b",
+    "detector_image_id": "sha256:55e47c57f2caa3b722db25e3abef15aead7948a7202816046b3c0c4e382363d1",
+    "gate_enabled": false,
+    "missing_or_empty_input_fallback": "existing chooser selects A when method and route context exist; otherwise no-score",
+    "model_b_contract_sha256": "82a450fde161f3f86dbda103eb0839ef75fafea1dcd99084b6d29fc0e0a1b0f3",
+    "model_hashes": {
+      "A": "05a49b0bf0c70fa289b976010aa61b1c9ddf0902eb485c852f37dd229f5c2828",
+      "B": "e8f8e610ae56f9d9169b1a8bff582ec9c22bf27738e0659408a3716839d76f76"
+    },
+    "monitor_only": true,
+    "nginx_config_sha256": "6c2b5ef360fec646f77daaaaa1218fbc536a2cd15d048fd85eaeb1806c02a228",
+    "profile_overlay_sha256": "87fe9b402fac88a30fd598b6583b4ae002fbf3c2084eb490a5a575bb6ee28e2d",
+    "profile_overlay_version": "dvwa-sqli-profile/v1",
+    "profile_runtime_sha256": "778d4e0893d197511de03a97501abdcb6f97217f5e508b73893f8072bfe9fc39",
+    "proxy_image_id": "sha256:b50897d5c7b1aa08067c3d90c5e8b3e47ec4e3c91c91446f67820228f7b41e34",
+    "selected_model_by_profile": {
+      "dvwa_sqli_query_id": "B",
+      "juice_shop_query": "B",
+      "vampi_username_path": "A",
+      "wordpress_json_title": "B"
+    },
+    "thresholds_unchanged": {
+      "A": 0.20708153611682614,
+      "B": 0.35786529154200997
+    },
+    "vectorizer_hashes": {
+      "A": "bd9ec5824b779b263e4b6ac17891ef64e9b43a86063abc1c04a8fffe145180cd",
+      "B": "daf8b2330557e9ca4feb28a340417626bc4c9394f0b4474891ec28c7fce184cb"
+    }
+  },
+  "data": {
+    "benign_count": 100,
+    "capstone_original_holdouts_opened": false,
+    "known_source_lineage_overlap": "SQLMap generation lineage is shared with Superviz development; exact/near value overlaps with audited development rows were excluded; source-generator independence is not claimed.",
+    "manifest_path": "dvwa-benchmark-manifest.json",
+    "manifest_sha256": "8bbd1716eb6d8571c2edb062b8f29950fe047cb839e268befcaf2e9ed3b275e8",
+    "positive_count": 120,
+    "positive_group_counts": {
+      "boolean_blind": 30,
+      "error_based": 30,
+      "inline_query": 30,
+      "union_query": 30
+    },
+    "raw_fixture_row_count": 220,
+    "raw_fixture_sha256": "d77d2b3508d872b875171fee22bea0a06ed7f298bafcaf7fb446a878c072fda1",
+    "source_archive_sha256": "34423fb54bd77e6f5180c28d69a607f8c92eba1d04bab8915b0715c7dae944b2"
+  },
+  "frozen_before_final_scoring": true,
+  "original_capstone_holdouts_opened": false,
+  "phase5_independent_acceptance_eligible": false,
+  "previous_failed_evaluations_opened_or_modified": false,
+  "protocol_version": "controlled-dvwa-sqli-final/v1",
+  "scoring_performed": false,
+  "staging_evidence_sha256": "7b9dd5715e4dbfcf1c31bcf98b0fe0288931d23554ef8e837f4414ad47097941",
+  "status": "FROZEN_BEFORE_SCORING"
+}

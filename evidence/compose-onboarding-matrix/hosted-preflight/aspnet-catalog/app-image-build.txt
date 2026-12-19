@@ -1,0 +1,65 @@
+$ docker build --label org.opencontainers.image.revision=99fc4c8da7d886eed33900648723bd2b4bfd27a4 --tag purple-team/onboarded-app:99fc4c8da7d886eed33900648723bd2b4bfd27a4 .
+
+[stderr]
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 397B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for mcr.microsoft.com/dotnet/sdk:10.0-alpine
+#2 DONE 0.1s
+
+#3 [internal] load metadata for mcr.microsoft.com/dotnet/aspnet:10.0-alpine
+#3 DONE 0.1s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 53B done
+#4 DONE 0.0s
+
+#5 [stage-1 1/3] FROM mcr.microsoft.com/dotnet/aspnet:10.0-alpine@sha256:21c3f9798416cba4c0576a947c286231cb71ea2884896cb968253f5c9668f930
+#5 resolve mcr.microsoft.com/dotnet/aspnet:10.0-alpine@sha256:21c3f9798416cba4c0576a947c286231cb71ea2884896cb968253f5c9668f930 0.0s done
+#5 DONE 0.0s
+
+#6 [build 1/6] FROM mcr.microsoft.com/dotnet/sdk:10.0-alpine@sha256:0294f285d062afacc8b5f6d7febb0cd4ee879320e5585fa15f2f4ebf1feb9ba7
+#6 resolve mcr.microsoft.com/dotnet/sdk:10.0-alpine@sha256:0294f285d062afacc8b5f6d7febb0cd4ee879320e5585fa15f2f4ebf1feb9ba7 0.0s done
+#6 DONE 0.0s
+
+#7 [internal] load build context
+#7 transferring context: 66B done
+#7 DONE 0.0s
+
+#8 [build 2/6] WORKDIR /src
+#8 CACHED
+
+#9 [build 4/6] RUN dotnet restore
+#9 CACHED
+
+#10 [stage-1 2/3] WORKDIR /app
+#10 CACHED
+
+#11 [build 3/6] COPY Catalog.csproj ./
+#11 CACHED
+
+#12 [build 5/6] COPY Program.cs ./
+#12 CACHED
+
+#13 [build 6/6] RUN dotnet publish -c Release -o /out --no-restore
+#13 CACHED
+
+#14 [stage-1 3/3] COPY --from=build /out ./
+#14 CACHED
+
+#15 exporting to image
+#15 exporting layers done
+#15 exporting manifest sha256:8fcfd5f284d691c92259e05f7a1406b16e61f5d09d07c8010b3225b589ce7903 0.0s done
+#15 exporting config sha256:d3223162fba2576e43f65242aa038defe19ebeaa2c2bb039498ae6649ce50faf 0.0s done
+#15 exporting attestation manifest sha256:c3c126a2a08920f65529807d25b60f2c905f527fe4152afe9e3f8cb490f014b4 0.0s done
+#15 exporting manifest list sha256:f700aa20471e3574e190dabc488b11c1cb75c98cf89a2d4c96db2cf00f62e158 0.0s done
+#15 naming to docker.io/purple-team/onboarded-app:99fc4c8da7d886eed33900648723bd2b4bfd27a4 done
+#15 unpacking to docker.io/purple-team/onboarded-app:99fc4c8da7d886eed33900648723bd2b4bfd27a4 done
+#15 DONE 0.1s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/ngglasyeb0xsxdixp06h1teio
+
+[exit_code=0]

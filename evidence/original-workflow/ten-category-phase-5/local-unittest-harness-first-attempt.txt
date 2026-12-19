@@ -1,0 +1,1 @@
+Initial invocation stopped because PowerShell 5.1 treated verbose unittest stderr as terminating; no Compose project was started.

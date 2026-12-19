@@ -1,0 +1,20 @@
+{
+  "schema_version": "capstone-express-stage-command-attempt/v1",
+  "status": "diagnostic",
+  "command": [
+    "docker",
+    "compose",
+    "-p",
+    "secure-staging",
+    "-f",
+    "evidence\\capstone-expansion\\phase-4\\express-node22-scratch-proposal\\staging-20261204-01\\staging.compose.yaml",
+    "config",
+    "--quiet"
+  ],
+  "cwd": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-secure-ci-express-node22-scratch-20261204-01",
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "compose file \"C:\\\\Users\\\\Thiago Micki\\\\AppData\\\\Local\\\\Temp\\\\capstone-secure-ci-express-node22-scratch-20261204-01\\\\evidence\\\\capstone-expansion\\\\phase-4\\\\express-node22-scratch-proposal\\\\staging-20261204-01\\\\staging.compose.yaml\" is invalid: open C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-secure-ci-express-node22-scratch-20261204-01\\evidence\\capstone-expansion\\phase-4\\express-node22-scratch-proposal\\staging-20261204-01\\staging.compose.yaml: The system cannot find the path specified.\n",
+  "stage_function_invoked": false,
+  "project_still_empty": true
+}

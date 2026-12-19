@@ -1,0 +1,8 @@
+python : Could not create runtime profiles; review the proposal and per-field approvals
+At C:\Users\Thiago Micki\School\Capstone\evidence\compose-onboarding-matrix\phase2-discovery-verified-20261125\run_phas
+e2_discovery_verified.ps1:258 char:9
++         python -B $installer approve-inputs --proposal $proposalPath  ...
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Could not creat...field approvals:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

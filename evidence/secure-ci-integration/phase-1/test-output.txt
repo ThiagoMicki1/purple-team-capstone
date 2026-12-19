@@ -1,0 +1,4 @@
+Command: python -B -m unittest tests.test_secure_ci_onboard tests.test_secure_ci_policy
+Expected: approval scope, preview and writes match; stale inputs, template changes, conflicts, partial writes, rollback and idempotence behave safely.
+Observed: exit 0; Ran 25 tests in 9.093s; OK.
+Source hashes are in verification.json. No hosted actions or protected data were accessed.

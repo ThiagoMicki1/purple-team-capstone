@@ -1,0 +1,82 @@
+[
+  {
+    "incident_id": "43d3d17254cc4dfebf93d1a61e943014",
+    "request_id": null,
+    "finding_id": "PT-XSS-001",
+    "correlation_id": "9aacb0d1b158494db1fee6e2d7b380b7",
+    "source": "approved_offline_fixture",
+    "disposition": "monitor_only",
+    "score": 0.9894518339967318,
+    "model_fingerprint": "86664e7f60734b0d4e4bb1084ad9b7c8242bacc68c995f684febb399c3bedff5",
+    "model_version": "p5-xss-decoded-q-char-v1-20261124",
+    "target_utf8_bytes": 225,
+    "threshold": 0.7574261506846934,
+    "signal_profile": "xss_search",
+    "signal_category": "xss",
+    "classification": [
+      "xss"
+    ],
+    "status": "open",
+    "reason": "model_score"
+  },
+  {
+    "incident_id": "2a4bb7ab83bb4f7da07419412379c5d0",
+    "request_id": "e0fcea44c08f302791bb2cc8f0569701",
+    "finding_id": "PT-XSS-001",
+    "correlation_id": null,
+    "source": "offline_model",
+    "disposition": "blocked",
+    "score": 0.8851886545276458,
+    "model_fingerprint": "86664e7f60734b0d4e4bb1084ad9b7c8242bacc68c995f684febb399c3bedff5",
+    "model_version": "p5-xss-decoded-q-char-v1-20261124",
+    "target_utf8_bytes": 157,
+    "threshold": 0.7574261506846934,
+    "signal_profile": null,
+    "signal_category": null,
+    "classification": [
+      "xss"
+    ],
+    "status": "open",
+    "reason": "offline_model_gate_block"
+  },
+  {
+    "incident_id": "57df0657635b41b4b6ce58165327caea",
+    "request_id": "8afa9d95808d5f6fb33ed1f538f8f44d",
+    "finding_id": "PT-XSS-001",
+    "correlation_id": null,
+    "source": "offline_model",
+    "disposition": "forwarded",
+    "score": 0.8851886545276458,
+    "model_fingerprint": "86664e7f60734b0d4e4bb1084ad9b7c8242bacc68c995f684febb399c3bedff5",
+    "model_version": "p5-xss-decoded-q-char-v1-20261124",
+    "target_utf8_bytes": 157,
+    "threshold": 0.7574261506846934,
+    "signal_profile": null,
+    "signal_category": null,
+    "classification": [
+      "xss"
+    ],
+    "status": "open",
+    "reason": "offline_model_monitoring"
+  },
+  {
+    "incident_id": "c774814ad988426984fe26e1d33b18aa",
+    "request_id": "8230992698c4f7e9e605d799f9e3a728",
+    "finding_id": "PT-XSS-001",
+    "correlation_id": null,
+    "source": "offline_model",
+    "disposition": "forwarded",
+    "score": 0.8851886545276458,
+    "model_fingerprint": "86664e7f60734b0d4e4bb1084ad9b7c8242bacc68c995f684febb399c3bedff5",
+    "model_version": "p5-xss-decoded-q-char-v1-20261124",
+    "target_utf8_bytes": 157,
+    "threshold": 0.7574261506846934,
+    "signal_profile": null,
+    "signal_category": null,
+    "classification": [
+      "xss"
+    ],
+    "status": "open",
+    "reason": "offline_model_monitoring"
+  }
+]

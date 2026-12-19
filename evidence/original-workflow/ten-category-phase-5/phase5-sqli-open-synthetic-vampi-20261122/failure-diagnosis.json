@@ -1,0 +1,56 @@
+{
+  "candidate_benign_group_counts": {
+    "apostrophe_names": {
+      "fp": 20,
+      "tn": 0
+    },
+    "long_handles": {
+      "fp": 0,
+      "tn": 20
+    },
+    "ordinary_usernames": {
+      "fp": 9,
+      "tn": 11
+    },
+    "technical_handles": {
+      "fp": 0,
+      "tn": 20
+    },
+    "unicode_usernames": {
+      "fp": 0,
+      "tn": 20
+    }
+  },
+  "candidate_fingerprint": "b6a234a6bab4b2b10c99a1f814a91e92e014c594eec6a2d24bece5c497421804",
+  "candidate_positive_group_counts": {
+    "boolean_numeric": {
+      "fn": 0,
+      "tp": 20
+    },
+    "boolean_quoted": {
+      "fn": 0,
+      "tp": 20
+    },
+    "comment_terminated": {
+      "fn": 0,
+      "tp": 20
+    },
+    "error_function": {
+      "fn": 0,
+      "tp": 20
+    },
+    "time_delay": {
+      "fn": 0,
+      "tp": 20
+    },
+    "union_select": {
+      "fn": 0,
+      "tp": 20
+    }
+  },
+  "evaluation_result_sha256": "5750efa15278a3bbaa5b9ebe8e7edf0ad38978132c5de8bc9a4246d7d59e21da",
+  "purpose": "aggregate diagnosis only; did not tune or modify the candidate",
+  "raw_values_written": false,
+  "reserve_sha256": "87f5114733b794333d46621e53e50d00e2879feb20faf52867722db5e13f3572",
+  "threshold": 0.35786529154200997
+}

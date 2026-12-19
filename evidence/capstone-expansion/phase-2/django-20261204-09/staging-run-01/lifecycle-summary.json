@@ -1,0 +1,107 @@
+{
+  "schema_version": "capstone-django-local-stage-lifecycle/v1",
+  "status": "passed",
+  "scope": "one approved integrated local Compose stage; no GitHub action, registry push, runtime gate, or extra project",
+  "approval": {
+    "source": "explicit owner approval in Codex conversation",
+    "request": "../exact-image-staging-approval-request.pending.json",
+    "request_sha256": "eeaa900693125008db90a60da9ea853a948279dad2ba16d5c4dfacefc7a4f010",
+    "record": "owner-approval.json",
+    "pre_stage_verification": "pre-stage-verification.json",
+    "result": "request, release record, archive, patched target, SBOM, image manifest/config and Docker image ID matched before stage; project was empty"
+  },
+  "release": {
+    "source_revision": "f34a82c0caa9d6a7afe732d2a48b7a6ee27fd24e",
+    "release_digest": "f9968399fa4f14f157b3d076648932076d0348bc7d6cf012e9c5ca661141e4b9",
+    "release_record_sha256": "f5f32812ca6594e39cadeb3936bed2cc1ab82d0615f87b89fa5287d84245dc92",
+    "target_patch_sha256": "434de99bb1e5903e735dbe28ee007b65f4ecd368e405b94129d74876c228d115",
+    "patched_dockerfile_sha256": "7a4186f9856c70dc64d519d1493263d94d3e4a268af6caa3fe46997dfc139be5",
+    "archive_sha256": "fd8fb0a4165ffbd6fc698af14df70f00f0ce57fa7b9094c17561107b2585d9a7",
+    "image_manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+    "image_config_digest": "sha256:146e98b43f35446b2f55ae71fe1030ae3d14e51448c6e592cfd80638adefbf59",
+    "decision": "eligible",
+    "checks": {
+      "build": "passed",
+      "compose": "passed",
+      "image_test": "passed",
+      "secrets": "passed",
+      "semgrep": "passed"
+    },
+    "grype_severity_counts": {
+      "Critical": 0,
+      "High": 0,
+      "Unknown": 0,
+      "Medium": 18,
+      "Low": 3,
+      "Negligible": 2
+    }
+  },
+  "staging": {
+    "method": "integrated",
+    "project": "secure-staging",
+    "stage_record": "staging-record.json",
+    "compose_sha256": "c41d615ce9f09aac3781aa7d245832a193660d167389ea9d45c185e63411d760",
+    "fixture_compose_sha256": "05785443de586e413b97e9e7dfd266788f57fb937b2d92254a6fb27ceb5a6393",
+    "expected_manifest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+    "running_manifest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+    "health": "passed",
+    "defensive_test": "passed",
+    "test_runner_removed": true,
+    "no_published_ports": true,
+    "internal_network": true,
+    "test_runner_network_mode": "none",
+    "time_to_verified_stage_seconds": 12.037,
+    "timing_boundary": "Stage entrypoint start after owner approval and exact artifact/empty-project preflight; ends when running image, DB-backed health, and defensive test are verified.",
+    "operator_actions": 1,
+    "active_operator_time": "not instrumented",
+    "approval_wait": "not measured"
+  },
+  "independent_runtime_verification": {
+    "evidence": "independent-runtime-verification.json",
+    "result": "passed",
+    "elapsed_ms": 682,
+    "app_and_database_health": "healthy",
+    "health_response": {
+      "status": 200,
+      "postgres_ready": true
+    },
+    "port_bindings": "{}",
+    "pt_bac_001": {
+      "alice_own": 200,
+      "alice_other": 403,
+      "bob_own": 200,
+      "bob_other": 403
+    },
+    "operator_actions": 3
+  },
+  "teardown": {
+    "evidence": "teardown-verification.json",
+    "result": "passed",
+    "elapsed_ms": 4458,
+    "remaining_containers": 0,
+    "remaining_networks": 0,
+    "remaining_volumes": 0
+  },
+  "diagnostics": [
+    {
+      "attempt": "stage-attempt-01.json",
+      "outcome": "stopped before Compose because the evidence-copy release record did not have its adjacent OCI archive; retried with the LocalAppData release record"
+    },
+    {
+      "attempt": "pre-stage-attempt-02.json",
+      "outcome": "a request-hash comparison used the separate promotion request; stopped before Compose and corrected the binding"
+    },
+    {
+      "attempt": "independent-runtime-verification-attempt-01.json",
+      "outcome": "the probe did not initialize Django settings; corrected by importing the fixture app before using Django Client"
+    },
+    {
+      "attempt": "teardown-attempt-01.json",
+      "outcome": "path resolution failed before rollback; corrected using the disposable checkout path recorded in approved-patch-release-verification.json"
+    }
+  ],
+  "registry_push": false,
+  "github_actions": "not run",
+  "runtime_gate_activation": false,
+  "additional_project": false
+}

@@ -1,0 +1,4 @@
+$ git diff --name-only 0f127e77148d67409605e1cf79298584f55b105b 71230d7f2a32e420a2f075b8d715b43175e49ccd
+lab/compose.purple-team.yaml
+
+[exit_code=0]

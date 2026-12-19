@@ -1,0 +1,15 @@
+{
+  "schema_version": "capstone-manual-compose-config-check/v1",
+  "project": "capstone-django-manual-20261204-01",
+  "command": "docker compose --env-file <fixture-env> -p <project> -f staging.compose.yaml config --quiet",
+  "started_at_utc": "2026-12-04T21:02:21.2774496Z",
+  "finished_at_utc": "2026-12-04T21:02:21.5065567Z",
+  "process_wall_seconds": 0.229,
+  "exit_code": 0,
+  "compose_sha256": "61cb50df5af45df2a8e56e2d973a95c39d76fbd1ac5500ef80153e54a731b34d",
+  "no_host_ports": true,
+  "internal_network": true,
+  "test_runner_network_mode_none": true,
+  "passed": true,
+  "operator_action": "One human-started manual Compose validation command."
+}

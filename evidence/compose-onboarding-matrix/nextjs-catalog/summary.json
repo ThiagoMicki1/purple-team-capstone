@@ -1,0 +1,112 @@
+{
+  "app": "nextjs-catalog",
+  "git_root": "C:\\Users\\Thiago Micki\\School\\Purple Team Test Apps\\nextjs-catalog",
+  "hosted_ci": "not run; no repo creation or push authorized",
+  "image": "purple-team/local/nextjs-catalog:lab",
+  "image_id": "sha256:95d953cea479f3b9d5c454812f6c8b4d005f7fc3ded0636092952124213c78ab",
+  "image_revision_label": "f4b53ea81ef654f14266ea6e567e309f25cd297c",
+  "installer_check": {
+    "blocking_enabled": false,
+    "blocking_readiness": "not_assessed",
+    "ci": "workflow_installed",
+    "ci_checkout_verified": false,
+    "compose_sha256": "6f0bcc4f8f3c8704d214c86786b9d3b5e2b2a30d1b1e68abe1edcc720d5d10ad",
+    "defensive_checks": "not_provided",
+    "expected_image_id": "sha256:95d953cea479f3b9d5c454812f6c8b4d005f7fc3ded0636092952124213c78ab",
+    "health": "/health",
+    "http_status": 200,
+    "image_id_verified": true,
+    "isolated_bridges": [
+      "origin",
+      "edge"
+    ],
+    "isolated_startup": true,
+    "live_status": "prelaunch",
+    "monitoring_mode": "not_enabled",
+    "monitoring_readiness": "not_assessed",
+    "passed": true,
+    "port": 3000,
+    "proxy_access": true,
+    "revision": "f4b53ea81ef654f14266ea6e567e309f25cd297c",
+    "running_image_id": "sha256:95d953cea479f3b9d5c454812f6c8b4d005f7fc3ded0636092952124213c78ab",
+    "service": "web",
+    "teardown": true
+  },
+  "installer_inspect": {
+    "candidates": [
+      "web"
+    ],
+    "defensive_service": null,
+    "health": "/health",
+    "ids": null,
+    "live_status": "prelaunch",
+    "next_action": "Review the isolated result. Confirm launch before any live action.",
+    "port": 3000,
+    "service": "web"
+  },
+  "installer_install": {
+    "candidates": [
+      "web"
+    ],
+    "defensive_service": null,
+    "files_added": 0,
+    "health": "/health",
+    "ids": null,
+    "live_status": "prelaunch",
+    "next_action": "Review the isolated result. Confirm launch before any live action.",
+    "port": 3000,
+    "service": "web"
+  },
+  "local_only_commit_files": [
+    "lab/compose.purple-team.yaml"
+  ],
+  "normal_compose_unchanged": true,
+  "proxy_catalog": {
+    "image_id": "sha256:95d953cea479f3b9d5c454812f6c8b4d005f7fc3ded0636092952124213c78ab",
+    "probe": {
+      "passed": true,
+      "results": [
+        {
+          "attempts": 1,
+          "check": "health",
+          "http_status": 200,
+          "passed": true,
+          "path": "/health"
+        },
+        {
+          "attempts": 1,
+          "check": "html",
+          "http_status": 200,
+          "passed": true,
+          "path": "/"
+        }
+      ]
+    },
+    "project": "pt-matrix-nextjs-catalog",
+    "resources_after_teardown": {
+      "containers": [],
+      "networks": [],
+      "volumes": []
+    },
+    "resources_before_teardown": {
+      "containers": [
+        "09f3089385f9",
+        "5139235e550c"
+      ],
+      "networks": [
+        "47645df715f9",
+        "8ac47ebd224e"
+      ],
+      "volumes": []
+    },
+    "revision": "f4b53ea81ef654f14266ea6e567e309f25cd297c",
+    "teardown": true
+  },
+  "reinstall_files_added": 0,
+  "reinstall_hashes_unchanged": true,
+  "seed_image_id": null,
+  "starting_branch": "main",
+  "starting_revision": "388dae876a7b228f9bbe30145613a24fe26642be",
+  "tested_branch": "purple-team/local-onboarding",
+  "tested_revision": "f4b53ea81ef654f14266ea6e567e309f25cd297c"
+}

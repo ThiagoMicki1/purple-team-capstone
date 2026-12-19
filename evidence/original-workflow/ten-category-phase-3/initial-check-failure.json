@@ -1,0 +1,20 @@
+﻿{
+    "check":  "POST /profile same-origin through isolated IDS proxy",
+    "expected":  "cross-origin and source-less updates return 403; same-origin update returns 302 and persists",
+    "initial_actual":  {
+                           "yaml":  410,
+                           "cross_origin":  403,
+                           "same_origin_update_visible":  false,
+                           "xml":  410,
+                           "catalog":  200,
+                           "pdf_upload":  204,
+                           "passed":  false,
+                           "missing_source":  403,
+                           "same_origin":  403,
+                           "home":  200
+                       },
+    "diagnosis":  "NGINX default proxy Host was app:3000, while the browser Origin and checker used proxy; valid same-origin requests were incorrectly rejected.",
+    "targeted_correction":  "Added proxy_set_header Host $http_host to lab/nginx.ids.conf and restarted the proxy; nginx -t succeeded.",
+    "rerun_evidence":  "phase3-app-checks.json",
+    "rerun_actual":  "cross_origin=403, missing_source=403, same_origin=302, same_origin_update_visible=true, XML/YAML=410, home/catalog=200, PDF=204; passed=true"
+}

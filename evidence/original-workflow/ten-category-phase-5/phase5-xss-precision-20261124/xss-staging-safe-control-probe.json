@@ -1,0 +1,79 @@
+{
+  "controls": [
+    {
+      "case_id": "ordinary_search",
+      "flag": false,
+      "score": 0.17268063629873742,
+      "target_bytes": 44,
+      "value_sha256": "dd554fb6efb6716b3cceeebbd1d53b3ecc7bdb67162213aa7d66d922ddd498bf"
+    },
+    {
+      "case_id": "escaped_markup_documentation",
+      "flag": false,
+      "score": 0.45689303981384954,
+      "target_bytes": 141,
+      "value_sha256": "f6b59b9f6b486559786a128ee05d0a4880a9f027ba91f10c2bd565583ad5e38e"
+    },
+    {
+      "case_id": "event_attribute_documentation",
+      "flag": false,
+      "score": 0.07752027672212734,
+      "target_bytes": 134,
+      "value_sha256": "25885cd24cebd54231bc7b4e7f334ea7433e0cad3415a50b7a178316a149928e"
+    },
+    {
+      "case_id": "javascript_uri_documentation",
+      "flag": false,
+      "score": 0.2275729986040008,
+      "target_bytes": 117,
+      "value_sha256": "842a8941896b961228f5561f6c7b2fba3f1e01225211ed2c02f157ca11b96e73"
+    },
+    {
+      "case_id": "html_tag_documentation",
+      "flag": false,
+      "score": 0.06273574858576111,
+      "target_bytes": 138,
+      "value_sha256": "ebf0e2fd8bb0b6d3abe27cf8786041e175dda60c0ee6fc2ffa7429e6a3046129"
+    },
+    {
+      "case_id": "javascript_api_documentation",
+      "flag": false,
+      "score": 0.21917556205489944,
+      "target_bytes": 97,
+      "value_sha256": "8686224ec19a32bc39df08520346aa3bf0d2ce90841d667255710bc1132fd2fd"
+    },
+    {
+      "case_id": "escaped_script_code_example",
+      "flag": true,
+      "score": 0.8851886545276458,
+      "target_bytes": 140,
+      "value_sha256": "53306dd13d129d9ec5f5a9bde9b53eceffa37ca2161d33c55fdd24c837cb0099"
+    },
+    {
+      "case_id": "escaped_image_event_example",
+      "flag": false,
+      "score": 0.6532204183102861,
+      "target_bytes": 130,
+      "value_sha256": "f13ade1dacb55793fa361a7e38db3315d3dee8605da2a3e1adef2438c7c135f8"
+    },
+    {
+      "case_id": "quoted_javascript_uri_example",
+      "flag": false,
+      "score": 0.50635684919814,
+      "target_bytes": 140,
+      "value_sha256": "f94a58f528e43e05d3892af5d5c865dd3bfe6df644633064f11b383958b40af3"
+    },
+    {
+      "case_id": "escaped_svg_event_example",
+      "flag": false,
+      "score": 0.49822854193637534,
+      "target_bytes": 135,
+      "value_sha256": "5cf80f421eed945eeeb8f54b01c505e3af89f52063e66f57017988258c94c190"
+    }
+  ],
+  "model_fingerprint": "86664e7f60734b0d4e4bb1084ad9b7c8242bacc68c995f684febb399c3bedff5",
+  "model_version": "p5-xss-decoded-q-char-v1-20261124",
+  "raw_values_emitted": false,
+  "selected_positive_case_id": "escaped_script_code_example",
+  "threshold": 0.7574261506846934
+}

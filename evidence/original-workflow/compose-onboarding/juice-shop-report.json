@@ -1,0 +1,23 @@
+{
+  "blocking_readiness": "not_assessed",
+  "ci": "workflow_installed",
+  "ci_checkout_verified": true,
+  "compose_sha256": "98a7a9415672470200f223c468607bf9a001c710f7ca5b49c6b3f550c055e928",
+  "defensive_checks": "not_provided",
+  "health": "/",
+  "http_status": 200,
+  "isolated_bridges": [
+    "origin",
+    "edge"
+  ],
+  "isolated_startup": true,
+  "live_status": "live",
+  "monitoring_readiness": "not_assessed",
+  "passed": true,
+  "port": 3000,
+  "proxy_access": true,
+  "revision": "1287afee8d3786e0a2713ec6b6322969c4617323",
+  "running_image_id": "sha256:547bd3fef4a6d7e25e131da68f454e6dc4a59d281f8793df6853e6796c9bbf58",
+  "service": "shop",
+  "teardown": true
+}

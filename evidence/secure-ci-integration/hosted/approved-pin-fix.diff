@@ -1,0 +1,26 @@
+diff --git a/.github/workflows/security-ci.yml b/.github/workflows/security-ci.yml
+index 86c5e97..e61b73b 100644
+--- a/.github/workflows/security-ci.yml
++++ b/.github/workflows/security-ci.yml
+@@ -63,7 +63,7 @@ jobs:
+         with:
+           persist-credentials: false
+       - name: Install pinned detect-secrets
+-        run: python3 -m pip install --disable-pip-version-check detect-secrets==1.5.49
++        run: python3 -m pip install --disable-pip-version-check detect-secrets==1.5.0
+       - name: Scan and write a redacted report
+         env:
+           PULL_REQUEST_HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+diff --git a/ci/security-policy.json b/ci/security-policy.json
+index c33acc0..57341da 100644
+--- a/ci/security-policy.json
++++ b/ci/security-policy.json
+@@ -70,7 +70,7 @@
+   "test_file": "health.test.mjs",
+   "test_service": "defensive",
+   "tool_versions": {
+-    "detect-secrets": "1.5.49",
++    "detect-secrets": "1.5.0",
+     "grype": "0.121.3",
+     "semgrep": "1.173.0",
+     "syft": "1.57.2"

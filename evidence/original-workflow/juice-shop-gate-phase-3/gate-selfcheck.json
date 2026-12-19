@@ -1,0 +1,31 @@
+﻿{
+  "valid_push": "accepted",
+  "negative_cases": [
+    {
+      "evidence": "pr",
+      "rejected": true,
+      "reason": "Retest is not from a successful push"
+    },
+    {
+      "evidence": "failed",
+      "rejected": true,
+      "reason": "Retest is not from a successful push"
+    },
+    {
+      "evidence": "stale",
+      "rejected": true,
+      "reason": "Retest is stale, untrusted, or for another revision"
+    },
+    {
+      "evidence": "wrong-revision",
+      "rejected": true,
+      "reason": "Retest is stale, untrusted, or for another revision"
+    }
+  ],
+  "mismatched_running_image": {
+    "rejected": true,
+    "reason": "The exact hosted image content is not running"
+  },
+  "single_finding_gate_to_ids": "passed",
+  "rollback_rearmed_both": "passed"
+}

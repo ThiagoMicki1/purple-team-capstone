@@ -1,0 +1,13 @@
+{
+  "schema_version": "capstone-django-approved-stage-teardown-verification/v1",
+  "started_at_utc": "2026-12-04T20:35:37.2239946Z",
+  "finished_at_utc": "2026-12-04T20:35:41.6836042Z",
+  "elapsed_ms": 4458,
+  "project": "secure-staging",
+  "rollback_exit_code": 0,
+  "rollback_output": "{\"image_manifest_digest\": \"sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee\", \"release_digest\": \"f9968399fa4f14f157b3d076648932076d0348bc7d6cf012e9c5ca661141e4b9\", \"remaining_containers\": 0, \"result\": \"clean_teardown\", \"schema_version\": \"secure-ci-rollback/v1\"}",
+  "compose_containers": 0,
+  "project_networks": 0,
+  "project_volumes": 0,
+  "result": "passed"
+}

@@ -1,0 +1,40 @@
+Dedicated isolated project applies a temporary detector command override: ["serve-inert"].
+#1 [internal] load local bake definitions
+#1 reading from stdin 645B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Detector.Dockerfile
+#2 transferring dockerfile: 406B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177
+#3 DONE 0.0s
+
+#4 [1/3] FROM docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177
+#4 resolve docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 46B done
+#5 DONE 0.0s
+
+#6 [2/3] COPY requirements-detector.txt /tmp/requirements-detector.txt
+#6 CACHED
+
+#7 [3/3] RUN python -m pip install --disable-pip-version-check --no-cache-dir -r /tmp/requirements-detector.txt
+#7 CACHED
+
+#8 exporting to image
+#8 exporting layers done
+#8 exporting manifest sha256:f218c9284b5881d1cc2a6e97b1b69ca9b7dfb183d6041b30c76ce390fc420d9a 0.0s done
+#8 exporting config sha256:75ff250884cd7584b51e56dab590adba8e3fe0d5b1d9a5592fb0bfb463b3c0f9
+#8 exporting config sha256:75ff250884cd7584b51e56dab590adba8e3fe0d5b1d9a5592fb0bfb463b3c0f9 0.0s done
+#8 exporting attestation manifest sha256:570c6317fc45ea0611ab9cb11ac785458abb7cea3b470d3ed3956dd08b919599 0.0s done
+#8 exporting manifest list sha256:5522cd9329e5b509c347d4849784e7a2cc3c0e828239960b01d49efb64bf4a91 0.0s done
+#8 naming to docker.io/library/purple-phase3-inert-13208-detector:latest done
+#8 unpacking to docker.io/library/purple-phase3-inert-13208-detector:latest 0.0s done
+#8 DONE 0.1s
+
+#9 resolving provenance for metadata file
+#9 DONE 0.0s
+Initial exit 1: PowerShell wrapped the empty JSON array as one pipeline object. Flatten parsed incident rows.

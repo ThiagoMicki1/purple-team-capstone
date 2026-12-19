@@ -1,0 +1,50 @@
+[
+  {
+    "path": "lab/protection/ids.py",
+    "sha256": "47fc823842f4960bcb0cf248d7ae17e8d8dfb7ce0a924b58bea8cd760cb76da3"
+  },
+  {
+    "path": "lab/protection/gate.py",
+    "sha256": "2ccfec7114c8b71225ae4cb7064f83354dc0094192a65de6247764da413fbc73"
+  },
+  {
+    "path": "lab/protection/demo.py",
+    "sha256": "dafe0b4f9b5503f2f21455d0d323a97725a2a54b1dafacb9f86047c8735ee46a"
+  },
+  {
+    "path": "lab/protection/sqli_router_runtime.py",
+    "sha256": "615cf02aedb891b8e265ff74a9101c55bd65fcfbaf85652263facebffcc835ae"
+  },
+  {
+    "path": "evidence/original-workflow/ten-category-phase-5/phase5-sqli-normal-gate-followup-20261123/fixture_release.py",
+    "sha256": "51422cee7ff3e966c77c7bc11f073d4b60e1d5b1ab9208b7b65dae7010d3b4a9"
+  },
+  {
+    "path": "evidence/original-workflow/ten-category-phase-5/phase5-sqli-normal-gate-followup-20261123/nginx.conf",
+    "sha256": "c105f0de661a467b0ce7148dcbd7c3adda45da477f4748c04cf3cd4ed6e96092"
+  },
+  {
+    "path": "evidence/original-workflow/ten-category-phase-5/phase5-sqli-normal-gate-followup-20261123/nginx/purple-gate/http/phase5-sqli.conf",
+    "sha256": "2b3d0e83dc042087623d4674dbf9cc9fe6d97801fe4abdf935e16f308974c41e"
+  },
+  {
+    "path": "evidence/original-workflow/ten-category-phase-5/phase5-sqli-normal-gate-followup-20261123/nginx/purple-gate/routes/phase5-sqli.conf",
+    "sha256": "491ac5f02e947da3fbc407003f1ae68ec95b51b39187b1c642d1c757edfd1947"
+  },
+  {
+    "path": "evidence/original-workflow/ten-category-phase-5/phase5-sqli-normal-gate-followup-20261123/nginx/purple-gate/server/fixtures.conf",
+    "sha256": "fdb9f59893f0a7ee57916bf4c8342af98f8cba7ab63d76f8ef2f21a6eafb6c93"
+  },
+  {
+    "path": "evidence/original-workflow/ten-category-phase-5/phase5-sqli-normal-gate-followup-20261123/compose.overlay.yaml",
+    "sha256": "b2d83a00f9d47e8510511731fc72fe7771016d66db4954626885c069e45a4c45"
+  },
+  {
+    "path": "evidence/original-workflow/ten-category-phase-5/phase5-sqli-normal-gate-followup-20261123/Dockerfile",
+    "sha256": "dd6861033e19bc3801c356fe83ff97a598794c5346cfb3d28d108b7e1ce18e3c"
+  },
+  {
+    "path": "evidence/original-workflow/ten-category-phase-5/phase5-sqli-normal-gate-followup-20261123/run_proxy_checks.py",
+    "sha256": "9a970c4e3768e5a34f61586f14ba1264a2e23edb99f160a3a912646eddfecf77"
+  }
+]

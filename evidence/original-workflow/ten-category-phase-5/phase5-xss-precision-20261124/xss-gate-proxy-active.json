@@ -1,0 +1,32 @@
+{
+  "calls_after": 2,
+  "calls_before": 0,
+  "cases": {
+    "model_positive_benign_control": {
+      "backend": null,
+      "backend_call_count": null,
+      "http_status": 403,
+      "request_id": "e0fcea44c08f302791bb2cc8f0569701"
+    },
+    "ordinary_benign_control": {
+      "backend": "disposable-recorder",
+      "backend_call_count": 1,
+      "http_status": 200,
+      "request_id": "3d6e2cf13b571962f5cfe226c421f198"
+    },
+    "out_of_scope_control": {
+      "backend": "disposable-recorder",
+      "backend_call_count": 1,
+      "http_status": 200,
+      "request_id": "e51174e23019834c0f8a4c93ce7f6eaf"
+    }
+  },
+  "mode": "active",
+  "ordinary_case_id": "ordinary_search",
+  "ordinary_value_sha256": "dd554fb6efb6716b3cceeebbd1d53b3ecc7bdb67162213aa7d66d922ddd498bf",
+  "raw_values_emitted": false,
+  "selected_case_id": "escaped_script_code_example",
+  "selected_model": "decoded-q character model",
+  "selected_value_sha256": "53306dd13d129d9ec5f5a9bde9b53eceffa37ca2161d33c55fdd24c837cb0099",
+  "status": "PASS"
+}

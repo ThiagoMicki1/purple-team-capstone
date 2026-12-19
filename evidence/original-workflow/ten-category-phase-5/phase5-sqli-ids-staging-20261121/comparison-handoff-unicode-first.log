@@ -1,0 +1,9 @@
+Decoded input handoff mismatch for case unicode
+At C:\Users\Thiago Micki\School\Capstone\evidence\original-workflow\ten-category-phase-5\phase5-sqli-ids-staging-202611
+21\run_juice_shop_comparison.ps1:158 char:35
++ ... fMatches) { throw "Decoded input handoff mismatch for case $($case.ca ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Decoded input h...or case unicode:String) [], RuntimeException
+    + FullyQualifiedErrorId : Decoded input handoff mismatch for case unicode
+ 
+

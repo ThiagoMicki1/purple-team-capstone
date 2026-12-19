@@ -1,0 +1,15 @@
+{
+  "phase": "phase-5",
+  "result": "pending_owner_approval",
+  "approval_request": "phase-5/promotion-request-fixed.json",
+  "candidate_source_revision": "edeaac2a4f124785b325ca8f30e48883d2763ed0",
+  "candidate_release_digest": "fb03c67cfc4853629d25fe4cbb32fa920950d329ff04c86c18cbc979bcb0ee6a",
+  "candidate_manifest_digest": "sha256:1b4588eae5c69b277561340922a8771ef44a2fbb28c463ffc421498912271d3f",
+  "preflight": "passed",
+  "previous_candidate_attempt": "failed_closed_and_rolled_back",
+  "corrected_compose_diagnostic": "passed_and_cleanly_torn_down",
+  "candidate_staging_started": false,
+  "rollback": "pending approved candidate staging",
+  "finding_loop_handoff": "prepared_pending_staging",
+  "hosted_actions_run": false
+}

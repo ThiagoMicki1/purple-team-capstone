@@ -1,0 +1,231 @@
+ Container capstone-p5-sqli-router-gate-20261123-checks-run-04f59ac54a05 Creating 
+ Container capstone-p5-sqli-router-gate-20261123-checks-run-04f59ac54a05 Created 
+{
+  "revision": "local fixture SHA-256",
+  "python_version": "3.12.16",
+  "app_revision": "36870cbbdfe7864698e1adf644c7bf772f67ebb7",
+  "proxy_blocking": false,
+  "fixtures": [
+    {
+      "finding_id": "PT-SQLI-001",
+      "revision": "fd6fe9a28129bfe255944d0c5eb7099def6050c1e9ecd02e0fd8def1acbf09cb",
+      "status": "completed",
+      "passed": true,
+      "family": "sqli",
+      "affected_input": "inventory.name",
+      "source": "inventory_fixture.py",
+      "expected": "One fixed placeholder with the inventory name in a separate binding",
+      "state": "verified",
+      "evidence_origin": "project-owned recorder fixture"
+    },
+    {
+      "finding_id": "PT-XSS-001",
+      "revision": "967080eeb39e65558c9549bede307d036795c22a557b3caa36fd92c8fe603fac",
+      "status": "completed",
+      "passed": true,
+      "family": "xss",
+      "affected_input": "display.message",
+      "source": "display_fixture.py",
+      "expected": "Escape ordinary text for an HTML text node",
+      "state": "verified",
+      "evidence_origin": "project-owned recorder fixture"
+    }
+  ],
+  "ordinary": [
+    {
+      "test": "storefront",
+      "expected": [
+        200,
+        "text/html"
+      ],
+      "actual": [
+        200,
+        "text/html"
+      ],
+      "passed": true
+    },
+    {
+      "test": "catalog",
+      "expected": [
+        200,
+        "application/json"
+      ],
+      "actual": [
+        200,
+        "application/json"
+      ],
+      "passed": true
+    },
+    {
+      "test": "search",
+      "expected": [
+        200,
+        "application/json"
+      ],
+      "actual": [
+        200,
+        "application/json"
+      ],
+      "passed": true
+    },
+    {
+      "test": "product",
+      "expected": [
+        200,
+        "application/json"
+      ],
+      "actual": [
+        200,
+        "application/json"
+      ],
+      "passed": true
+    },
+    {
+      "test": "reviews",
+      "expected": [
+        200,
+        "application/json"
+      ],
+      "actual": [
+        200,
+        "application/json"
+      ],
+      "passed": true
+    }
+  ],
+  "application_checks": [
+    {
+      "test": "content_type_nosniff",
+      "route": "/",
+      "source": "server.ts",
+      "app_revision": "36870cbbdfe7864698e1adf644c7bf772f67ebb7",
+      "expected": [
+        200,
+        "text/html",
+        true
+      ],
+      "actual": [
+        200,
+        "text/html",
+        true
+      ],
+      "passed": true
+    },
+    {
+      "test": "content_type_nosniff",
+      "route": "/api/Products",
+      "source": "server.ts",
+      "app_revision": "36870cbbdfe7864698e1adf644c7bf772f67ebb7",
+      "expected": [
+        200,
+        "application/json",
+        true
+      ],
+      "actual": [
+        200,
+        "application/json",
+        true
+      ],
+      "passed": true
+    }
+  ],
+  "retest_rules": [
+    {
+      "test": "PT-SQLI-001/valid",
+      "expected": "verified",
+      "actual": "verified",
+      "passed": true
+    },
+    {
+      "test": "PT-SQLI-001/failed",
+      "expected": "open",
+      "actual": "open",
+      "passed": true
+    },
+    {
+      "test": "PT-SQLI-001/missing",
+      "expected": "open",
+      "actual": "open",
+      "passed": true
+    },
+    {
+      "test": "PT-SQLI-001/timed_out",
+      "expected": "open",
+      "actual": "open",
+      "passed": true
+    },
+    {
+      "test": "PT-SQLI-001/incomplete",
+      "expected": "open",
+      "actual": "open",
+      "passed": true
+    },
+    {
+      "test": "PT-SQLI-001/wrong_revision",
+      "expected": "open",
+      "actual": "open",
+      "passed": true
+    },
+    {
+      "test": "PT-SQLI-001/wrong_finding",
+      "expected": "open",
+      "actual": "open",
+      "passed": true
+    },
+    {
+      "test": "PT-SQLI-001/unapproved",
+      "expected": "open",
+      "actual": "open",
+      "passed": true
+    },
+    {
+      "test": "PT-XSS-001/valid",
+      "expected": "verified",
+      "actual": "verified",
+      "passed": true
+    },
+    {
+      "test": "PT-XSS-001/failed",
+      "expected": "open",
+      "actual": "open",
+      "passed": true
+    },
+    {
+      "test": "PT-XSS-001/missing",
+      "expected": "open",
+      "actual": "open",
+      "passed": true
+    },
+    {
+      "test": "PT-XSS-001/timed_out",
+      "expected": "open",
+      "actual": "open",
+      "passed": true
+    },
+    {
+      "test": "PT-XSS-001/incomplete",
+      "expected": "open",
+      "actual": "open",
+      "passed": true
+    },
+    {
+      "test": "PT-XSS-001/wrong_revision",
+      "expected": "open",
+      "actual": "open",
+      "passed": true
+    },
+    {
+      "test": "PT-XSS-001/wrong_finding",
+      "expected": "open",
+      "actual": "open",
+      "passed": true
+    },
+    {
+      "test": "PT-XSS-001/unapproved",
+      "expected": "open",
+      "actual": "open",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

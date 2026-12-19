@@ -1,0 +1,7 @@
+$ git add -- lab/compose.purple-team.yaml lab/Dockerfile.seed
+
+[stderr]
+warning: in the working copy of 'lab/Dockerfile.seed', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'lab/compose.purple-team.yaml', LF will be replaced by CRLF the next time Git touches it
+
+[exit_code=0]

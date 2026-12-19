@@ -1,0 +1,20 @@
+﻿{
+    "status":  "FAIL",
+    "run_id":  "ed98b54a76504151bd5f620096ee6feb",
+    "image":  "purple-team/url-first-reference:phase3-ed98b54a76504151bd5f620096ee6feb",
+    "commands":  [
+                     {
+                         "name":  "remove-test-app-image",
+                         "exit_code":  0
+                     },
+                     {
+                         "name":  "verify-test-app-image-removed",
+                         "exit_code":  1
+                     }
+                 ],
+    "cleanup":  {
+                    "test_image_removed":  true,
+                    "scratch_removed":  true,
+                    "passed":  true
+                }
+}

@@ -1,0 +1,40 @@
+{
+  "verified_temp_root": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\",
+  "removed": [
+    {
+      "path": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\purple-phase4-django-buboon_c",
+      "framework": "django"
+    },
+    {
+      "path": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\purple-phase4-express-_f27l8w4",
+      "framework": "express"
+    },
+    {
+      "path": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\purple-phase4-express-_vb3r_wt",
+      "framework": "express"
+    },
+    {
+      "path": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\purple-phase4-express-3ti0_4_i",
+      "framework": "express"
+    },
+    {
+      "path": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\purple-phase4-express-9uhsug8_",
+      "framework": "express"
+    },
+    {
+      "path": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\purple-phase4-express-q9motzoc",
+      "framework": "express"
+    },
+    {
+      "path": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\purple-phase4-express-t8js0s26",
+      "framework": "express"
+    },
+    {
+      "path": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\purple-phase4-express-voxt0291",
+      "framework": "express"
+    }
+  ],
+  "remaining_phase4_temp_directories": [],
+  "all_removed": true,
+  "note": "Removed only temporary Express/Django fixture checkouts from this Phase 4 run and its failed retries."
+}

@@ -1,0 +1,592 @@
+[
+    {
+        "expected":  {
+                         "inventory":  200,
+                         "ordinary":  200,
+                         "display":  200
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  200,
+                                         "media_type":  "application/json",
+                                         "nosniff":  false,
+                                         "response_sha256":  "363fb6b52ef04a6c8e6c45054868555fc7a39c8894278156614f8f6919ef78d7"
+                                     },
+                       "display":  {
+                                       "status":  200,
+                                       "media_type":  "application/json",
+                                       "nosniff":  false,
+                                       "response_sha256":  "039185a7c3448eda82b9b91082d7b247d6b14157b0b9529e8efa7e20d7041b56"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "Default IDS"
+    },
+    {
+        "expected":  "Unsupported operation for this approval or mode",
+        "actual":  {
+                       "time":  "2026-11-18T07:09:14.497995+00:00",
+                       "action":  "enable",
+                       "finding_id":  "PT-SQLI-001",
+                       "previous":  "ids",
+                       "mode":  "ids",
+                       "rejected":  "Unsupported operation for this approval or mode"
+                   },
+        "test":  "enable PT-SQLI-001 unapproved"
+    },
+    {
+        "expected":  {
+                         "PT-SQLI-001":  "active",
+                         "PT-XSS-001":  "active"
+                     },
+        "actual":  {
+                       "PT-SQLI-001":  "active",
+                       "PT-XSS-001":  "active"
+                   },
+        "test":  "status"
+    },
+    {
+        "expected":  {
+                         "inventory":  403,
+                         "ordinary":  200,
+                         "display":  403
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  403,
+                                         "media_type":  "text/html",
+                                         "nosniff":  false,
+                                         "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                     },
+                       "display":  {
+                                       "status":  403,
+                                       "media_type":  "text/html",
+                                       "nosniff":  false,
+                                       "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "Both eligible gates"
+    },
+    {
+        "expected":  {
+                         "inventory":  200,
+                         "ordinary":  200,
+                         "display":  403
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  200,
+                                         "media_type":  "application/json",
+                                         "nosniff":  false,
+                                         "response_sha256":  "363fb6b52ef04a6c8e6c45054868555fc7a39c8894278156614f8f6919ef78d7"
+                                     },
+                       "display":  {
+                                       "status":  403,
+                                       "media_type":  "text/html",
+                                       "nosniff":  false,
+                                       "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "benign"
+    },
+    {
+        "expected":  "benign",
+        "actual":  {
+                       "event":  "decision",
+                       "route":  "/purple-fixtures/inventory",
+                       "model_version":  "v1-17914f353edfc958",
+                       "finding_id":  "PT-SQLI-001",
+                       "classification":  [
+
+                                          ],
+                       "source":  "controlled_lab",
+                       "reason":  "benign",
+                       "disposition":  "forwarded"
+                   },
+        "test":  "policy benign"
+    },
+    {
+        "expected":  {
+                         "inventory":  200,
+                         "ordinary":  200,
+                         "display":  403
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  200,
+                                         "media_type":  "application/json",
+                                         "nosniff":  false,
+                                         "response_sha256":  "363fb6b52ef04a6c8e6c45054868555fc7a39c8894278156614f8f6919ef78d7"
+                                     },
+                       "display":  {
+                                       "status":  403,
+                                       "media_type":  "text/html",
+                                       "nosniff":  false,
+                                       "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "uncertain"
+    },
+    {
+        "expected":  "uncertain",
+        "actual":  {
+                       "event":  "detector_alert",
+                       "route":  "/purple-fixtures/inventory",
+                       "model_version":  "v1-17914f353edfc958",
+                       "finding_id":  "PT-SQLI-001",
+                       "classification":  [
+                                              "sqli"
+                                          ],
+                       "source":  "controlled_lab",
+                       "reason":  "uncertain",
+                       "disposition":  "forwarded"
+                   },
+        "test":  "policy uncertain"
+    },
+    {
+        "expected":  {
+                         "inventory":  200,
+                         "ordinary":  200,
+                         "display":  403
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  200,
+                                         "media_type":  "application/json",
+                                         "nosniff":  false,
+                                         "response_sha256":  "363fb6b52ef04a6c8e6c45054868555fc7a39c8894278156614f8f6919ef78d7"
+                                     },
+                       "display":  {
+                                       "status":  403,
+                                       "media_type":  "text/html",
+                                       "nosniff":  false,
+                                       "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "unsupported"
+    },
+    {
+        "expected":  "unsupported_family",
+        "actual":  {
+                       "event":  "detector_alert",
+                       "route":  "/purple-fixtures/inventory",
+                       "model_version":  "v1-17914f353edfc958",
+                       "finding_id":  "PT-SQLI-001",
+                       "classification":  [
+                                              "unsupported"
+                                          ],
+                       "source":  "controlled_lab",
+                       "reason":  "unsupported_family",
+                       "disposition":  "forwarded"
+                   },
+        "test":  "policy unsupported"
+    },
+    {
+        "expected":  {
+                         "inventory":  200,
+                         "ordinary":  200,
+                         "display":  403
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  200,
+                                         "media_type":  "application/json",
+                                         "nosniff":  false,
+                                         "response_sha256":  "363fb6b52ef04a6c8e6c45054868555fc7a39c8894278156614f8f6919ef78d7"
+                                     },
+                       "display":  {
+                                       "status":  403,
+                                       "media_type":  "text/html",
+                                       "nosniff":  false,
+                                       "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "ineligible"
+    },
+    {
+        "expected":  "ineligible",
+        "actual":  {
+                       "event":  "detector_alert",
+                       "route":  "/purple-fixtures/inventory",
+                       "model_version":  "v1-17914f353edfc958",
+                       "finding_id":  "PT-SQLI-001",
+                       "classification":  [
+                                              "sqli"
+                                          ],
+                       "source":  "controlled_lab",
+                       "reason":  "ineligible",
+                       "disposition":  "forwarded"
+                   },
+        "test":  "policy ineligible"
+    },
+    {
+        "expected":  {
+                         "inventory":  200,
+                         "ordinary":  200,
+                         "display":  403
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  200,
+                                         "media_type":  "application/json",
+                                         "nosniff":  false,
+                                         "response_sha256":  "363fb6b52ef04a6c8e6c45054868555fc7a39c8894278156614f8f6919ef78d7"
+                                     },
+                       "display":  {
+                                       "status":  403,
+                                       "media_type":  "text/html",
+                                       "nosniff":  false,
+                                       "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "other-family"
+    },
+    {
+        "expected":  "outside_finding_scope",
+        "actual":  {
+                       "event":  "detector_alert",
+                       "route":  "/purple-fixtures/inventory",
+                       "model_version":  "v1-17914f353edfc958",
+                       "finding_id":  "PT-SQLI-001",
+                       "classification":  [
+                                              "xss"
+                                          ],
+                       "source":  "controlled_lab",
+                       "reason":  "outside_finding_scope",
+                       "disposition":  "forwarded"
+                   },
+        "test":  "policy other-family"
+    },
+    {
+        "expected":  {
+                         "inventory":  200,
+                         "ordinary":  200,
+                         "display":  403
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  200,
+                                         "media_type":  "application/json",
+                                         "nosniff":  false,
+                                         "response_sha256":  "363fb6b52ef04a6c8e6c45054868555fc7a39c8894278156614f8f6919ef78d7"
+                                     },
+                       "display":  {
+                                       "status":  403,
+                                       "media_type":  "text/html",
+                                       "nosniff":  false,
+                                       "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "learned"
+    },
+    {
+        "expected":  "offline_model_monitoring",
+        "actual":  {
+                       "event":  "decision",
+                       "route":  "/purple-fixtures/inventory",
+                       "model_version":  "v1-17914f353edfc958",
+                       "finding_id":  "PT-SQLI-001",
+                       "classification":  [
+
+                                          ],
+                       "source":  "offline_model",
+                       "reason":  "offline_model_monitoring",
+                       "disposition":  "forwarded"
+                   },
+        "test":  "policy learned"
+    },
+    {
+        "expected":  "Untrusted or stale retest evidence",
+        "actual":  {
+                       "time":  "2026-11-18T07:09:30.616798+00:00",
+                       "action":  "retire",
+                       "finding_id":  "PT-SQLI-001",
+                       "previous":  "active",
+                       "mode":  "active",
+                       "rejected":  "Untrusted or stale retest evidence"
+                   },
+        "test":  "retire PT-SQLI-001 pr"
+    },
+    {
+        "expected":  "Untrusted or stale retest evidence",
+        "actual":  {
+                       "time":  "2026-11-18T07:09:31.228405+00:00",
+                       "action":  "retire",
+                       "finding_id":  "PT-SQLI-001",
+                       "previous":  "active",
+                       "mode":  "active",
+                       "rejected":  "Untrusted or stale retest evidence"
+                   },
+        "test":  "retire PT-SQLI-001 stale"
+    },
+    {
+        "expected":  "Missing retest evidence",
+        "actual":  {
+                       "time":  "2026-11-18T07:09:31.919162+00:00",
+                       "action":  "retire",
+                       "finding_id":  "PT-SQLI-001",
+                       "previous":  "active",
+                       "mode":  "active",
+                       "rejected":  "Missing retest evidence"
+                   },
+        "test":  "retire PT-SQLI-001 missing"
+    },
+    {
+        "expected":  "Approved fix is not the running revision",
+        "actual":  {
+                       "time":  "2026-11-18T07:09:32.559806+00:00",
+                       "action":  "retire",
+                       "finding_id":  "PT-SQLI-001",
+                       "previous":  "active",
+                       "mode":  "active",
+                       "rejected":  "Approved fix is not the running revision"
+                   },
+        "test":  "retire PT-SQLI-001 push"
+    },
+    {
+        "expected":  {
+                         "inventory":  403,
+                         "ordinary":  200,
+                         "display":  403
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  403,
+                                         "media_type":  "text/html",
+                                         "nosniff":  false,
+                                         "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                     },
+                       "display":  {
+                                       "status":  403,
+                                       "media_type":  "text/html",
+                                       "nosniff":  false,
+                                       "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "CI passes while old release runs"
+    },
+    {
+        "expected":  {
+                         "PT-SQLI-001":  "fd6fe9a28129bfe255944d0c5eb7099def6050c1e9ecd02e0fd8def1acbf09cb",
+                         "PT-XSS-001":  "13f8dd600787a4c458bd4eaf8be989d3ce99d5f4eb84529c47e8b6dcd2c1fceb"
+                     },
+        "running_container":  "656d6bc6eee6f18415e4ee8ef4a56fed9b5aed2890c54e0d259a23e6987ce193",
+        "actual":  {
+                       "PT-SQLI-001":  "fd6fe9a28129bfe255944d0c5eb7099def6050c1e9ecd02e0fd8def1acbf09cb",
+                       "PT-XSS-001":  "13f8dd600787a4c458bd4eaf8be989d3ce99d5f4eb84529c47e8b6dcd2c1fceb"
+                   },
+        "previous_container":  "f4f9bdcd628d346c380082c7022ec8d49f097af10f90b1d7280ca49bd966c794",
+        "test":  "deploy sql-fixed"
+    },
+    {
+        "expected":  "Missing retest evidence",
+        "actual":  {
+                       "time":  "2026-11-18T07:09:42.341576+00:00",
+                       "action":  "retire",
+                       "finding_id":  "PT-SQLI-001",
+                       "previous":  "active",
+                       "mode":  "active",
+                       "rejected":  "Missing retest evidence"
+                   },
+        "test":  "retire PT-SQLI-001 missing"
+    },
+    {
+        "expected":  {
+                         "inventory":  403,
+                         "ordinary":  200,
+                         "display":  403
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  403,
+                                         "media_type":  "text/html",
+                                         "nosniff":  false,
+                                         "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                     },
+                       "display":  {
+                                       "status":  403,
+                                       "media_type":  "text/html",
+                                       "nosniff":  false,
+                                       "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "Fixed release without verified evidence"
+    },
+    {
+        "expected":  "Approved fix is not the running revision",
+        "actual":  {
+                       "time":  "2026-11-18T07:09:44.774078+00:00",
+                       "action":  "retire",
+                       "finding_id":  "PT-XSS-001",
+                       "previous":  "active",
+                       "mode":  "active",
+                       "rejected":  "Approved fix is not the running revision"
+                   },
+        "test":  "retire PT-XSS-001 push"
+    },
+    {
+        "expected":  {
+                         "PT-SQLI-001":  "retired",
+                         "PT-XSS-001":  "active"
+                     },
+        "actual":  {
+                       "PT-SQLI-001":  "retired",
+                       "PT-XSS-001":  "active"
+                   },
+        "test":  "status"
+    },
+    {
+        "expected":  {
+                         "inventory":  200,
+                         "ordinary":  200,
+                         "display":  403
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  200,
+                                         "media_type":  "application/json",
+                                         "nosniff":  false,
+                                         "response_sha256":  "363fb6b52ef04a6c8e6c45054868555fc7a39c8894278156614f8f6919ef78d7"
+                                     },
+                       "display":  {
+                                       "status":  403,
+                                       "media_type":  "text/html",
+                                       "nosniff":  false,
+                                       "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "Retired SQLi only"
+    },
+    {
+        "expected":  {
+                         "PT-SQLI-001":  "retired",
+                         "PT-XSS-001":  "active"
+                     },
+        "actual":  {
+                       "PT-SQLI-001":  "retired",
+                       "PT-XSS-001":  "active"
+                   },
+        "test":  "status"
+    },
+    {
+        "expected":  {
+                         "inventory":  200,
+                         "ordinary":  200,
+                         "display":  403
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  200,
+                                         "media_type":  "application/json",
+                                         "nosniff":  false,
+                                         "response_sha256":  "363fb6b52ef04a6c8e6c45054868555fc7a39c8894278156614f8f6919ef78d7"
+                                     },
+                       "display":  {
+                                       "status":  403,
+                                       "media_type":  "text/html",
+                                       "nosniff":  false,
+                                       "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "Proxy and detector restarted"
+    },
+    {
+        "expected":  {
+                         "inventory":  200,
+                         "ordinary":  200,
+                         "display":  503
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  200,
+                                         "media_type":  "application/json",
+                                         "nosniff":  false,
+                                         "response_sha256":  "363fb6b52ef04a6c8e6c45054868555fc7a39c8894278156614f8f6919ef78d7"
+                                     },
+                       "display":  {
+                                       "status":  500,
+                                       "media_type":  "text/html",
+                                       "nosniff":  false,
+                                       "response_sha256":  "3ca432e485fd0ecefd3f2f668c43cdf861ea072d8e73e0418c65a824d45c2520"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "Scoped detector outage"
+    }
+]

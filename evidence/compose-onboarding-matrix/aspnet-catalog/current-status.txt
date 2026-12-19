@@ -1,0 +1,9 @@
+$ git status --porcelain --untracked-files=all
+?? .github/workflows/purple-team-compose.yml
+?? .purple-team/compose.json
+?? .purple-team/lab.env
+?? .purple-team/nginx.conf
+?? .purple-team/onboard.py
+?? .purple-team/onboarding.json
+
+[exit_code=0]

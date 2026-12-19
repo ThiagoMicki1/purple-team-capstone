@@ -1,0 +1,301 @@
+{
+  "development_profile_comparison_sha256": "c8f14e30edfbc829008fab0cfaef95e61e0db310c511a997cd1989df575062d0",
+  "final_values_or_rows_opened": false,
+  "input_availability_rule": {
+    "no_score": "If neither input is usable or the profile is unsupported, emit no score; never OR model decisions.",
+    "profile_primary": "Use the one model frozen for the verified profile when its required input is present.",
+    "single_input_fallback": "If the selected model lacks its required input, use exactly one available model: B for a nonempty decoded value, otherwise A for usable request context."
+  },
+  "limits": [
+    "Mendeley development/calibration is projected to all three profiles and has no row-level app attribution.",
+    "The route is a controlled profile experiment; it is not a native integration for VAmPI or WordPress.",
+    "Development false-alert rates remain far above the acceptance limit."
+  ],
+  "original_capstone_holdouts_or_private_splits_opened": false,
+  "profile_input_evidence_sha256": {
+    "juice_shop": "a851e83380b5a756ed6b266240cf2216eb3cfcb73b791d2ac6094b9177022532",
+    "vampi": "fee95197abd10882b2717c390d2774736a83833bb4a7d0e4160eaa3027093318",
+    "wordpress": "6d9e33c2fad8835e4030cdd40d93bee148cfca98cb1c84b7a0528bac579b65d1"
+  },
+  "profile_inputs": {
+    "juice_shop_query": "GET /rest/products/search?q=<decoded app q>; app truncates to 200 UTF-16 code units; detector scalar cap 2048 UTF-8 bytes",
+    "vampi_username_path": "GET /users/v1/<one decoded path segment>; detector scalar cap 2048 UTF-8 bytes; no app cap observed",
+    "wordpress_json_title": "POST /wp-json/wp/v2/posts; decoded title scalar; detector cap 2048 UTF-8 bytes; old model receives capped method/target/body"
+  },
+  "profile_selection": {
+    "juice_shop_query": {
+      "benign_overlap": {
+        "A_only": 267,
+        "B_only": 216,
+        "both": 9536,
+        "neither": 5725
+      },
+      "benign_overlap_by_source": {
+        "mendeley_normal_malicious_sqli_v1": {
+          "A_only": 227,
+          "B_only": 216,
+          "both": 9536,
+          "neither": 5565
+        },
+        "synthetic_juice_shop_controls_v1": {
+          "A_only": 40,
+          "B_only": 0,
+          "both": 0,
+          "neither": 160
+        }
+      },
+      "calibration": {
+        "fn": 527,
+        "fp": 2479,
+        "fpr": 0.6496331236897275,
+        "no_score": 0,
+        "precision": 0.6241091736163761,
+        "recall": 0.8864958001292268,
+        "tn": 1337,
+        "tp": 4116
+      },
+      "development": {
+        "fn": 2065,
+        "fp": 9752,
+        "fpr": 0.619410569105691,
+        "no_score": 0,
+        "precision": 0.6287498096543322,
+        "recall": 0.8888649695925945,
+        "tn": 5992,
+        "tp": 16516
+      },
+      "other_model_development": {
+        "fn": 2081,
+        "fp": 9803,
+        "fpr": 0.6226498983739838,
+        "no_score": 0,
+        "precision": 0.6273048701669011,
+        "recall": 0.8880038749259996,
+        "tn": 5941,
+        "tp": 16500
+      },
+      "p95_ms": 1.9784299999999997,
+      "positive_overlap": {
+        "A_only": 883,
+        "B_only": 899,
+        "both": 15617,
+        "neither": 1182
+      },
+      "positive_overlap_by_source": {
+        "mendeley_normal_malicious_sqli_v1": {
+          "A_only": 883,
+          "B_only": 899,
+          "both": 15617,
+          "neither": 1182
+        },
+        "synthetic_juice_shop_controls_v1": {
+          "A_only": 0,
+          "B_only": 0,
+          "both": 0,
+          "neither": 0
+        }
+      },
+      "rule": "highest development TP at the existing threshold; tie-break by lower FP, lower p95 latency, then A",
+      "selected_model": "B",
+      "staging_benign": {
+        "A_alerts": 0,
+        "B_alerts": 0,
+        "B_no_score_cases": 2,
+        "cases": 9,
+        "source": "existing signed test adapter; native mirror route-only"
+      }
+    },
+    "vampi_username_path": {
+      "benign_overlap": {
+        "A_only": 304,
+        "B_only": 241,
+        "both": 9511,
+        "neither": 5688
+      },
+      "benign_overlap_by_source": {
+        "mendeley_normal_malicious_sqli_v1": {
+          "A_only": 264,
+          "B_only": 241,
+          "both": 9511,
+          "neither": 5528
+        },
+        "synthetic_juice_shop_controls_v1": {
+          "A_only": 40,
+          "B_only": 0,
+          "both": 0,
+          "neither": 160
+        }
+      },
+      "calibration": {
+        "fn": 474,
+        "fp": 2514,
+        "fpr": 0.6588050314465409,
+        "no_score": 0,
+        "precision": 0.623821636989376,
+        "recall": 0.897910833512815,
+        "tn": 1302,
+        "tp": 4169
+      },
+      "development": {
+        "fn": 1849,
+        "fp": 9815,
+        "fpr": 0.623412093495935,
+        "no_score": 0,
+        "precision": 0.6302783742042415,
+        "recall": 0.9004897475916258,
+        "tn": 5929,
+        "tp": 16732
+      },
+      "other_model_development": {
+        "fn": 2065,
+        "fp": 9752,
+        "fpr": 0.619410569105691,
+        "no_score": 0,
+        "precision": 0.6287498096543322,
+        "recall": 0.8888649695925945,
+        "tn": 5992,
+        "tp": 16516
+      },
+      "p95_ms": 1.8840149999999998,
+      "positive_overlap": {
+        "A_only": 909,
+        "B_only": 693,
+        "both": 15823,
+        "neither": 1156
+      },
+      "positive_overlap_by_source": {
+        "mendeley_normal_malicious_sqli_v1": {
+          "A_only": 909,
+          "B_only": 693,
+          "both": 15823,
+          "neither": 1156
+        },
+        "synthetic_juice_shop_controls_v1": {
+          "A_only": 0,
+          "B_only": 0,
+          "both": 0,
+          "neither": 0
+        }
+      },
+      "rule": "highest development TP at the existing threshold; tie-break by lower FP, lower p95 latency, then A",
+      "selected_model": "A",
+      "staging_benign": {
+        "A_alerts": 0,
+        "A_no_score_cases": 1,
+        "B_alerts": 3,
+        "B_no_score_cases": 2,
+        "cases": 8,
+        "source": "existing signed test proxy"
+      }
+    },
+    "wordpress_json_title": {
+      "benign_overlap": {
+        "A_only": 0,
+        "B_only": 4539,
+        "both": 5213,
+        "neither": 5992
+      },
+      "benign_overlap_by_source": {
+        "mendeley_normal_malicious_sqli_v1": {
+          "A_only": 0,
+          "B_only": 4539,
+          "both": 5213,
+          "neither": 5792
+        },
+        "synthetic_juice_shop_controls_v1": {
+          "A_only": 0,
+          "B_only": 0,
+          "both": 0,
+          "neither": 200
+        }
+      },
+      "calibration": {
+        "fn": 527,
+        "fp": 2479,
+        "fpr": 0.6496331236897275,
+        "no_score": 0,
+        "precision": 0.6241091736163761,
+        "recall": 0.8864958001292268,
+        "tn": 1337,
+        "tp": 4116
+      },
+      "development": {
+        "fn": 2065,
+        "fp": 9752,
+        "fpr": 0.619410569105691,
+        "no_score": 0,
+        "precision": 0.6287498096543322,
+        "recall": 0.8888649695925945,
+        "tn": 5992,
+        "tp": 16516
+      },
+      "other_model_development": {
+        "fn": 9149,
+        "fp": 5213,
+        "fpr": 0.3311102642276423,
+        "no_score": 0,
+        "precision": 0.6440423352680096,
+        "recall": 0.5076153059576988,
+        "tn": 10531,
+        "tp": 9432
+      },
+      "p95_ms": 1.607345,
+      "positive_overlap": {
+        "A_only": 2,
+        "B_only": 7086,
+        "both": 9430,
+        "neither": 2063
+      },
+      "positive_overlap_by_source": {
+        "mendeley_normal_malicious_sqli_v1": {
+          "A_only": 2,
+          "B_only": 7086,
+          "both": 9430,
+          "neither": 2063
+        },
+        "synthetic_juice_shop_controls_v1": {
+          "A_only": 0,
+          "B_only": 0,
+          "both": 0,
+          "neither": 0
+        }
+      },
+      "rule": "highest development TP at the existing threshold; tie-break by lower FP, lower p95 latency, then A",
+      "selected_model": "B",
+      "staging_benign": {
+        "A_alerts": 0,
+        "B_alerts": 0,
+        "B_no_score_cases": 1,
+        "cases": 2,
+        "source": "existing test-only hook/adapter"
+      }
+    }
+  },
+  "raw_values_serialized": false,
+  "selected_model_by_profile": {
+    "juice_shop_query": "B",
+    "vampi_username_path": "A",
+    "wordpress_json_title": "B"
+  },
+  "selection_rule": "development-only max TP at existing thresholds; tie-break by fewer development FPs, lower p95, then A",
+  "source_manifest_sha256": "ef58dd2400541a8a1251e1d349b0b47aae0684daa1cde9a9d377d077400e697b",
+  "status": "FROZEN_FOR_FRESH_FINAL_BEFORE_FINAL_MANIFEST_OR_SCORES",
+  "unchanged_models": {
+    "A": {
+      "input": "method/target/body",
+      "model_sha256": "05a49b0bf0c70fa289b976010aa61b1c9ddf0902eb485c852f37dd229f5c2828",
+      "threshold": 0.20708153611682614,
+      "vectorizer_sha256": "bd9ec5824b779b263e4b6ac17891ef64e9b43a86063abc1c04a8fffe145180cd",
+      "version": "v1-17914f353edfc958"
+    },
+    "B": {
+      "fingerprint": "b6a234a6bab4b2b10c99a1f814a91e92e014c594eec6a2d24bece5c497421804",
+      "input": "decoded user value",
+      "model_sha256": "e8f8e610ae56f9d9169b1a8bff582ec9c22bf27738e0659408a3716839d76f76",
+      "threshold": 0.35786529154200997,
+      "vectorizer_sha256": "daf8b2330557e9ca4feb28a340417626bc4c9394f0b4474891ec28c7fce184cb",
+      "version": "sqli-superviz26-char-superviz26-v1-dev"
+    }
+  },
+  "version": "profile-router-sqli-v2"
+}

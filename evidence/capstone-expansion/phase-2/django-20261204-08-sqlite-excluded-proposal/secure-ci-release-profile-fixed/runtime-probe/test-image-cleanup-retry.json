@@ -1,0 +1,13 @@
+{
+  "schema_version": "capstone-candidate-test-image-cleanup/v1",
+  "image": "purple-secure-ci/django-test:probe-20261204-01",
+  "inspect_before_exit_code": 1,
+  "image_id_before": null,
+  "remove_output": [
+    "image already absent"
+  ],
+  "remove_exit_code": 0,
+  "inspect_after_exit_code": 1,
+  "removed": true,
+  "completed_utc": "2026-12-04T19:23:39.0090945+00:00"
+}

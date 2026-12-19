@@ -1,0 +1,11 @@
+ Container purple-phase5-onboarding-20261124-phase5-checks-run-e0a4b3a12f87 Creating 
+ Container purple-phase5-onboarding-20261124-phase5-checks-run-e0a4b3a12f87 Created 
+Traceback (most recent call last):
+  File "/staging/run_proxy_checks.py", line 167, in <module>
+    result = profiles() if command == "profiles" else positives(command)
+                                                      ^^^^^^^^^^^^^^^^^^
+  File "/staging/run_proxy_checks.py", line 148, in positives
+    "fixture_sha256": record["input_sha256"],
+                      ~~~~~~^^^^^^^^^^^^^^^^
+KeyError: 'input_sha256'
+

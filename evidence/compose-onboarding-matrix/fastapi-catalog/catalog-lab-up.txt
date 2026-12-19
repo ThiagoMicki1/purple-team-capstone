@@ -1,0 +1,21 @@
+$ docker compose --env-file .purple-team/lab.env --project-name pt-matrix-fastapi-catalog --file .purple-team/compose.json up --detach --no-build purple-proxy
+
+[stderr]
+ Network pt-matrix-fastapi-catalog_edge Creating 
+ Network pt-matrix-fastapi-catalog_origin Creating 
+ Network pt-matrix-fastapi-catalog_origin Creating 
+ Network pt-matrix-fastapi-catalog_edge Creating 
+ Network pt-matrix-fastapi-catalog_origin Created 
+ Network pt-matrix-fastapi-catalog_origin Created 
+ Container pt-matrix-fastapi-catalog-web-1 Creating 
+ Network pt-matrix-fastapi-catalog_edge Created 
+ Network pt-matrix-fastapi-catalog_edge Created 
+ Container pt-matrix-fastapi-catalog-web-1 Created 
+ Container pt-matrix-fastapi-catalog-purple-proxy-1 Creating 
+ Container pt-matrix-fastapi-catalog-purple-proxy-1 Created 
+ Container pt-matrix-fastapi-catalog-web-1 Starting 
+ Container pt-matrix-fastapi-catalog-web-1 Started 
+ Container pt-matrix-fastapi-catalog-purple-proxy-1 Starting 
+ Container pt-matrix-fastapi-catalog-purple-proxy-1 Started 
+
+[exit_code=0]

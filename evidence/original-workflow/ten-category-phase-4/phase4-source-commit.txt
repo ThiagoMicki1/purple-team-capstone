@@ -1,0 +1,32 @@
+﻿Final source revision: a99717f13de3da789a0aabe35f526c63388356a3
+App image ID: sha256:2a875970a3c82116be18b29ccd9b82b1b3de5d27baf8a6e880b150c92fcdf3e0
+App image digest: ["purple-team/juice-shop-phase4-tests@sha256:2a875970a3c82116be18b29ccd9b82b1b3de5d27baf8a6e880b150c92fcdf3e0"]
+Detector image ID: sha256:c43a081fa3928e4876a85fa400c4915ab37bf3889289176c9c38ce0484ae7b4b
+Combined patch SHA-256: 76F85123E433458E723AA7B40EE8FA5802A6FEF95F25C129CACC5CE4F4238B0C
+Temporary source checkout status: clean
+
+Recent commits:
+a99717f Return 413 for oversized uploads
+73d3efe Restore Phase 3 and implement Phase 4 defenses
+
+Combined diff from pinned upstream base:
+ lib/profileImageUrlPolicy.ts             |  52 ++++++++++++++
+ lib/purpleTeamEvents.ts                  |  55 +++++++++++++++
+ lib/requestOrigin.ts                     |  18 +++++
+ lib/uploadPolicy.ts                      |  40 +++++++++++
+ routes/basket.ts                         |  10 ++-
+ routes/dataErasure.ts                    |   7 ++
+ routes/fileServer.ts                     |  59 ++++++++++++++--
+ routes/fileUpload.ts                     | 112 +++++--------------------------
+ routes/memory.ts                         |  28 ++++++--
+ routes/profileImageFileUpload.ts         |  49 ++++++--------
+ routes/profileImageUrlUpload.ts          |  69 +++++++++++--------
+ routes/updateUserProfile.ts              |  13 ++--
+ server.ts                                |  67 +++++++++---------
+ test/api/fileUploadSpec.ts               |  12 ++--
+ test/api/memoryApiSpec.ts                |   2 +-
+ test/api/profileImageUploadSpec.ts       |  18 +++--
+ test/server/fileServerSpec.ts            |  40 +++++------
+ test/server/profileImageUrlPolicySpec.ts |  64 ++++++++++++++++++
+ test/server/uploadPolicySpec.ts          |  45 +++++++++++++
+ 19 files changed, 521 insertions(+), 239 deletions(-)

@@ -1,0 +1,62 @@
+{
+  "phase": "phase-4",
+  "result": "passed_for_disposable_fixture",
+  "local_ci_checks": {
+    "unit": "passed",
+    "semgrep": "passed",
+    "secrets": "passed",
+    "compose": "passed"
+  },
+  "source_revision": "e99b258c2b12f0198fadd0397fb07e6faaf2cdfd",
+  "release_tool_versions": {
+    "grype": "0.121.3",
+    "syft": "1.57.2"
+  },
+  "grype_database": {
+    "built_at_utc": "2026-12-03T06:27:31+00:00",
+    "max_age_hours": 168,
+    "schema": 6,
+    "valid": true,
+    "version": "v6.1.10"
+  },
+  "held_release": {
+    "record": "phase-4/held-control/candidate-release/release-record.json",
+    "verification": "phase-4/held-control/verification.json",
+    "decision": "held",
+    "release_digest": "a2dd693a5c274f996677ea08d4fa67cc065752202e5f403cbdaf3e31d12caa3e",
+    "manifest_digest": "sha256:ac5ef8da132ab4f8ec77578beabc8a8bcc816504ac369fc4c8d8bcdf1ae36252",
+    "severity_counts": {
+      "Critical": 1,
+      "High": 0,
+      "Low": 0,
+      "Medium": 3,
+      "Negligible": 0,
+      "Unknown": 0
+    },
+    "verification_passed": true
+  },
+  "eligible_release": {
+    "record": "phase-4/eligible/candidate-release-3/release-record.json",
+    "verification": "phase-4/eligible/candidate-release-verification-3.json",
+    "decision": "eligible",
+    "release_digest": "d5585cbe83b3463e6b7c9ddce1d7d23cc3f7ab600e7f69b23b5ded7502e775d7",
+    "manifest_digest": "sha256:1b4588eae5c69b277561340922a8771ef44a2fbb28c463ffc421498912271d3f",
+    "loaded_image_digest": "sha256:1b4588eae5c69b277561340922a8771ef44a2fbb28c463ffc421498912271d3f",
+    "severity_counts": {
+      "Critical": 0,
+      "High": 0,
+      "Low": 0,
+      "Medium": 3,
+      "Negligible": 0,
+      "Unknown": 0
+    },
+    "verification_passed": true
+  },
+  "pre_release_freeze": "phase-4/eligible/pre-release-freeze-3.json",
+  "hosted_actions_run": false,
+  "unit_test_suite": {
+    "result": "passed",
+    "tests": 18,
+    "evidence": "phase-4/eligible/unit-tests.json"
+  }
+}

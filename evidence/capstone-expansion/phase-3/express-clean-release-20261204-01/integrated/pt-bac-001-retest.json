@@ -1,0 +1,39 @@
+{
+  "schema_version": "secure-ci-finding-retest/v1",
+  "finding_id": "PT-BAC-001",
+  "app_id": "capstone-express-fixture",
+  "environment": "isolated-local-secure-staging",
+  "category": "broken_access_control",
+  "route": "/rest/basket/:id",
+  "operation": "basket.read",
+  "test_identity": "synthetic principals alice and bob",
+  "results": {
+    "alice_own": 200,
+    "alice_other": 403,
+    "bob_own": 200,
+    "bob_other": 403
+  },
+  "passed": true,
+  "running_app_container_id": "bfd1a2a28cb5202f26c0a87f88d26e505e99e8b90d959d9ff2ca037e2ba200bf",
+  "running_app_image_id": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+  "running_app_image_reference": "purple-onboarding-express:release-cd8e42b5a3d2",
+  "running_app_confirmed_running": true,
+  "retest_container_image_id": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+  "retest_container_network_mode": "none",
+  "test_script": "evidence/secure-ci-integration/demo/demo-20261204-06/pt-bac-001-retest.mjs",
+  "test_script_sha256": "a2f8e9c7bbadcec443e141ba0fae72242367a71edf9daca52b0de6b9feb95abe",
+  "staging_record_sha256": "29b04f7c06dc59ad9af01988f5527de56511a3064b7458bdc5abe48ce6d48317",
+  "promotion_approval_sha256": "833752e903b2c5615321fec73813aab866ad5c60c8bdb5307a1b64e97c08682d",
+  "health_check": {
+    "start_utc": "2026-12-04T18:22:34.6473000Z",
+    "end_utc": "2026-12-04T18:22:34.9181318Z",
+    "exit_code": 0,
+    "output": "",
+    "passed": true
+  },
+  "started_at_utc": "2026-12-04T18:22:34.9308833Z",
+  "finished_at_utc": "2026-12-04T18:22:35.6553567Z",
+  "process_wall_seconds": 0.723,
+  "operator_action": "One human-started independent PT-BAC-001 test command; container inspect and removal were automated follow-up checks.",
+  "test_container_removed": true
+}

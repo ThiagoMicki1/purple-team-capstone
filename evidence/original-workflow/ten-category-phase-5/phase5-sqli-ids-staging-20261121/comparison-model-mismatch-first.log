@@ -1,0 +1,9 @@
+Model or threshold changed for case plain
+At C:\Users\Thiago Micki\School\Capstone\evidence\original-workflow\ten-category-phase-5\phase5-sqli-ids-staging-202611
+21\run_juice_shop_comparison.ps1:153 char:9
++         throw "Model or threshold changed for case $($case.case)"
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Model or thresh... for case plain:String) [], RuntimeException
+    + FullyQualifiedErrorId : Model or threshold changed for case plain
+ 
+

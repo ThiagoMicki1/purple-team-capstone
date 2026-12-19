@@ -1,0 +1,9 @@
+Compose command failed with exit code 1 for regression
+At C:\Users\Thiago Micki\School\Capstone\evidence\original-workflow\ten-category-phase-5\phase5-sqli-superviz26-ids-sta
+ging-20261121\run_superviz26_ids_staging.ps1:81 char:26
++ ... de -ne 0) { throw "Compose command failed with exit code $exitCode fo ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Compose command... for regression:String) [], RuntimeException
+    + FullyQualifiedErrorId : Compose command failed with exit code 1 for regression
+ 
+

@@ -1,0 +1,6 @@
+{
+  "image": "purple-team/offline-ids:juice-shop-sqli-xss-v1-20261124-gate3",
+  "command": [
+    "serve-juice-shop-profile"
+  ]
+}

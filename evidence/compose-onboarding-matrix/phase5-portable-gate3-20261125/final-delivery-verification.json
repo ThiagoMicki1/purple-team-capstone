@@ -1,0 +1,21 @@
+{
+  "verdict": "PASS",
+  "archive_at_final_path_matches_manifest": true,
+  "archive_sha256": "6f65e747302f730c67d11bec25c96e2771e18b4b345c8804420ddc84b95ad5d5",
+  "archive_bytes": 1198991360,
+  "fixture_sha256_matches": true,
+  "bundle_manifest_copy_matches": true,
+  "all_10_image_references_present": true,
+  "all_10_image_ids_match_after_test": true,
+  "installer_profiles": {
+    "juice-shop": "PASS",
+    "vampi": "PASS",
+    "wordpress": "PASS"
+  },
+  "juice_shop_combined_image_id": "sha256:0a780ec24886b1d1184c0b9705e7566b05cc2ed74c53116db1d5e9b6e3a28528",
+  "sqli_gate_checks": "PASS: 403/0 then 200/1, original offline_model event",
+  "xss_gate_checks": "PASS: 403/0 then 200/1, original offline_model event; control is known benign false alert",
+  "nested_and_host_cleanup": "PASS",
+  "previous_bundle_hash_unchanged": true,
+  "raw_fixture_values_in_this_report": false
+}

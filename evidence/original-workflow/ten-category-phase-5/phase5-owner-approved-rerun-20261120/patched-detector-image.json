@@ -1,0 +1,11 @@
+{
+  "tag": "purple-team/offline-ids-phase5-observe:e96c73b86ba0",
+  "image_id": "sha256:b5a81766af6706b735dfae40c8f377c8c9e031aa28b3ba03032fd4962822c420",
+  "frozen_base": "purple-team/offline-ids:v1-17914f353edfc958",
+  "base_image_id": "sha256:444d5a13e9713bb8885cd6933d6b8c8e03ec23154bcb7da201999d5798093b29",
+  "detector_revision": "244fafd667a43063be9a981ea3bfb7aa1a973a68",
+  "ids_source_sha256": "277eaac5d646c16db96c65b852f7476bc8550ef18fcfc50d2d33b28c0f23c08e",
+  "applied_patch_sha256": "e96c73b86ba0735ba2e0e9f41f444d6bbc18f66c6c02c6a420378af073449d6f",
+  "build_network": "none",
+  "pull": false
+}

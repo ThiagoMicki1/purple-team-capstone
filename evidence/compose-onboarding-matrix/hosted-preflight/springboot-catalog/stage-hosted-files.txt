@@ -1,0 +1,11 @@
+$ git add -- .github/workflows/purple-team-compose.yml .purple-team/onboarding.json .purple-team/compose.json .purple-team/nginx.conf .purple-team/lab.env .purple-team/onboard.py
+
+[stderr]
+warning: in the working copy of '.github/workflows/purple-team-compose.yml', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.purple-team/compose.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.purple-team/lab.env', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.purple-team/nginx.conf', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.purple-team/onboard.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.purple-team/onboarding.json', LF will be replaced by CRLF the next time Git touches it
+
+[exit_code=0]

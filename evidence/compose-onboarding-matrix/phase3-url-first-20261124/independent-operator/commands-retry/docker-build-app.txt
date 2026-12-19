@@ -1,0 +1,48 @@
+docker : #0 building with "desktop-linux" instance using docker driver
+At C:\Users\Thiago Micki\School\Capstone\evidence\compose-onboarding-matrix\phase3-url-first-20261124\independent-opera
+tor\follow-guide-retry.ps1:61 char:46
++ ... -build-app' { docker build --pull=false --tag $image $imageContext })
++                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (#0 building wit...g docker driver:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 146B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/purple-team/local/python-pinned:05a994d2344e
+#2 DONE 0.1s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 31B done
+#4 DONE 0.0s
+
+#5 [1/3] FROM docker.io/purple-team/local/python-pinned:05a994d2344e@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f0
+0d0acc25bff33a08f4177
+#5 resolve docker.io/purple-team/local/python-pinned:05a994d2344e@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0
+acc25bff33a08f4177 0.0s done
+#5 DONE 0.0s
+
+#6 [2/3] WORKDIR /app
+#6 CACHED
+
+#7 [3/3] COPY server.py ./
+#7 CACHED
+
+#8 exporting to image
+#8 exporting layers done
+#8 exporting manifest sha256:6be16a124c5cc452a5613afa454093335daafd5bccdfcb38a0260d47aa4c849c done
+#8 exporting config sha256:99ee84d63380a6de10f542c9b0de827cb2f6685ebcc3887a40347e690bff69cd done
+#8 exporting attestation manifest sha256:4b3c7f1b5c9eb8deac8f5523ea456ecd0917e64821014237169ac15f0a89d2ea 0.0s done
+#8 exporting manifest list sha256:043a3589784800aa41a32da8b2fced7c45152a5d2245657b22ba142f23b5f665 0.0s done
+#8 naming to docker.io/purple-team/url-first-reference:independent-812ffba7460e4b9dbf43141cf7f848b7 done
+#8 unpacking to docker.io/purple-team/url-first-reference:independent-812ffba7460e4b9dbf43141cf7f848b7
+#8 unpacking to docker.io/purple-team/url-first-reference:independent-812ffba7460e4b9dbf43141cf7f848b7 0.0s done
+#8 DONE 0.1s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/vboc7m884v5ojegspceo1hmt4

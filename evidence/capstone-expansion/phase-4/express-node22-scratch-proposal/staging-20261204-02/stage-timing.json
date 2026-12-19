@@ -1,0 +1,14 @@
+{
+  "exit_code": 0,
+  "method": "integrated",
+  "stage_process_wall_seconds": 7.894,
+  "started_at_utc": "2026-12-04T20:04:06.2208062Z",
+  "finished_at_utc": "2026-12-04T20:04:14.1181959Z",
+  "end_boundary": "Stage entrypoint verified the exact running image, health, and image defensive test.",
+  "schema_version": "capstone-express-replacement-stage-timing/v1",
+  "active_operator_time": "not instrumented",
+  "case": "passing_retest",
+  "operator_action_count": 1,
+  "start_boundary": "After exact approval and artifact/project preflight; integrated stage entrypoint start.",
+  "approval_wait": "not measured across turns"
+}

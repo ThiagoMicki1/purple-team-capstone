@@ -1,0 +1,53 @@
+{
+  "mode": {
+    "cmdi": "active",
+    "path": "monitor"
+  },
+  "proxy": "http://proxy",
+  "results": {
+    "cmdi": {
+      "eligible": {
+        "expected_status": 403,
+        "actual_status": 403,
+        "result": {
+          "finding_id": "PT-OS-COMMAND-INJECTION-001",
+          "disposition": "blocked"
+        }
+      },
+      "benign": {
+        "expected_status": 200,
+        "actual_status": 200,
+        "result": {
+          "finding_id": "PT-OS-COMMAND-INJECTION-001",
+          "disposition": "benign"
+        }
+      }
+    },
+    "path": {
+      "eligible": {
+        "expected_status": 200,
+        "actual_status": 200,
+        "result": {
+          "finding_id": "PT-PATH-TRAVERSAL-001",
+          "disposition": "monitor_only"
+        }
+      },
+      "benign": {
+        "expected_status": 200,
+        "actual_status": 200,
+        "result": {
+          "finding_id": "PT-PATH-TRAVERSAL-001",
+          "disposition": "benign"
+        }
+      }
+    }
+  },
+  "recorder_delta": {
+    "cmdi": 1,
+    "path": 2
+  },
+  "incident_delta": {
+    "cmdi": 0,
+    "path": 1
+  }
+}

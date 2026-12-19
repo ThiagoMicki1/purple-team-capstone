@@ -1,0 +1,37 @@
+{
+  "schema_version": "capstone-manual-running-image/v1",
+  "project": "capstone-express-manual-20261204-01",
+  "container_id": "4b6bb63b16d9bf5905a625374746133de0a24267c67d3f69fca3497a8bb80fe6",
+  "running_image_id": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+  "expected_manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+  "configured_image_reference": "purple-onboarding-express:release-cd8e42b5a3d2",
+  "running": true,
+  "network": "capstone-express-manual-20261204-01_staging",
+  "network_internal": true,
+  "health_check": "passed",
+  "health_output": "",
+  "commands": [
+    {
+      "exit_code": 0,
+      "seconds": 0.173,
+      "command": "docker compose ps -q app"
+    },
+    {
+      "exit_code": 0,
+      "seconds": 0.057,
+      "command": "docker container inspect image/config/running"
+    },
+    {
+      "exit_code": 0,
+      "seconds": 0.053,
+      "command": "docker network inspect --format Internal"
+    },
+    {
+      "exit_code": 0,
+      "seconds": 0.263,
+      "command": "docker compose exec app health request"
+    }
+  ],
+  "passed": true,
+  "operator_action": "Manual image/config/network inspection and health request."
+}

@@ -1,0 +1,16 @@
+services:
+  app:
+    image: ${PURPLE_APP_IMAGE:?set PURPLE_APP_IMAGE to the verified hosted image tag}
+    pull_policy: never
+  proxy:
+    volumes:
+      - ../evidence/original-workflow/juice-shop-gate-phase-3/nginx:/etc/nginx/purple-gate:ro
+  detector:
+    volumes:
+      - ../evidence/original-workflow/juice-shop-gate-phase-3/juice_gate.py:/protection/gate.py:ro
+      - ../evidence/original-workflow/juice-shop-gate-phase-3/retests:/juice-retests:ro
+    environment:
+      PURPLE_TEAM_IDS_ROUTES: '["/api/Products","/rest/products/search"]'
+  checks:
+    volumes:
+      - ../evidence/original-workflow/juice-shop-gate-phase-3/juice_probe.py:/juice-probe.py:ro

@@ -1,0 +1,10 @@
+project=capstone-p5-dev-20261120
+app_image=purple-team/juice-shop-phase5-sqli-xss:57ffbd0982e2f8d7583bccbbe690446b1d2c911c
+app_image_id=sha256:f34f94e810c61d6b96330832101795174c038093123617c49aae81be3a208daf
+source_revision=57ffbd0982e2f8d7583bccbbe690446b1d2c911c
+detector_image=purple-team/offline-ids-phase5-score-input:244fafd667a43063be9a981ea3bfb7aa1a973a68
+gate_service=none
+app_host_ports=none
+proxy_host_ports=none
+app_events_network_internal=true
+pull_policy=never; build=disabled

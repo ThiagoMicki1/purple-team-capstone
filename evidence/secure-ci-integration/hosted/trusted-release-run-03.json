@@ -1,0 +1,89 @@
+{
+  "schema_version": "secure-ci-hosted-trusted-release/v2",
+  "repository": "ThiagoMicki1/capstone-secure-ci-integration-20261204",
+  "run_id": 47305778056,
+  "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47305778056",
+  "event": "push",
+  "branch": "main",
+  "attempt": 1,
+  "created_at_utc": "2026-12-04T09:21:34Z",
+  "status": "completed",
+  "conclusion": "failure",
+  "release_decision": "held",
+  "release_digest": "f3fbf95437ce2aeab8a11270fc95520ff86bc7f232b8efd962ae686d9c0c15cb",
+  "source_revision": "cd61626b35f8e2cc76b132954da53496f9746a06",
+  "checks": {
+    "secrets": "passed",
+    "build": "failed",
+    "semgrep": "passed",
+    "image_test": "failed",
+    "compose": "passed"
+  },
+  "advisory_database": {
+    "built_at_utc": null,
+    "max_age_hours": 168,
+    "schema": null,
+    "valid": false,
+    "version": null
+  },
+  "hold_reasons": [
+    "required SBOM or scan evidence is missing or invalid",
+    "scanned artifact identity does not match the release artifact",
+    "a required source or Compose check failed",
+    "the image test failed",
+    "advisory database build time is unavailable"
+  ],
+  "oci_image_produced": false,
+  "workflow_artifact": {
+    "sha256": "sha256:16e8795759bf7c2cf264ee4fd20eb4cc4cab5320d508f4e8905a4e8a3ea99b4d",
+    "id": 15824904413,
+    "name": "secure-release-cd61626b35f8e2cc76b132954da53496f9746a06",
+    "contents": [
+      {
+        "size_bytes": 387,
+        "path": "hosted/trusted-release-run-03/artifact/compose.json",
+        "sha256": "c53d504b43eca7757efd3113436f5686fab44418f6b229b4099dbdbfb32efc87"
+      },
+      {
+        "size_bytes": 1808,
+        "path": "hosted/trusted-release-run-03/artifact/release-record.json",
+        "sha256": "9f95da3dd83365215a90ea60b6fcaa6ab82fbd403228944a6c592a6724581557"
+      },
+      {
+        "size_bytes": 1180,
+        "path": "hosted/trusted-release-run-03/artifact/secrets.json",
+        "sha256": "739be26e9ea8b523fd84bd1515771744f186864f03b005f1bbfd35733e85c320"
+      },
+      {
+        "size_bytes": 487,
+        "path": "hosted/trusted-release-run-03/artifact/semgrep.json",
+        "sha256": "5b4e9a1af3e552b3580e32935177f61a97f05dcba8bfe21b4f2a7987b062b8d9"
+      }
+    ],
+    "expires_at": "2027-01-03T09:22:05Z",
+    "size_bytes": 2211
+  },
+  "diagnostics": {
+    "docker_build": {
+      "build_step": null,
+      "exit_code": 1,
+      "failure_class": "build_failed"
+    },
+    "grype_db_status": {
+      "build_step": null,
+      "exit_code": 1,
+      "failure_class": "database_metadata_unavailable"
+    }
+  },
+  "secret_report_redaction": "passed",
+  "release_record_sha256": "9f95da3dd83365215a90ea60b6fcaa6ab82fbd403228944a6c592a6724581557",
+  "local_build_reproduction": {
+    "archive_size_bytes": 66611712,
+    "not_a_release_candidate": true,
+    "result": "passed",
+    "manifest_digest": "sha256:5e72085b129c5c5737068243e122e5fbebaba7a946f8937d32a8eba9da81eb4c",
+    "archive_sha256": "af1eea9a0766dc74e857287892974f5c46b58911c409365cf0965ca45a2d469a"
+  },
+  "build_diagnostic": "Sanitized diagnostic remained generic: build_failed, exit 1, no step. No raw subprocess output was retained.",
+  "holdout_access": "none"
+}

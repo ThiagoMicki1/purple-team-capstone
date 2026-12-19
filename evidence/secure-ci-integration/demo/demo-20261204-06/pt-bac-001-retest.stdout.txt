@@ -1,0 +1,3 @@
+ Container secure-staging-retest-20261204-06 Creating 
+ Container secure-staging-retest-20261204-06 Created 
+{"finding_id":"PT-BAC-001","route":"/rest/basket/:id","operation":"basket.read","test_identity":"synthetic principals alice and bob","results":{"alice_own":200,"alice_other":403,"bob_own":200,"bob_other":403},"passed":true}

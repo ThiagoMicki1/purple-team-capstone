@@ -1,0 +1,9 @@
+docker :  Container phase2-express-f6af577e-detector-1 Starting 
+At C:\Users\Thiago Micki\School\Capstone\evidence\compose-onboarding-matrix\phase2-discovery-verified-20261125\run_phas
+e2_discovery_verified.ps1:164 char:17
++                 docker @composeArgs start detector
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Container phas...tor-1 Starting :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Container phase2-express-f6af577e-detector-1 Started 

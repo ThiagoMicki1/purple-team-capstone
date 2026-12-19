@@ -1,0 +1,9 @@
+{
+  "result": "FAIL",
+  "runner_exit_code": 1,
+  "probe_http_status": 502,
+  "diagnosis": "The probe sent its first search before Juice Shop returned HTTP 200 for the app-root readiness request.",
+  "correction": "Wait for a successful app-root response before sending the single benign search.",
+  "cleanup_verified": true,
+  "raw_search_value_recorded": false
+}

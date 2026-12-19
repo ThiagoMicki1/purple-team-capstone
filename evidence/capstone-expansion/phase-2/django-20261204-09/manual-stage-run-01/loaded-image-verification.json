@@ -1,0 +1,18 @@
+{
+  "schema_version": "capstone-manual-image-verification/v1",
+  "project": "capstone-django-manual-20261204-01",
+  "release_record_sha256": "f5f32812ca6594e39cadeb3936bed2cc1ab82d0615f87b89fa5287d84245dc92",
+  "image_reference": "purple-onboarding-django:release-f34a82c0caa9",
+  "image_id": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "expected_image_id": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "repo_tags": "[\"purple-onboarding-django:release-36f2bccd9e00\",\"purple-onboarding-django:release-f34a82c0caa9\",\"purple-onboarding-express:release-5a19beb3ce11\"]",
+  "repo_digests": "[\"purple-onboarding-django@sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee\",\"purple-onboarding-express@sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee\"]",
+  "manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "config_digest": "sha256:146e98b43f35446b2f55ae71fe1030ae3d14e51448c6e592cfd80638adefbf59",
+  "exit_code": 0,
+  "passed": true,
+  "started_at_utc": "2026-12-04T21:02:09.5700184Z",
+  "finished_at_utc": "2026-12-04T21:02:09.6588460Z",
+  "process_wall_seconds": 0.089,
+  "operator_action": "One manual image identity inspection after Docker load."
+}

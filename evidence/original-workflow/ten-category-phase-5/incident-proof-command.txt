@@ -1,0 +1,1 @@
+﻿powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File evidence/original-workflow/ten-category-phase-5/run-phase5-combined-incidents.ps1 -EvidenceDirectory evidence/original-workflow/ten-category-phase-5/incident-proof

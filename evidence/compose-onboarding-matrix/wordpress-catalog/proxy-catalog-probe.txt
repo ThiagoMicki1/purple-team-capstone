@@ -1,0 +1,29 @@
+$ docker compose --env-file .purple-team/lab.env --project-name pt-matrix-wordpress-catalog --file .purple-team/compose.json run --rm --no-deps -T --entrypoint python purple-probe -c "import json,sys,time,urllib.error,urllib.request
+checks=json.loads(sys.argv[1]); results=[]
+for path,kind in checks:
+    status=None; body=\"\"; attempts=0
+    for attempts in range(1,26):
+        try:
+            with urllib.request.urlopen(\"http://purple-proxy\"+path, timeout=3) as response:
+                status=response.status; body=response.read().decode(\"utf-8\", \"replace\")
+        except urllib.error.HTTPError as error:
+            status=error.code; body=error.read().decode(\"utf-8\", \"replace\")
+        except (OSError,urllib.error.URLError): status=None
+        if status == 200: break
+        time.sleep(1)
+    assert status == 200, (path,status,body[:200])
+    if kind == \"health\": assert json.loads(body) == {\"status\":\"ok\"}, (path,body)
+    elif kind == \"products\": assert json.loads(body) == [{\"id\":1,\"name\":\"Notebook\",\"price\":4.99},{\"id\":2,\"name\":\"Desk Lamp\",\"price\":24.5},{\"id\":3,\"name\":\"Water Bottle\",\"price\":12.0}], (path,body)
+    elif kind == \"html\": assert all(name in body for name in (\"Notebook\",\"Desk Lamp\",\"Water Bottle\")), (path,body)
+    elif kind == \"wp-post\":
+        posts=json.loads(body); assert len(posts)==1 and posts[0][\"slug\"]==\"purple-team-sample\" and posts[0][\"title\"][\"rendered\"]==\"Purple Team Sample Catalog\" and \"Notebook\" in posts[0][\"content\"][\"rendered\"], (path,body[:300])
+    results.append({\"path\":path,\"http_status\":status,\"check\":kind,\"attempts\":attempts,\"passed\":True})
+print(json.dumps({\"results\":results,\"passed\":True}, sort_keys=True))
+" [[\"/wp-json/catalog/v1/health\",\"health\"],[\"/wp-json/wp/v2/posts?slug=purple-team-sample\",\"wp-post\"]]
+{"passed": true, "results": [{"attempts": 1, "check": "health", "http_status": 200, "passed": true, "path": "/wp-json/catalog/v1/health"}, {"attempts": 1, "check": "wp-post", "http_status": 200, "passed": true, "path": "/wp-json/wp/v2/posts?slug=purple-team-sample"}]}
+
+[stderr]
+ Container pt-matrix-wordpress-catalog-purple-probe-run-ffa2cd3bec7d Creating 
+ Container pt-matrix-wordpress-catalog-purple-probe-run-ffa2cd3bec7d Created 
+
+[exit_code=0]

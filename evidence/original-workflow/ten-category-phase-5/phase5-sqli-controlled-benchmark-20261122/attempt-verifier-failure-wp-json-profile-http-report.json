@@ -1,0 +1,28 @@
+{
+    "status":  "PASS",
+    "profile":  "wordpress.posts.title.v1",
+    "app":  "wordpress-catalog",
+    "source_revision":  "952c5387e9099cab904034f4c64fffe1a9382c37",
+    "cases":  [
+                  {
+                      "case":  "title_present",
+                      "status":  201,
+                      "receipt_present":  true,
+                      "title_value_sha256":  "eb811ebe9129072d8403c61e1d3ba96ac3da32eb63384f0417d5797298df6236"
+                  },
+                  {
+                      "case":  "title_missing",
+                      "status":  201,
+                      "receipt_present":  true,
+                      "title_value_sha256":  null
+                  }
+              ],
+    "created_draft_ids":  [
+                              6,
+                              7
+                          ],
+    "cleanup":  "PASS: WP-CLI force-deleted two draft IDs; follow-up list returned none.",
+    "credentials_logged_or_saved":  false,
+    "raw_title_logged_or_saved":  false,
+    "raw_content_logged_or_saved":  false
+}

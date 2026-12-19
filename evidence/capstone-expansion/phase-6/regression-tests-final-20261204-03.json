@@ -1,0 +1,12 @@
+{
+  "schema_version": "capstone-focused-regression-run/v1",
+  "command": "python -B -m unittest tests.test_secure_ci_onboard tests.test_secure_ci_policy tests.test_sbom_monitor",
+  "exit_code": 0,
+  "test_count": 44,
+  "wall_seconds": 14.699,
+  "result_line": "OK",
+  "passed": true,
+  "output_path": "evidence/capstone-expansion/phase-6/regression-tests-final-20261204-03.txt",
+  "output_sha256": "514f769b678155bbdfb99f4779360db35d6b59ad8b57a4ba6260060ab57bd383",
+  "completed_at_utc": "2026-12-04T22:53:01.834895+00:00"
+}

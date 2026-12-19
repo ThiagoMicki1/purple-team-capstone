@@ -1,0 +1,68 @@
+﻿{
+    "source_revision":  "eebf5f697b14502c00fa17b24972c28a4a94198c",
+    "expected_occurrences":  {
+                                 "PT-UNSAFE-DESERIALIZATION-001":  2,
+                                 "PT-CSRF-004":  3,
+                                 "PT-CSRF-002":  3,
+                                 "PT-CSRF-003":  3,
+                                 "PT-CSRF-001":  3
+                             },
+    "incidents":  [
+                      {
+                          "finding_id":  "PT-UNSAFE-DESERIALIZATION-001",
+                          "category":  "unsafe_deserialization",
+                          "route":  "/file-upload",
+                          "operation":  "deserialize.reject",
+                          "rule_version":  "juice-shop-policy-v2",
+                          "occurrences":  2,
+                          "source":  "trusted_app_event",
+                          "source_revision":  "eebf5f697b14502c00fa17b24972c28a4a94198c",
+                          "redacted":  true
+                      },
+                      {
+                          "finding_id":  "PT-CSRF-001",
+                          "category":  "csrf",
+                          "route":  "/profile",
+                          "operation":  "profile.update",
+                          "rule_version":  "juice-shop-policy-v2",
+                          "occurrences":  3,
+                          "source":  "trusted_app_event",
+                          "source_revision":  "eebf5f697b14502c00fa17b24972c28a4a94198c",
+                          "redacted":  true
+                      },
+                      {
+                          "finding_id":  "PT-CSRF-003",
+                          "category":  "csrf",
+                          "route":  "/profile/image/url",
+                          "operation":  "profile.image_url_upload",
+                          "rule_version":  "juice-shop-policy-v3",
+                          "occurrences":  3,
+                          "source":  "trusted_app_event",
+                          "source_revision":  "eebf5f697b14502c00fa17b24972c28a4a94198c",
+                          "redacted":  true
+                      },
+                      {
+                          "finding_id":  "PT-CSRF-002",
+                          "category":  "csrf",
+                          "route":  "/profile/image/file",
+                          "operation":  "profile.image_file_upload",
+                          "rule_version":  "juice-shop-policy-v3",
+                          "occurrences":  3,
+                          "source":  "trusted_app_event",
+                          "source_revision":  "eebf5f697b14502c00fa17b24972c28a4a94198c",
+                          "redacted":  true
+                      },
+                      {
+                          "finding_id":  "PT-CSRF-004",
+                          "category":  "csrf",
+                          "route":  "/dataerasure",
+                          "operation":  "privacy.erase_request",
+                          "rule_version":  "juice-shop-policy-v3",
+                          "occurrences":  3,
+                          "source":  "trusted_app_event",
+                          "source_revision":  "eebf5f697b14502c00fa17b24972c28a4a94198c",
+                          "redacted":  true
+                      }
+                  ],
+    "passed":  true
+}

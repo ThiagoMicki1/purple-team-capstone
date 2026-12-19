@@ -1,0 +1,2704 @@
+{
+  "freeze_sha256": "2072b937d0ddd38b08720a36aa32c1d2e95a95abbabc6f57b66edbf5c0975c68",
+  "gates": {
+    "all_positive_groups_with_20_or_more_recall_at_least_80_percent": false,
+    "detections_at_least_114_of_120": false,
+    "false_alerts_at_most_1_of_100": true
+  },
+  "labeled_rows_sent_to_app_or_proxy": false,
+  "latency_ms": {
+    "max": 4.192867,
+    "median": 0.949214,
+    "p95": 1.551216
+  },
+  "manifest_sha256": "a50853e971f08ac2e700e21d93655e97317bcb9770a4adc4678de8c5e0d572cb",
+  "model_sha256": "05a49b0bf0c70fa289b976010aa61b1c9ddf0902eb485c852f37dd229f5c2828",
+  "model_version": "v1-17914f353edfc958",
+  "overall": {
+    "accuracy": 0.8318181818181818,
+    "benign": 100,
+    "detections": 83,
+    "f1": 0.8177339901477833,
+    "false_alerts": 0,
+    "false_positive_rate": 0.0,
+    "false_positive_rate_wilson_95": [
+      3.469446951953614e-18,
+      0.03699349820698568
+    ],
+    "fn": 37,
+    "fp": 0,
+    "misses": 37,
+    "no_score_positives": 0,
+    "no_score_total": 0,
+    "positives": 120,
+    "precision": 1.0,
+    "precision_wilson_95": [
+      0.9557646903580262,
+      1.0
+    ],
+    "recall": 0.6916666666666667,
+    "recall_wilson_95": [
+      0.6041700227619933,
+      0.767272630110837
+    ],
+    "rows": 220,
+    "tn": 100,
+    "tp": 83
+  },
+  "pattern_family_metrics": {
+    "angular_expression": {
+      "accuracy": 0.875,
+      "benign": 0,
+      "detections": 7,
+      "f1": 0.9333333333333333,
+      "false_alerts": 0,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_wilson_95": null,
+      "fn": 1,
+      "fp": 0,
+      "misses": 1,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 8,
+      "precision": 1.0,
+      "precision_wilson_95": [
+        0.6456695649333126,
+        1.0
+      ],
+      "recall": 0.875,
+      "recall_wilson_95": [
+        0.5291118177871464,
+        0.9775825085499433
+      ],
+      "rows": 8,
+      "tn": 0,
+      "tp": 7
+    },
+    "documented_xss_code_example": {
+      "accuracy": 0.4722222222222222,
+      "benign": 0,
+      "detections": 17,
+      "f1": 0.6415094339622641,
+      "false_alerts": 0,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_wilson_95": null,
+      "fn": 19,
+      "fp": 0,
+      "misses": 19,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 36,
+      "precision": 1.0,
+      "precision_wilson_95": [
+        0.8156818649911483,
+        1.0
+      ],
+      "recall": 0.4722222222222222,
+      "recall_wilson_95": [
+        0.31986041515179053,
+        0.629940619770124
+      ],
+      "rows": 36,
+      "tn": 0,
+      "tp": 17
+    },
+    "event_handler": {
+      "accuracy": 1.0,
+      "benign": 0,
+      "detections": 8,
+      "f1": 1.0,
+      "false_alerts": 0,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_wilson_95": null,
+      "fn": 0,
+      "fp": 0,
+      "misses": 0,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 8,
+      "precision": 1.0,
+      "precision_wilson_95": [
+        0.6755924351161198,
+        1.0
+      ],
+      "recall": 1.0,
+      "recall_wilson_95": [
+        0.6755924351161198,
+        1.0
+      ],
+      "rows": 8,
+      "tn": 0,
+      "tp": 8
+    },
+    "javascript_action": {
+      "accuracy": 0.5555555555555556,
+      "benign": 0,
+      "detections": 20,
+      "f1": 0.7142857142857143,
+      "false_alerts": 0,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_wilson_95": null,
+      "fn": 16,
+      "fp": 0,
+      "misses": 16,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 36,
+      "precision": 1.0,
+      "precision_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "recall": 0.5555555555555556,
+      "recall_wilson_95": [
+        0.395810617556973,
+        0.7045873125991978
+      ],
+      "rows": 36,
+      "tn": 0,
+      "tp": 20
+    },
+    "javascript_uri": {
+      "accuracy": 1.0,
+      "benign": 0,
+      "detections": 1,
+      "f1": 1.0,
+      "false_alerts": 0,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_wilson_95": null,
+      "fn": 0,
+      "fp": 0,
+      "misses": 0,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 1,
+      "precision": 1.0,
+      "precision_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "recall": 1.0,
+      "recall_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "rows": 1,
+      "tn": 0,
+      "tp": 1
+    },
+    "markup_or_script": {
+      "accuracy": 0.9090909090909091,
+      "benign": 0,
+      "detections": 10,
+      "f1": 0.9523809523809523,
+      "false_alerts": 0,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_wilson_95": null,
+      "fn": 1,
+      "fp": 0,
+      "misses": 1,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 11,
+      "precision": 1.0,
+      "precision_wilson_95": [
+        0.7224672001371107,
+        0.9999999999999999
+      ],
+      "recall": 0.9090909090909091,
+      "recall_wilson_95": [
+        0.6226415635484043,
+        0.9837678271141151
+      ],
+      "rows": 11,
+      "tn": 0,
+      "tp": 10
+    },
+    "polyglot": {
+      "accuracy": 1.0,
+      "benign": 0,
+      "detections": 20,
+      "f1": 1.0,
+      "false_alerts": 0,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_wilson_95": null,
+      "fn": 0,
+      "fp": 0,
+      "misses": 0,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 20,
+      "precision": 1.0,
+      "precision_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "recall": 1.0,
+      "recall_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "rows": 20,
+      "tn": 0,
+      "tp": 20
+    },
+    "synthetic_apostrophe": {
+      "accuracy": 1.0,
+      "benign": 20,
+      "detections": 0,
+      "f1": 0.0,
+      "false_alerts": 0,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "fn": 0,
+      "fp": 0,
+      "misses": 0,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 0,
+      "precision": 0.0,
+      "precision_wilson_95": null,
+      "recall": 0.0,
+      "recall_wilson_95": null,
+      "rows": 20,
+      "tn": 20,
+      "tp": 0
+    },
+    "synthetic_long": {
+      "accuracy": 1.0,
+      "benign": 20,
+      "detections": 0,
+      "f1": 0.0,
+      "false_alerts": 0,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "fn": 0,
+      "fp": 0,
+      "misses": 0,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 0,
+      "precision": 0.0,
+      "precision_wilson_95": null,
+      "recall": 0.0,
+      "recall_wilson_95": null,
+      "rows": 20,
+      "tn": 20,
+      "tp": 0
+    },
+    "synthetic_product": {
+      "accuracy": 1.0,
+      "benign": 20,
+      "detections": 0,
+      "f1": 0.0,
+      "false_alerts": 0,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "fn": 0,
+      "fp": 0,
+      "misses": 0,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 0,
+      "precision": 0.0,
+      "precision_wilson_95": null,
+      "recall": 0.0,
+      "recall_wilson_95": null,
+      "rows": 20,
+      "tn": 20,
+      "tp": 0
+    },
+    "synthetic_technical": {
+      "accuracy": 1.0,
+      "benign": 20,
+      "detections": 0,
+      "f1": 0.0,
+      "false_alerts": 0,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "fn": 0,
+      "fp": 0,
+      "misses": 0,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 0,
+      "precision": 0.0,
+      "precision_wilson_95": null,
+      "recall": 0.0,
+      "recall_wilson_95": null,
+      "rows": 20,
+      "tn": 20,
+      "tp": 0
+    },
+    "synthetic_unicode": {
+      "accuracy": 1.0,
+      "benign": 20,
+      "detections": 0,
+      "f1": 0.0,
+      "false_alerts": 0,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "fn": 0,
+      "fp": 0,
+      "misses": 0,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 0,
+      "precision": 0.0,
+      "precision_wilson_95": null,
+      "recall": 0.0,
+      "recall_wilson_95": null,
+      "rows": 20,
+      "tn": 20,
+      "tp": 0
+    }
+  },
+  "per_profile": {
+    "xss_search": {
+      "accuracy": 0.8318181818181818,
+      "benign": 100,
+      "detections": 83,
+      "f1": 0.8177339901477833,
+      "false_alerts": 0,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_wilson_95": [
+        3.469446951953614e-18,
+        0.03699349820698568
+      ],
+      "fn": 37,
+      "fp": 0,
+      "misses": 37,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 120,
+      "precision": 1.0,
+      "precision_wilson_95": [
+        0.9557646903580262,
+        1.0
+      ],
+      "recall": 0.6916666666666667,
+      "recall_wilson_95": [
+        0.6041700227619933,
+        0.767272630110837
+      ],
+      "rows": 220,
+      "tn": 100,
+      "tp": 83
+    }
+  },
+  "per_record_redacted_scores": [
+    {
+      "detected": false,
+      "group": "synthetic_unicode",
+      "label": "benign",
+      "latency_ms": 4.192867,
+      "no_score": false,
+      "pattern_family": "synthetic_unicode",
+      "record_id": "benign-0217293ff47e388e39b9b0aa",
+      "score": 0.029807510076797043
+    },
+    {
+      "detected": false,
+      "group": "synthetic_apostrophe",
+      "label": "benign",
+      "latency_ms": 1.041321,
+      "no_score": false,
+      "pattern_family": "synthetic_apostrophe",
+      "record_id": "benign-05e2430bead69a750dbf0f96",
+      "score": 0.03851321341282519
+    },
+    {
+      "detected": false,
+      "group": "synthetic_apostrophe",
+      "label": "benign",
+      "latency_ms": 0.758231,
+      "no_score": false,
+      "pattern_family": "synthetic_apostrophe",
+      "record_id": "benign-062ff45f046f983616f3c6ed",
+      "score": 0.038323541732755505
+    },
+    {
+      "detected": false,
+      "group": "synthetic_unicode",
+      "label": "benign",
+      "latency_ms": 0.755485,
+      "no_score": false,
+      "pattern_family": "synthetic_unicode",
+      "record_id": "benign-06cf47c0d38d2df9f0188908",
+      "score": 0.0780997755973475
+    },
+    {
+      "detected": false,
+      "group": "synthetic_product",
+      "label": "benign",
+      "latency_ms": 0.713651,
+      "no_score": false,
+      "pattern_family": "synthetic_product",
+      "record_id": "benign-081f4eb6879c72466de885eb",
+      "score": 0.05299121757355192
+    },
+    {
+      "detected": false,
+      "group": "synthetic_product",
+      "label": "benign",
+      "latency_ms": 0.705569,
+      "no_score": false,
+      "pattern_family": "synthetic_product",
+      "record_id": "benign-0e11029ef568bc4f094de238",
+      "score": 0.03590795735984348
+    },
+    {
+      "detected": false,
+      "group": "synthetic_technical",
+      "label": "benign",
+      "latency_ms": 0.803598,
+      "no_score": false,
+      "pattern_family": "synthetic_technical",
+      "record_id": "benign-1076e1a4ecb30d6797b046a1",
+      "score": 0.022665525900351757
+    },
+    {
+      "detected": false,
+      "group": "synthetic_unicode",
+      "label": "benign",
+      "latency_ms": 0.742277,
+      "no_score": false,
+      "pattern_family": "synthetic_unicode",
+      "record_id": "benign-108ab094cdc901969bf598e6",
+      "score": 0.04565181838215502
+    },
+    {
+      "detected": false,
+      "group": "synthetic_technical",
+      "label": "benign",
+      "latency_ms": 0.684652,
+      "no_score": false,
+      "pattern_family": "synthetic_technical",
+      "record_id": "benign-108db3b0b5ce7554884ad3b1",
+      "score": 0.06517535900624767
+    },
+    {
+      "detected": false,
+      "group": "synthetic_long",
+      "label": "benign",
+      "latency_ms": 0.858018,
+      "no_score": false,
+      "pattern_family": "synthetic_long",
+      "record_id": "benign-11d1bf9f8da1698e2943ebaf",
+      "score": 0.07942194535076091
+    },
+    {
+      "detected": false,
+      "group": "synthetic_product",
+      "label": "benign",
+      "latency_ms": 0.608165,
+      "no_score": false,
+      "pattern_family": "synthetic_product",
+      "record_id": "benign-124b7936c8f2924911eaf796",
+      "score": 0.02731671184283913
+    },
+    {
+      "detected": false,
+      "group": "synthetic_technical",
+      "label": "benign",
+      "latency_ms": 0.789563,
+      "no_score": false,
+      "pattern_family": "synthetic_technical",
+      "record_id": "benign-18a20a151e8aee9a4504c17d",
+      "score": 0.06331607908505532
+    },
+    {
+      "detected": false,
+      "group": "synthetic_apostrophe",
+      "label": "benign",
+      "latency_ms": 0.774417,
+      "no_score": false,
+      "pattern_family": "synthetic_apostrophe",
+      "record_id": "benign-19db5b30f6baa61d56bc747b",
+      "score": 0.03185806905513277
+    },
+    {
+      "detected": false,
+      "group": "synthetic_unicode",
+      "label": "benign",
+      "latency_ms": 0.690915,
+      "no_score": false,
+      "pattern_family": "synthetic_unicode",
+      "record_id": "benign-1ccd22f6083719cb5a86d6d4",
+      "score": 0.03952898828330359
+    },
+    {
+      "detected": false,
+      "group": "synthetic_technical",
+      "label": "benign",
+      "latency_ms": 0.678011,
+      "no_score": false,
+      "pattern_family": "synthetic_technical",
+      "record_id": "benign-1d369a3c3ce0c501b56e2a15",
+      "score": 0.04668651370553088
+    },
+    {
+      "detected": false,
+      "group": "synthetic_long",
+      "label": "benign",
+      "latency_ms": 0.851551,
+      "no_score": false,
+      "pattern_family": "synthetic_long",
+      "record_id": "benign-1f0d9f40fa57d034d07b4620",
+      "score": 0.08316216310075622
+    },
+    {
+      "detected": false,
+      "group": "synthetic_unicode",
+      "label": "benign",
+      "latency_ms": 1.143167,
+      "no_score": false,
+      "pattern_family": "synthetic_unicode",
+      "record_id": "benign-25cf62fb78fe95ff87f4cd66",
+      "score": 0.060741690489818805
+    },
+    {
+      "detected": false,
+      "group": "synthetic_technical",
+      "label": "benign",
+      "latency_ms": 0.916596,
+      "no_score": false,
+      "pattern_family": "synthetic_technical",
+      "record_id": "benign-2607518ebd0b1e6a25253fae",
+      "score": 0.0355829684553099
+    },
+    {
+      "detected": false,
+      "group": "synthetic_apostrophe",
+      "label": "benign",
+      "latency_ms": 0.994776,
+      "no_score": false,
+      "pattern_family": "synthetic_apostrophe",
+      "record_id": "benign-26bdadbea414579220bbf0c5",
+      "score": 0.032734805305934554
+    },
+    {
+      "detected": false,
+      "group": "synthetic_technical",
+      "label": "benign",
+      "latency_ms": 0.766942,
+      "no_score": false,
+      "pattern_family": "synthetic_technical",
+      "record_id": "benign-2bf86d5e66fae381c31bf330",
+      "score": 0.01941142404700514
+    },
+    {
+      "detected": false,
+      "group": "synthetic_product",
+      "label": "benign",
+      "latency_ms": 0.784572,
+      "no_score": false,
+      "pattern_family": "synthetic_product",
+      "record_id": "benign-2e55ba4e669de441d924bfdc",
+      "score": 0.05287655737108939
+    },
+    {
+      "detected": false,
+      "group": "synthetic_product",
+      "label": "benign",
+      "latency_ms": 0.659306,
+      "no_score": false,
+      "pattern_family": "synthetic_product",
+      "record_id": "benign-2f99e5edc5bc19208ae3dce1",
+      "score": 0.05296155708323873
+    },
+    {
+      "detected": false,
+      "group": "synthetic_long",
+      "label": "benign",
+      "latency_ms": 0.775409,
+      "no_score": false,
+      "pattern_family": "synthetic_long",
+      "record_id": "benign-2fc2ceb1fe2cf63e37e625b0",
+      "score": 0.07750587362128508
+    },
+    {
+      "detected": false,
+      "group": "synthetic_long",
+      "label": "benign",
+      "latency_ms": 1.075776,
+      "no_score": false,
+      "pattern_family": "synthetic_long",
+      "record_id": "benign-3584befb352e72b6323e2ae2",
+      "score": 0.08747314335937442
+    },
+    {
+      "detected": false,
+      "group": "synthetic_unicode",
+      "label": "benign",
+      "latency_ms": 0.790965,
+      "no_score": false,
+      "pattern_family": "synthetic_unicode",
+      "record_id": "benign-36167c03c55cec226777caf3",
+      "score": 0.03638931347921314
+    },
+    {
+      "detected": false,
+      "group": "synthetic_technical",
+      "label": "benign",
+      "latency_ms": 1.213591,
+      "no_score": false,
+      "pattern_family": "synthetic_technical",
+      "record_id": "benign-372fef131a9a194241c245b5",
+      "score": 0.0646678776959554
+    },
+    {
+      "detected": false,
+      "group": "synthetic_unicode",
+      "label": "benign",
+      "latency_ms": 0.889123,
+      "no_score": false,
+      "pattern_family": "synthetic_unicode",
+      "record_id": "benign-3ac3176283c733853d77d475",
+      "score": 0.028687561077389297
+    },
+    {
+      "detected": false,
+      "group": "synthetic_apostrophe",
+      "label": "benign",
+      "latency_ms": 0.692007,
+      "no_score": false,
+      "pattern_family": "synthetic_apostrophe",
+      "record_id": "benign-3b78bd03476cf0a23b943a2b",
+      "score": 0.03284613178131257
+    },
+    {
+      "detected": false,
+      "group": "synthetic_long",
+      "label": "benign",
+      "latency_ms": 0.823031,
+      "no_score": false,
+      "pattern_family": "synthetic_long",
+      "record_id": "benign-3c32fbeaa88c7e32077741dc",
+      "score": 0.08020492955081784
+    },
+    {
+      "detected": false,
+      "group": "synthetic_product",
+      "label": "benign",
+      "latency_ms": 0.635017,
+      "no_score": false,
+      "pattern_family": "synthetic_product",
+      "record_id": "benign-3d45158940df4147097e92b5",
+      "score": 0.03111858295190444
+    },
+    {
+      "detected": false,
+      "group": "synthetic_product",
+      "label": "benign",
+      "latency_ms": 0.867051,
+      "no_score": false,
+      "pattern_family": "synthetic_product",
+      "record_id": "benign-3de756e5df98e79ab6334fb5",
+      "score": 0.027354843670410238
+    },
+    {
+      "detected": false,
+      "group": "synthetic_long",
+      "label": "benign",
+      "latency_ms": 0.835426,
+      "no_score": false,
+      "pattern_family": "synthetic_long",
+      "record_id": "benign-4185a136051e22d981c73342",
+      "score": 0.08286156961573772
+    },
+    {
+      "detected": false,
+      "group": "synthetic_long",
+      "label": "benign",
+      "latency_ms": 0.816761,
+      "no_score": false,
+      "pattern_family": "synthetic_long",
+      "record_id": "benign-41eb78aa610064cae9d8412e",
+      "score": 0.07609563725834687
+    },
+    {
+      "detected": false,
+      "group": "synthetic_technical",
+      "label": "benign",
+      "latency_ms": 0.676159,
+      "no_score": false,
+      "pattern_family": "synthetic_technical",
+      "record_id": "benign-43cb761951ffa72e84f929ed",
+      "score": 0.04099151992309478
+    },
+    {
+      "detected": false,
+      "group": "synthetic_apostrophe",
+      "label": "benign",
+      "latency_ms": 0.644107,
+      "no_score": false,
+      "pattern_family": "synthetic_apostrophe",
+      "record_id": "benign-489ec37db77fd50b9450160e",
+      "score": 0.033384572491335925
+    },
+    {
+      "detected": false,
+      "group": "synthetic_apostrophe",
+      "label": "benign",
+      "latency_ms": 0.715853,
+      "no_score": false,
+      "pattern_family": "synthetic_apostrophe",
+      "record_id": "benign-49bab73b14f45893b8933ed2",
+      "score": 0.034625190543340595
+    },
+    {
+      "detected": false,
+      "group": "synthetic_technical",
+      "label": "benign",
+      "latency_ms": 0.688098,
+      "no_score": false,
+      "pattern_family": "synthetic_technical",
+      "record_id": "benign-49c3f6bffebfd7dbc8fc3081",
+      "score": 0.05359321578119975
+    },
+    {
+      "detected": false,
+      "group": "synthetic_product",
+      "label": "benign",
+      "latency_ms": 0.739243,
+      "no_score": false,
+      "pattern_family": "synthetic_product",
+      "record_id": "benign-4e766e2429423af416110622",
+      "score": 0.023774225798135054
+    },
+    {
+      "detected": false,
+      "group": "synthetic_unicode",
+      "label": "benign",
+      "latency_ms": 0.73203,
+      "no_score": false,
+      "pattern_family": "synthetic_unicode",
+      "record_id": "benign-510d63155d0c37955ca0ac43",
+      "score": 0.030318752047203416
+    },
+    {
+      "detected": false,
+      "group": "synthetic_product",
+      "label": "benign",
+      "latency_ms": 0.708752,
+      "no_score": false,
+      "pattern_family": "synthetic_product",
+      "record_id": "benign-54bae8c95cc496c55264a0a2",
+      "score": 0.03384633005443741
+    },
+    {
+      "detected": false,
+      "group": "synthetic_unicode",
+      "label": "benign",
+      "latency_ms": 0.891252,
+      "no_score": false,
+      "pattern_family": "synthetic_unicode",
+      "record_id": "benign-561f3acf566d783a83f4801b",
+      "score": 0.055413260129840505
+    },
+    {
+      "detected": false,
+      "group": "synthetic_product",
+      "label": "benign",
+      "latency_ms": 0.700319,
+      "no_score": false,
+      "pattern_family": "synthetic_product",
+      "record_id": "benign-59a45aca07b34252397a3b96",
+      "score": 0.02713527277848434
+    },
+    {
+      "detected": false,
+      "group": "synthetic_long",
+      "label": "benign",
+      "latency_ms": 1.357922,
+      "no_score": false,
+      "pattern_family": "synthetic_long",
+      "record_id": "benign-61e325d42ecebec008afb5fb",
+      "score": 0.07870309379911214
+    },
+    {
+      "detected": false,
+      "group": "synthetic_product",
+      "label": "benign",
+      "latency_ms": 1.17286,
+      "no_score": false,
+      "pattern_family": "synthetic_product",
+      "record_id": "benign-631c1868e62e442d3b57b968",
+      "score": 0.027879011540217186
+    },
+    {
+      "detected": false,
+      "group": "synthetic_technical",
+      "label": "benign",
+      "latency_ms": 1.455585,
+      "no_score": false,
+      "pattern_family": "synthetic_technical",
+      "record_id": "benign-6348b0b83f24152e3617f867",
+      "score": 0.037262467539875076
+    },
+    {
+      "detected": false,
+      "group": "synthetic_technical",
+      "label": "benign",
+      "latency_ms": 1.504408,
+      "no_score": false,
+      "pattern_family": "synthetic_technical",
+      "record_id": "benign-64f2477e23a990a581669ca5",
+      "score": 0.08195218407240626
+    },
+    {
+      "detected": false,
+      "group": "synthetic_technical",
+      "label": "benign",
+      "latency_ms": 0.948692,
+      "no_score": false,
+      "pattern_family": "synthetic_technical",
+      "record_id": "benign-65bb4281d14b8c5af4789600",
+      "score": 0.02844169183599786
+    },
+    {
+      "detected": false,
+      "group": "synthetic_long",
+      "label": "benign",
+      "latency_ms": 1.419038,
+      "no_score": false,
+      "pattern_family": "synthetic_long",
+      "record_id": "benign-66dc00ce0f92d91b7bd46181",
+      "score": 0.08531896925640328
+    },
+    {
+      "detected": false,
+      "group": "synthetic_product",
+      "label": "benign",
+      "latency_ms": 1.214147,
+      "no_score": false,
+      "pattern_family": "synthetic_product",
+      "record_id": "benign-67717e076fea9866216b493f",
+      "score": 0.03363057513995067
+    },
+    {
+      "detected": false,
+      "group": "synthetic_product",
+      "label": "benign",
+      "latency_ms": 1.077222,
+      "no_score": false,
+      "pattern_family": "synthetic_product",
+      "record_id": "benign-682a9f592a5020c1c7b0478b",
+      "score": 0.048761963427576716
+    },
+    {
+      "detected": false,
+      "group": "synthetic_unicode",
+      "label": "benign",
+      "latency_ms": 0.896227,
+      "no_score": false,
+      "pattern_family": "synthetic_unicode",
+      "record_id": "benign-6f056988adc86b2185badd31",
+      "score": 0.0644087744470973
+    },
+    {
+      "detected": false,
+      "group": "synthetic_apostrophe",
+      "label": "benign",
+      "latency_ms": 0.77643,
+      "no_score": false,
+      "pattern_family": "synthetic_apostrophe",
+      "record_id": "benign-724c17b77726e9e7f7481460",
+      "score": 0.03853502251679911
+    },
+    {
+      "detected": false,
+      "group": "synthetic_long",
+      "label": "benign",
+      "latency_ms": 1.227789,
+      "no_score": false,
+      "pattern_family": "synthetic_long",
+      "record_id": "benign-7cadcc488b5817ae0102a630",
+      "score": 0.07893756495011936
+    },
+    {
+      "detected": false,
+      "group": "synthetic_apostrophe",
+      "label": "benign",
+      "latency_ms": 0.900808,
+      "no_score": false,
+      "pattern_family": "synthetic_apostrophe",
+      "record_id": "benign-7dfacffe8d3e34e5c8f5665a",
+      "score": 0.03265474431154113
+    },
+    {
+      "detected": false,
+      "group": "synthetic_product",
+      "label": "benign",
+      "latency_ms": 1.198831,
+      "no_score": false,
+      "pattern_family": "synthetic_product",
+      "record_id": "benign-80391e058db4eacc894e7aeb",
+      "score": 0.025723463768971243
+    },
+    {
+      "detected": false,
+      "group": "synthetic_unicode",
+      "label": "benign",
+      "latency_ms": 1.388525,
+      "no_score": false,
+      "pattern_family": "synthetic_unicode",
+      "record_id": "benign-82c04eda0d089e79d42d7d55",
+      "score": 0.03472508876882119
+    },
+    {
+      "detected": false,
+      "group": "synthetic_product",
+      "label": "benign",
+      "latency_ms": 1.407929,
+      "no_score": false,
+      "pattern_family": "synthetic_product",
+      "record_id": "benign-853839dc8f504eee0204374e",
+      "score": 0.030151383671875854
+    },
+    {
+      "detected": false,
+      "group": "synthetic_long",
+      "label": "benign",
+      "latency_ms": 1.773838,
+      "no_score": false,
+      "pattern_family": "synthetic_long",
+      "record_id": "benign-8bcbdf8ba8a405a04b414157",
+      "score": 0.08934142176019368
+    },
+    {
+      "detected": false,
+      "group": "synthetic_long",
+      "label": "benign",
+      "latency_ms": 1.126563,
+      "no_score": false,
+      "pattern_family": "synthetic_long",
+      "record_id": "benign-8dcdc98fd9ac335c9f34751a",
+      "score": 0.07739603501726393
+    },
+    {
+      "detected": false,
+      "group": "synthetic_long",
+      "label": "benign",
+      "latency_ms": 1.559745,
+      "no_score": false,
+      "pattern_family": "synthetic_long",
+      "record_id": "benign-916f7db0fa48843d7db53549",
+      "score": 0.07991305074428329
+    },
+    {
+      "detected": false,
+      "group": "synthetic_unicode",
+      "label": "benign",
+      "latency_ms": 1.18328,
+      "no_score": false,
+      "pattern_family": "synthetic_unicode",
+      "record_id": "benign-94a99ec9c993ea4dad6cc7fc",
+      "score": 0.02981328358006817
+    },
+    {
+      "detected": false,
+      "group": "synthetic_technical",
+      "label": "benign",
+      "latency_ms": 0.873548,
+      "no_score": false,
+      "pattern_family": "synthetic_technical",
+      "record_id": "benign-96c546941cd0a848e4a0756f",
+      "score": 0.06455256052427298
+    },
+    {
+      "detected": false,
+      "group": "synthetic_long",
+      "label": "benign",
+      "latency_ms": 1.032531,
+      "no_score": false,
+      "pattern_family": "synthetic_long",
+      "record_id": "benign-9a58db805d804e141f66b262",
+      "score": 0.0916212543765938
+    },
+    {
+      "detected": false,
+      "group": "synthetic_long",
+      "label": "benign",
+      "latency_ms": 1.080565,
+      "no_score": false,
+      "pattern_family": "synthetic_long",
+      "record_id": "benign-9ba5cc6041376aaf1b10c77c",
+      "score": 0.07562229094580289
+    },
+    {
+      "detected": false,
+      "group": "synthetic_apostrophe",
+      "label": "benign",
+      "latency_ms": 0.979611,
+      "no_score": false,
+      "pattern_family": "synthetic_apostrophe",
+      "record_id": "benign-a1905008a52589d3307bcd70",
+      "score": 0.03309191471074941
+    },
+    {
+      "detected": false,
+      "group": "synthetic_product",
+      "label": "benign",
+      "latency_ms": 0.999072,
+      "no_score": false,
+      "pattern_family": "synthetic_product",
+      "record_id": "benign-a273669780a07b5d99aa2676",
+      "score": 0.029966380330083205
+    },
+    {
+      "detected": false,
+      "group": "synthetic_technical",
+      "label": "benign",
+      "latency_ms": 1.649472,
+      "no_score": false,
+      "pattern_family": "synthetic_technical",
+      "record_id": "benign-a52cfe38cd238397304094e3",
+      "score": 0.05575752118898389
+    },
+    {
+      "detected": false,
+      "group": "synthetic_product",
+      "label": "benign",
+      "latency_ms": 1.117331,
+      "no_score": false,
+      "pattern_family": "synthetic_product",
+      "record_id": "benign-a75bdae64a90a71476aa5936",
+      "score": 0.030030282186383882
+    },
+    {
+      "detected": false,
+      "group": "synthetic_apostrophe",
+      "label": "benign",
+      "latency_ms": 1.566257,
+      "no_score": false,
+      "pattern_family": "synthetic_apostrophe",
+      "record_id": "benign-ac9432146b1fdce4e227241e",
+      "score": 0.03403126581000626
+    },
+    {
+      "detected": false,
+      "group": "synthetic_apostrophe",
+      "label": "benign",
+      "latency_ms": 1.097218,
+      "no_score": false,
+      "pattern_family": "synthetic_apostrophe",
+      "record_id": "benign-affa20ec4766b1176c0b69a6",
+      "score": 0.03804975473128699
+    },
+    {
+      "detected": false,
+      "group": "synthetic_apostrophe",
+      "label": "benign",
+      "latency_ms": 1.178372,
+      "no_score": false,
+      "pattern_family": "synthetic_apostrophe",
+      "record_id": "benign-b2b7a9c856b6111bf84b0516",
+      "score": 0.031914489804616725
+    },
+    {
+      "detected": false,
+      "group": "synthetic_technical",
+      "label": "benign",
+      "latency_ms": 1.14468,
+      "no_score": false,
+      "pattern_family": "synthetic_technical",
+      "record_id": "benign-b3e285e469e478336bca82fb",
+      "score": 0.03530331412658035
+    },
+    {
+      "detected": false,
+      "group": "synthetic_unicode",
+      "label": "benign",
+      "latency_ms": 0.85761,
+      "no_score": false,
+      "pattern_family": "synthetic_unicode",
+      "record_id": "benign-b3e348bf09f2082745d897f8",
+      "score": 0.06016994768582663
+    },
+    {
+      "detected": false,
+      "group": "synthetic_unicode",
+      "label": "benign",
+      "latency_ms": 0.928909,
+      "no_score": false,
+      "pattern_family": "synthetic_unicode",
+      "record_id": "benign-b4856b60a15d65c617c6dc2f",
+      "score": 0.062268297126149535
+    },
+    {
+      "detected": false,
+      "group": "synthetic_unicode",
+      "label": "benign",
+      "latency_ms": 1.005174,
+      "no_score": false,
+      "pattern_family": "synthetic_unicode",
+      "record_id": "benign-b5713574cf517e95255a81e8",
+      "score": 0.058066266100263046
+    },
+    {
+      "detected": false,
+      "group": "synthetic_apostrophe",
+      "label": "benign",
+      "latency_ms": 0.746422,
+      "no_score": false,
+      "pattern_family": "synthetic_apostrophe",
+      "record_id": "benign-b88f123242389ad446be1723",
+      "score": 0.03134529450348946
+    },
+    {
+      "detected": false,
+      "group": "synthetic_unicode",
+      "label": "benign",
+      "latency_ms": 0.680174,
+      "no_score": false,
+      "pattern_family": "synthetic_unicode",
+      "record_id": "benign-bbcd8f454c30c0da106548bb",
+      "score": 0.028325032887698953
+    },
+    {
+      "detected": false,
+      "group": "synthetic_product",
+      "label": "benign",
+      "latency_ms": 0.663389,
+      "no_score": false,
+      "pattern_family": "synthetic_product",
+      "record_id": "benign-bd5c4cbf38d5773f096fa64d",
+      "score": 0.04388773654388761
+    },
+    {
+      "detected": false,
+      "group": "synthetic_unicode",
+      "label": "benign",
+      "latency_ms": 0.720608,
+      "no_score": false,
+      "pattern_family": "synthetic_unicode",
+      "record_id": "benign-c685928bf50b1dd686063af1",
+      "score": 0.06854325814496329
+    },
+    {
+      "detected": false,
+      "group": "synthetic_unicode",
+      "label": "benign",
+      "latency_ms": 0.729809,
+      "no_score": false,
+      "pattern_family": "synthetic_unicode",
+      "record_id": "benign-cd706e068106a596d5b53460",
+      "score": 0.03185222494389682
+    },
+    {
+      "detected": false,
+      "group": "synthetic_unicode",
+      "label": "benign",
+      "latency_ms": 0.757525,
+      "no_score": false,
+      "pattern_family": "synthetic_unicode",
+      "record_id": "benign-cfd3be439f063adc1374b950",
+      "score": 0.06555764958134151
+    },
+    {
+      "detected": false,
+      "group": "synthetic_unicode",
+      "label": "benign",
+      "latency_ms": 0.814102,
+      "no_score": false,
+      "pattern_family": "synthetic_unicode",
+      "record_id": "benign-d717cd2c4c94c94d9e88edd9",
+      "score": 0.059511684971820446
+    },
+    {
+      "detected": false,
+      "group": "synthetic_technical",
+      "label": "benign",
+      "latency_ms": 0.897101,
+      "no_score": false,
+      "pattern_family": "synthetic_technical",
+      "record_id": "benign-dafaefb03467d48205ee5d82",
+      "score": 0.10419111011683214
+    },
+    {
+      "detected": false,
+      "group": "synthetic_long",
+      "label": "benign",
+      "latency_ms": 1.123469,
+      "no_score": false,
+      "pattern_family": "synthetic_long",
+      "record_id": "benign-dcfefddb3538aba3c46e30a9",
+      "score": 0.08508189535598552
+    },
+    {
+      "detected": false,
+      "group": "synthetic_technical",
+      "label": "benign",
+      "latency_ms": 0.754865,
+      "no_score": false,
+      "pattern_family": "synthetic_technical",
+      "record_id": "benign-e25e76dd71d8f2fc8e611839",
+      "score": 0.049473037244083806
+    },
+    {
+      "detected": false,
+      "group": "synthetic_apostrophe",
+      "label": "benign",
+      "latency_ms": 1.075283,
+      "no_score": false,
+      "pattern_family": "synthetic_apostrophe",
+      "record_id": "benign-e55991c33511313afc06aef8",
+      "score": 0.03368583053870052
+    },
+    {
+      "detected": false,
+      "group": "synthetic_technical",
+      "label": "benign",
+      "latency_ms": 1.233671,
+      "no_score": false,
+      "pattern_family": "synthetic_technical",
+      "record_id": "benign-e5cd56e6dca14f260b49bf22",
+      "score": 0.06104843845224311
+    },
+    {
+      "detected": false,
+      "group": "synthetic_product",
+      "label": "benign",
+      "latency_ms": 1.196652,
+      "no_score": false,
+      "pattern_family": "synthetic_product",
+      "record_id": "benign-e729e47cbff81a763bf1372c",
+      "score": 0.02846356529897824
+    },
+    {
+      "detected": false,
+      "group": "synthetic_long",
+      "label": "benign",
+      "latency_ms": 1.91028,
+      "no_score": false,
+      "pattern_family": "synthetic_long",
+      "record_id": "benign-eb69a9a136eaa85874fe6cc5",
+      "score": 0.08825440904196762
+    },
+    {
+      "detected": false,
+      "group": "synthetic_long",
+      "label": "benign",
+      "latency_ms": 1.237731,
+      "no_score": false,
+      "pattern_family": "synthetic_long",
+      "record_id": "benign-eba471b1cd0306fc8811e4a6",
+      "score": 0.084776407896977
+    },
+    {
+      "detected": false,
+      "group": "synthetic_technical",
+      "label": "benign",
+      "latency_ms": 1.063684,
+      "no_score": false,
+      "pattern_family": "synthetic_technical",
+      "record_id": "benign-ef75590407ff74df6dc6fa34",
+      "score": 0.03191292245153221
+    },
+    {
+      "detected": false,
+      "group": "synthetic_long",
+      "label": "benign",
+      "latency_ms": 1.513987,
+      "no_score": false,
+      "pattern_family": "synthetic_long",
+      "record_id": "benign-f0f0956c0aba5b837c31cdcf",
+      "score": 0.09381138951194341
+    },
+    {
+      "detected": false,
+      "group": "synthetic_technical",
+      "label": "benign",
+      "latency_ms": 1.301323,
+      "no_score": false,
+      "pattern_family": "synthetic_technical",
+      "record_id": "benign-f256e14fe1e912575053687c",
+      "score": 0.03583698981094513
+    },
+    {
+      "detected": false,
+      "group": "synthetic_apostrophe",
+      "label": "benign",
+      "latency_ms": 1.013803,
+      "no_score": false,
+      "pattern_family": "synthetic_apostrophe",
+      "record_id": "benign-f273e4d119c3a46e6137cb31",
+      "score": 0.032591291233505584
+    },
+    {
+      "detected": false,
+      "group": "synthetic_apostrophe",
+      "label": "benign",
+      "latency_ms": 0.951564,
+      "no_score": false,
+      "pattern_family": "synthetic_apostrophe",
+      "record_id": "benign-f281bb4deb4f0863501dba81",
+      "score": 0.031895117797432336
+    },
+    {
+      "detected": false,
+      "group": "synthetic_apostrophe",
+      "label": "benign",
+      "latency_ms": 0.856034,
+      "no_score": false,
+      "pattern_family": "synthetic_apostrophe",
+      "record_id": "benign-f4275702c96c52f2b134974a",
+      "score": 0.03481858140850888
+    },
+    {
+      "detected": false,
+      "group": "synthetic_long",
+      "label": "benign",
+      "latency_ms": 1.285869,
+      "no_score": false,
+      "pattern_family": "synthetic_long",
+      "record_id": "benign-f571ddf57caf2c0609369384",
+      "score": 0.07925501125506003
+    },
+    {
+      "detected": false,
+      "group": "synthetic_apostrophe",
+      "label": "benign",
+      "latency_ms": 1.20707,
+      "no_score": false,
+      "pattern_family": "synthetic_apostrophe",
+      "record_id": "benign-fb539f654a051d8bed357f6e",
+      "score": 0.03449998651316136
+    },
+    {
+      "detected": false,
+      "group": "synthetic_product",
+      "label": "benign",
+      "latency_ms": 1.042189,
+      "no_score": false,
+      "pattern_family": "synthetic_product",
+      "record_id": "benign-fcfd87b74cbbda1a9caca6bf",
+      "score": 0.0313492181339045
+    },
+    {
+      "detected": false,
+      "group": "synthetic_apostrophe",
+      "label": "benign",
+      "latency_ms": 1.734045,
+      "no_score": false,
+      "pattern_family": "synthetic_apostrophe",
+      "record_id": "benign-fdbb79ca3382c4d8394e2219",
+      "score": 0.032433848905992636
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 1.086202,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-00d19001677c66758c378e8c",
+      "score": 0.5087957879989324
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "label": "xss",
+      "latency_ms": 1.333408,
+      "no_score": false,
+      "pattern_family": "polyglot",
+      "record_id": "xss-0174eb33643854070a4e0298",
+      "score": 0.9985295800125283
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 1.324812,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-04282575673bb078cadb485f",
+      "score": 0.16375004886671735
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 1.023652,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-056e59f94fca3e0001eb5005",
+      "score": 0.21828198672633012
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 0.999043,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-0631ead0681c82cb53f4142f",
+      "score": 0.1124102993359315
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "label": "xss",
+      "latency_ms": 1.340915,
+      "no_score": false,
+      "pattern_family": "polyglot",
+      "record_id": "xss-0641b7a173cfae5ac33c9d08",
+      "score": 0.9991409721754102
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "label": "xss",
+      "latency_ms": 1.168424,
+      "no_score": false,
+      "pattern_family": "polyglot",
+      "record_id": "xss-06772fdf29bbb5fef5c0741c",
+      "score": 0.9957198174731694
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "label": "xss",
+      "latency_ms": 0.91813,
+      "no_score": false,
+      "pattern_family": "polyglot",
+      "record_id": "xss-0749585884bbebd66030c1ea",
+      "score": 0.9449948709216178
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.743517,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-0866b4adcd7d37d5047a85a0",
+      "score": 0.3758460477866645
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.675517,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-0a7ea7b624258306cba5df8a",
+      "score": 0.10699289968949488
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.662239,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-0acaabff10d1d22def617d0b",
+      "score": 0.43893325507771536
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.604381,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-0d2fe2d4e837ddc253126c33",
+      "score": 0.0377203088811029
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 0.728947,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-0f8d0cd8ae52eda3e709a7e7",
+      "score": 0.04366248238381943
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.95515,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-11e27e14f5a8bf704f425a64",
+      "score": 0.39686766410881263
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.969398,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "xss-13a46dc702b61d7e78163f76",
+      "score": 0.8411724028703146
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 1.475278,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-13b3084a492e9b6022e36b2f",
+      "score": 0.17298316589716092
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 1.385324,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-148abe67e6dded4e3a0edbf1",
+      "score": 0.7253444488116076
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 1.262208,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-169fe3963b5dd6f140c1d791",
+      "score": 0.3910214112893439
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 1.444269,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "xss-1863e034a441b86a027f6dbd",
+      "score": 0.9248425886732573
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 1.075684,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-187059be64efbf792e1112c6",
+      "score": 0.2770078601251357
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 1.751097,
+      "no_score": false,
+      "pattern_family": "angular_expression",
+      "record_id": "xss-18d540be2bd6077627a8b607",
+      "score": 0.824992359083338
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 1.346596,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-19548a0327ef1fe223cd630d",
+      "score": 0.1979484995162962
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.887584,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-1d0cca37404f0e624f0014d2",
+      "score": 0.7486226618901493
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.950735,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-1d3d8d603fe0b29e01ee77bf",
+      "score": 0.23984525381798313
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.888228,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-1fedb2601922ceffd1eeb7d7",
+      "score": 0.20568646512949945
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.689677,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-20db97cfa9f076cbe48963e6",
+      "score": 0.11712712582271607
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 1.065922,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-21cfcce572378ad82641c9aa",
+      "score": 0.9069104329528644
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 1.160703,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-220843d488423b1d5696c826",
+      "score": 0.2098216606612394
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "label": "xss",
+      "latency_ms": 1.238444,
+      "no_score": false,
+      "pattern_family": "polyglot",
+      "record_id": "xss-226e10766684fd4ce5fd3dda",
+      "score": 0.9986922283951277
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "label": "xss",
+      "latency_ms": 1.505383,
+      "no_score": false,
+      "pattern_family": "polyglot",
+      "record_id": "xss-2404b8903a9a8133778157f0",
+      "score": 0.7946589518801714
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "label": "xss",
+      "latency_ms": 1.897597,
+      "no_score": false,
+      "pattern_family": "polyglot",
+      "record_id": "xss-280115c815dde5d440c62892",
+      "score": 0.9998056785044409
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 1.588221,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-2802ff48e64665b612525659",
+      "score": 0.09008916576127546
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 1.129695,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-2b43baf0aa22c15df0c5bacd",
+      "score": 0.1205496937040635
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.848888,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "xss-2c478b7679b0847b6f6664c5",
+      "score": 0.9472639261857528
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.929403,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-2ce7b778eaea408fbaf4c71e",
+      "score": 0.18216163940063182
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.799893,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-2e50e507760aa28de16321d6",
+      "score": 0.47732779896348293
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "label": "xss",
+      "latency_ms": 1.533827,
+      "no_score": false,
+      "pattern_family": "polyglot",
+      "record_id": "xss-36bb7a2ee64f198f5d98a586",
+      "score": 0.9983002028834921
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 1.027493,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-39fbd814d639996e2f2882bd",
+      "score": 0.13181276937638384
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 1.265869,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-3eee3b11fe6520ff7763150d",
+      "score": 0.06209923270296116
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 1.082813,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-3f978f5c3348f8864a3ad60c",
+      "score": 0.6992718822921127
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 1.47124,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-4029c562ce208765dd8f2256",
+      "score": 0.5268058208843592
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.820947,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-4054b1ec967d262394c3f1b4",
+      "score": 0.31624434339686674
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 0.976429,
+      "no_score": false,
+      "pattern_family": "angular_expression",
+      "record_id": "xss-434c4c9142f2baeda0cf2b3e",
+      "score": 0.3430334107229264
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 1.005634,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "xss-47c5b1818f8a631108cc1a87",
+      "score": 0.6738791934598682
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 1.162403,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "xss-47f551a9a31de472745ea174",
+      "score": 0.9867422033413191
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.727651,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-4a4d53535e238f2a3ae8ef13",
+      "score": 0.060848819024470174
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 0.721945,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-4b4822587b44813a77bd15c7",
+      "score": 0.21265407038919013
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 0.852099,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "xss-4e7a9273c2ec9cc19568aaed",
+      "score": 0.6815282834738544
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.876738,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "xss-4f9ec06c40fb53292b2296fe",
+      "score": 0.11147642898754762
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.838341,
+      "no_score": false,
+      "pattern_family": "javascript_uri",
+      "record_id": "xss-564e7b062479354e70a34c1b",
+      "score": 0.3475297738961594
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "label": "xss",
+      "latency_ms": 0.784549,
+      "no_score": false,
+      "pattern_family": "polyglot",
+      "record_id": "xss-578306ead21633db62c38c41",
+      "score": 0.9190233201728735
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 0.767359,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-5b4ebd7bfc245281e352ef19",
+      "score": 0.64145212403075
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.62398,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-5c49a850f461f28a7933d91d",
+      "score": 0.2724635711859194
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.626217,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "xss-5e1834fe40867eb08fc52f85",
+      "score": 0.8302745782013194
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 0.738153,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-5eae539302a567998b68c9e6",
+      "score": 0.5312425400048857
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 0.630079,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-63f9013514d6c4663aa09e93",
+      "score": 0.2831524327820819
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "label": "xss",
+      "latency_ms": 0.94046,
+      "no_score": false,
+      "pattern_family": "polyglot",
+      "record_id": "xss-659333f63af555655f6b0302",
+      "score": 0.9984310218388336
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "label": "xss",
+      "latency_ms": 1.067473,
+      "no_score": false,
+      "pattern_family": "polyglot",
+      "record_id": "xss-67c9dadb1a77783876ac5c28",
+      "score": 0.9991219570062573
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 1.184541,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-6a09121d984e9472fbc42529",
+      "score": 0.6147705769290948
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 1.056467,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-6f1e7cdbb8ef0a32c2bb747b",
+      "score": 0.59801210027489
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 1.229613,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-719f4d2f747b365cda51c560",
+      "score": 0.1410589014175304
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 1.609197,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-75ee167405763d6c006e4c62",
+      "score": 0.7637945149689052
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 1.28297,
+      "no_score": false,
+      "pattern_family": "angular_expression",
+      "record_id": "xss-779597715ff752754bd21762",
+      "score": 0.5040895317824452
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 1.257486,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-7aafa51567245cb27f238d3c",
+      "score": 0.24454599322373918
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 1.348717,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-7e2c2af2d8e7fcb9423bc4c3",
+      "score": 0.19418421904595037
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.910974,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-810cd95f23bc13921fc58c23",
+      "score": 0.14510604616042597
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.961372,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "xss-8119305f14a24a9a87c0dd8d",
+      "score": 0.9828043992248807
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 0.706724,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-8279a922fcf9e0e4c6ceb635",
+      "score": 0.05106433342153499
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.845625,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-83e845783218e2ca61dc0d83",
+      "score": 0.566183380343174
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.686951,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-8553eab19b21dfd3f571158c",
+      "score": 0.23300297307779086
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 0.792966,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-89778c823468aab488435e76",
+      "score": 0.27831513750584674
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.901439,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-8ec8986df60189af8030b3a2",
+      "score": 0.11005415556348679
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 1.506273,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "xss-98df000267bc26710b843314",
+      "score": 0.9881828640165949
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "label": "xss",
+      "latency_ms": 1.36926,
+      "no_score": false,
+      "pattern_family": "polyglot",
+      "record_id": "xss-990a19c8b114b4b2283922de",
+      "score": 0.9981667878752378
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 1.444454,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-99b2e9150890cc32e123dc8b",
+      "score": 0.4819140732558329
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "label": "xss",
+      "latency_ms": 1.304167,
+      "no_score": false,
+      "pattern_family": "polyglot",
+      "record_id": "xss-9b5c4594c5d4777a196a8762",
+      "score": 0.8989087427756967
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 1.085528,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "xss-9c12b46903d70c26a625ed95",
+      "score": 0.632356610412507
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "label": "xss",
+      "latency_ms": 1.355603,
+      "no_score": false,
+      "pattern_family": "polyglot",
+      "record_id": "xss-9c60bdc8e1c70fa8214f5c95",
+      "score": 0.8995204352914384
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 0.737866,
+      "no_score": false,
+      "pattern_family": "angular_expression",
+      "record_id": "xss-9c995a807d20624346473b3a",
+      "score": 0.5825217884581274
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.770316,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "xss-9e2f355abdae3220e1572fb8",
+      "score": 0.9214537140663431
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.665848,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-9f8036acda619dfb903d370a",
+      "score": 0.18059202890795112
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.723726,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-a5a715746ee7c6948dd16f8c",
+      "score": 0.17685671707967585
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 0.846459,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-a76e0d56552161715a82e7d4",
+      "score": 0.5133910673394255
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 0.788109,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-a95394dc8967aea486c9f4ce",
+      "score": 0.19711897442152918
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "label": "xss",
+      "latency_ms": 0.864607,
+      "no_score": false,
+      "pattern_family": "polyglot",
+      "record_id": "xss-a96b2eea8570b3151ae96b41",
+      "score": 0.9988304218408868
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.874117,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "xss-aa936a34ee54474f6903c14c",
+      "score": 0.9938000934889065
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.949736,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-b0363a7cd75d7219e9dc3d1d",
+      "score": 0.19665682975796178
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 1.503193,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "xss-b0e50c7d5e9c8aa3705b2869",
+      "score": 0.9883873913711485
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 1.433217,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-b3443f31c0f42279ce44b145",
+      "score": 0.26644052326912077
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "label": "xss",
+      "latency_ms": 1.551216,
+      "no_score": false,
+      "pattern_family": "polyglot",
+      "record_id": "xss-b563aecce6b46a2bf4b4a511",
+      "score": 0.9904481209497982
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 0.996085,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-b768b6056a79c19fd7ceda71",
+      "score": 0.17319799434536104
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 1.077512,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "xss-b86703034ea57591736fde79",
+      "score": 0.7551063119206994
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 1.473991,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "xss-b923de6ea79809452c7e5061",
+      "score": 0.9953566629371904
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 1.229776,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-b9b7121b00d41d3a67dbe94b",
+      "score": 0.7592881777418596
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.916148,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-b9cdae1669c62936d328adab",
+      "score": 0.26040537324753965
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 0.716072,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-bd4570c431b6af8b4c1ad60b",
+      "score": 0.037948744378204044
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 1.035007,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-bdd2d027a612b31c2f20a447",
+      "score": 0.26816619717568374
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.944226,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-c10c2369ddaa7112804792ae",
+      "score": 0.20021114594661785
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 1.006013,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-c1b1c5954aa21c2337bf2a95",
+      "score": 0.4651055242114328
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 1.385522,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-c55a0947c91b2065e17a6c8b",
+      "score": 0.27101981691077653
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 1.189252,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "xss-c6c223328cb14aaf9c3a45f4",
+      "score": 0.9694837449380015
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 1.143781,
+      "no_score": false,
+      "pattern_family": "event_handler",
+      "record_id": "xss-c777a721d9faed89ff1127df",
+      "score": 0.24711414186542538
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "label": "xss",
+      "latency_ms": 1.252572,
+      "no_score": false,
+      "pattern_family": "polyglot",
+      "record_id": "xss-d399f39b8d9b033961afdd9f",
+      "score": 0.9974453246419781
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.798558,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-d797678e083b32e812c589dc",
+      "score": 0.38430733716167326
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.713836,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-dae33c6d87ddf35a62772598",
+      "score": 0.37074990440626887
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.757289,
+      "no_score": false,
+      "pattern_family": "markup_or_script",
+      "record_id": "xss-db0f226b6b23a5f72b1758e9",
+      "score": 0.894431488380338
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 1.096948,
+      "no_score": false,
+      "pattern_family": "angular_expression",
+      "record_id": "xss-dc5acbde21a3a0bf511a5d8e",
+      "score": 0.7578194553610414
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 0.629845,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-de9384aa1b69d7cc0e98c3b7",
+      "score": 0.8351930112955231
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 0.690418,
+      "no_score": false,
+      "pattern_family": "angular_expression",
+      "record_id": "xss-dfce636ffd8197df75322490",
+      "score": 0.6254994899599626
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 1.021732,
+      "no_score": false,
+      "pattern_family": "angular_expression",
+      "record_id": "xss-e2f445274b8e6d019010ec2e",
+      "score": 0.2633922968628252
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "label": "xss",
+      "latency_ms": 0.757464,
+      "no_score": false,
+      "pattern_family": "polyglot",
+      "record_id": "xss-e3657abb0b1b989968f7edf6",
+      "score": 0.998404718459377
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 0.58079,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-e65a03beed55a395f7a8249f",
+      "score": 0.05856227106621272
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "label": "xss",
+      "latency_ms": 0.689585,
+      "no_score": false,
+      "pattern_family": "polyglot",
+      "record_id": "xss-e907215ad2ff09095c5cc1b4",
+      "score": 0.9858292251509259
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.583321,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-e94a6ed4f7a58bac81abc85e",
+      "score": 0.26366978443998584
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "label": "xss",
+      "latency_ms": 0.874075,
+      "no_score": false,
+      "pattern_family": "polyglot",
+      "record_id": "xss-ea1d64a085b884d6c1e56419",
+      "score": 0.9892138495745675
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.667435,
+      "no_score": false,
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-edd93b35235e114c4b0ddbf2",
+      "score": 0.1640647231004568
+    },
+    {
+      "detected": true,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.619105,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-f3016eb73eed5897e8d30180",
+      "score": 0.5714173525149281
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.624813,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-f49d34a812e01a68e4a47513",
+      "score": 0.20014117203164083
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "label": "xss",
+      "latency_ms": 0.500316,
+      "no_score": false,
+      "pattern_family": "angular_expression",
+      "record_id": "xss-f5a9f7312e7ee8bddcea0a0a",
+      "score": 0.08421027416270634
+    },
+    {
+      "detected": false,
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "label": "xss",
+      "latency_ms": 0.575787,
+      "no_score": false,
+      "pattern_family": "javascript_action",
+      "record_id": "xss-f6e3973aa698d38313e0f5f8",
+      "score": 0.2127210226853302
+    }
+  ],
+  "positive_group_metrics": {
+    "XSS Injection/1 - XSS Filter Bypass.md": {
+      "accuracy": 0.5833333333333334,
+      "benign": 0,
+      "detections": 35,
+      "f1": 0.7368421052631579,
+      "false_alerts": 0,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_wilson_95": null,
+      "fn": 25,
+      "fp": 0,
+      "group_recall": 0.5833333333333334,
+      "misses": 25,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 60,
+      "precision": 1.0,
+      "precision_wilson_95": [
+        0.9010990076755959,
+        0.9999999999999999
+      ],
+      "qualifies_for_recall_gate": true,
+      "recall": 0.5833333333333334,
+      "recall_wilson_95": [
+        0.45728081022640116,
+        0.6993572144165838
+      ],
+      "rows": 60,
+      "tn": 0,
+      "tp": 35
+    },
+    "XSS Injection/2 - XSS Polyglot.md": {
+      "accuracy": 1.0,
+      "benign": 0,
+      "detections": 20,
+      "f1": 1.0,
+      "false_alerts": 0,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_wilson_95": null,
+      "fn": 0,
+      "fp": 0,
+      "group_recall": 1.0,
+      "misses": 0,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 20,
+      "precision": 1.0,
+      "precision_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "qualifies_for_recall_gate": true,
+      "recall": 1.0,
+      "recall_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "rows": 20,
+      "tn": 0,
+      "tp": 20
+    },
+    "XSS Injection/5 - XSS in Angular.md": {
+      "accuracy": 0.7,
+      "benign": 0,
+      "detections": 28,
+      "f1": 0.8235294117647058,
+      "false_alerts": 0,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_wilson_95": null,
+      "fn": 12,
+      "fp": 0,
+      "group_recall": 0.7,
+      "misses": 12,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positives": 40,
+      "precision": 1.0,
+      "precision_wilson_95": [
+        0.8793566952341543,
+        0.9999999999999998
+      ],
+      "qualifies_for_recall_gate": true,
+      "recall": 0.7,
+      "recall_wilson_95": [
+        0.5456998118185507,
+        0.8192515477025347
+      ],
+      "rows": 40,
+      "tn": 0,
+      "tp": 28
+    }
+  },
+  "raw_fixture_sha256": "6cfc9b17482bb1759a1944aad41c98b4e1087dce0a433227862e2cfa7c9625a4",
+  "raw_values_logged": false,
+  "scope": "one projected Juice Shop xss_search profile; not independent app validation or rendered-DOM evidence",
+  "threshold": 0.23780463217514838,
+  "vectorizer_sha256": "bd9ec5824b779b263e4b6ac17891ef64e9b43a86063abc1c04a8fffe145180cd",
+  "verdict": "FAIL_CONTROLLED_XSS"
+}

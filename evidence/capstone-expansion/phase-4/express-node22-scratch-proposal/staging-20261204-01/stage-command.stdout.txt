@@ -1,0 +1,1 @@
+{"reason": "isolated staging Compose configuration is invalid", "result": "failed"}

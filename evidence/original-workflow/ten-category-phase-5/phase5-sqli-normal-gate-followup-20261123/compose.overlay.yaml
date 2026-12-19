@@ -1,0 +1,21 @@
+services:
+  proxy:
+    volumes:
+      - ../evidence/original-workflow/ten-category-phase-5/phase5-sqli-normal-gate-followup-20261123/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ../evidence/original-workflow/ten-category-phase-5/phase5-sqli-normal-gate-followup-20261123/nginx/purple-gate:/etc/nginx/purple-gate:ro
+  detector:
+    image: purple-team/offline-ids:phase5-sqli-router-gate-20261123
+    pull_policy: never
+    build:
+      context: ..
+      dockerfile: evidence/original-workflow/ten-category-phase-5/phase5-sqli-normal-gate-followup-20261123/Dockerfile
+    command: ["serve-sqli-router-lab"]
+    environment:
+      PURPLE_TEAM_SQLI_LAB_GATE_ENABLED: ${PURPLE_TEAM_SQLI_LAB_GATE_ENABLED:-0}
+    volumes:
+      - ../evidence/original-workflow/ten-category-phase-5/phase5-sqli-controlled-benchmark-20261122:/router:ro
+      - ../evidence/original-workflow/ten-category-phase-5/phase5-sqli-accepted-gate-proof-20261122/candidate-package-v1:/bundle-b:ro
+  fixture-release:
+    command: ["python", "-B", "/staging/fixture_release.py"]
+    volumes:
+      - ../evidence/original-workflow/ten-category-phase-5/phase5-sqli-normal-gate-followup-20261123/fixture_release.py:/staging/fixture_release.py:ro

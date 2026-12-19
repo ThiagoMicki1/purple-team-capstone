@@ -1,0 +1,17 @@
+{
+  "removed": [
+    ".github/workflows/purple-team-compose.yml",
+    ".purple-team/compose.ids.json",
+    ".purple-team/compose.json",
+    ".purple-team/configured_input_profile_probe.py",
+    ".purple-team/input-profiles.json",
+    ".purple-team/input_profiles.py",
+    ".purple-team/install-record.json",
+    ".purple-team/lab.env",
+    ".purple-team/nginx.conf",
+    ".purple-team/nginx.ids.conf",
+    ".purple-team/onboard.py",
+    ".purple-team/onboarding.json"
+  ],
+  "retained_preexisting": []
+}

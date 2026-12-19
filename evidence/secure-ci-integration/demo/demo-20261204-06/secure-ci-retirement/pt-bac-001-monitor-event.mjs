@@ -1,0 +1,14 @@
+import crypto from "node:crypto";
+import { once } from "node:events";
+import { app } from "/app/app.mjs";
+const server = app.listen(0, "127.0.0.1");
+await once(server, "listening");
+const secret = process.env.PURPLE_FIXTURE_AUTH_MATERIAL;
+const token = principal => `Bearer ${principal}.` + crypto.createHmac("sha256", secret).update(principal).digest("hex");
+const response = await fetch(`http://127.0.0.1:${server.address().port}/rest/basket/other`, { headers: { Authorization: token("alice") } });
+const body = await response.json();
+await new Promise(resolve => server.close(resolve));
+const idsStatus = Number(response.headers.get("X-Purple-IDS-Status"));
+const result = { finding_id: "PT-BAC-001", route: "/rest/basket/:id", operation: "basket.read", test_identity: "synthetic principal alice; cross-owner request", status: response.status, ids_status: idsStatus, body_error: body.error, forwarded: idsStatus === 204 };
+console.log(JSON.stringify(result));
+if (response.status !== 403 || body.error !== "forbidden" || idsStatus !== 204) process.exitCode = 1;

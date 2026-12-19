@@ -1,0 +1,9 @@
+{
+  "exit_code": 1,
+  "started": "2026-12-04T18:58:14.7005517Z",
+  "finished": "2026-12-04T18:58:58.0428563Z",
+  "elapsed_seconds": 43.342,
+  "candidate_revision": "03df19fbb588c400dc496929c2ff398431b4a9f8",
+  "artifact_path": "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\express-busybox-remediation-20261204-01",
+  "checkout_clean_after_run": true
+}

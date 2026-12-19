@@ -1,0 +1,39 @@
+{
+  "base_revision": "3ae09130ded09bac1f75c59264634df5fe389cb9",
+  "created": [
+    {
+      "path": ".github/workflows/security-ci.yml",
+      "sha256": "154cfb99ccb855a11b1c5ba0a5e886457306840932d0662d67fc18f2fc03c6d7"
+    },
+    {
+      "path": ".github/workflows/security-release.yml",
+      "sha256": "5f93ca62e2f8c5c34daa71954aba4a0db4400c070b940f1a213aaec2d91ca79c"
+    },
+    {
+      "path": "ci/compose.ci.yaml",
+      "sha256": "ee427812a7ff1bb9ac885b7a2ec6f07ac2e247767b190274543dbb77819878b1"
+    },
+    {
+      "path": "ci/secure_release.py",
+      "sha256": "8c4be158a65320177de831da34462df8d3763f926f8a0c0824d242fd59b712ab"
+    },
+    {
+      "path": "ci/security-policy.json",
+      "sha256": "de17a6728419394d1a206300c8dbf6aa7a271e6e290c9c1c2c6871379eee382f"
+    },
+    {
+      "path": "ci/security_ci.py",
+      "sha256": "0bdb42cd3dfe187f7e6010c5ffd3bb7175377783a9041b802e81fa39f75d3d2d"
+    },
+    {
+      "path": "ci/semgrep.yml",
+      "sha256": "44127d89e9f9bd3592738db3be4d04d32dc738f4e0a17eb412656bf4813662be"
+    }
+  ],
+  "proposal_digest": "39fcf7b1107d754320ad2f36e0f3ba024a341b1eb44457d7e7bd7f258514ee0e",
+  "repository_id": "local:secure-ci-express-d10c7af8e3ea4074ad1e6cb52d37c744",
+  "reused": [],
+  "schema_version": "secure-ci-install/v1",
+  "simulation": true,
+  "target_root": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\secure-ci-express-d10c7af8e3ea4074ad1e6cb52d37c744"
+}

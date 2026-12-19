@@ -1,0 +1,21 @@
+﻿{
+    "project":  "capstone-ten-category-p3-eebf5f6",
+    "source_revision":  "eebf5f697b14502c00fa17b24972c28a4a94198c",
+    "app_image":  "purple-team/juice-shop-phase3:eebf5f697b14502c00fa17b24972c28a4a94198c",
+    "app_image_id":  "sha256:fc84eb88d18c27536114ed4e578150b9033a7f3e460babd9bad6daf8b87a865d",
+    "detector_image":  "purple-team/offline-ids:phase3-csrf-os",
+    "services":  [
+                     "app",
+                     "checks",
+                     "detector",
+                     "proxy"
+                 ],
+    "published_ports":  0,
+    "internal_networks":  [
+                              "app-events",
+                              "edge",
+                              "origin"
+                          ],
+    "gate_present":  false,
+    "config_valid":  true
+}

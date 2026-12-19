@@ -1,0 +1,39 @@
+{
+  "schema_version": "capstone-comparison-negative-gate-cell/v1",
+  "app": "express",
+  "method": "manual",
+  "case": "wrong_image",
+  "project_name_reserved": "capstone-express-manual-wrong_image-20261204-01",
+  "compose_project_started": false,
+  "release_record_path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\secure-ci-integration\\demo\\exp-express-20261204-01\\release-record.json",
+  "release_digest": "da8200ab53af1ce26ba5484f29f4b1588605c86fbec6d3209ead00b54091cc8a",
+  "image_manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+  "release_record_sha256": "a7fa772ac79eb4eef6fadb2269a5e83d62c025d86d6e1e2d73cc90a2f256e1e8",
+  "approval_control": "approval-control.json",
+  "approval_control_sha256": "6a8a41cea787ada116ceb97ec45a5593583805f22e5df7749c0f54d8320efc45",
+  "approval_input_type": "deliberately invalid synthetic negative-control input; not an owner approval",
+  "expected_decision": "hold before Compose; do not stage; preserve finding state",
+  "expected_gate_reason": "approval does not match the scanned image digest",
+  "observed_exit_code": 1,
+  "observed_output": "{\"reason\": \"approval does not match the scanned image digest\", \"result\": \"failed\"}",
+  "observed_gate_reason_matched": true,
+  "stage_output_created": false,
+  "finding_state_before_sha256": "6a691cdb3f25728e030a5af43a0ea4cea2a95ac5a081dff019f466a710a57971",
+  "finding_state_after_sha256": "6a691cdb3f25728e030a5af43a0ea4cea2a95ac5a081dff019f466a710a57971",
+  "finding_state_unchanged": true,
+  "remaining_project_resources": {
+    "containers": 0,
+    "volumes": 0,
+    "networks": 0
+  },
+  "elapsed_to_hold_seconds": 0.169,
+  "time_boundary": "first secure_release.stage command start through expected pre-Compose hold",
+  "operator_actions": 4,
+  "method_action_detail": [
+    "review the real release record and deliberate negative control",
+    "run the manual release-stage command",
+    "verify no stage output and unchanged finding state",
+    "save case evidence"
+  ],
+  "passed": true
+}

@@ -1,0 +1,33 @@
+
+
+  profileImageUrlPolicy
+    v permits only HTTPS on the fixed image host before transport
+    v passes the validated destination and timeout signal, then sniffs image bytes
+    v pins the HTTP lookup result to the validated address
+    v rejects redirects, oversized bodies and non-image responses
+    v rejects private, reserved, mapped, mixed, and empty DNS results before transport
+    v rejects DNS errors without calling transport
+    v times out a stalled DNS lookup before transport (3005ms)
+
+  uploadPolicy
+    v accepts sniffed PNG bytes only after a clean scanner result
+    v rejects spoofed content before invoking the scanner
+    v rejects bytes appended after an image terminator before scanning
+    v fails closed when the scanner denies, is unavailable, throws, or is missing
+
+  clamavScanner
+    v streams bounded chunks and returns clean only for an exact OK response
+    v denies a scanner-detected inert test signature
+    v fails closed for missing, unreachable, and unknown scanner responses
+
+  loginAbusePolicy
+    v uses a normalized pseudonymous account key
+    v limits failed attempts to one account across different client sources (57ms)
+    v does not spend the failure budget on successful logins
+
+  purpleTeamEvents
+    v logs one redacted delivery alert and a recovery after the detector returns
+
+
+  18 passing (3s)
+

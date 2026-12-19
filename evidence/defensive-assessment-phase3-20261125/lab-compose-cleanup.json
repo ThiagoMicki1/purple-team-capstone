@@ -1,0 +1,14 @@
+{
+    "project":  "purple-assessment-phase3",
+    "result":  "passed",
+    "remaining_containers":  [
+
+                             ],
+    "remaining_networks":  [
+
+                           ],
+    "remaining_volumes":  [
+
+                          ],
+    "app_and_detector_images_retained":  true
+}

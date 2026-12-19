@@ -1,0 +1,38 @@
+name: Purple Team Compose
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  lab:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -m venv "${RUNNER_TEMP}/purple-team-venv"
+          "${RUNNER_TEMP}/purple-team-venv/bin/python" -m pip install PyYAML==6.0.3
+      - name: Build the checked-out app image
+        run: |
+          if test -f Dockerfile; then
+            image="purple-team/onboarded-app:${GITHUB_SHA}"
+            docker build --tag "$image" .
+            image_id="$(docker image inspect --format '{{.Id}}' "$image")"
+            printf 'PURPLE_TEAM_APP_IMAGE=%s\nPURPLE_TEAM_EXPECTED_IMAGE_ID=%s\n' "$image" "$image_id" >> "$GITHUB_ENV"
+          fi
+      - id: lab
+        run: |
+          report="$RUNNER_TEMP/purple-team.json"
+          status=0
+          "$RUNNER_TEMP/purple-team-venv/bin/python" -B .purple-team/onboard.py check > "$report" || status=$?
+          if test -s "$report"; then echo "report=$report" >> "$GITHUB_OUTPUT"; fi
+          exit "$status"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: ${{ !cancelled() && steps.lab.outputs.report != '' }}
+        with:
+          name: purple-team-${{ github.sha }}
+          path: ${{ steps.lab.outputs.report }}
+          if-no-files-found: error

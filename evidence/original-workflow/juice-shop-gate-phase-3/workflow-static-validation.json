@@ -1,0 +1,24 @@
+{
+  "yaml_parsed": true,
+  "bash_syntax": "valid",
+  "cases": [
+    {
+      "case": "pr-only",
+      "exit_code": 0,
+      "expected_reject": false
+    },
+    {
+      "case": "push-complete",
+      "exit_code": 0,
+      "expected_reject": false
+    },
+    {
+      "case": "push-missing-image",
+      "exit_code": 1,
+      "expected_reject": true
+    }
+  ],
+  "permissions": {
+    "contents": "read"
+  }
+}

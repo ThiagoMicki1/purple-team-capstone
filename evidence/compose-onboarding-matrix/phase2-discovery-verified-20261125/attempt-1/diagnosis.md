@@ -1,0 +1,3 @@
+# Attempt 1 diagnostic
+
+The discovery and Express standard IDS check passed, including the configured-profile handoff and monitor-only decision. The runner stopped before the manual outage stack because its assertion compared a parsed `System.Double` threshold with an untyped decimal literal. The observed threshold was exactly `0.20708153611682614`; the pinned detector ID and app image ID matched. This was a verifier type-comparison defect, not a detector or app failure. No manual Compose project was started. Standard `check --ids` reported cleanup passed. The runner assertion now casts both sides to `double`; the full phase runner is being repeated.

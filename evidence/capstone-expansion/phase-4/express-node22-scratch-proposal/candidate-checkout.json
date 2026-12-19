@@ -1,0 +1,24 @@
+{
+  "schema_version": "capstone-express-disposable-candidate/v1",
+  "candidate_checkout": "C:\\Users\\THIAGO~1\\AppData\\Local\\Temp\\capstone-secure-ci-express-node22-scratch-20261204-01",
+  "approved_source_base_revision": "cd8e42b5a3d223b840c7806900db909af0150493",
+  "candidate_revision": "81245882d0120db5ecc377635f430bd65ca35dea",
+  "repository_id": "local:capstone-secure-ci-demo-20261204-06",
+  "change_scope": [
+    "Dockerfile runtime packaging"
+  ],
+  "target_fixture_modified": false,
+  "staging_performed": false,
+  "node_runtime_major": "22",
+  "runtime_base": "scratch",
+  "runtime_payload": [
+    "/usr/local/bin/node",
+    "/lib/ld-musl-x86_64.so.1",
+    "/usr/lib/libstdc++.so.6",
+    "/usr/lib/libgcc_s.so.1",
+    "/etc/ssl/certs/ca-certificates.crt",
+    "app dependency tree"
+  ],
+  "dockerfile_sha256": "c995a2d61972ed4b2c0183048af67edd2d050f6ed8c1980333a5b2dc83594bd9",
+  "policy_sha256": "0881b2fafc8faec623b4a146818ab3205d97898b0bf192a79dc8c2bcbeae88ea"
+}

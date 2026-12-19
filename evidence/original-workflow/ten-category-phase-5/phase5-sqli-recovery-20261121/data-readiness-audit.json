@@ -1,0 +1,102 @@
+{
+  "date": "2026-11-21",
+  "scope": "SQLi data-readiness only; public publisher/research metadata plus prior redacted audits",
+  "decision": "BLOCKED_NO_ELIGIBLE_GROUPED_RESERVE",
+  "raw_dataset_downloaded_or_opened": false,
+  "labeled_records_scored_or_fit": false,
+  "new_split_frozen": false,
+  "original_capstone_holdouts_or_prior_failed_evaluations_opened": false,
+  "approved_runtime_profile": {
+    "app": "Juice Shop 19.0.0",
+    "route": "GET /rest/products/search",
+    "app_field": "decoded q after app limit",
+    "app_limit": "200 JavaScript code units before query and signed event",
+    "input_only_feature": "single decoded q value, no parameter name, UTF-8 limit 2048 bytes",
+    "old_frozen_model_fields": ["method", "target", "body"],
+    "ids_metadata_only": ["app_id", "environment", "route", "profile_id", "source_revision"],
+    "other_verified_sqli_app_profiles": []
+  },
+  "candidate_sources": [
+    {
+      "name": "ML Based WAF-mitmproxy: csv and log files",
+      "publisher_record": "https://figshare.com/articles/dataset/ML_Based_WAF-mitmproxy_csv_and_log_files/26583526",
+      "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12453791/",
+      "version": "v2",
+      "doi": "10.6084/m9.figshare.26583526.v2",
+      "record_license": "CC BY 4.0",
+      "record_metadata": {
+        "published": "2024-12-05",
+        "file_count": 346,
+        "total_bytes": 8363341961,
+        "archive_downloaded": false
+      },
+      "study_app_attribution": {
+        "apps_named_in_paper": ["demo.testfire.net", "testphp.vulnweb.com", "bWAPP", "juice-shop.herokuapp.com"],
+        "sqli_counts_by_app": null,
+        "app_ids_per_record_verified": false,
+        "metadata_note": "The public file manifest includes sql_bad_demotestfire_all.csv (145437 bytes; MD5 b2d12d8213db517f58dcc6dbc46901fc), but the metadata does not establish per-row app attribution or SQLi counts across apps."
+      },
+      "collection_and_labels": "Paper describes multi-source attack payloads executed against vulnerable training apps and benign crawler traffic. Its aggregate table reports 20000 SQL abnormal and 20000 SQL normal records, not per-app or per-input-profile counts. Per-row exploit outcome/adjudication is not established.",
+      "input_compatibility": "Request/log-derived features, not a verified projection to the deployed decoded q value after the Juice Shop 200-code-unit limit. The benign collection has no published count for ordinary q searches or technical-text controls.",
+      "lineage_and_groups": "Paper lists SecLists among the upstream payload sources. No per-row source/template group metadata was verified, so known frozen-model source overlap cannot be filtered or grouped safely.",
+      "privacy": "No row-level privacy audit was available from metadata. Logs contain request-oriented fields; raw values were not downloaded or inspected.",
+      "disposition": "Attribution lead only. Not eligible for a whole-app holdout or independent final; do not fit until app/field/source-group manifests and privacy/reuse details are supplied."
+    },
+    {
+      "name": "WebSpotter v1.0 / FPAD / FPAD-OOD",
+      "repository": "https://github.com/Sec-AI-research/WebSpotter",
+      "paper": "https://www.ndss-symposium.org/ndss-paper/achieving-interpretable-dl-based-web-attack-detection-through-malicious-payload-localization/",
+      "archive_sha256": "3fd5abe46b438b600aff99e54bf361a032fc272286258a1a549c4bb3f3f9c68b",
+      "repository_license": "MIT for code/repository; a separate data license covering CSIC, PKDD, FPAD attack payloads, and OOD data was not verified",
+      "existing_redacted_audit": "../phase5-data-source-audit-20261120/webspotter-v1-offline-audit.json",
+      "published_construction": "Paper says FPAD benign requests are inherited from CSIC; attack requests are generated from public scanner/open-source payload collections. FPAD train and test reuse the same payload set with different normal payloads; FPAD-OOD uses a separate attack collection.",
+      "counts_from_existing_aggregate_audit": {
+        "PKDD_train_rows": 40092,
+        "PKDD_train_sqli": 1809,
+        "PKDD_train_benign": 28023,
+        "PKDD_test_rows": 10024,
+        "PKDD_test_sqli": 465,
+        "PKDD_test_benign": 6983,
+        "FPAD_train_rows": 37779,
+        "FPAD_test_rows": 16197,
+        "FPAD_OOD_rows": 21180,
+        "FPAD_OOD_benign": 0,
+        "FPAD_numeric_class_to_attack_family_map_verified": false
+      },
+      "duplicate_and_group_findings": "Existing aggregate audit found 1118 duplicate PKDD train rows, 201 duplicate PKDD test rows, 62 exact PKDD train/test projected-input overlaps, 37778 exact FPAD-train/CVE-train overlaps, and cross-file CSIC/FPAD exact overlaps. Paper documents shared FPAD attack-payload lineage across train/test. A complete overlap check against the frozen model's raw training source is not available; known training lineage is protected by the holdout seal.",
+      "input_compatibility": "Full request fields and payload locations are available in the research representation, but exact app-approved decoded q extraction and 200-code-unit truncation are not established. PKDD is one-host traffic; FPAD is constructed from CSIC requests, not multiple identified deployed app profiles.",
+      "privacy": "Existing redacted aggregate scan flagged email-like/auth-like fields; original records remain unopened. Privacy review/exclusion is not complete.",
+      "disposition": "Not eligible for this SQLi final and not selected for development: data rights, exact class mapping, privacy screening, app-profile match, shared payload groups, and independent source lineage remain insufficient. FPAD-OOD is attack-only and cannot supply benign controls."
+    },
+    {
+      "name": "Existing approved Mendeley-derived development exports",
+      "provenance": "CC BY 4.0 record; existing project audit documents source/label/privacy limits and overlap with frozen-model lineage.",
+      "approved_export_hashes": {
+        "train": "34ecdde8fc9153419e1414377bce6408f0c124b7433feba8d317c5c14acdc88b",
+        "validation": "94b734e18cf9dd608cf9defbc117f5180e369bbcb57ba5e097383c68fc565bfc"
+      },
+      "profile_counts": {
+        "train_sqli_q_profile": 7,
+        "train_benign_q_profile": 16,
+        "validation_sqli_q_profile": 0,
+        "validation_benign_q_profile": 3
+      },
+      "disposition": "May not establish app holdout or independent final; insufficient deployed-profile positives and benign controls. No retraining or retuning performed."
+    }
+  ],
+  "readiness_result": {
+    "training_app_holdout": "not constructible from verified eligible source groups",
+    "independent_final_positive_count": 0,
+    "required_independent_final_positives": 120,
+    "independent_final_benign_count": 0,
+    "required_independent_final_benign": 100,
+    "qualifying_group_metadata": "unavailable for a viable independent SQLi reserve",
+    "exact_missing_evidence": [
+      "row-level app identity and route/input-field mapping to the decoded q profile",
+      "rights-cleared per-row SQLi and benign labels with meaningful provenance/outcome support",
+      "per-row upstream source and template/group identifiers to prevent frozen-lineage overlap and cross-split leakage",
+      "privacy-screened representative benign q controls for an entire held-out app",
+      "at least 120 eligible independent held-out-app SQLi positives and 100 benign controls"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "approval_sha256": "10ff993bc8aa194ab34c783b49a7891848c49842af260eaac12f135665d88739",
+  "defensive_test": "passed",
+  "deployment_id": "ccee330de63409fb403e189fed760dace0007b9a552ac0109920871da8f8af88",
+  "grype_version": "0.121.3",
+  "health_check": "passed",
+  "image_manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+  "max_grype_db_age_hours": 168,
+  "registered_at_utc": "2026-12-04T09:53:16.611578+00:00",
+  "release_digest": "18ce41dd382bd3f22bcae3407bb898eb32abf8faf0653f8edc229b4671fc14fb",
+  "release_record_sha256": "0fec455d64d70d8a99dcc694ba4ef764ca37d4045183e3d6ac913251d0da2e6a",
+  "repository_id": "local:capstone-secure-ci-demo-20261204-06",
+  "sbom_path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\secure-ci-integration\\demo\\demo-20261204-06\\candidate.cdx.json",
+  "sbom_sha256": "bb96a6dce6ee4ff067bd707d4d3d7f43edecdd523e32821bb87f167d26c9d06e",
+  "schema_version": "capstone-sbom-deployment/v1",
+  "source_revision": "cda5defb4b6bc6efe2da92c156fff2b526c788de",
+  "staging_record_sha256": "3f1f191fa775ac409dedf0d8d5defb71094462e643f7274677bd53b2493a65ea",
+  "state_at_verification": "running"
+}

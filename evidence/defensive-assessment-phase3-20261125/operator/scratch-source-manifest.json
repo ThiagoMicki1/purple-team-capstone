@@ -1,0 +1,45 @@
+{
+  "origin_head": "585a853dff45c21475fa375bf0bd27b6026ac834",
+  "scratch_revision": "3c2613baba939c26a0503d9509390735c1e7103a",
+  "scratch_parent": "585a853dff45c21475fa375bf0bd27b6026ac834",
+  "working_tree_clean": true,
+  "source_inputs": {
+    "AGENTS.md": "992e4a54514e9770d1685ce6194ee5f8471365cca4334e12058438a00a214c99",
+    "docs/compose-onboarding.md": "13a0c86f0013c95a312d6c94c35659919d30a58be044263675e70c87ea5dcfc6",
+    "scripts/assess_compose.py": "59a05fad173150e903acd0a3ed57e44856fd78cc226bbf55f32f6a1c7799f720",
+    "scripts/onboard_compose.py": "ff7388ea4d8420369f34d8c11d05bf86a9d07d2d43a9992616881adc2f9ab150",
+    "scripts/input_discovery.py": "06eaf5c6ceb4058407ab3f0754d05df7723ad3b01fe8b07994cf9882bc5506fd",
+    "scripts/security_assessment_rules.yml": "16d0f60db0e07e8a03ddb1d0912034085b01143f8d2f6437bd2e3c83b868d32f",
+    "tests/compose-onboarding/express/app.mjs": "5b8fdeb8fcb7579423f13a9f637dd189b1614f7e1c4ecb5b286e3891bd40aee3",
+    "tests/compose-onboarding/express/health.test.mjs": "64cf4d77f94b2c420ceb8ad8d42c642e8655a1a90e221f01a39e42989f7ea943",
+    "tests/compose-onboarding/express/compose.yaml": "5780fc8e716621be947b38e22bda6cd8ce374eacc48e41375513ad4c395a122b",
+    "tests/compose-onboarding/express/discovery-routes.json": "25c6acb3af33ae1dda484443d19e36ed67aadc97b9c8483ddb6bed5b94e8eec1",
+    "tests/compose-onboarding/django/app.py": "cc97fc64f8568ff55e0179cd6fe2a6303bfc3e552ad371164daa721ed8fa2109",
+    "tests/compose-onboarding/django/compose.yaml": "05785443de586e413b97e9e7dfd266788f57fb937b2d92254a6fb27ceb5a6393",
+    "tests/compose-onboarding/django/discovery-routes.json": "25c6acb3af33ae1dda484443d19e36ed67aadc97b9c8483ddb6bed5b94e8eec1",
+    "tests/compose-onboarding/shared/form-search-profiles.json": "e0a8730c87e97612ab928b7c8b40236068134aaa1947199ceed05f5a88877ebb",
+    "lab/protection/input_profiles.py": "bb4b064ba63103162d309c212e0e6514852be07e9ee60dbe2f4408bc44e002c4",
+    "lab/checks/configured_input_profile_probe.py": "e68b143d47388e0a96f30537a7c7e18422562ef56bbf21aa035022766735fd9e"
+  },
+  "scratch_path": "temporary isolated clone; removed after run",
+  "app_checkouts": {
+    "express": "5fae6cbb13e0a79e47741a652a243d8fd33021c9",
+    "django": "bcc81dcd52a7bd69c0ba5de0ccfa1409cb8b316a"
+  },
+  "runtime_images": {
+    "express_local": "sha256:4e60ec2ddc7851b62bffb4382f4819162035fc981af76c3eac7da58b7eb5cb36",
+    "express_assessment": "sha256:b198262b406b1613ac60b6d8e0e518dd39f437521f8648e5414951ec2bdc90b1",
+    "django_local": "sha256:c8b0b62a2a3af799e70b16e856c6837ee8995f5e5f6b13b9a14fa3c6f8ba2b22",
+    "django_assessment": "sha256:a5626236433f698bf01604a3e0bf2dc69e3b9e2b0a9e54785c777ccbb32624e4",
+    "configured_detector": "sha256:35b69258112f35dfc0afa2d0a4126c74cdf95b96ac0b5a9ba4aaa9f6d6a13472",
+    "nginx": "sha256:0dcc88822d45581e65ae329f8be769762bf628d3b2bb7d2a077d4aa5c98b30e3",
+    "python_probe": "sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177",
+    "postgres": "sha256:81e77a4833487b8132fe4b00bedd39dc3f74b8641e387f19312a48f7de218c2e"
+  },
+  "source_distribution_gap": {
+    "current_guide_untracked_in_origin_head": true,
+    "current_assessment_tool_untracked_in_origin_head": true,
+    "assessment_tool_sha256": "59a05fad173150e903acd0a3ed57e44856fd78cc226bbf55f32f6a1c7799f720",
+    "external_source_zip_has_assess_compose": false
+  }
+}

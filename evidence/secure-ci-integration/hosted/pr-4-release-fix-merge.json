@@ -1,0 +1,17 @@
+{
+  "schema_version": "secure-ci-hosted-release-fix-merge/v1",
+  "repository": "ThiagoMicki1/capstone-secure-ci-integration-20261204",
+  "pull_request": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/pull/4",
+  "number": 4,
+  "head": "da7e6b96262be9106b64696cc63428a9afa04a79",
+  "pr_run": 47303004092,
+  "pr_run_url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47303004092",
+  "pr_run_conclusion": "success",
+  "files": [
+    ".github/workflows/security-release.yml"
+  ],
+  "merge_commit": "90e822d690ad82c8b08590652ef9dd1f9457f524",
+  "main_revision": "90e822d690ad82c8b08590652ef9dd1f9457f524",
+  "merged_at": "2026-12-04T09:04:36Z",
+  "result": "passed"
+}

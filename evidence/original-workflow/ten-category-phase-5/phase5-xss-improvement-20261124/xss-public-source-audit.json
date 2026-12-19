@@ -1,0 +1,75 @@
+{
+  "counts": {
+    "eligible_exact_unique_by_label": {
+      "benign": 22022,
+      "xss": 14400
+    },
+    "eligible_template_groups_by_label": {
+      "benign": 19055,
+      "xss": 14228
+    },
+    "fresh_candidates_by_label": {
+      "benign": 19052,
+      "xss": 14197
+    },
+    "privacy_and_input_exclusions": {
+      "cross_label_template_conflicts_excluded": 83,
+      "development_exact_overlap_excluded": 19,
+      "development_template_overlap_excluded": 54,
+      "exact_duplicate_rows_excluded": 548,
+      "over_target_limit_rows": 1921,
+      "previous_failed_final_exact_overlap_excluded": 1,
+      "privacy_email_like": 184,
+      "privacy_excluded_rows": 4322,
+      "privacy_ipv4": 43,
+      "privacy_long_digit_run": 4101,
+      "related_template_rows_excluded": 3019,
+      "rows": 43217,
+      "unknown_or_empty_rows": 1
+    },
+    "rows": 43217,
+    "source_label_counts": {
+      "benign": 28067,
+      "xss": 15149
+    }
+  },
+  "cross_label_exact_conflict_hashes_excluded": 0,
+  "cross_label_template_conflicts_excluded": 3,
+  "fresh_candidates_deduplicated_by_exact_value_and_template_group": true,
+  "fresh_candidates_have_no_known_exact_or_template_overlap": true,
+  "fresh_pattern_families": {
+    "benign": {
+      "apostrophe_text": 3896,
+      "near_limit_prose": 544,
+      "ordinary_text": 4531,
+      "technical_text": 9684,
+      "unicode_text": 397
+    },
+    "xss": {
+      "angular_expression": 1,
+      "encoded_or_obfuscated": 7630,
+      "event_handler": 469,
+      "javascript_uri": 415,
+      "markup_or_script": 316,
+      "other_malicious": 5366
+    }
+  },
+  "label_semantics": "repository labels Malicious/Benign; cited paper describes manual labels, but no row-level execution outcome or app attribution is supplied",
+  "original_holdouts_opened": false,
+  "privacy_scan": "conservative regex screen for email, JWT, private-key, AWS-key, long digit run, and IPv4 patterns; flagged records excluded",
+  "raw_values_written_to_audit": false,
+  "runtime_profile": "projected Juice Shop GET /search?q=<encodeURIComponent(value)>; same quote-safe set and 2,048 UTF-8 byte target cap",
+  "source": {
+    "bytes": 19129118,
+    "dataset": "XSSDataSets/Payloads.csv",
+    "dataset_sha256": "e2066cf19015c5169330487bd86f0803042b3fe0da287ac39798852d52fab5cb",
+    "encoding": "cp1252",
+    "license": "MIT",
+    "license_sha256": "d25f0796d0e5586618091edd9e29e61a5f65f4dc9b68424211a5065992ad00b1",
+    "repo": "fmereani/Cross-Site-Scripting-XSS",
+    "revision": "17241cafedba2833d8206934c06fcaa0184289e5"
+  },
+  "source_has_per_row_app_attribution": false,
+  "source_lineage_limit": "Public repo provenance does not prove independence from other published corpora; exact and conservative normalized-template overlap with available development and prior failed final were checked.",
+  "status": "SOURCE_AUDIT_COMPLETE"
+}

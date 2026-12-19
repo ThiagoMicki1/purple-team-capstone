@@ -1,0 +1,9 @@
+{
+    "host_verified":  true,
+    "app_source_revision":  "9df9ee38fbd97ac6fb8bbfda9f13388d9a5abff4",
+    "image_revision_label":  "9df9ee38fbd97ac6fb8bbfda9f13388d9a5abff4",
+    "running_image_id":  "sha256:6fa80d5d31a3802d0182371ed6daac407555159577c29d23986dc623ca90472d",
+    "container_id":  "fa2acf55938be0d57056089058fbdc9d14011ff47bc2cf41db0c7f676fb85cca",
+    "verification":  "docker inspect of the running shop container",
+    "project":  "juice-shop-phase3-20261118"
+}

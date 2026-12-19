@@ -1,0 +1,69 @@
+{
+  "archive_sha256": "9f19d1bb675a81d3baacc66f7d783c00f626cd5ad2297b049cfefe93ce2a6cc5",
+  "created_before_fitting": true,
+  "eligible_for_development_fit": true,
+  "filters": {
+    "approved_export_exact_or_near_overlap": true,
+    "near_normalized_label_conflicts": true,
+    "privacy_pattern_hits": true,
+    "raw_inputs_written_to_repo": false
+  },
+  "fit_starts_after_manifest_write": true,
+  "full_eligible_source_cross_role_near_keys": 110584,
+  "group_overlap_between_roles": 0,
+  "heldout_domain_profile": "AdventureWorks",
+  "heldout_is_real_app": false,
+  "independent_final_reserve_opened": false,
+  "manifest_version": "superviz26-sqli-development-split/v1",
+  "mendeley_source_exports_sha256": {
+    "train": "34ecdde8fc9153419e1414377bce6408f0c124b7433feba8d317c5c14acdc88b",
+    "validation": "94b734e18cf9dd608cf9defbc117f5180e369bbcb57ba5e097383c68fc565bfc"
+  },
+  "original_capstone_holdouts_opened": false,
+  "roles": {
+    "calibration": {
+      "group_manifest_sha256": "66635f3fbdeee4c2762a1fd928161e910924c1fee0b334ab7a01879624d4a902",
+      "groups": 32,
+      "labels": {
+        "benign": 366,
+        "sqli": 719
+      },
+      "no_score_by_label": {
+        "benign": 14
+      },
+      "normalized_value_manifest_sha256": "5e61f3416efd7b082b4d5f41447fa208b6d9cada91eb8a672bf131b666081b56",
+      "removed_cross_role_conflict_or_same_role_duplicate_rows": 281,
+      "rows": 1085
+    },
+    "evaluation": {
+      "group_manifest_sha256": "16f550d01566297e3f004bb90f89660e47d9f98d9bcf36b1352e10ee34988362",
+      "groups": 74,
+      "labels": {
+        "benign": 1096,
+        "sqli": 2106
+      },
+      "no_score_by_label": {
+        "benign": 14
+      },
+      "normalized_value_manifest_sha256": "a3dc476713eba3a4ab837362ad5bb7f0c69b24e69b7731ff65d1a5704b7d13f7",
+      "removed_cross_role_conflict_or_same_role_duplicate_rows": 637,
+      "rows": 3202
+    },
+    "train": {
+      "group_manifest_sha256": "ef926df9e91077920c086feaaa3cdfc341c147289f0cfda7d70c895545793179",
+      "groups": 95,
+      "labels": {
+        "benign": 2337,
+        "sqli": 3497
+      },
+      "no_score_by_label": {},
+      "normalized_value_manifest_sha256": "1083cc7c9328a2e89eacabc58117c962396d2b5091b02f4fd41e6367980dacbc",
+      "removed_cross_role_conflict_or_same_role_duplicate_rows": 817,
+      "rows": 5834
+    }
+  },
+  "rows_in_full_eligible_source_cross_role_near_keys": 5228653,
+  "sample_cap_per_group_label_role": 40,
+  "selected_sample_cross_role_or_duplicate_overlap_after_filter": 0,
+  "split_rule": "Rows linked by domain-scoped query_template_id or attack_id stay together; AdventureWorks is evaluation-only; remaining components use a fixed 20% calibration hash split and otherwise train."
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": "capstone-django-exact-stage-timing/v1",
+  "exit_code": 1,
+  "started_at_utc": "2026-12-04T20:29:38.5467543Z",
+  "finished_at_utc": "2026-12-04T20:29:38.8696284Z",
+  "stage_process_wall_seconds": 0.321,
+  "start_boundary": "After owner approval and exact artifact/empty-project preflight; secure_release.stage entrypoint start.",
+  "end_boundary": "Stage entrypoint verified the running image, DB-backed health, and defensive test.",
+  "method": "integrated",
+  "operator_action_count": 1,
+  "active_operator_time": "not instrumented",
+  "approval_wait": "not measured",
+  "project": "secure-staging"
+}

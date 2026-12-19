@@ -1,0 +1,200 @@
+ Network purple-phase4-16064_origin Creating 
+ Volume purple-phase4-16064_ids-state Creating 
+ Volume purple-phase4-16064_gate-state Creating 
+ Volume purple-phase4-16064_gate-state Creating 
+ Network purple-phase4-16064_edge Creating 
+ Volume purple-phase4-16064_ids-state Creating 
+ Network purple-phase4-16064_edge Creating 
+ Network purple-phase4-16064_origin Creating 
+ Volume purple-phase4-16064_gate-state Created 
+ Volume purple-phase4-16064_gate-state Created 
+ Volume purple-phase4-16064_ids-state Created 
+ Volume purple-phase4-16064_ids-state Created 
+ Network purple-phase4-16064_edge Created 
+ Network purple-phase4-16064_edge Created 
+ Container purple-phase4-16064-fixture-release-1 Creating 
+ Container purple-phase4-16064-detector-1 Creating 
+ Network purple-phase4-16064_origin Created 
+ Network purple-phase4-16064_origin Created 
+ Container purple-phase4-16064-app-1 Creating 
+ Container purple-phase4-16064-fixture-release-1 Created 
+ Container purple-phase4-16064-detector-1 Created 
+ Container purple-phase4-16064-app-1 Created 
+ Container purple-phase4-16064-proxy-1 Creating 
+ Container purple-phase4-16064-proxy-1 Created 
+ Container purple-phase4-16064-app-1 Starting 
+ Container purple-phase4-16064-detector-1 Starting 
+ Container purple-phase4-16064-fixture-release-1 Starting 
+ Container purple-phase4-16064-app-1 Started 
+ Container purple-phase4-16064-proxy-1 Starting 
+ Container purple-phase4-16064-detector-1 Started 
+ Container purple-phase4-16064-fixture-release-1 Started 
+ Container purple-phase4-16064-proxy-1 Started 
+ Container purple-phase4-16064-detector-1 Waiting 
+ Container purple-phase4-16064-fixture-release-1 Waiting 
+ Container purple-phase4-16064-app-1 Waiting 
+ Container purple-phase4-16064-proxy-1 Waiting 
+ Container purple-phase4-16064-app-1 Healthy 
+ Container purple-phase4-16064-proxy-1 Healthy 
+ Container purple-phase4-16064-detector-1 Healthy 
+ Container purple-phase4-16064-fixture-release-1 Healthy 
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+ Container purple-phase4-16064-app-1 Running 
+ Container purple-phase4-16064-proxy-1 Running 
+ Container purple-phase4-16064-checks-run-02d0dd5151a3 Creating 
+ Container purple-phase4-16064-checks-run-02d0dd5151a3 Created 
+ Container purple-phase4-16064-proxy-1 Running 
+ Container purple-phase4-16064-app-1 Running 
+ Container purple-phase4-16064-checks-run-ea984fc7b8cc Creating 
+ Container purple-phase4-16064-checks-run-ea984fc7b8cc Created 
+Default IDS / inventory=200 display=200 ordinary=200
+ Container purple-phase4-16064-app-1 Running 
+ Container purple-phase4-16064-proxy-1 Running 
+ Container purple-phase4-16064-checks-run-52c55fc16b94 Creating 
+ Container purple-phase4-16064-checks-run-52c55fc16b94 Created 
+Both eligible gates / inventory=403 display=403 ordinary=200
+ Container purple-phase4-16064-proxy-1 Running 
+ Container purple-phase4-16064-app-1 Running 
+ Container purple-phase4-16064-checks-run-5f0bc4ba5893 Creating 
+ Container purple-phase4-16064-checks-run-5f0bc4ba5893 Created 
+benign / inventory=200 display=403 ordinary=200
+ Container purple-phase4-16064-app-1 Running 
+ Container purple-phase4-16064-proxy-1 Running 
+ Container purple-phase4-16064-checks-run-3ddb7ebacee6 Creating 
+ Container purple-phase4-16064-checks-run-3ddb7ebacee6 Created 
+uncertain / inventory=200 display=403 ordinary=200
+ Container purple-phase4-16064-app-1 Running 
+ Container purple-phase4-16064-proxy-1 Running 
+ Container purple-phase4-16064-checks-run-80b5336b314d Creating 
+ Container purple-phase4-16064-checks-run-80b5336b314d Created 
+unsupported / inventory=200 display=403 ordinary=200
+ Container purple-phase4-16064-proxy-1 Running 
+ Container purple-phase4-16064-app-1 Running 
+ Container purple-phase4-16064-checks-run-197dbdb7f1a8 Creating 
+ Container purple-phase4-16064-checks-run-197dbdb7f1a8 Created 
+ineligible / inventory=200 display=403 ordinary=200
+ Container purple-phase4-16064-app-1 Running 
+ Container purple-phase4-16064-proxy-1 Running 
+ Container purple-phase4-16064-checks-run-cd08f42a73ce Creating 
+ Container purple-phase4-16064-checks-run-cd08f42a73ce Created 
+other-family / inventory=200 display=403 ordinary=200
+ Container purple-phase4-16064-proxy-1 Running 
+ Container purple-phase4-16064-app-1 Running 
+ Container purple-phase4-16064-checks-run-b42d796d51fb Creating 
+ Container purple-phase4-16064-checks-run-b42d796d51fb Created 
+learned / inventory=200 display=403 ordinary=200
+ Container purple-phase4-16064-app-1 Running 
+ Container purple-phase4-16064-proxy-1 Running 
+ Container purple-phase4-16064-checks-run-9a44d5293adb Creating 
+ Container purple-phase4-16064-checks-run-9a44d5293adb Created 
+CI passes while old release runs / inventory=403 display=403 ordinary=200
+ Container purple-phase4-16064-fixture-release-1 Recreate 
+ Container purple-phase4-16064-fixture-release-1 Recreated 
+ Container purple-phase4-16064-fixture-release-1 Starting 
+ Container purple-phase4-16064-fixture-release-1 Started 
+ Container purple-phase4-16064-fixture-release-1 Waiting 
+ Container purple-phase4-16064-fixture-release-1 Healthy 
+ Container purple-phase4-16064-app-1 Running 
+ Container purple-phase4-16064-proxy-1 Running 
+ Container purple-phase4-16064-checks-run-5e3d3072ed62 Creating 
+ Container purple-phase4-16064-checks-run-5e3d3072ed62 Created 
+Fixed release without verified evidence / inventory=403 display=403 ordinary=200
+ Container purple-phase4-16064-app-1 Running 
+ Container purple-phase4-16064-proxy-1 Running 
+ Container purple-phase4-16064-checks-run-e6d798e84b5c Creating 
+ Container purple-phase4-16064-checks-run-e6d798e84b5c Created 
+Retired SQLi only / inventory=200 display=403 ordinary=200
+ Container purple-phase4-16064-detector-1 Restarting 
+ Container purple-phase4-16064-proxy-1 Restarting 
+ Container purple-phase4-16064-proxy-1 Started 
+ Container purple-phase4-16064-detector-1 Started 
+ Container purple-phase4-16064-detector-1 Running 
+ Container purple-phase4-16064-app-1 Running 
+ Container purple-phase4-16064-proxy-1 Running 
+ Container purple-phase4-16064-detector-1 Waiting 
+ Container purple-phase4-16064-app-1 Waiting 
+ Container purple-phase4-16064-proxy-1 Waiting 
+ Container purple-phase4-16064-app-1 Healthy 
+ Container purple-phase4-16064-proxy-1 Healthy 
+ Container purple-phase4-16064-detector-1 Healthy 
+ Container purple-phase4-16064-app-1 Running 
+ Container purple-phase4-16064-proxy-1 Running 
+ Container purple-phase4-16064-checks-run-2654bb8facc3 Creating 
+ Container purple-phase4-16064-checks-run-2654bb8facc3 Created 
+Proxy and detector restarted / inventory=200 display=403 ordinary=200
+ Container purple-phase4-16064-detector-1 Stopping 
+ Container purple-phase4-16064-detector-1 Stopped 
+ Container purple-phase4-16064-proxy-1 Running 
+ Container purple-phase4-16064-app-1 Running 
+ Container purple-phase4-16064-checks-run-af830d918a48 Creating 
+ Container purple-phase4-16064-checks-run-af830d918a48 Created 
+Scoped detector outage / inventory=200 display=503 ordinary=200
+ Container purple-phase4-16064-detector-1 Starting 
+ Container purple-phase4-16064-detector-1 Started 
+ Container purple-phase4-16064-detector-1 Waiting 
+ Container purple-phase4-16064-detector-1 Healthy 
+ Container purple-phase4-16064-proxy-1 Running 
+ Container purple-phase4-16064-app-1 Running 
+ Container purple-phase4-16064-checks-run-e7550f843b1e Creating 
+ Container purple-phase4-16064-checks-run-e7550f843b1e Created 
+Detector recovered / inventory=200 display=403 ordinary=200
+ Container purple-phase4-16064-fixture-release-1 Recreate 
+ Container purple-phase4-16064-fixture-release-1 Recreated 
+ Container purple-phase4-16064-fixture-release-1 Starting 
+ Container purple-phase4-16064-fixture-release-1 Started 
+ Container purple-phase4-16064-fixture-release-1 Waiting 
+ Container purple-phase4-16064-fixture-release-1 Healthy 
+ Container purple-phase4-16064-proxy-1 Running 
+ Container purple-phase4-16064-app-1 Running 
+ Container purple-phase4-16064-checks-run-e723fa5741b2 Creating 
+ Container purple-phase4-16064-checks-run-e723fa5741b2 Created 
+Older revision rolled back / inventory=403 display=403 ordinary=200
+ Container purple-phase4-16064-detector-1 Stopping 
+ Container purple-phase4-16064-detector-1 Stopped 
+ Container purple-phase4-16064-proxy-1 Running 
+ Container purple-phase4-16064-app-1 Running 
+ Container purple-phase4-16064-checks-run-04180cd390db Creating 
+ Container purple-phase4-16064-checks-run-04180cd390db Created 
+Both active during outage / inventory=503 display=503 ordinary=200
+ Container purple-phase4-16064-detector-run-f466d8065958 Creating 
+ Container purple-phase4-16064-detector-run-f466d8065958 Created 
+ Container purple-phase4-16064-app-1 Running 
+ Container purple-phase4-16064-proxy-1 Running 
+ Container purple-phase4-16064-checks-run-7e4ab337dd20 Creating 
+ Container purple-phase4-16064-checks-run-7e4ab337dd20 Created 
+Manual SQLi return to IDS during outage / inventory=200 display=503 ordinary=200
+ Container purple-phase4-16064-detector-1 Starting 
+ Container purple-phase4-16064-detector-1 Started 
+ Container purple-phase4-16064-detector-1 Waiting 
+ Container purple-phase4-16064-detector-1 Healthy 
+ Container purple-phase4-16064-app-1 Running 
+ Container purple-phase4-16064-proxy-1 Running 
+ Container purple-phase4-16064-checks-run-f932bc112fea Creating 
+ Container purple-phase4-16064-checks-run-f932bc112fea Created 
+Manual IDS persists on detector recovery / inventory=200 display=403 ordinary=200
+Phase 4 matrix passed (40 records).
+ Container purple-phase4-16064-fixture-release-1 Stopping 
+ Container purple-phase4-16064-proxy-1 Stopping 
+ Container purple-phase4-16064-detector-1 Stopping 
+ Container purple-phase4-16064-proxy-1 Stopped 
+ Container purple-phase4-16064-proxy-1 Removing 
+ Container purple-phase4-16064-proxy-1 Removed 
+ Container purple-phase4-16064-app-1 Stopping 
+ Container purple-phase4-16064-app-1 Stopped 
+ Container purple-phase4-16064-app-1 Removing 
+ Container purple-phase4-16064-app-1 Removed 
+ Container purple-phase4-16064-detector-1 Stopped 
+ Container purple-phase4-16064-detector-1 Removing 
+ Container purple-phase4-16064-detector-1 Removed 
+ Container purple-phase4-16064-fixture-release-1 Stopped 
+ Container purple-phase4-16064-fixture-release-1 Removing 
+ Container purple-phase4-16064-fixture-release-1 Removed 
+ Network purple-phase4-16064_edge Removing 
+ Volume purple-phase4-16064_gate-state Removing 
+ Network purple-phase4-16064_origin Removing 
+ Volume purple-phase4-16064_ids-state Removing 
+ Volume purple-phase4-16064_gate-state Removed 
+ Volume purple-phase4-16064_ids-state Removed 
+ Network purple-phase4-16064_edge Removed 
+ Network purple-phase4-16064_origin Removed 

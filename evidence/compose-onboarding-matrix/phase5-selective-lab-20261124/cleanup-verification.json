@@ -1,0 +1,19 @@
+{
+  "compose_project": "purple-phase5-onboarding-20261124",
+  "remaining_containers": [],
+  "remaining_networks": [],
+  "remaining_volumes": [],
+  "compose_down_result": "Removed proxy, detector, app, recorder, project networks, and project volumes.",
+  "installer_rollback_result": "PASS; removed 12 managed files; retained_preexisting=0",
+  "scratch_checkout_removed": false,
+  "scratch_checkout_path": "evidence/compose-onboarding-matrix/phase5-selective-lab-20261124/standard-install-checkout",
+  "scratch_checkout_git_status": "clean after rollback",
+  "scratch_checkout_remaining_contents": [
+    ".git",
+    "compose.yaml",
+    "juice-shop-profile-inputs.json"
+  ],
+  "scratch_checkout_note": "Recursive cleanup was rejected by automatic review after target containment was verified. The inert clean checkout remains for owner review.",
+  "approved_fixture_removed": true,
+  "raw_values_in_evidence": false
+}

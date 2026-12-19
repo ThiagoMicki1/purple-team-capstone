@@ -1,0 +1,168 @@
+{
+  "app_id": "web-4772c894dc0e3d4c",
+  "candidates": [
+    "web"
+  ],
+  "catalog_contains": [],
+  "catalog_route": null,
+  "compose_sha256": "4772c894dc0e3d4ca4cb6dffeec05afc774985c9d5d6660622787186a6cc7217",
+  "coverage": {
+    "categories": {
+      "broken_access_control": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "credential_stuffing": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "csrf": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "os_command_injection": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "path_traversal": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "sqli": {
+        "check": null,
+        "enforcement": "monitor_only",
+        "missing_prerequisites": [
+          "payload-bearing signal",
+          "independent category-specific app check"
+        ],
+        "routes": [
+          "/lookup"
+        ],
+        "signal": null,
+        "status": "configured"
+      },
+      "ssrf": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "unsafe_deserialization": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "unsafe_file_uploads": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "xss": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      }
+    },
+    "input_profiles": {
+      "integration": "Signed app-side handoff over the private app-events bridge; client routing headers are ignored.",
+      "profiles": [
+        {
+          "detector": "sqli",
+          "field": "q",
+          "id": "form_search_sqli",
+          "input_type": "form",
+          "max_bytes": 2048,
+          "method": "POST",
+          "route": "/lookup"
+        }
+      ],
+      "schema_version": 1
+    },
+    "telemetry_redaction": "No raw values, query strings, bodies, credentials, cookies, or client addresses are logged or retained."
+  },
+  "defensive_service": null,
+  "environment": "isolated-lab",
+  "files_added": 12,
+  "health": "/health",
+  "ids": {
+    "input_profiles": {
+      "profiles": [
+        {
+          "detector": "sqli",
+          "field": "q",
+          "id": "form_search_sqli",
+          "input_type": "form",
+          "max_bytes": 2048,
+          "method": "POST",
+          "route": "/lookup"
+        }
+      ],
+      "schema_version": 1
+    },
+    "profile": null,
+    "routes": [],
+    "test_route": null
+  },
+  "live_status": "prelaunch",
+  "next_action": "Review the isolated result. Confirm launch before any live action.",
+  "port": 3000,
+  "service": "web"
+}

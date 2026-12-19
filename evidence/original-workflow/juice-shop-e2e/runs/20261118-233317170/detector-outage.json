@@ -1,0 +1,98 @@
+{
+  "health_alerts": [
+    {
+      "classification": [],
+      "disposition": "forwarded",
+      "event": "monitoring_health_alert",
+      "model_version": null,
+      "reason": "unavailable",
+      "route": "/"
+    },
+    {
+      "classification": [],
+      "disposition": "forwarded",
+      "event": "monitoring_health_alert",
+      "model_version": null,
+      "reason": "unavailable",
+      "route": "/"
+    },
+    {
+      "classification": [],
+      "disposition": "forwarded",
+      "event": "monitoring_health_alert",
+      "model_version": null,
+      "reason": "unavailable",
+      "route": "/api/Products"
+    },
+    {
+      "classification": [],
+      "disposition": "unavailable",
+      "event": "monitoring_health_alert",
+      "model_version": null,
+      "reason": "unavailable",
+      "route": "/rest/products/search"
+    }
+  ],
+  "http": {
+    "actual": {
+      "catalog": {
+        "media_type": "application/json",
+        "response_sha256": "690b0fe1c6d202a02ae73b7d091608231f346fc90d7c758ce7017cda815ca6c2",
+        "status": 200
+      },
+      "search": {
+        "media_type": "text/html",
+        "response_sha256": "276935f41e110b75d9875e2143190810bd9a836b557a9d4de421237873847f7c",
+        "status": 503
+      },
+      "storefront": {
+        "media_type": "text/html",
+        "response_sha256": "1c40061dcfd594d53e03ed3d26c3d79c259cd351d0a02d0cdfd25d65aabb78d6",
+        "status": 200
+      }
+    },
+    "expected_statuses": [
+      200,
+      200,
+      503
+    ],
+    "stage": "ids-failure"
+  },
+  "new_proxy_health_events": [
+    {
+      "classification": [],
+      "disposition": "forwarded",
+      "event": "monitoring_health_alert",
+      "model_version": null,
+      "reason": "unavailable",
+      "route": "/"
+    },
+    {
+      "classification": [],
+      "disposition": "forwarded",
+      "event": "monitoring_health_alert",
+      "model_version": null,
+      "reason": "unavailable",
+      "route": "/"
+    },
+    {
+      "classification": [],
+      "disposition": "forwarded",
+      "event": "monitoring_health_alert",
+      "model_version": null,
+      "reason": "unavailable",
+      "route": "/api/Products"
+    },
+    {
+      "classification": [],
+      "disposition": "unavailable",
+      "event": "monitoring_health_alert",
+      "model_version": null,
+      "reason": "unavailable",
+      "route": "/rest/products/search"
+    }
+  ],
+  "ordinary_root_and_retired_ids_route_pass": true,
+  "prior_proxy_health_alert_count": 17,
+  "still_gated_search_expected_503": true
+}

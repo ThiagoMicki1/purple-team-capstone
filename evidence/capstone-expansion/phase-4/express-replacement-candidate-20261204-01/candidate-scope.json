@@ -1,0 +1,14 @@
+{
+  "schema_version": "capstone-sbom-replacement-candidate/v1",
+  "source_base_revision": "cd8e42b5a3d223b840c7806900db909af0150493",
+  "source_repository_id": "local:capstone-secure-ci-express-exp-express-20261204-01",
+  "replacement_repository_id": "local:capstone-secure-ci-demo-20261204-06",
+  "repository_identity_reused_from": "evidence/capstone-expansion/phase-4/express-20261204-01/deployment.json",
+  "patch_applied_to_target_checkout": false,
+  "target_patch_file": "Dockerfile",
+  "candidate_changes": [
+    "Dockerfile",
+    "ci/security-policy.json"
+  ],
+  "image_promotion": "not approved or run"
+}

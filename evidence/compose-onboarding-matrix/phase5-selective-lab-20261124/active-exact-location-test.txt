@@ -1,0 +1,10 @@
+ Container purple-phase5-onboarding-20261124-phase5-checks-run-207b712b898a Creating 
+ Container purple-phase5-onboarding-20261124-phase5-checks-run-207b712b898a Created 
+Traceback (most recent call last):
+  File "/staging/run_proxy_checks.py", line 167, in <module>
+    result = profiles() if command == "profiles" else positives(command)
+                                                      ^^^^^^^^^^^^^^^^^^
+  File "/staging/run_proxy_checks.py", line 143, in positives
+    raise AssertionError(f"{case} did not block through the proxy")
+AssertionError: sqli_branch_b did not block through the proxy
+

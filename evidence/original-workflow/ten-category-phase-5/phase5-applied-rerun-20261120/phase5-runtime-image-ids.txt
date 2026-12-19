@@ -1,0 +1,14 @@
+Juice Shop base image: purple-team/juice-shop-phase4-followup-tests:1f98d2496e17271a0b99e20f107ede94cb012397
+Juice Shop base image ID: sha256:fbe3e2ed0d73e97cf9dcc62e5ffd6bbb5f4ffa6979f8db318a132a1860652045
+Juice Shop Phase 5 source revision: 57ffbd0982e2f8d7583bccbbe690446b1d2c911c
+Juice Shop Phase 5 image: purple-team/juice-shop-phase5-sqli-xss:57ffbd0982e2f8d7583bccbbe690446b1d2c911c
+Juice Shop Phase 5 image ID: sha256:f34f94e810c61d6b96330832101795174c038093123617c49aae81be3a208daf
+
+Offline IDS base image: purple-team/offline-ids:v1-17914f353edfc958
+Offline IDS base image ID: sha256:444d5a13e9713bb8885cd6933d6b8c8e03ec23154bcb7da201999d5798093b29
+Capstone detector source revision: 244fafd667a43063be9a981ea3bfb7aa1a973a68
+Offline IDS Phase 5 image: purple-team/offline-ids-phase5-score-input:244fafd667a43063be9a981ea3bfb7aa1a973a68
+Offline IDS Phase 5 image ID: sha256:e0537cf92a25197c96456f4c6ffee0579889ed3ac67de670fd10dd544dffce83
+Model version loaded: v1-17914f353edfc958
+
+Both derived images were built with docker build --pull=false --network=none from already-cached local bases. No external image pull or paid service was used.

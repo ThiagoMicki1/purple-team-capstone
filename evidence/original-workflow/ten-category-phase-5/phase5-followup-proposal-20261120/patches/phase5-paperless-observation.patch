@@ -1,0 +1,197 @@
+diff --git a/lab/protection/ids.py b/lab/protection/ids.py
+--- a/lab/protection/ids.py
++++ b/lab/protection/ids.py
+@@ -41,6 +41,10 @@
+     "PT-UNSAFE-DESERIALIZATION-001": (
+         "unsafe_deserialization", "/file-upload", "deserialize.reject", "juice-shop-policy-v2"),
+ }
++APP_EVENT_OBSERVATION_POLICY = {
++    "PT-OS-COMMAND-INJECTION-002": (
++        "os_command_injection", "/documents/thumbnail", "pdf.thumbnail", "paperless-process-observation-v1"),
++}
+ APP_EVENT_FIELDS = {"app_id", "environment", "category", "route", "operation", "finding_id",
+                     "source_revision", "decision", "rule_version", "timestamp"}
+ SCORE_INPUT_FIELDS = {"app_id", "environment", "input_profile", "correlation_id", "target", "source_revision", "timestamp"}
+@@ -83,13 +87,18 @@
+     event = json.loads(body)
+     if not isinstance(event, dict) or set(event) != APP_EVENT_FIELDS:
+         raise ValueError("Invalid app-event schema")
+-    category, route, operation, rule_version = APP_EVENT_POLICY.get(
+-        event.get("finding_id"), (None, None, None, None))
++    finding_id = event.get("finding_id")
++    policy = APP_EVENT_POLICY.get(finding_id)
++    observation_policy = APP_EVENT_OBSERVATION_POLICY.get(finding_id)
++    if policy is None and observation_policy is None:
++        raise ValueError("Unknown app-event finding")
++    category, route, operation, rule_version = policy or observation_policy
++    expected_decision = "deny" if policy else "observe"
+     source_revision = event.get("source_revision")
+     expected_revision = os.environ.get("PURPLE_TEAM_SOURCE_REVISION")
+     if (event.get("app_id") != APP_ID or event.get("environment") != ENVIRONMENT
+             or (event.get("category"), event.get("route"), event.get("operation")) !=
+-            (category, route, operation) or event.get("decision") != "deny"
++            (category, route, operation) or event.get("decision") != expected_decision
+             or event.get("rule_version") != rule_version
+             or not isinstance(source_revision, str) or not re.fullmatch(r"[0-9a-f]{40}", source_revision)
+             or (expected_revision and source_revision != expected_revision)
+@@ -224,18 +233,22 @@
+             self.send_response_only(400)
+             self.end_headers()
+             return
++        observed = event["decision"] == "observe"
+         gate = getattr(self.server, "gate", None)
+-        gate_mode = gate.mode(event["finding_id"]) if gate and event["finding_id"] in gate.APP_FINDINGS else "ids"
++        gate_mode = (gate.mode(event["finding_id"])
++                     if not observed and gate and event["finding_id"] in gate.APP_FINDINGS else "ids")
+         record = {"event": "detector_alert", "app_id": APP_ID, "environment": ENVIRONMENT,
+                   "route": event["route"], "model_version": None, "categories": [event["category"]],
+                   "finding_id": event["finding_id"], "rule_version": event["rule_version"],
+-                  "enforcement_outcome": "gate_and_app_denied" if gate_mode == "active" else "app_denied",
+-                  "source": "trusted_app_event", "reason": "application_policy_denied",
++                  "enforcement_outcome": ("forwarded" if observed else
++                                           "gate_and_app_denied" if gate_mode == "active" else "app_denied"),
++                  "source": "trusted_app_event",
++                  "reason": "process_input_observed" if observed else "application_policy_denied",
+                   "operation": event["operation"], "source_revision": event["source_revision"],
+                   "gate_mode": gate_mode, "timestamp": event["timestamp"]}
+         record_app_incident(record)
+         emit(record)
+-        self.send_response_only(403 if gate_mode == "active" else 204)
++        self.send_response_only(403 if not observed and gate_mode == "active" else 204)
+         self.end_headers()
+ 
+     def do_GET(self):
+diff --git a/tests/test_phase5_process_observation.py b/tests/test_phase5_process_observation.py
+new file mode 100644
+--- /dev/null
++++ b/tests/test_phase5_process_observation.py
+@@ -0,0 +1,129 @@
++"""Verify a signed Paperless process observation becomes a redacted IDS incident."""
++
++import hashlib
++import hmac
++import http.client
++import json
++import os
++from datetime import datetime, timezone
++from pathlib import Path
++import sys
++import tempfile
++import threading
++import unittest
++from unittest.mock import patch
++
++ROOT = Path(__file__).resolve().parents[1]
++sys.path.insert(0, str(ROOT / "lab" / "protection"))
++try:
++    import fcntl
++except ModuleNotFoundError:
++    import types
++    sys.modules["fcntl"] = types.SimpleNamespace(LOCK_EX=0, flock=lambda *_args: None)
++
++import ids
++
++SECRET = "phase-five-paperless-observation-secret-32-bytes"
++REVISION = "4973be8499bc61dc4f791a609d0d31e9ac9ccd41"
++FINDING = "PT-OS-COMMAND-INJECTION-002"
++
++
++class GateMustNotRun:
++    APP_FINDINGS = {FINDING}
++
++    def mode(self, _finding_id):
++        raise AssertionError("observe events must bypass gate evaluation")
++
++
++def signed_observation():
++    event = {
++        "app_id": "paperless-reference",
++        "environment": "isolated-test",
++        "category": "os_command_injection",
++        "route": "/documents/thumbnail",
++        "operation": "pdf.thumbnail",
++        "finding_id": FINDING,
++        "source_revision": REVISION,
++        "decision": "observe",
++        "rule_version": "paperless-process-observation-v1",
++        "timestamp": datetime.now(timezone.utc).isoformat(),
++    }
++    body = json.dumps(event, separators=(",", ":")).encode()
++    signature = hmac.new(SECRET.encode(), body, hashlib.sha256).hexdigest()
++    return body, signature
++
++
++class PaperlessObservationTest(unittest.TestCase):
++    def test_signed_observation_records_forwarded_safe_process_input(self):
++        with tempfile.TemporaryDirectory() as directory:
++            state = Path(directory) / "incidents.json"
++            emitted = []
++            with (
++                patch.object(ids, "STATE", state),
++                patch.object(ids, "APP_ID", "paperless-reference"),
++                patch.object(ids, "ENVIRONMENT", "isolated-test"),
++                patch.object(ids, "emit", side_effect=emitted.append),
++                patch.dict(os.environ, {"PURPLE_TEAM_SOURCE_REVISION": REVISION}),
++            ):
++                server = ids.ScoringServer(("127.0.0.1", 0), ids.ScoringHandler)
++                server.app_event_secret = SECRET
++                server.gate = GateMustNotRun()
++                thread = threading.Thread(target=server.serve_forever, daemon=True)
++                thread.start()
++                try:
++                    body, signature = signed_observation()
++                    connection = http.client.HTTPConnection(*server.server_address, timeout=3)
++                    try:
++                        connection.request("POST", "/app-event", body, {
++                            "Content-Type": "application/json",
++                            "X-Purple-Signature": signature,
++                        })
++                        response = connection.getresponse()
++                        status = response.status
++                        response.read()
++                    finally:
++                        connection.close()
++
++                    incidents = json.loads(state.read_text(encoding="utf-8"))
++                    self.assertEqual(status, 204)
++                    self.assertEqual(len(incidents), 1)
++                    evidence = next(iter(incidents.values()))["evidence"]
++                    self.assertEqual(evidence["source"], "trusted_app_event")
++                    self.assertEqual(evidence["finding_id"], FINDING)
++                    self.assertEqual(evidence["categories"], ["os_command_injection"])
++                    self.assertEqual(evidence["route"], "/documents/thumbnail")
++                    self.assertEqual(evidence["operation"], "pdf.thumbnail")
++                    self.assertEqual(evidence["reason"], "process_input_observed")
++                    self.assertEqual(evidence["enforcement_outcome"], "forwarded")
++                    self.assertEqual(evidence["gate_mode"], "ids")
++                    self.assertEqual(evidence["source_revision"], REVISION)
++                    self.assertEqual(emitted, [evidence])
++                    self.assertNotIn("P5_CMDI_MARKER", json.dumps(incidents))
++                finally:
++                    server.shutdown()
++                    server.server_close()
++                    thread.join(timeout=3)
++
++    def test_unknown_observation_policy_is_rejected_even_with_null_fields(self):
++        body, _ = signed_observation()
++        event = json.loads(body)
++        event.update({
++            "finding_id": "PT-UNKNOWN",
++            "category": None,
++            "route": None,
++            "operation": None,
++            "rule_version": None,
++        })
++        body = json.dumps(event, separators=(",", ":")).encode()
++        signature = hmac.new(SECRET.encode(), body, hashlib.sha256).hexdigest()
++        with (
++            patch.object(ids, "APP_ID", "paperless-reference"),
++            patch.object(ids, "ENVIRONMENT", "isolated-test"),
++            patch.dict(os.environ, {"PURPLE_TEAM_SOURCE_REVISION": REVISION}),
++        ):
++            with self.assertRaisesRegex(ValueError, "Unknown app-event finding"):
++                ids.validate_app_event(body, signature, SECRET)
++
++
++if __name__ == "__main__":
++    unittest.main()

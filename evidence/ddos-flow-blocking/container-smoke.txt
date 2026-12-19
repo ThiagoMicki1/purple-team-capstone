@@ -1,0 +1,2 @@
+pt-ddos-flow-logreg-synthetic-v1 d94492337b3247cfb8ebdee9ba32a6ffbf0e12ffdcd3cbf8aeaaecd27a1372cb edae63705930d6ec1d49041abd1976f6dfbfb494d141e74a019ff9841854c9c6
+container frozen-model load: PASS

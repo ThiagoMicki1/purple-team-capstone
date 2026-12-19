@@ -1,0 +1,116 @@
+{
+  "app": "express",
+  "identities_and_checks": [
+    {
+      "actual_id": "sha256:bb0ee15dd7a7318cf0d17770320cca978a8ff14f8d2b7792216e01568e8b80f3",
+      "checks": [
+        {
+          "affected_location": "/rest/basket/:id",
+          "app": "express",
+          "app_check_exit_codes": {
+            "health": 0,
+            "policy": 1
+          },
+          "app_check_image": "purple-onboarding-express:phase2-input-profiles-20261124",
+          "category": "reviewed_app_defensive_check",
+          "evidence_source": "Image-pinned defensive check did not meet its expected result; process output withheld.",
+          "id": "PT-BAC-001-check",
+          "image_id": "sha256:bb0ee15dd7a7318cf0d17770320cca978a8ff14f8d2b7792216e01568e8b80f3",
+          "observed": {
+            "status": "failed"
+          },
+          "result": "scanner_candidate",
+          "severity": "high",
+          "source_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+          "source_snapshot_sha256": "894788dd1c9a8f09936af4bf54f4313e04251943834bd1ee4da3ed4ca3354339",
+          "suggested_remediation": "Review the failed defensive check against the app revision before proposing a fix."
+        },
+        {
+          "affected_location": "/health",
+          "app": "express",
+          "category": "reviewed_app_defensive_check",
+          "evidence_source": "Existing Express health.test.mjs in the pinned image; output contains status only.",
+          "id": "health-check",
+          "image_id": "sha256:bb0ee15dd7a7318cf0d17770320cca978a8ff14f8d2b7792216e01568e8b80f3",
+          "observed": {
+            "status": "passed"
+          },
+          "result": "successful_check",
+          "severity": "info",
+          "source_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+          "source_snapshot_sha256": "894788dd1c9a8f09936af4bf54f4313e04251943834bd1ee4da3ed4ca3354339",
+          "suggested_remediation": "Keep the health response and framework-header regression check."
+        }
+      ],
+      "embedded_source_sha256": {
+        "app.mjs": "979d3ac626ea6c6299c7ad93988f3dd274f6458fc292a182a82a4feaa388d967",
+        "health.test.mjs": "64cf4d77f94b2c420ceb8ad8d42c642e8655a1a90e221f01a39e42989f7ea943"
+      },
+      "expected_id": "sha256:bb0ee15dd7a7318cf0d17770320cca978a8ff14f8d2b7792216e01568e8b80f3",
+      "identity_matches": true,
+      "reference": "purple-onboarding-express:phase2-input-profiles-20261124",
+      "source_matches_workspace": false
+    },
+    {
+      "actual_id": "sha256:b198262b406b1613ac60b6d8e0e518dd39f437521f8648e5414951ec2bdc90b1",
+      "checks": [
+        {
+          "affected_location": "/rest/basket/:id",
+          "app": "express",
+          "app_check_exit_codes": {
+            "health": 0,
+            "policy": 0
+          },
+          "app_check_image": "purple-onboarding-express:phase2-assessment-reviewed-20261125",
+          "category": "reviewed_app_defensive_check",
+          "evidence_source": "Image-pinned Express health and PT-BAC-001 owner/denial checks; synthetic identities only.",
+          "id": "PT-BAC-001-check",
+          "image_id": "sha256:b198262b406b1613ac60b6d8e0e518dd39f437521f8648e5414951ec2bdc90b1",
+          "observed": {
+            "other_owner": 403,
+            "owner": 200,
+            "policy": "PT-BAC-001",
+            "root": 200
+          },
+          "result": "successful_check",
+          "severity": "info",
+          "source_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+          "source_snapshot_sha256": "894788dd1c9a8f09936af4bf54f4313e04251943834bd1ee4da3ed4ca3354339",
+          "suggested_remediation": "Keep the reviewed ownership check in the defensive regression suite."
+        },
+        {
+          "affected_location": "/health",
+          "app": "express",
+          "category": "reviewed_app_defensive_check",
+          "evidence_source": "Existing Express health.test.mjs in the pinned image; output contains status only.",
+          "id": "health-check",
+          "image_id": "sha256:b198262b406b1613ac60b6d8e0e518dd39f437521f8648e5414951ec2bdc90b1",
+          "observed": {
+            "status": "passed"
+          },
+          "result": "successful_check",
+          "severity": "info",
+          "source_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+          "source_snapshot_sha256": "894788dd1c9a8f09936af4bf54f4313e04251943834bd1ee4da3ed4ca3354339",
+          "suggested_remediation": "Keep the health response and framework-header regression check."
+        }
+      ],
+      "embedded_source_sha256": {
+        "app.mjs": "5b8fdeb8fcb7579423f13a9f637dd189b1614f7e1c4ecb5b286e3891bd40aee3",
+        "health.test.mjs": "64cf4d77f94b2c420ceb8ad8d42c642e8655a1a90e221f01a39e42989f7ea943"
+      },
+      "expected_id": "sha256:b198262b406b1613ac60b6d8e0e518dd39f437521f8648e5414951ec2bdc90b1",
+      "identity_matches": true,
+      "reference": "purple-onboarding-express:phase2-assessment-reviewed-20261125",
+      "source_matches_workspace": true
+    }
+  ],
+  "network_mode": "none",
+  "raw_values_or_credentials_recorded": false,
+  "repository_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+  "snapshot_sha256": "894788dd1c9a8f09936af4bf54f4313e04251943834bd1ee4da3ed4ca3354339",
+  "workspace_source_sha256": {
+    "app.mjs": "5b8fdeb8fcb7579423f13a9f637dd189b1614f7e1c4ecb5b286e3891bd40aee3",
+    "health.test.mjs": "64cf4d77f94b2c420ceb8ad8d42c642e8655a1a90e221f01a39e42989f7ea943"
+  }
+}

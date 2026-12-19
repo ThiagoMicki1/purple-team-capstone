@@ -1,0 +1,98 @@
+[
+    {
+        "name":  "express-discovery-first",
+        "expected":  "One pending q field proposal is returned without changing config",
+        "exit_code":  0,
+        "evidence":  "express-discovery-first.txt"
+    },
+    {
+        "name":  "express-discovery-repeat",
+        "expected":  "Repeated discovery output is identical",
+        "exit_code":  0,
+        "evidence":  "express-discovery-repeat.txt"
+    },
+    {
+        "name":  "django-discovery",
+        "expected":  "Django proposal matches Express byte for byte",
+        "exit_code":  0,
+        "evidence":  "django-discovery.txt"
+    },
+    {
+        "name":  "approve-q-profile",
+        "expected":  "Only explicitly approved q proposal is compiled to the existing schema",
+        "exit_code":  0,
+        "evidence":  "approve-q-profile.txt"
+    },
+    {
+        "name":  "openapi-discovery-unchanged",
+        "expected":  "Sensitive/unverified OpenAPI proposals remain proposal-only",
+        "exit_code":  0,
+        "evidence":  "openapi-discovery-unchanged.txt"
+    },
+    {
+        "name":  "express-git-init",
+        "expected":  "Temporary adapter checkout initializes",
+        "exit_code":  0,
+        "evidence":  "express-git-init.txt"
+    },
+    {
+        "name":  "express-git-add",
+        "expected":  "Only fixture inputs are committed to the temporary checkout",
+        "exit_code":  0,
+        "evidence":  "express-git-add.txt"
+    },
+    {
+        "name":  "express-git-commit",
+        "expected":  "Temporary checkout has a deterministic local commit",
+        "exit_code":  0,
+        "evidence":  "express-git-commit.txt"
+    },
+    {
+        "name":  "express-source-revision",
+        "expected":  "A 40-character test checkout revision is recorded",
+        "exit_code":  0,
+        "evidence":  "express-source-revision.txt"
+    },
+    {
+        "name":  "express-inspect",
+        "expected":  "Inspect identifies only the approved q form profile",
+        "exit_code":  0,
+        "evidence":  "express-inspect.txt"
+    },
+    {
+        "name":  "express-install-first",
+        "expected":  "First install adds managed monitor-only files",
+        "exit_code":  0,
+        "evidence":  "express-install-first.txt"
+    },
+    {
+        "name":  "express-install-repeat",
+        "expected":  "Second install is idempotent and adds zero files",
+        "exit_code":  0,
+        "evidence":  "express-install-repeat.txt"
+    },
+    {
+        "name":  "express-check-ids-off",
+        "expected":  "The ordinary app path returns HTTP 200 with IDS off",
+        "exit_code":  0,
+        "evidence":  "express-check-ids-off.txt"
+    },
+    {
+        "name":  "express-check-ids",
+        "expected":  "All configured field controls are acknowledged in monitor-only mode",
+        "exit_code":  0,
+        "evidence":  "express-check-ids.txt"
+    },
+    {
+        "name":  "express-outage-compose-up",
+        "expected":  "Isolated installer Compose stack starts without published ports",
+        "exit_code":  0,
+        "evidence":  "express-outage-compose-up.txt"
+    },
+    {
+        "name":  "express-outage-active-control",
+        "expected":  "HTTP 200 with the expected scorer status and a correlation ID",
+        "exit_code":  1,
+        "evidence":  "express-outage-active-control.txt"
+    }
+]

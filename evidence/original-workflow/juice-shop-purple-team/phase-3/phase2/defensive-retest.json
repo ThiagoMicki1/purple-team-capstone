@@ -1,0 +1,63 @@
+{
+  "phase": 2,
+  "base_app_revision": "cd62d99b6e7502126d145a02b72b4d154e6b3bf3",
+  "tested_app_source_revision": "9df9ee38fbd97ac6fb8bbfda9f13388d9a5abff4",
+  "app_branch": "main (local commit; not pushed)",
+  "source_findings": [
+    {
+      "finding_id": "JS-LOGIN-SQLI-001",
+      "challenge": "loginAdminChallenge",
+      "boundary": "routes/login.ts -> models.sequelize.query",
+      "regression": "test/server/loginQuerySpec.ts: binds ordinary email and password as separate values and keeps credentials out of SQL text",
+      "before": {
+        "exit_code": 1,
+        "result": "failed as expected: original SQL interpolated the email instead of using email = $email"
+      },
+      "after": {
+        "exit_code": 0,
+        "result": "1 passing; SQL uses $email and $password, bind object contains email and existing password hash, ordinary unauthenticated result remains 401"
+      }
+    },
+    {
+      "finding_id": "JS-SEARCH-XSS-001",
+      "challenge": "localXssChallenge",
+      "boundary": "Angular search result rendering",
+      "regression": "frontend/src/app/search-result/search-result.component.spec.ts: inert formatted text remains textContent, creates no em element, and does not call bypassSecurityTrustHtml for the query",
+      "before": {
+        "exit_code": 1,
+        "result": "24 of 25 passed; expected failing assertion showed the inert em element was rendered as markup and the sanitizer bypass was called"
+      },
+      "after": {
+        "exit_code": 0,
+        "result": "25 of 25 passed; inert markup is displayed as text and the query bypass is not called"
+      }
+    }
+  ],
+  "server_build": {
+    "command": "npm run build:server",
+    "exit_code": 0
+  },
+  "image_build": {
+    "tag": "juice-shop-purple-team:phase2-9df9ee38",
+    "image_id": "sha256:6fa80d5d31a3802d0182371ed6daac407555159577c29d23986dc623ca90472d",
+    "image_revision_label": "9df9ee38fbd97ac6fb8bbfda9f13388d9a5abff4",
+    "source_revision_matches_label": true,
+    "successful_command": "docker build --build-arg VCS_REF=9df9ee38fbd97ac6fb8bbfda9f13388d9a5abff4 --build-arg CYCLONEDX_NPM_VERSION=6.0.1 --tag juice-shop-purple-team:phase2-9df9ee38 <clean-worktree>",
+    "default_build_attempt": {
+      "exit_code": 1,
+      "reason": "Dockerfile default CYCLONEDX_NPM_VERSION=latest failed during SBOM XML generation because no XmlStringifier was available"
+    }
+  },
+  "isolated_lab": {
+    "compose_input": "compose-phase2.yaml",
+    "lab_harness_revision": "f69abf1a5941a686e3a6ffd4c3aba7903a2870ef",
+    "report": "local-check.json",
+    "expected_image_id": "sha256:6fa80d5d31a3802d0182371ed6daac407555159577c29d23986dc623ca90472d",
+    "running_image_id": "sha256:6fa80d5d31a3802d0182371ed6daac407555159577c29d23986dc623ca90472d",
+    "image_id_verified": true,
+    "isolated_startup": true,
+    "proxy_http_status": 200,
+    "teardown": true,
+    "blocking_and_detector_decisions": "No detector decisions were run in Phase 2; local-check.json reports blocking_readiness=not_assessed."
+  }
+}

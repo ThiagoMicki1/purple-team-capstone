@@ -1,0 +1,148 @@
+{
+  "baseline": {
+    "threshold": 0.20708153611682614,
+    "version": "v1-17914f353edfc958"
+  },
+  "candidate_materialization": {
+    "artifact_files": {
+      "contract.json": "937a684670b92826dcf14c445d788057d26d9b8c13f434126182f4d5d59bdc70",
+      "model.joblib": "e81ba41663149d3d91b15ce285c4246b74e65618da553ebb8dbd94ce9d0280d5",
+      "vectorizer.joblib": "fc800ec997cd2e40ceb1a2430b05b6a96490b4ac8c0047de636cc79e859ae4d3"
+    },
+    "candidate_reproduced": true,
+    "fingerprint": "0f846003ef78f75fdf808ecbc5bf7f8c3c3065e51ca7526ddcb4dfe6e7d895a6",
+    "model_or_threshold_selection_changed": false,
+    "threshold": 0.5692707254805902
+  },
+  "limits": [
+    "Training q examples were part of candidate fitting and are in-sample diagnostics only.",
+    "Clean validation contains no q-parameter SQLi positives, so validation recall is undefined.",
+    "Source app identity and actual Juice Shop request lineage are unavailable; these are synthetic route projections.",
+    "No source values are written to this report."
+  ],
+  "offline_metrics": {
+    "clean_validation_diagnostic": {
+      "class_counts": {
+        "benign": 3
+      },
+      "input_projection": "synthetic GET /rest/products/search?q=<source q value>; no app attribution in source",
+      "metrics": {
+        "either": {
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 3,
+          "tp": 0
+        },
+        "input_only": {
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 3,
+          "tp": 0
+        },
+        "old_frozen": {
+          "false_positive_rate": 0.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 3,
+          "tp": 0
+        }
+      },
+      "overlap": {
+        "benign": {
+          "both": 0,
+          "neither": 3,
+          "new_only": 0,
+          "old_only": 0
+        },
+        "sqli": {
+          "both": 0,
+          "neither": 0,
+          "new_only": 0,
+          "old_only": 0
+        }
+      },
+      "recall_is_independent": false,
+      "rows": 3
+    },
+    "train_in_sample_diagnostic": {
+      "class_counts": {
+        "benign": 16,
+        "sqli": 7
+      },
+      "input_projection": "synthetic GET /rest/products/search?q=<source q value>; no app attribution in source",
+      "metrics": {
+        "either": {
+          "false_positive_rate": 0.0,
+          "fn": 6,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.14285714285714285,
+          "tn": 16,
+          "tp": 1
+        },
+        "input_only": {
+          "false_positive_rate": 0.0,
+          "fn": 6,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.14285714285714285,
+          "tn": 16,
+          "tp": 1
+        },
+        "old_frozen": {
+          "false_positive_rate": 0.0,
+          "fn": 7,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 16,
+          "tp": 0
+        }
+      },
+      "overlap": {
+        "benign": {
+          "both": 0,
+          "neither": 16,
+          "new_only": 0,
+          "old_only": 0
+        },
+        "sqli": {
+          "both": 0,
+          "neither": 6,
+          "new_only": 1,
+          "old_only": 0
+        }
+      },
+      "recall_is_independent": false,
+      "rows": 23
+    }
+  },
+  "scope": "SQLi only; XSS and independent reserves not accessed.",
+  "source": {
+    "app_identity": "not present; values are projected to the Juice Shop search route for diagnostic comparison",
+    "clean_validation_rows": 1665,
+    "group_overlap": 0,
+    "independent_final": "unavailable; original holdouts and final reserves remain sealed",
+    "license": "CC BY 4.0 as recorded in docs/dataset-audit.md",
+    "name": "Multi-Class Web Attack Dataset v2; approved train and validation exports only",
+    "q_parameter_rows": {
+      "clean_validation": {
+        "benign": 3
+      },
+      "train": {
+        "benign": 16,
+        "sqli": 7
+      }
+    },
+    "train_export_sha256": "34ecdde8fc9153419e1414377bce6408f0c124b7433feba8d317c5c14acdc88b",
+    "validation_export_sha256": "94b734e18cf9dd608cf9defbc117f5180e369bbcb57ba5e097383c68fc565bfc"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": "capstone-manual-defensive-test/v1",
+  "project": "capstone-express-manual-20261204-01",
+  "command": "docker compose run --rm -T --no-deps defensive",
+  "started_at_utc": "2026-12-04T18:26:08.7544569Z",
+  "finished_at_utc": "2026-12-04T18:26:09.5104069Z",
+  "process_wall_seconds": 0.752,
+  "exit_code": 0,
+  "output": " Container capstone-express-manual-20261204-01-defensive-run-24f537d97c40 Creating \n Container capstone-express-manual-20261204-01-defensive-run-24f537d97c40 Created \nTAP version 13\n# Subtest: health response omits the framework identification header\nok 1 - health response omits the framework identification header\n  ---\n  duration_ms: 60.407057\n  type: 'test'\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 1\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 228.439398",
+  "passed": true,
+  "operator_action": "One human-started manual defensive test command; test process ran in the no-network service."
+}

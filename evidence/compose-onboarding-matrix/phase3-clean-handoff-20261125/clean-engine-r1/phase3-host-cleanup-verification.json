@@ -1,0 +1,8 @@
+{
+  "container_removed": true,
+  "data_volume_removed": true,
+  "new_base_image_removed": true,
+  "passed": true,
+  "runner_image_removed": true,
+  "socket_volume_removed": true
+}

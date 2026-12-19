@@ -1,0 +1,26 @@
+{
+  "run_id": 44443853604,
+  "event": "push",
+  "conclusion": "success",
+  "checkout_sha": "5960fe0d01019b794858f9d5af58c1f95ecfbf79",
+  "expected_image_id": "sha256:669c171a88c7954c364ff2e697f44479856762be25690b686a0f33cc2ab9ea44",
+  "running_image_id": "sha256:669c171a88c7954c364ff2e697f44479856762be25690b686a0f33cc2ab9ea44",
+  "report_sha256": "6b122be011b26e92c9297e641bf63163924b786356984989026f8d20cbf10def",
+  "archive_sha256_expected": "058acdb8830b804e4663eb66ae394e71cc07a3d67b0c1fc12471994ea5f723ce",
+  "archive_sha256_actual": "058acdb8830b804e4663eb66ae394e71cc07a3d67b0c1fc12471994ea5f723ce",
+  "archive_bytes": 453966848,
+  "image_artifact_id": 14493500069,
+  "image_artifact_digest": "sha256:301a78edefa0dc4e9828466cd8813260b8f77b3670b5664ce90f0acbb606f0ed",
+  "report_artifact_id": 14491984893,
+  "report_artifact_digest": "sha256:7c0ec554befe983992fee838b4c106bb0a7189826d5f249bad3916b30711a8da",
+  "defensive_checks": {
+    "JS-LOGIN-SQLI-001": "success",
+    "JS-SEARCH-XSS-001": "success"
+  },
+  "dependencies": "success",
+  "python_check": "success",
+  "http_status": 200,
+  "proxy_access": true,
+  "teardown": true,
+  "verified": true
+}

@@ -1,0 +1,86 @@
+{
+  "audited_on": "2026-11-19",
+  "scope": "Phase 2 path-traversal, command-injection, and broken-access-control readiness; reviewed redacted project evidence and public publisher metadata only",
+  "deployed_detector_input": {
+    "method": "GET",
+    "target": "one of five fixed allowlisted paths",
+    "body": "empty",
+    "excluded": ["query parameters", "request bodies", "headers", "credentials", "cookies", "client addresses"]
+  },
+  "candidates": [
+    {
+      "name": "HttpParamsDataset",
+      "source": "https://github.com/Morzeux/HttpParamsDataset",
+      "pinned_revision": "926670a710283f87c05b554680facf3f9530548c",
+      "file": "payload_full.csv",
+      "sha256": "a4e62ba13435ad3dd583c5790db2175629020fc41c56e1b26baa02a9ae45f03d",
+      "repository_license": "MIT; upstream source-term coverage remains unresolved",
+      "collection_method": "Publisher README attributes benign values to CSIC 2010, SQLi to sqlmap, XSS to xssya, and command-injection/path-traversal examples to Vega Scanner and FuzzDB.",
+      "schema": ["payload", "length", "attack_type", "label"],
+      "publisher_label_counts": {
+        "benign_norm": 19304,
+        "sqli": 10852,
+        "xss": 532,
+        "cmdi": 89,
+        "path_traversal": 290,
+        "total": 31067
+      },
+      "prior_redacted_checks": {
+        "malformed_rows": 0,
+        "normalized_exact_duplicates": 0,
+        "conflicting_labels": 0,
+        "near_duplicates": "not computed; no split was frozen",
+        "privacy_screen": "1788 email-like matches; no raw values printed; limited pattern screen only"
+      },
+      "runtime_match": false,
+      "runtime_gap": "Rows are isolated parameter values without method, fixed route, body position, or application context; the deployed detector does not retain those values.",
+      "readiness": "blocked_for_model_development"
+    },
+    {
+      "name": "Multi-Class Web Attack Dataset baseline",
+      "source": "https://data.mendeley.com/datasets/zhzd5j9ffy/2",
+      "pinned_version": 2,
+      "doi": "10.17632/zhzd5j9ffy.2",
+      "file": "baseline_dataset.csv",
+      "sha256": "d3b3509555924de6e1d37522806f2debd97ea6659e8254a95ad98d19c28a24d6",
+      "license": "CC BY 4.0",
+      "collection_method": "Publisher describes public attack repositories and benchmarks merged with benign URLs; source-level label validation for the new classes is not established by the redacted audit.",
+      "published_total_rows": 25736,
+      "publisher_fields": ["method", "url", "payload", "56 derived features", "class label"],
+      "publisher_labels": {
+        "0": "Normal",
+        "1": "XSS",
+        "2": "SQLi",
+        "3": "command injection",
+        "4": "local file inclusion",
+        "5": "SSRF"
+      },
+      "new_category_counts_in_redacted_audit": "unavailable; raw data was not reopened",
+      "path_traversal_coverage": "not labeled; local file inclusion alone does not establish path traversal",
+      "runtime_match": false,
+      "runtime_gap": "The dataset contains full HTTP fields and derived features, while the deployed detector sees only GET, a fixed allowlisted path, and an empty body.",
+      "readiness": "blocked_for_model_development"
+    }
+  ],
+  "category_verdicts": {
+    "path_traversal": "Blocked: HttpParamsDataset has 290 publisher-labeled parameter values but the runtime signal does not include them; the Mendeley LFI label is not path-traversal coverage.",
+    "os_command_injection": "Blocked: HttpParamsDataset has 89 publisher-labeled values, but runtime inputs do not match, support is small, source rights and near-duplicate checks remain open; Mendeley CMDi support counts are unavailable in redacted evidence.",
+    "broken_access_control": "No ML dataset selected. Verify ownership decisions with synthetic identities and trusted application events, as the plan specifies."
+  },
+  "training_started": false,
+  "split_freeze": {
+    "status": "not_frozen",
+    "reason": "Neither candidate matches the approved deployed detector input. Freezing splits would describe training inputs the detector cannot observe.",
+    "before_any_future_training": "Resolve the runtime signal mismatch, review source rights and grouped near duplicates, then freeze new grouped train, validation, and test manifests before fitting."
+  },
+  "holdout_and_staging_access": {
+    "original_capstone_holdouts_accessed_during_phase_2": false,
+    "CapstonePhase2Staging_enumerated_or_opened": false,
+    "raw_capstone_data_or_private_split_artifacts_accessed": false
+  },
+  "provenance": [
+    "docs/dataset-audit.md",
+    "evidence/original-workflow/ten-category-phase-1/data/dataset-audit.json",
+    "evidence/original-workflow/ten-category-phase-1/data/audit-script-output.json"
+  ]
+}

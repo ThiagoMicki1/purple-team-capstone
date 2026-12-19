@@ -1,0 +1,16 @@
+Compose command failed with exit code 1: docker compose --project-name capstone-p5-sqli-xss-57ffbd0 -f 
+lab/compose.yaml -f lab/compose.ids.yaml -f lab/compose.phase4.yaml -f lab/compose.isolated.yaml -f 
+lab/compose.checks.yaml -f 
+evidence/original-workflow/ten-category-phase-5/phase5-applied-rerun-20261120/phase5-runtime-compose-overlay.yaml exec 
+-T app node /tmp/phase5-score-input-runtime-probe.cjs
+At C:\Users\Thiago Micki\School\Capstone\evidence\original-workflow\ten-category-phase-5\phase5-applied-rerun-20261120\
+run-phase5-runtime.ps1:48 char:26
++ ... de -ne 0) { throw "Compose command failed with exit code $exitCode`:  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Compose command...ntime-probe.cjs:String) [], RuntimeException
+    + FullyQualifiedErrorId : Compose command failed with exit code 1: docker compose --project-name capstone-p5-sqli- 
+   xss-57ffbd0 -f lab/compose.yaml -f lab/compose.ids.yaml -f lab/compose.phase4.yaml -f lab/compose.isolated.yaml -f  
+   lab/compose.checks.yaml -f evidence/original-workflow/ten-category-phase-5/phase5-applied-rerun-20261120/phase5-r   
+ untime-compose-overlay.yaml exec -T app node /tmp/phase5-score-input-runtime-probe.cjs
+ 
+

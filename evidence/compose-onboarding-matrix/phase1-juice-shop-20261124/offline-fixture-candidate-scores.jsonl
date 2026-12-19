@@ -1,0 +1,4 @@
+{"case": "parameterized_query_documentation", "score": 0.15990481508923032, "threshold": 0.35786529154200997, "flag": false, "model_version": "sqli-superviz26-char-superviz26-v1-dev"}
+{"case": "select_keyword_documentation", "score": 0.20143536876153476, "threshold": 0.35786529154200997, "flag": false, "model_version": "sqli-superviz26-char-superviz26-v1-dev"}
+{"case": "sqlite_reference", "score": 0.285341756480349, "threshold": 0.35786529154200997, "flag": false, "model_version": "sqli-superviz26-char-superviz26-v1-dev"}
+{"case": "technical_sql_reference", "score": 0.3452947673708986, "threshold": 0.35786529154200997, "flag": false, "model_version": "sqli-superviz26-char-superviz26-v1-dev"}

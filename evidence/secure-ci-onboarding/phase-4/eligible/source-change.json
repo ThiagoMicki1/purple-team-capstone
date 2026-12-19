@@ -1,0 +1,6 @@
+{
+  "install_revision": "7e66cbe0f9b9fb8a5474d981f67f3922651979ca",
+  "source_revision": "12cb53fe4acc83d9d67dff409f950890fb87a1fa",
+  "worktree_clean": true,
+  "change": "switch the fixture runtime from Debian slim to the current official Node Alpine line, remove npm/corepack after dependency installation, and run as the existing non-root node user"
+}

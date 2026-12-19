@@ -1,0 +1,4 @@
+$ git rev-parse HEAD
+f71098cbb0dc23d3051021042ec4197386943bd2
+
+[exit_code=0]

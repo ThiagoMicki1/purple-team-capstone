@@ -1,0 +1,38 @@
+{
+  "approved_train_q_support": {
+    "benign_with_q": 16,
+    "benign_without_q": 7195,
+    "sqli_with_q": 7,
+    "sqli_without_q": 2201
+  },
+  "approved_validation_q_support": {
+    "benign_with_q": 3,
+    "benign_without_q": 1543,
+    "sqli_with_q": 0,
+    "sqli_without_q": 474
+  },
+  "grouped_calibration_q_support": {
+    "benign_with_q": 1,
+    "benign_without_q": 241,
+    "sqli_with_q": 0,
+    "sqli_without_q": 77
+  },
+  "grouped_evaluation_q_support": {
+    "benign_with_q": 2,
+    "benign_without_q": 1072,
+    "sqli_with_q": 0,
+    "sqli_without_q": 276
+  },
+  "input_field": "decoded nonempty q value only",
+  "model_or_threshold_changed": false,
+  "original_capstone_holdouts_opened": false,
+  "raw_values_persisted": false,
+  "reason": "A valid development calibration and evaluation require scored positives from the exact deployed q field; missing-input positives are misses and cannot select a threshold.",
+  "status": "blocked_exact_input_coverage",
+  "synthetic_benign_controls": {
+    "calibration_rows": 120,
+    "evaluation_rows": 120,
+    "template_families_crossed": 0
+  },
+  "threshold_selected": false
+}

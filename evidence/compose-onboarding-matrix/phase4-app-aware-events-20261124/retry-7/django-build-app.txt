@@ -1,0 +1,39 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.phase2
+#1 transferring dockerfile: 133B 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/purple-onboarding-django:local
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.1s
+
+#4 [internal] load build context
+#4 transferring context: 5.46kB 0.0s done
+#4 DONE 0.1s
+
+#5 [1/3] FROM docker.io/library/purple-onboarding-django:local@sha256:c8b0b62a2a3af799e70b16e856c6837ee8995f5e5f6b13b9a14fa3c6f8ba2b22
+#5 resolve docker.io/library/purple-onboarding-django:local@sha256:c8b0b62a2a3af799e70b16e856c6837ee8995f5e5f6b13b9a14fa3c6f8ba2b22 0.0s done
+#5 DONE 0.0s
+
+#6 [2/3] WORKDIR /app
+#6 CACHED
+
+#7 [3/3] COPY app.py ./
+#7 CACHED
+
+#8 exporting to image
+#8 exporting layers done
+#8 exporting manifest sha256:639e1fbdf56bed83d2c8e80303e442a7049c12474d7d8e885c3f91d5c82e5dd0 done
+#8 exporting config sha256:eee2a9d5347d7470935bb6bafd1aa4f16284bd62562633d0faa6bc0fb102c4e9 done
+#8 exporting attestation manifest sha256:62a995d4fd2fecd3dae47cbcfd6ea9b999d316b4e639eb93cb7c4d45c08e12f4 0.0s done
+#8 exporting manifest list sha256:446b7d093692ec9cf9100cc1597c46acdf2b7602658385c27c288e5e0e6a2fe9
+#8 exporting manifest list sha256:446b7d093692ec9cf9100cc1597c46acdf2b7602658385c27c288e5e0e6a2fe9 0.0s done
+#8 naming to docker.io/purple-team/phase4-django:d8694b48b464 done
+#8 unpacking to docker.io/purple-team/phase4-django:d8694b48b464 0.0s done
+#8 DONE 0.2s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/vcl7djc2y44k4chszo9yhul0l

@@ -1,0 +1,73 @@
+{
+  "decisions": {
+    "cmdi": {
+      "benign": {
+        "envelope_sha256": "f55e00965482562d24a66ae67a59c27b3dbaa9110f7cfe2b15e80076b7ec5681",
+        "finding_id": "PT-OS-COMMAND-INJECTION-001",
+        "flag": false,
+        "flags": {
+          "os_command_injection": false,
+          "path_traversal": false
+        },
+        "input_sha256": "0001c299f5715f97c3cf9e6d435d3c78d0840c1bbec14f41c14855da77615056",
+        "model_version": "cmdi-lfi-v2-b85d4c2e277d6ec3",
+        "profile_id": "cmdi_lfi_validation_projection_v1",
+        "score": 0.0027181538276121386,
+        "threshold": 0.09768416422695433
+      },
+      "eligible": {
+        "envelope_sha256": "516543301c079a3d4fe7be4bdb96428075410a974dc682b0971288292c2e621e",
+        "finding_id": "PT-OS-COMMAND-INJECTION-001",
+        "flag": true,
+        "flags": {
+          "os_command_injection": true,
+          "path_traversal": false
+        },
+        "input_sha256": "0735c7eb2447efa0025679c100002e259e2dd2c26b54e644303a02a3a9766f16",
+        "model_version": "cmdi-lfi-v2-b85d4c2e277d6ec3",
+        "profile_id": "cmdi_lfi_validation_projection_v1",
+        "score": 0.4315982374905969,
+        "threshold": 0.09768416422695433
+      }
+    },
+    "path": {
+      "benign": {
+        "envelope_sha256": "eef3061a4c3f9bce37307d528c48b3a4aeca90e60ab52bdebd1cbbd81bf07813",
+        "finding_id": "PT-PATH-TRAVERSAL-001",
+        "flag": false,
+        "flags": {
+          "os_command_injection": false,
+          "path_traversal": false
+        },
+        "input_sha256": "0001c299f5715f97c3cf9e6d435d3c78d0840c1bbec14f41c14855da77615056",
+        "model_version": "cmdi-lfi-v2-b85d4c2e277d6ec3",
+        "profile_id": "cmdi_lfi_validation_projection_v1",
+        "score": 0.0027236186162771154,
+        "threshold": 0.2867923014352786
+      },
+      "eligible": {
+        "envelope_sha256": "d027285aed7e55bed15470b8954517090776e69618fe5d2229361de68c1e3611",
+        "finding_id": "PT-PATH-TRAVERSAL-001",
+        "flag": true,
+        "flags": {
+          "os_command_injection": false,
+          "path_traversal": true
+        },
+        "input_sha256": "007f3b439a97722c23a5b18edf98816d4365a77910507b048c6405b6e829f765",
+        "model_version": "cmdi-lfi-v2-b85d4c2e277d6ec3",
+        "profile_id": "cmdi_lfi_validation_projection_v1",
+        "score": 0.9999786462396152,
+        "threshold": 0.2867923014352786
+      }
+    }
+  },
+  "model_contract_sha256": "557dcd0417ab606f62ed2bc1584f97e62b5ca69ea97a9b072e5f91eea07f8749",
+  "model_manifest_sha256": "6091cd1a76a1f409ddfa728b889180b6dafd7f567f5927de9f9a43d31f6a8ef8",
+  "model_version": "cmdi-lfi-v2-b85d4c2e277d6ec3",
+  "private_control_dir": "C:/Users/Thiago Micki/AppData/Local/CapstoneCmdiLfiExtension/gate-control/phase5-20261203-184839-047570",
+  "profile_id": "cmdi_lfi_validation_projection_v1",
+  "run_id": "20261203-184839-047570",
+  "schema_version": 1,
+  "secret_sha256": "3705da7c4e1345ff11b72d89d04991ee6e749892e1805dfa4ccc883c52fe52ad",
+  "source_revision": "585a853dff45c21475fa375bf0bd27b6026ac834"
+}

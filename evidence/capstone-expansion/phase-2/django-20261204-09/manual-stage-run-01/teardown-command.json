@@ -1,0 +1,6 @@
+{
+  "exit_code": 0,
+  "started_at_utc": "2026-12-04T21:10:06.8343477+00:00",
+  "finished_at_utc": "2026-12-04T21:10:10.7043902+00:00",
+  "output": " Container capstone-django-manual-20261204-01-app-1 Stopping \n Container capstone-django-manual-20261204-01-app-1 Stopped \n Container capstone-django-manual-20261204-01-app-1 Removing \n Container capstone-django-manual-20261204-01-app-1 Removed \n Container capstone-django-manual-20261204-01-db-1 Stopping \n Container capstone-django-manual-20261204-01-db-1 Stopped \n Container capstone-django-manual-20261204-01-db-1 Removing \n Container capstone-django-manual-20261204-01-db-1 Removed \n Volume capstone-django-manual-20261204-01_pgdata Removing \n Network capstone-django-manual-20261204-01_staging Removing \n Volume capstone-django-manual-20261204-01_pgdata Removed \n Network capstone-django-manual-20261204-01_staging Removed "
+}

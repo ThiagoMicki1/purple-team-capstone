@@ -1,0 +1,89 @@
+{
+  "blocking_enabled": false,
+  "blocking_readiness": "not_assessed",
+  "ci": "workflow_installed",
+  "ci_checkout_verified": false,
+  "compose_sha256": "0be402e930f8b4bbe62ae3fe5b198a8ef8ff0c0f93df1b3631fd68574845a187",
+  "defensive_checks": "passed",
+  "detector_image_id": "sha256:220117c4ba77141a57f7a3dc7d69f908838666ee574e1fe40b5815507ce98f23",
+  "expected_image_id": null,
+  "health": "/",
+  "http_status": 200,
+  "ids_alert": {
+    "classification": [
+      "sqli"
+    ],
+    "disposition": "monitor_only",
+    "event": "detector_alert",
+    "model_version": "v1-17914f353edfc958",
+    "route": "/rest/products/search",
+    "source": "inert_test"
+  },
+  "ids_incidents": [
+    {
+      "evidence": {
+        "classification": [
+          "sqli"
+        ],
+        "disposition": "monitor_only",
+        "event": "detector_alert",
+        "model_version": "v1-17914f353edfc958",
+        "route": "/rest/products/search",
+        "source": "inert_test"
+      },
+      "history": [],
+      "id": "f9cd2d0e0985436496afe21bafbbcf9d",
+      "status": "open"
+    }
+  ],
+  "ids_incidents_after_recovery": [
+    {
+      "evidence": {
+        "classification": [
+          "sqli"
+        ],
+        "disposition": "monitor_only",
+        "event": "detector_alert",
+        "model_version": "v1-17914f353edfc958",
+        "route": "/rest/products/search",
+        "source": "inert_test"
+      },
+      "history": [],
+      "id": "f9cd2d0e0985436496afe21bafbbcf9d",
+      "status": "open"
+    }
+  ],
+  "ids_outage": {
+    "health_alert": {
+      "classification": [],
+      "disposition": "forwarded",
+      "event": "monitoring_health_alert",
+      "model_version": null,
+      "reason": "unavailable",
+      "route": "/"
+    },
+    "http_status": 200
+  },
+  "ids_recovery": {
+    "http_status": 200,
+    "incident_persisted": true,
+    "readiness": "ready"
+  },
+  "ids_test_http_status": 200,
+  "image_id_verified": null,
+  "isolated_bridges": [
+    "origin",
+    "edge"
+  ],
+  "isolated_startup": true,
+  "live_status": "prelaunch",
+  "monitoring_mode": "controlled_inert_test",
+  "monitoring_readiness": "ready",
+  "passed": true,
+  "port": 3000,
+  "proxy_access": true,
+  "revision": "4398f10692029637f8ad50523e61ef79fe8a6bb5",
+  "running_image_id": "sha256:547bd3fef4a6d7e25e131da68f454e6dc4a59d281f8793df6853e6796c9bbf58",
+  "service": "shop",
+  "teardown": true
+}

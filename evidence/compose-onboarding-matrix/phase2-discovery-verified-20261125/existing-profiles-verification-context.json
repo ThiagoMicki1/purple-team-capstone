@@ -1,0 +1,36 @@
+{
+  "verdict": "PASS",
+  "engine_context": "active local/default Docker engine with isolated Compose projects; not an empty engine",
+  "raw_runner_summary_preserved": "existing-profiles-evidence/phase1-fresh-runner-summary.json",
+  "raw_runner_summary_engine_label_is_stale_for_this_rerun": true,
+  "profiles": [
+    {
+      "name": "juice-shop",
+      "app_image_id": "sha256:bc25927bf367e5163c87efc8c2f90b8c952f0f1d9b1dfe42c58f7809539bb70c",
+      "detector_image_id": "sha256:0a780ec24886b1d1184c0b9705e7566b05cc2ed74c53116db1d5e9b6e3a28528",
+      "install_repeat_rollback_files": [12, 0, 12],
+      "real_monitor_only_incidents": ["sqli", "xss"],
+      "verdict": "PASS"
+    },
+    {
+      "name": "vampi",
+      "app_image_id": "sha256:02969bf9de186e73b80c882e716440c14039b8f8558b1c4834ab32c9605e6873",
+      "detector_image_id": "sha256:731c3da16331e201f3d72c6a13685fb181376640c0ed4897a665d97edb9d51de",
+      "install_repeat_rollback_files": [12, 0, 12],
+      "real_monitor_only_incidents": ["sqli"],
+      "verdict": "PASS"
+    },
+    {
+      "name": "wordpress",
+      "app_image_id": "sha256:86c6c5f08956d3cfef88c638e1f52d3fb8c8e3062c352f8cc4876437d6595246",
+      "detector_image_id": "sha256:731c3da16331e201f3d72c6a13685fb181376640c0ed4897a665d97edb9d51de",
+      "install_repeat_rollback_files": [13, 0, 13],
+      "real_monitor_only_incidents": ["sqli"],
+      "verdict": "PASS"
+    }
+  ],
+  "fixture_sha256": "121f22f1fcc3a900b13f3ef18927f04362856094729901eafc7429d3aebfdfc",
+  "runtime_cleanup": "PASS; isolated Compose projects were removed; no project containers, networks or volumes remained",
+  "scratch_checkout_cleanup": "Three clean source-only checkout directories remain; host policy rejected recursive removal after exact target and clean state were verified",
+  "evidence_note": "The prior clean-engine portable-bundle report is separate and is not evidence that this rerun used an empty engine."
+}

@@ -1,0 +1,9 @@
+{
+  "exit_code": 0,
+  "started": "2026-12-04T18:50:19.8977858Z",
+  "finished": "2026-12-04T18:50:53.8032370Z",
+  "elapsed_seconds": 33.905,
+  "candidate_revision": "5a19beb3ce11e61eefb21c5fc72d52842238a9de",
+  "artifact_path": "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\django-sqlite-excluded-20261204-01",
+  "checkout_clean_after_run": true
+}

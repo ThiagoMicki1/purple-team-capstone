@@ -1,0 +1,22 @@
+[
+  {
+    "check": "monitoring recorder forwards",
+    "expected": 200,
+    "observed": 200
+  },
+  {
+    "check": "approved simulated decision denied at the proxy",
+    "expected": 403,
+    "observed": 403
+  },
+  {
+    "check": "ordinary recorder control forwards with gate active",
+    "expected": 200,
+    "observed": 200
+  },
+  {
+    "check": "ordinary DVWA page forwards with gate active",
+    "expected": 200,
+    "observed": 200
+  }
+]

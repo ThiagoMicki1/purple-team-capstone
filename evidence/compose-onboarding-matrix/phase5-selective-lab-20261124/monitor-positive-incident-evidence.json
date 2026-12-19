@@ -1,0 +1,16 @@
+{
+  "incident_id": "e679df67f9704395babce5d0b75c22bb",
+  "request_id": "9096081de803c8a656bd1ebca22d0adb",
+  "finding": "PT-SQLI-001",
+  "category": [
+    "sqli"
+  ],
+  "model": "B",
+  "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+  "source": "offline_model",
+  "decision_source": "offline_model",
+  "score": 0.882592759733467,
+  "threshold": 0.35786529154200997,
+  "disposition": "forwarded",
+  "raw_values_logged": false
+}

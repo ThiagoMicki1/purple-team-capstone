@@ -1,0 +1,31 @@
+{
+  "schema_version": "capstone-manual-independent-finding-retest/v1",
+  "finding_id": "PT-BAC-001",
+  "project": "capstone-django-manual-20261204-01",
+  "app_container_id": "011a2b26a2a21673489c3aaf8002e5f31b57f890c615617e17fc7ecf3037a6fa",
+  "running_image_id": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "expected_manifest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "script_path": "staging-run-01/independent-pt-bac001.py",
+  "script_sha256": "a39b2c2fa988ba7bfd968d50a0e483909e86b6c4d0891a4b7a67435001a7ab40",
+  "test_mode": "Django Client executed inside approved running app container with PYTHONPATH=/app",
+  "exit_code": 0,
+  "results": {
+    "alice_other": 403,
+    "alice_own": 200,
+    "bob_other": 403,
+    "bob_own": 200
+  },
+  "passed": true,
+  "started_at_utc": "2026-12-04T21:06:03.8833230Z",
+  "finished_at_utc": "2026-12-04T21:06:04.4354349Z",
+  "process_wall_seconds": 0.552,
+  "operator_actions": [
+    "Copy the independently saved test script into the staged app container.",
+    "Run the PT-BAC-001 test command and check both principals own/cross-owner outcomes."
+  ],
+  "attempts": [
+    "attempt 01: command parser error before execution.",
+    "attempt 02: default working directory; failed before HTTP requests.",
+    "attempt 03: script path overrode working directory on sys.path; failed before HTTP requests."
+  ]
+}

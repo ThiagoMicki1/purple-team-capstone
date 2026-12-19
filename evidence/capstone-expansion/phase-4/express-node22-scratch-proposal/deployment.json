@@ -1,0 +1,19 @@
+{
+  "approval_sha256": "ecb24a9654aac8dd825f229f0aee6777cf100eeca21a879da19696acea1c41d8",
+  "defensive_test": "passed",
+  "deployment_id": "af43e644d345a526bddfbaa83c77d28c64d1e61e7ba2998e9a1f24c018633950",
+  "grype_version": "0.121.3",
+  "health_check": "passed",
+  "image_manifest_digest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+  "max_grype_db_age_hours": 168,
+  "registered_at_utc": "2026-12-04T20:07:02.950940+00:00",
+  "release_digest": "77c9fa96769d87f8279a61e9d723a48be641c5eaa12eebd84d65778dcfaf0269",
+  "release_record_sha256": "c6a1447dc6a8874ea0fb0aacb2ac074bf11ed053d3a650755c296859486d7de9",
+  "repository_id": "local:capstone-secure-ci-demo-20261204-06",
+  "sbom_path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-node22-scratch-proposal\\candidate.cdx.json",
+  "sbom_sha256": "8b172ce8718b62454cfaa17c929bbc80db82c9d90a23225a1bdc68f884e16ec1",
+  "schema_version": "capstone-sbom-deployment/v1",
+  "source_revision": "81245882d0120db5ecc377635f430bd65ca35dea",
+  "staging_record_sha256": "7e233dafcffad01609ab40a8f5becaa7408430ae411f4dabb3d02f3d08f59996",
+  "state_at_verification": "running"
+}

@@ -1,0 +1,7 @@
+{
+  "base_revision": "e1ecc03e52df957a7b1d6c5cb59525ecaeb34cb9",
+  "source_revision": "e99b258c2b12f0198fadd0397fb07e6faaf2cdfd",
+  "clean_clone_revision": "e99b258c2b12f0198fadd0397fb07e6faaf2cdfd",
+  "worktree_clean": true,
+  "change": "capture Grype schema version as v6.1.10/schema 6 and require valid complete DB metadata before eligibility"
+}

@@ -1,0 +1,23 @@
+{
+  "check": "Grype database metadata in release record",
+  "expected": "record the valid database version, schema, and build date; missing metadata must hold",
+  "observed": {
+    "release_database_version": null,
+    "release_schema": null,
+    "build_date_recorded": "2026-12-03T06:27:31+00:00",
+    "raw_status_valid": true,
+    "raw_schema_version": "v6.1.10"
+  },
+  "result": "failed_evidence_gap",
+  "diagnosis": "Grype 0.121.3 reports schemaVersion as a version string (for example v6.1.10), while db_built_at only accepted a numeric schema and looked for a separate version field. The status file itself is valid and current.",
+  "next_action": "Parse the current schema string into database version and major schema, require a valid status plus complete version/date metadata, then use a new source revision and release record.",
+  "resolution": {
+    "result": "passed_on_final_revision",
+    "release_record": "phase-4/eligible/candidate-release-3/release-record.json",
+    "database_version": "v6.1.10",
+    "schema": 6,
+    "valid": true,
+    "fresh_within_hours": 168,
+    "source_revision": "e99b258c2b12f0198fadd0397fb07e6faaf2cdfd"
+  }
+}

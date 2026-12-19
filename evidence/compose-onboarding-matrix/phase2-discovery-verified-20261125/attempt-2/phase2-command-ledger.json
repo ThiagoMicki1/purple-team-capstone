@@ -1,0 +1,26 @@
+[
+    {
+        "name":  "express-discovery-first",
+        "expected":  "One pending q field proposal is returned without changing config",
+        "exit_code":  0,
+        "evidence":  "express-discovery-first.txt"
+    },
+    {
+        "name":  "express-discovery-repeat",
+        "expected":  "Repeated discovery output is identical",
+        "exit_code":  0,
+        "evidence":  "express-discovery-repeat.txt"
+    },
+    {
+        "name":  "django-discovery",
+        "expected":  "Django proposal matches Express byte for byte",
+        "exit_code":  0,
+        "evidence":  "django-discovery.txt"
+    },
+    {
+        "name":  "approve-q-profile",
+        "expected":  "Only explicitly approved q proposal is compiled to the existing schema",
+        "exit_code":  1,
+        "evidence":  "approve-q-profile.txt"
+    }
+]

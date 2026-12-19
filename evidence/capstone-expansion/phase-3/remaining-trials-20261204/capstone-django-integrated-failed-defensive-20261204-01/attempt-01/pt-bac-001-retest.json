@@ -1,0 +1,37 @@
+{
+  "elapsed_seconds": 1.2171,
+  "exit_code": 0,
+  "expected_manifest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "finding_id": "PT-BAC-001",
+  "fixture_secret_stored": false,
+  "passed": true,
+  "project": "capstone-django-integrated-failed-defensive-20261204-01",
+  "pt_bac_output": {
+    "finding_id": "PT-BAC-001",
+    "operation": "basket.read",
+    "passed": true,
+    "results": {
+      "alice_other": 403,
+      "alice_own": 200,
+      "bob_other": 403,
+      "bob_own": 200
+    },
+    "route": "/rest/basket/:id",
+    "test_identity": "synthetic principals Alice and Bob"
+  },
+  "pt_bac_script_sha256": "f191c38795198e3665f675c701bc7a6b6047dadd1c141db565cd430f9d257666",
+  "raw_output": "{\"finding_id\": \"PT-BAC-001\", \"operation\": \"basket.read\", \"passed\": true, \"results\": {\"alice_other\": 403, \"alice_own\": 200, \"bob_other\": 403, \"bob_own\": 200}, \"route\": \"/rest/basket/:id\", \"test_identity\": \"synthetic principals Alice and Bob\"}\n",
+  "results": {
+    "alice_other": 403,
+    "alice_own": 200,
+    "bob_other": 403,
+    "bob_own": 200
+  },
+  "runner_network_mode": "none",
+  "running_image_id": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "schema_version": "capstone-manual-independent-finding-retest/v1",
+  "script_path": "evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\test-harness\\django_pt_bac.py",
+  "script_sha256": "f191c38795198e3665f675c701bc7a6b6047dadd1c141db565cd430f9d257666",
+  "started_at_utc": "2026-12-04T22:31:06.332464+00:00",
+  "test_identity": "synthetic fixture principals Alice and Bob"
+}

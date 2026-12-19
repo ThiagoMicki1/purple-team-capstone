@@ -1,0 +1,170 @@
+powershell :  Network capstone-final-checks-12480_edge Creating
+At line:4 char:1
++ powershell -NoProfile -ExecutionPolicy Bypass -File scripts/verify_la ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Network capsto..._edge Creating :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+ Network capstone-final-checks-12480_origin Creating
+ Network capstone-final-checks-12480_edge Creating
+ Network capstone-final-checks-12480_origin Creating
+ Network capstone-final-checks-12480_edge Created
+ Network capstone-final-checks-12480_edge Created
+ Network capstone-final-checks-12480_origin Created
+ Network capstone-final-checks-12480_origin Created
+ Container capstone-final-checks-12480-app-1 Creating
+ Container capstone-final-checks-12480-app-1 Created
+ Container capstone-final-checks-12480-proxy-1 Creating
+ Container capstone-final-checks-12480-proxy-1 Created
+ Container capstone-final-checks-12480-app-1 Starting
+ Container capstone-final-checks-12480-app-1 Started
+ Container capstone-final-checks-12480-proxy-1 Starting
+ Container capstone-final-checks-12480-proxy-1 Started
+ Container capstone-final-checks-12480-checks-run-677bcce4233e Creating
+ Container capstone-final-checks-12480-checks-run-677bcce4233e Created
+ Container capstone-final-checks-12480-proxy-1 Stopping
+ Container capstone-final-checks-12480-proxy-1 Stopped
+ Container capstone-final-checks-12480-proxy-1 Removing
+ Container capstone-final-checks-12480-proxy-1 Removed
+ Container capstone-final-checks-12480-app-1 Stopping
+ Container capstone-final-checks-12480-app-1 Stopped
+ Container capstone-final-checks-12480-app-1 Removing
+ Container capstone-final-checks-12480-app-1 Removed
+ Network capstone-final-checks-12480_origin Removing
+ Network capstone-final-checks-12480_edge Removing
+ Network capstone-final-checks-12480_origin Removed
+ Network capstone-final-checks-12480_edge Removed
+ Image capstone-final-demo-12480-demo Building
+#1 [internal] load local bake definitions
+#1 reading from stdin 629B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Detector.Dockerfile
+#2 transferring dockerfile: 406B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177
+#3 DONE 0.0s
+
+#4 [1/3] FROM docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177
+#4 resolve docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 46B done
+#5 DONE 0.0s
+
+#6 [2/3] COPY requirements-detector.txt /tmp/requirements-detector.txt
+#6 CACHED
+
+#7 [3/3] RUN python -m pip install --disable-pip-version-check --no-cache-dir -r /tmp/requirements-detector.txt
+#7 CACHED
+
+#8 exporting to image
+#8 exporting layers done
+#8 exporting manifest sha256:2d20d9d95fa68feaa5127ef8c4ad0b3e42817a193de06e14b371128da96ddf18 0.0s done
+#8 exporting config sha256:a262173807646ca31d06431bdb73ea7e4b9ce50ceadac72d885f3484cb8a46a8
+#8 exporting config sha256:a262173807646ca31d06431bdb73ea7e4b9ce50ceadac72d885f3484cb8a46a8 0.0s done
+#8 exporting attestation manifest sha256:6392cbd95e5e912e6c6b959003f34e8be0af37f563bb19dd8bc35969c7cdb08e 0.0s done
+#8 exporting manifest list sha256:79ab8d9d8d9f20c019d89f4aa0e3cedbd642daa2efe44b974d928b1f7293a85f 0.0s done
+#8 naming to docker.io/library/capstone-final-demo-12480-demo:latest done
+#8 unpacking to docker.io/library/capstone-final-demo-12480-demo:latest done
+#8 DONE 0.1s
+
+#9 resolving provenance for metadata file
+#9 DONE 0.0s
+ Image capstone-final-demo-12480-demo Built
+ Network capstone-final-demo-12480_edge Creating
+ Network capstone-final-demo-12480_origin Creating
+ Network capstone-final-demo-12480_edge Creating
+ Network capstone-final-demo-12480_origin Creating
+ Network capstone-final-demo-12480_edge Created
+ Network capstone-final-demo-12480_edge Created
+ Network capstone-final-demo-12480_origin Created
+ Network capstone-final-demo-12480_origin Created
+ Container capstone-final-demo-12480-app-1 Creating
+ Container capstone-final-demo-12480-app-1 Created
+ Container capstone-final-demo-12480-proxy-1 Creating
+ Container capstone-final-demo-12480-proxy-1 Created
+ Container capstone-final-demo-12480-app-1 Starting
+ Container capstone-final-demo-12480-app-1 Started
+ Container capstone-final-demo-12480-proxy-1 Starting
+ Container capstone-final-demo-12480-proxy-1 Started
+ Container capstone-final-demo-12480-app-1 Waiting
+ Container capstone-final-demo-12480-proxy-1 Waiting
+ Container capstone-final-demo-12480-app-1 Healthy
+ Container capstone-final-demo-12480-proxy-1 Healthy
+ Container capstone-final-demo-12480-proxy-1 Running
+ Container capstone-final-demo-12480-app-1 Running
+ Volume capstone-final-demo-12480_protection-state Creating
+ Volume capstone-final-demo-12480_protection-state Creating
+ Volume capstone-final-demo-12480_protection-state Created
+ Volume capstone-final-demo-12480_protection-state Created
+ Container capstone-final-demo-12480-proxy-1 Waiting
+ Container capstone-final-demo-12480-proxy-1 Healthy
+ Container capstone-final-demo-12480-demo-run-2fc02b31350d Creating
+ Container capstone-final-demo-12480-demo-run-2fc02b31350d Created
+ Container capstone-final-demo-12480-proxy-1 Running
+ Container capstone-final-demo-12480-app-1 Running
+ Container capstone-final-demo-12480-proxy-1 Waiting
+ Container capstone-final-demo-12480-proxy-1 Healthy
+ Container capstone-final-demo-12480-demo-run-adbf678c5a4d Creating
+ Container capstone-final-demo-12480-demo-run-adbf678c5a4d Created
+ Container capstone-final-demo-12480-app-1 Running
+ Container capstone-final-demo-12480-proxy-1 Running
+ Container capstone-final-demo-12480-proxy-1 Waiting
+ Container capstone-final-demo-12480-proxy-1 Healthy
+ Container capstone-final-demo-12480-demo-run-94698c821b1b Creating
+ Container capstone-final-demo-12480-demo-run-94698c821b1b Created
+ Container capstone-final-demo-12480-app-1 Running
+ Container capstone-final-demo-12480-proxy-1 Running
+ Container capstone-final-demo-12480-proxy-1 Waiting
+ Container capstone-final-demo-12480-proxy-1 Healthy
+ Container capstone-final-demo-12480-demo-run-a54ea3c4580d Creating
+ Container capstone-final-demo-12480-demo-run-a54ea3c4580d Created
+ Container capstone-final-demo-12480-app-1 Running
+ Container capstone-final-demo-12480-proxy-1 Running
+ Container capstone-final-demo-12480-proxy-1 Waiting
+ Container capstone-final-demo-12480-proxy-1 Healthy
+ Container capstone-final-demo-12480-demo-run-6f88b8e18966 Creating
+ Container capstone-final-demo-12480-demo-run-6f88b8e18966 Created
+ Container capstone-final-demo-12480-proxy-1 Running
+ Container capstone-final-demo-12480-app-1 Running
+ Container capstone-final-demo-12480-proxy-1 Waiting
+ Container capstone-final-demo-12480-proxy-1 Healthy
+ Container capstone-final-demo-12480-demo-run-58879c114bfd Creating
+ Container capstone-final-demo-12480-demo-run-58879c114bfd Created
+2026/11/18 08:03:05 [notice] 93#93: signal process started
+Automatic restart: 0 -> 1, healthy
+ Container capstone-final-demo-12480-proxy-1 Stopping
+ Container capstone-final-demo-12480-proxy-1 Stopped
+Stopped proxy unavailable: curl exit=7
+ Container capstone-final-demo-12480-app-1 Running
+ Container capstone-final-demo-12480-proxy-1 Starting
+ Container capstone-final-demo-12480-proxy-1 Started
+ Container capstone-final-demo-12480-app-1 Waiting
+ Container capstone-final-demo-12480-proxy-1 Waiting
+ Container capstone-final-demo-12480-app-1 Healthy
+ Container capstone-final-demo-12480-proxy-1 Healthy
+Direct origin unreachable: curl exit=7
+Direct origin unreachable: curl exit=28
+ Container capstone-final-demo-12480-app-1 Running
+ Container capstone-final-demo-12480-proxy-1 Running
+ Container capstone-final-demo-12480-proxy-1 Waiting
+ Container capstone-final-demo-12480-proxy-1 Healthy
+ Container capstone-final-demo-12480-demo-run-3d840b6fddf0 Creating
+ Container capstone-final-demo-12480-demo-run-3d840b6fddf0 Created
+Post-restart state matched: 70ECC9C24397DFC845171B6E1D5437731CAEDD7F6FA7B303F8EA3C7149FF05D2
+ Container capstone-final-demo-12480-proxy-1 Stopping
+ Container capstone-final-demo-12480-proxy-1 Stopped
+ Container capstone-final-demo-12480-proxy-1 Removing
+ Container capstone-final-demo-12480-proxy-1 Removed
+ Container capstone-final-demo-12480-app-1 Stopping
+ Container capstone-final-demo-12480-app-1 Stopped
+ Container capstone-final-demo-12480-app-1 Removing
+ Container capstone-final-demo-12480-app-1 Removed
+ Network capstone-final-demo-12480_edge Removing
+ Network capstone-final-demo-12480_origin Removing
+ Network capstone-final-demo-12480_origin Removed
+ Network capstone-final-demo-12480_edge Removed
+Original lab passed 25 defensive assertions, 24 simulated decisions, 2 offline checks, restart and health recovery.

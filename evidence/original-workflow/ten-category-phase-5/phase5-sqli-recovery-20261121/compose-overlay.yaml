@@ -1,0 +1,6 @@
+services:
+  checks:
+    command: ["python", "-B", "/checks/phase5_sqli_search_regression.py"]
+    environment:
+      PURPLE_TEAM_APP_IMAGE_ID: ${PURPLE_TEAM_APP_IMAGE_ID:?set app image id}
+      PURPLE_TEAM_SOURCE_REVISION: ${PURPLE_TEAM_SOURCE_REVISION:?set app source revision}

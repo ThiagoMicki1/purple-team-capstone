@@ -1,0 +1,35 @@
+{
+  "D1_file_sha256": "469a31434b87b63f69ed702567390955c248602cbcc0ec95a272de48705fde95",
+  "D1_train_sha256": "0368b73f51ebec3da71affdb6bd1669c535a2a1ed13fb80adeab5c941e4477fc",
+  "D1_validation_sha256": "fb0682399737a6e78cddc61636b32e76ad2d8ff81dad11694f96f9d30416b694",
+  "D2_official_identity": {
+    "file": "netflow_without_sampling_50-50_test.csv",
+    "official_md5": "6c549b5b6d2b897adc984d62bbbc8a55",
+    "record": "https://zenodo.org/records/4106738",
+    "version": "v1"
+  },
+  "D2_rows_read": false,
+  "audit_sha256": "fbe608427ca83f96e77cd7703a0fe5f5db204c59aec8cb5d2634a9697a32bc6e",
+  "config_sha256": "ee7ae6fa7dfffbcc507cf7ad20ce5b1b88b2bb9d1d8a13deb828c4632aeb589e",
+  "converged": true,
+  "dependencies": {
+    "joblib": "1.5.3",
+    "numpy": "2.4.2",
+    "scikit_learn": "1.8.0",
+    "scipy": "1.17.1"
+  },
+  "feature_training_scoring_code_sha256": "d29b8897ef41bd3f8aec1d8feb033041e9da6435f9f87ee3024357764a666d82",
+  "fixed_rule_cutoff": 1024.0,
+  "model_cutoff": 1.0,
+  "model_sha256": "5fc74ba3bd1e95721e2837cda612ca6134e07b761650d3757713764b6e5a1a5e",
+  "protected_holdouts_read": false,
+  "protocol": "portscan-dorothea-episode-v1",
+  "protocol_sha256": "22e2767bdfd66a05e9efd5912966fe94fecac244c691ac4fb253c9fc555f8e42",
+  "reused_flow_pipeline_sha256": "b9490e971a17e32f56673c1f22ce69ea5c18681158cb8621708630763cbcaad4",
+  "status": "frozen_before_D2_read",
+  "train_scan_episodes": 213,
+  "train_source_groups": 4243,
+  "train_validation_source_overlap": 0,
+  "validation_scan_episodes": 87,
+  "validation_source_groups": 1819
+}

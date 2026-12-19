@@ -1,0 +1,37 @@
+Command: docker build --pull=false --platform linux/amd64 -t purple-team/juice-shop-phase5-sqli-parameterized-search:ab63d9bf0122 -f C:\Users\Thiago Micki\School\Capstone\evidence\original-workflow\ten-category-phase-5\phase5-sqli-recovery-20261121\Dockerfile C:\Users\Thiago Micki\School\Capstone\evidence\original-workflow\ten-category-phase-5\phase5-sqli-recovery-20261121
+#0 building with "desktop-linux" instance using docker driver
+System.Management.Automation.RemoteException
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 449B done
+#1 DONE 0.0s
+System.Management.Automation.RemoteException
+#2 [internal] load metadata for docker.io/purple-team/juice-shop-phase5-sqli-xss:57ffbd0982e2f8d7583bccbbe690446b1d2c911c
+#2 DONE 0.0s
+System.Management.Automation.RemoteException
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+System.Management.Automation.RemoteException
+#4 [1/2] FROM docker.io/purple-team/juice-shop-phase5-sqli-xss:57ffbd0982e2f8d7583bccbbe690446b1d2c911c@sha256:f34f94e810c61d6b96330832101795174c038093123617c49aae81be3a208daf
+#4 resolve docker.io/purple-team/juice-shop-phase5-sqli-xss:57ffbd0982e2f8d7583bccbbe690446b1d2c911c@sha256:f34f94e810c61d6b96330832101795174c038093123617c49aae81be3a208daf 0.0s done
+#4 DONE 0.0s
+System.Management.Automation.RemoteException
+#5 [internal] load build context
+#5 transferring context: 5.03kB done
+#5 DONE 0.0s
+System.Management.Automation.RemoteException
+#6 [2/2] COPY app/build/routes/search.js /juice-shop/build/routes/search.js
+#6 CACHED
+System.Management.Automation.RemoteException
+#7 exporting to image
+#7 exporting layers done
+#7 exporting manifest sha256:d64f74a60cf8202f4b55f12c056e9e27ec887e76bcf8009d7c1f3dac56617725 done
+#7 exporting config sha256:74cc3a1675d76e5c5e8689651f0e3ec8099cd0fb614021066d729ba21e2655b7 done
+#7 exporting attestation manifest sha256:88079b8989831ace8a58c50763dd8445718bc66dbbde520953d3d1bdccb564d9 0.0s done
+#7 exporting manifest list sha256:bc25927bf367e5163c87efc8c2f90b8c952f0f1d9b1dfe42c58f7809539bb70c 0.0s done
+#7 naming to docker.io/purple-team/juice-shop-phase5-sqli-parameterized-search:ab63d9bf0122
+#7 naming to docker.io/purple-team/juice-shop-phase5-sqli-parameterized-search:ab63d9bf0122 done
+#7 unpacking to docker.io/purple-team/juice-shop-phase5-sqli-parameterized-search:ab63d9bf0122 done
+#7 DONE 0.1s
+System.Management.Automation.RemoteException
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/1wtxzrxy4yki55izibtw744g0

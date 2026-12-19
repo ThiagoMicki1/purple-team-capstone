@@ -1,0 +1,45 @@
+{
+  "schema_version": "capstone-django-candidate-runtime-verification/v1",
+  "result": "PASS",
+  "app_profile": "django-compose",
+  "candidate_revision": "36f2bccd9e00406f08f5cd95b7a5bf76906a615f",
+  "release_digest": "0e1024dd96c39fba5f63f4470335f75b2789dfa5b609f879c07ed558f8123c97",
+  "manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "image_reference": "purple-onboarding-django:release-36f2bccd9e00",
+  "observed_image_id": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "image_identity_matches": true,
+  "health_status": "healthy",
+  "health_probe_exit_code": 0,
+  "health_response": "{\"postgres_ready\": true}",
+  "PT_BAC_001": {
+    "exit_code": 0,
+    "result": "passed",
+    "response": "Image purple-secure-ci/django-test:probe-20261204-01 Pulling \r\n Image purple-secure-ci/django-test:probe-20261204-01 pull access denied for purple-secure-ci/django-test, repository does not exist or may require 'docker login' \r\n Image purple-secure-ci/django-test:probe-20261204-01 Building \r\n#1 [internal] load local bake definitions\r\n#1 reading from stdin 844B done\r\n#1 DONE 0.0s\r\n\r\n#2 [internal] load build definition from Dockerfile.test\r\n#2 transferring dockerfile: 195B done\r\n#2 WARN: InvalidDefaultArgInFrom: Default value for ARG ${APP_IMAGE} results in empty or invalid base image name (line 2)\r\n#2 DONE 0.0s\r\n\r\n#3 [internal] load metadata for docker.io/library/purple-onboarding-django:release-36f2bccd9e00\r\n#3 DONE 0.0s\r\n\r\n#4 [internal] load .dockerignore\r\n#4 transferring context: 2B done\r\n#4 DONE 0.0s\r\n\r\n#5 [internal] load build context\r\n#5 transferring context: 46B done\r\n#5 DONE 0.0s\r\n\r\n#6 [1/2] FROM docker.io/library/purple-onboarding-django:release-36f2bccd9e00@sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee\r\n#6 resolve docker.io/library/purple-onboarding-django:release-36f2bccd9e00@sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee 0.0s done\r\n#6 DONE 0.0s\r\n\r\n#7 [2/2] COPY django_defensive_test.py /ci/django_defensive_test.py\r\n#7 CACHED\r\n\r\n#8 exporting to image\r\n#8 exporting layers done\r\n#8 exporting manifest sha256:673ab0a5dc9e8ce6ffd9fb859664537ba37b9f1cefe3e5df4f72f69d3371dc1b 0.0s done\r\n#8 exporting config sha256:89a6abd34d50a163398700703f0801976786ab688572bb1726b6426bf0d95044 0.0s done\r\n#8 exporting attestation manifest sha256:21a07ef43a87bfae9e22bf795d3f6a29210079d9d5a13173a9f645c0bb67132e 0.0s done\r\n#8 exporting manifest list sha256:1d29a5cb31dd4ee3aff5c5370323ade375e7d5a091519dc4a079dd249d506c28 0.0s done\r\n#8 naming to docker.io/purple-secure-ci/django-test:probe-20261204-01 done\r\n#8 unpacking to docker.io/purple-secure-ci/django-test:probe-20261204-01 0.0s done\r\n#8 DONE 0.2s\r\n\r\n#9 resolving provenance for metadata file\r\n#9 DONE 0.0s\r\n Image purple-secure-ci/django-test:probe-20261204-01 Built \r\n Container capstone-django-profile-fixed-probe-20261204-01-defensive-run-0926aa7927df Creating \r\n Container capstone-django-profile-fixed-probe-20261204-01-defensive-run-0926aa7927df Created \r\nForbidden: /rest/basket/other\r\n{\"other_owner\": 403, \"owner\": 200, \"policy\": \"PT-BAC-001\", \"root\": 200}"
+  },
+  "compose_policy": {
+    "app_has_host_ports": false,
+    "compose_sha256": "68dcd58ee5fc8870cd6c16f04bc785b1b041d1ff22015783436146799e061205",
+    "defensive_network_mode": "none",
+    "services": [
+      "app",
+      "db",
+      "defensive"
+    ],
+    "staging_network_internal": true
+  },
+  "published_host_ports": 0,
+  "network_internal": true,
+  "teardown": {
+    "exit_code": 0,
+    "remaining_containers": 0,
+    "remaining_networks": 0,
+    "remaining_volumes": 0
+  },
+  "test_runner_image_absent": true,
+  "test_runner_image_absent_exit_code": 1,
+  "initial_summary_status": "false-negative cleanup instrumentation only; Docker reported the exact test image absent before and after cleanup check",
+  "target_fixture_modified": false,
+  "promotion_approval_present": false,
+  "staging_record_created": false,
+  "verified_utc": "2026-12-04T19:24:18.2165332+00:00"
+}

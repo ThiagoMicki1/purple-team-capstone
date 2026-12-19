@@ -1,0 +1,37 @@
+{
+  "elapsed_seconds": 0.6018,
+  "exit_code": 0,
+  "expected_manifest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+  "finding_id": "PT-BAC-001",
+  "fixture_secret_stored": false,
+  "passed": true,
+  "project": "capstone-express-integrated-passing-retest-20261204-01",
+  "pt_bac_output": {
+    "finding_id": "PT-BAC-001",
+    "operation": "basket.read",
+    "passed": true,
+    "results": {
+      "alice_other": 403,
+      "alice_own": 200,
+      "bob_other": 403,
+      "bob_own": 200
+    },
+    "route": "/rest/basket/:id",
+    "test_identity": "synthetic principals Alice and Bob"
+  },
+  "pt_bac_script_sha256": "294f2b951f6845054ee03d9cb605b5ce50e2c0e154b9f0415beec2b4da399c25",
+  "raw_output": "{\"finding_id\":\"PT-BAC-001\",\"route\":\"/rest/basket/:id\",\"operation\":\"basket.read\",\"test_identity\":\"synthetic principals Alice and Bob\",\"results\":{\"alice_own\":200,\"alice_other\":403,\"bob_own\":200,\"bob_other\":403},\"passed\":true}\n",
+  "results": {
+    "alice_other": 403,
+    "alice_own": 200,
+    "bob_other": 403,
+    "bob_own": 200
+  },
+  "runner_network_mode": "none",
+  "running_image_id": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+  "schema_version": "capstone-manual-independent-finding-retest/v1",
+  "script_path": "evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\test-harness\\express_pt_bac.mjs",
+  "script_sha256": "294f2b951f6845054ee03d9cb605b5ce50e2c0e154b9f0415beec2b4da399c25",
+  "started_at_utc": "2026-12-04T22:34:37.003001+00:00",
+  "test_identity": "synthetic fixture principals Alice and Bob"
+}

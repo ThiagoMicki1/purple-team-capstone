@@ -1,0 +1,40 @@
+[
+  {
+    "classification": [
+      "xss"
+    ],
+    "model_version": "p5-xss-decoded-q-char-v1-20261124",
+    "scores": {
+      "sqli": 0.0,
+      "xss": 0.8851886545276458
+    },
+    "request_id": "60fff5fadf698f3e48e86ff8f10a99e3",
+    "disposition": "forwarded",
+    "model_fingerprint": "86664e7f60734b0d4e4bb1084ad9b7c8242bacc68c995f684febb399c3bedff5",
+    "route": "/purple-fixtures/display",
+    "event": "detector_alert",
+    "source": "offline_model",
+    "finding_id": "PT-XSS-001",
+    "reason": "offline_model_monitoring",
+    "threshold": 0.7574261506846934
+  },
+  {
+    "classification": [
+      "xss"
+    ],
+    "model_version": "p5-xss-decoded-q-char-v1-20261124",
+    "scores": {
+      "sqli": 0.0,
+      "xss": 0.8851886545276458
+    },
+    "request_id": "8b03456d09da5227f19d399a59f86789",
+    "disposition": "forwarded",
+    "model_fingerprint": "86664e7f60734b0d4e4bb1084ad9b7c8242bacc68c995f684febb399c3bedff5",
+    "route": "/purple-fixtures/display",
+    "event": "detector_alert",
+    "source": "offline_model",
+    "finding_id": "PT-XSS-001",
+    "reason": "offline_model_monitoring",
+    "threshold": 0.7574261506846934
+  }
+]

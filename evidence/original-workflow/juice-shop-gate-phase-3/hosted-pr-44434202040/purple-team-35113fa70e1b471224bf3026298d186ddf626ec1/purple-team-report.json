@@ -1,0 +1,46 @@
+{
+  "checkout_sha": "35113fa70e1b471224bf3026298d186ddf626ec1",
+  "blocking_enabled": false,
+  "defensive_checks": {
+    "dependencies": "success",
+    "JS-LOGIN-SQLI-001": {
+      "outcome": "success"
+    },
+    "JS-SEARCH-XSS-001": {
+      "outcome": "success"
+    }
+  },
+  "python_check": "success",
+  "image_build": {
+    "outcome": "success",
+    "expected_image_id": "sha256:7eb21952daa7ed978ebab63548b2582a36c02b132be5bbe13fb18ac4217ed3d2"
+  },
+  "isolated_onboarding": {
+    "step_outcome": "success",
+    "report": {
+      "blocking_readiness": "not_assessed",
+      "ci": "workflow_installed",
+      "ci_checkout_verified": true,
+      "compose_sha256": "98a7a9415672470200f223c468607bf9a001c710f7ca5b49c6b3f550c055e928",
+      "defensive_checks": "not_provided",
+      "expected_image_id": "sha256:7eb21952daa7ed978ebab63548b2582a36c02b132be5bbe13fb18ac4217ed3d2",
+      "health": "/",
+      "http_status": 200,
+      "image_id_verified": true,
+      "isolated_bridges": [
+        "origin",
+        "edge"
+      ],
+      "isolated_startup": true,
+      "live_status": "prelaunch",
+      "monitoring_readiness": "not_assessed",
+      "passed": true,
+      "port": 3000,
+      "proxy_access": true,
+      "revision": "35113fa70e1b471224bf3026298d186ddf626ec1",
+      "running_image_id": "sha256:7eb21952daa7ed978ebab63548b2582a36c02b132be5bbe13fb18ac4217ed3d2",
+      "service": "shop",
+      "teardown": true
+    }
+  }
+}

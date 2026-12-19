@@ -1,0 +1,64 @@
+{
+  "app": "express",
+  "candidate_image": {
+    "checks": [
+      {
+        "exit_codes": {
+          "health": 0,
+          "policy": 0
+        },
+        "location": "/rest/basket/:id",
+        "observed": {
+          "other_owner": 403,
+          "owner": 200,
+          "policy": "PT-BAC-001",
+          "root": 200
+        },
+        "result": "successful_check"
+      },
+      {
+        "exit_codes": null,
+        "location": "/health",
+        "observed": {
+          "status": "passed"
+        },
+        "result": "successful_check"
+      }
+    ],
+    "id": "sha256:b198262b406b1613ac60b6d8e0e518dd39f437521f8648e5414951ec2bdc90b1",
+    "reference": "purple-onboarding-express:phase2-assessment-reviewed-20261125",
+    "source_files_sha256": {
+      "app.mjs": "5b8fdeb8fcb7579423f13a9f637dd189b1614f7e1c4ecb5b286e3891bd40aee3",
+      "health.test.mjs": "64cf4d77f94b2c420ceb8ad8d42c642e8655a1a90e221f01a39e42989f7ea943"
+    },
+    "source_matches": true
+  },
+  "old_image": {
+    "checks": [
+      {
+        "exit_codes": {
+          "health": 0,
+          "policy": 1
+        },
+        "location": "/rest/basket/:id",
+        "observed": {
+          "status": "failed"
+        },
+        "result": "scanner_candidate"
+      },
+      {
+        "exit_codes": null,
+        "location": "/health",
+        "observed": {
+          "status": "passed"
+        },
+        "result": "successful_check"
+      }
+    ],
+    "id": "sha256:bb0ee15dd7a7318cf0d17770320cca978a8ff14f8d2b7792216e01568e8b80f3",
+    "reference": "purple-onboarding-express:phase2-input-profiles-20261124",
+    "source_matches": false
+  },
+  "source_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+  "source_snapshot_sha256": "894788dd1c9a8f09936af4bf54f4313e04251943834bd1ee4da3ed4ca3354339"
+}

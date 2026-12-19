@@ -1,0 +1,4 @@
+ Container pt-p4-django-e45abe2b-detector-1 Starting 
+ Container pt-p4-django-e45abe2b-detector-1 Started 
+ Container pt-p4-django-e45abe2b-detector-1 Waiting 
+ Container pt-p4-django-e45abe2b-detector-1 Healthy 

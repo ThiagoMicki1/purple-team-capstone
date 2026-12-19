@@ -1,0 +1,192 @@
+{
+  "development_exports": {
+    "train-inputs.jsonl": {
+      "sha256": "34ecdde8fc9153419e1414377bce6408f0c124b7433feba8d317c5c14acdc88b"
+    },
+    "validation-inputs.jsonl": {
+      "sha256": "94b734e18cf9dd608cf9defbc117f5180e369bbcb57ba5e097383c68fc565bfc"
+    }
+  },
+  "final_benchmark_scored": false,
+  "input_profile": {
+    "body": "",
+    "decoded_user_value_feature": "q value after one parse_qsl decode",
+    "empty_is_scored": true,
+    "encoded_request_feature": "GET method + /search?q=<percent-encoded q> + empty body",
+    "method": "GET",
+    "missing_or_over_limit_is_no_score": true,
+    "parameter": "q",
+    "route": "/search",
+    "target_utf8_cap": 2048
+  },
+  "limitations": [
+    "Mendeley exports have no app attribution; q values from other request contexts are projected to Juice Shop /search.",
+    "PayloadsAllTheThings code examples indicate XSS testing intent, not observed execution.",
+    "The failed final test rows and their positive templates were removed; source lineage overlap beyond exact/template checks is not provable.",
+    "Synthetic long controls are stress controls, not a representative estimate of normal search lengths."
+  ],
+  "mendeley_query_rows": {
+    "calibration": {
+      "benign_retained": 4,
+      "fit_template_overlap_removed": 30,
+      "invalid_query_rows": 25,
+      "missing_or_ambiguous_q": 1661,
+      "xss_retained": 244
+    },
+    "fit": {
+      "benign_retained": 16,
+      "invalid_query_rows": 149,
+      "missing_or_ambiguous_q": 7841,
+      "xss_retained": 1016
+    }
+  },
+  "model_fitting_started": false,
+  "patt_source": {
+    "candidate_audit": {
+      "audit_counters": {
+        "code_lines": 322,
+        "exact_development_overlap_removed": 12,
+        "exact_duplicates_removed": 55,
+        "explicit_xss_marker_lines": 86,
+        "other_documented_xss_code_lines": 236,
+        "privacy_flagged_lines": 1,
+        "target_over_limit_removed": 1,
+        "template_development_overlap_removed": 4
+      },
+      "candidate_counts_after_known_dev_overlap": {
+        "XSS Injection/1 - XSS Filter Bypass.md": 140,
+        "XSS Injection/2 - XSS Polyglot.md": 22,
+        "XSS Injection/5 - XSS in Angular.md": 87
+      },
+      "development_export_sha256": {
+        "train-inputs.jsonl": "34ecdde8fc9153419e1414377bce6408f0c124b7433feba8d317c5c14acdc88b",
+        "validation-inputs.jsonl": "94b734e18cf9dd608cf9defbc117f5180e369bbcb57ba5e097383c68fc565bfc"
+      },
+      "development_unique_normalized_values": 21418,
+      "input_profile": "projected to verified Juice Shop xss_search GET /search?q=<encodeURIComponent(value)>; empty body",
+      "license_sha256": "a1c631e8d42f463b2275167321bb8c9ea1d40ee5f6f797c9f2e3cd5768263247",
+      "pattern_family_counts": {
+        "angular_expression": 17,
+        "documented_xss_code_example": 99,
+        "event_handler": 14,
+        "javascript_action": 65,
+        "javascript_uri": 4,
+        "markup_or_script": 28,
+        "polyglot": 22
+      },
+      "positive_candidate_count": 249,
+      "positive_template_group_count": 243,
+      "raw_values_emitted": false,
+      "source_file_sha256": {
+        "XSS Injection/1 - XSS Filter Bypass.md": "5f06aa3d6c2523f068dd92e3e85682f34ea340fd5fae9c068faecbe0e5a6cd2d",
+        "XSS Injection/2 - XSS Polyglot.md": "6ee839d1e836f93bd1e4299fbd2d7f45abc822ecaaca06221a84cc46af79e39c",
+        "XSS Injection/5 - XSS in Angular.md": "5180d014766ae0e69264e0daaac792a7e62e2b365a2f58274378779af975a7dd"
+      },
+      "source_label_semantics": "Code-fenced examples from XSS Injection filter-bypass, polyglot, and Angular sections indicate XSS-testing intent; no app execution outcome is asserted.",
+      "source_revision": "08ea40e77db3f42ef8f20c65196f3936a19b6c86"
+    },
+    "license_sha256": "a1c631e8d42f463b2275167321bb8c9ea1d40ee5f6f797c9f2e3cd5768263247",
+    "old_failed_final_filter_counts": {
+      "other_sources_not_used_for_targeted_development": 2,
+      "previous_failed_final_rows_or_templates_removed": 126
+    },
+    "revision": "08ea40e77db3f42ef8f20c65196f3936a19b6c86",
+    "targeted_groups_fit_calibration": {
+      "XSS Injection/1 - XSS Filter Bypass.md": {
+        "calibration": 30,
+        "fit": 48,
+        "related_template_groups_kept_together": true
+      },
+      "XSS Injection/5 - XSS in Angular.md": {
+        "calibration": 20,
+        "fit": 23,
+        "related_template_groups_kept_together": true
+      }
+    }
+  },
+  "previous_failed_final_exclusions": {
+    "capstone_original_holdouts_opened": false,
+    "positive_values_and_template_ids_from_redacted_manifest": true,
+    "previous_synthetic_benign_templates_recomputed_from_generator_code": true,
+    "raw_failed_final_fixture_opened": false
+  },
+  "protocol": "xss-dev-calibration/v1",
+  "raw_values_in_report": false,
+  "seed": "phase5-xss-improvement-dev-cal-20261124-v1",
+  "split_overlap": {
+    "PATT_template_grouped_split": true,
+    "exact_value_groups": 0,
+    "mendeley_fit_validation_group_overlap_in_export": 0,
+    "template_groups": 0
+  },
+  "splits": {
+    "calibration": {
+      "benign_groups": {
+        "mendeley_q_benign": 4,
+        "synthetic_apostrophe": 20,
+        "synthetic_long": 20,
+        "synthetic_product": 20,
+        "synthetic_technical": 20,
+        "synthetic_unicode": 20
+      },
+      "labels": {
+        "benign": 104,
+        "xss": 264
+      },
+      "no_raw_values_emitted": true,
+      "path_outside_repo": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\phase5-xss-improvement-20261124\\development\\calibration-rows.json",
+      "positive_groups": {
+        "mendeley_q_xss": 214,
+        "patt_angular": 20,
+        "patt_filter_bypass": 30
+      },
+      "rows": 368,
+      "sha256": "9e954f7b6241b0540c927f6ec6ba84997f484ede35f4b317229a6ce62eaf6ade",
+      "unique_exact_values": 368,
+      "unique_template_groups": 292
+    },
+    "fit": {
+      "benign_groups": {
+        "mendeley_q_benign": 16,
+        "synthetic_apostrophe": 20,
+        "synthetic_long": 20,
+        "synthetic_product": 20,
+        "synthetic_technical": 20,
+        "synthetic_unicode": 20
+      },
+      "labels": {
+        "benign": 116,
+        "xss": 1087
+      },
+      "no_raw_values_emitted": true,
+      "path_outside_repo": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\phase5-xss-improvement-20261124\\development\\fit-rows.json",
+      "positive_groups": {
+        "mendeley_q_xss": 1016,
+        "patt_angular": 23,
+        "patt_filter_bypass": 48
+      },
+      "rows": 1203,
+      "sha256": "a77fdcb09060e03d2a52cfe4ddeab728a2056f2d5e7c737883522fa8d373eea8",
+      "unique_exact_values": 1152,
+      "unique_template_groups": 1014
+    }
+  },
+  "status": "GROUPED_DEV_CAL_READY",
+  "synthetic_benign_controls": {
+    "calibration_rows": 100,
+    "contains_near_limit_long_text": true,
+    "fit_calibration_templates_disjoint": true,
+    "fit_rows": 100,
+    "generation_stats": {
+      "long_controls": 40,
+      "unique_template_groups": 50
+    },
+    "groups": {
+      "synthetic_apostrophe": 40,
+      "synthetic_long": 40,
+      "synthetic_product": 40,
+      "synthetic_technical": 40,
+      "synthetic_unicode": 40
+    }
+  }
+}

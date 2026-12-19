@@ -1,0 +1,8 @@
+{
+  "adapter_source_revision_sha1": "91b682a6f3fb61191a978f74036e048e222e9aef",
+  "files": {
+    "lab\\checks\\process_adapter.py": "0525d29c0849bec53ebff27135f305da3792a19fb2e84a965e59f927b04a4cd2",
+    "lab\\checks\\process_adapter_worker.py": "5dcddc0f5b4e901e93d4827bc547d55bd9b6b576ad4edaad5967fc0b45f6b816"
+  },
+  "ids_policy_sha256": "0fc803dddbe97dd4b26e6ebe89ff0e626299952b9b654071ea5201b579669ed9"
+}\n

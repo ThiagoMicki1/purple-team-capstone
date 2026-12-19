@@ -1,0 +1,3 @@
+03b8cc70232b4fc7d18ba08cc4e4a338b85a086fe316605bbaf161355e4b3533  phase5-juice-shop-sqli-xss-signals.patch
+a95511040665e0429a98af070b450bce2308e060e07f930985c99e37dac3a54c  phase5-capstone-score-input-telemetry.patch
+488bda3a3d90b27e56e5e6edbf9e6b46f7c6b384f7b3972124e6def54e497cbc  phase5-paperless-process-boundary-test.patch

@@ -1,0 +1,211 @@
+{
+  "app_id": "web-1561290090220e50",
+  "app_image": null,
+  "app_image_expected_id": null,
+  "app_profile": "configured-inputs",
+  "app_source_revision": null,
+  "app_url": null,
+  "blocking_enabled": false,
+  "blocking_readiness": "not_assessed",
+  "catalog_response": null,
+  "ci": "workflow_installed",
+  "ci_checkout_verified": false,
+  "cleanup": {
+    "containers_remaining": [],
+    "expected_volumes": [
+      "purple-8b2552b5af02_pgdata"
+    ],
+    "networks_remaining": [],
+    "passed": true,
+    "project": "purple-8b2552b5af02",
+    "volumes_before_teardown": [
+      "purple-8b2552b5af02_pgdata"
+    ],
+    "volumes_remaining": []
+  },
+  "compose_sha256": "1561290090220e50d23b764221c21cb5363f00f118a61077eec23e7443e6047d",
+  "coverage": {
+    "categories": {
+      "broken_access_control": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "credential_stuffing": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "csrf": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "os_command_injection": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "path_traversal": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "sqli": {
+        "check": null,
+        "enforcement": "monitor_only",
+        "missing_prerequisites": [
+          "payload-bearing signal",
+          "independent category-specific app check"
+        ],
+        "routes": [
+          "/lookup"
+        ],
+        "signal": null,
+        "status": "configured"
+      },
+      "ssrf": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "unsafe_deserialization": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "unsafe_file_uploads": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "xss": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      }
+    },
+    "input_profiles": {
+      "integration": "Signed app-side handoff over the private app-events bridge; client routing headers are ignored.",
+      "profiles": [
+        {
+          "detector": "sqli",
+          "field": "q",
+          "id": "form_search_sqli",
+          "input_type": "form",
+          "max_bytes": 2048,
+          "method": "POST",
+          "route": "/lookup"
+        }
+      ],
+      "schema_version": 1
+    },
+    "per_route": [
+      {
+        "alert_basis": "configured field via signed app handoff",
+        "can_alert": [
+          "sqli"
+        ],
+        "input": "form field q",
+        "inspectable": [
+          "method",
+          "route",
+          "form:q"
+        ],
+        "method": "POST",
+        "mode": "monitor_only",
+        "needs_app_integration": [
+          "signed app-side handoff over private app-events bridge"
+        ],
+        "route": "/lookup"
+      }
+    ],
+    "telemetry_redaction": "No raw values, query strings, bodies, credentials, cookies, or client addresses are logged or retained."
+  },
+  "defensive_checks": "not_provided",
+  "defensive_image": null,
+  "environment": "isolated-lab",
+  "expected_image_id": null,
+  "health": "/healthz",
+  "http_status": 200,
+  "image_id_verified": null,
+  "isolated_bridges": [
+    "edge",
+    "origin"
+  ],
+  "isolated_startup": true,
+  "live_status": "prelaunch",
+  "monitoring_mode": "not_enabled",
+  "monitoring_readiness": "not_assessed",
+  "passed": true,
+  "port": 8000,
+  "proxy_access": true,
+  "revision": "e96ce9317971202418f877f305c0b6d79790dc6b",
+  "running_image_id": "sha256:8108906fd06f1a57bd1a3f03aa854a2a717b0aca1ddcb8f264773757a89f8ee3",
+  "runtime_images": {
+    "probe": {
+      "image_id": "sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177",
+      "reference": "purple-team/local/python-pinned:05a994d2344e"
+    },
+    "proxy": {
+      "image_id": "sha256:0dcc88822d45581e65ae329f8be769762bf628d3b2bb7d2a077d4aa5c98b30e3",
+      "reference": "purple-team/local/nginx-pinned:0dcc88822d45"
+    }
+  },
+  "service": "web",
+  "teardown": true
+}

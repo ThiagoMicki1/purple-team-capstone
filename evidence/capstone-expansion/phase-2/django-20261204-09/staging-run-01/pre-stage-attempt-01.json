@@ -1,0 +1,11 @@
+{
+  "schema_version": "capstone-django-stage-preflight-attempt/v1",
+  "status": "failed_before_approval_or_compose",
+  "expected": "Compute stage-tool and test-harness hashes from the disposable checkout, then write the approval and preflight records.",
+  "actual": "The first command mistakenly passed the Dockerfile path to a directory join while trying to compute an unused hash; Get-FileHash failed with invalid directory name before approval or stage execution.",
+  "diagnosis": "This was a PowerShell path-construction error. No approval record or Compose file was written; no Docker container, network, or volume was created.",
+  "project_containers": 0,
+  "project_networks": 0,
+  "project_volumes": 0,
+  "next_action": "Use the recorded disposable checkout Dockerfile path only for Dockerfile hashing; derive checkout root for ci/ files, rerun all identity gates, then stage."
+}

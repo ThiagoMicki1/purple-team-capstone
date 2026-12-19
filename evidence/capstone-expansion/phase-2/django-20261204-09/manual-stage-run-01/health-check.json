@@ -1,0 +1,13 @@
+{
+  "schema_version": "capstone-manual-db-health-verification/v1",
+  "project": "capstone-django-manual-20261204-01",
+  "exit_code": 0,
+  "output": "{\"postgres_ready\": true, \"status\": 200}",
+  "status": 200,
+  "postgres_ready": true,
+  "passed": true,
+  "started_at_utc": "2026-12-04T21:03:14.1238683Z",
+  "finished_at_utc": "2026-12-04T21:03:14.4818993Z",
+  "process_wall_seconds": 0.358,
+  "operator_action": "One manual application health request inside the staged app container."
+}

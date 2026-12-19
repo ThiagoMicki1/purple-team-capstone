@@ -1,0 +1,771 @@
+{
+  "approved_development_exports": {
+    "train-inputs.jsonl": {
+      "rows": 11230,
+      "sha256": "34ecdde8fc9153419e1414377bce6408f0c124b7433feba8d317c5c14acdc88b"
+    },
+    "validation-inputs.jsonl": {
+      "rows": 2408,
+      "sha256": "94b734e18cf9dd608cf9defbc117f5180e369bbcb57ba5e097383c68fc565bfc"
+    }
+  },
+  "audit_only": true,
+  "data_readiness_verdict": "Proposed for offline development only; owner approval is required before training. The row shape matches the deployed profiles, but repository-internal test groups and synthetic benign controls do not establish independent real-traffic performance.",
+  "deployed_input_contract": {
+    "app_image_id": "sha256:f34f94e810c61d6b96330832101795174c038093123617c49aae81be3a208daf",
+    "app_source_revision": "57ffbd0982e2f8d7583bccbbe690446b1d2c911c",
+    "body": "",
+    "detector_image_id": "sha256:e0537cf92a25197c96456f4c6ffee0579889ed3ac67de670fd10dd544dffce83",
+    "detector_source_revision": "244fafd667a43063be9a981ea3bfb7aa1a973a68",
+    "fields": [
+      "method",
+      "target",
+      "body"
+    ],
+    "frozen_model_version": "v1-17914f353edfc958",
+    "frozen_thresholds": {
+      "sqli": 0.20708153611682614,
+      "xss": 0.23780463217514838
+    },
+    "method": "GET",
+    "runtime_profile_was_executed_during_this_audit": false,
+    "runtime_sources": {
+      "detector_input_serializer": "scripts/offline_detector.py::request_text",
+      "event_target_builder": "lib/purpleTeamEvents.ts::reportScoredInput",
+      "signed_event_to_detector_fields": "phase5-owner-approved-rerun-20261120/detector-build-context/ids.py::ScoringHandler",
+      "sqli_caller_and_200_utf16_unit_truncation": "routes/search.ts::searchProducts",
+      "xss_caller": "lib/startup/registerWebsocketEvents.ts::verifyLocalXssChallenge"
+    },
+    "target_profiles": {
+      "sqli": "/rest/products/search?q=<encodeURIComponent(value)>",
+      "xss": "/search?q=<encodeURIComponent(value)>"
+    },
+    "target_utf8_limit": 2048,
+    "transformation": "App profile is reconstructed as GET, encoded fixed route?q=value, empty body; deployed scorer then JSON-serializes [method,target,body] using existing byte-bounded Detector request_text. No added fields are used."
+  },
+  "duplicate_method": "project inputs through the app's runtime truncation/encoding rules, then exact and URL-decoded template-fingerprint overlap against only the named approved train and validation exports; remove cross-file duplicate template rows and split by source file/template group",
+  "evaluation_scored": false,
+  "historical_crs_eval_opened_or_modified": false,
+  "inputs_printed": false,
+  "known_limits": [
+    "SecLists rows are intent labels from payload-list categories, not proof that a vulnerable app executes the input.",
+    "The source has file provenance but no author-supplied template groups; the audit derives template groups conservatively from decoded, normalized syntax.",
+    "Catalog-derived ordinary queries cover the pinned app's vocabulary but are not captured user search traffic.",
+    "Positive source groups are files from one aggregated repository; the held-out test is disjoint by source file but not independent by parent dataset.",
+    "The repository-wide MIT license is present, but this audit did not independently verify every upstream contributor's rights or attribution for each imported list.",
+    "No row-level overlap check was performed against the sealed capstone holdouts or the historical CRS evaluation."
+  ],
+  "ordinary_search_controls": {
+    "app_revision": "57ffbd0982e2f8d7583bccbbe690446b1d2c911c",
+    "catalog_path": "config/default.yml",
+    "catalog_sha256": "8624a5324880f848779f81cea04a22fb0c73939481bae0f718fd51cfa09ed692",
+    "exact_overlap_with_approved_dev_fields": 7,
+    "exclusions": {
+      "exact_dev_overlap_removed": 7,
+      "positive_exact_or_template_conflicts_removed": 0,
+      "template_dev_overlap_removed": 5
+    },
+    "label_semantics": "synthetic ordinary catalog-derived query terms; not observed user traffic",
+    "license_path": "LICENSE",
+    "license_sha256": "4b09563670918449339f9a16303ea6e9e10aae332c4bf3b8cee6e712444eb664",
+    "license_url": "https://github.com/juice-shop/juice-shop/blob/57ffbd0982e2f8d7583bccbbe690446b1d2c911c/LICENSE",
+    "product_title_count": 46,
+    "profile_targets_within_2048_bytes": {
+      "sqli": 340,
+      "xss": 340
+    },
+    "repository_url": "https://github.com/juice-shop/juice-shop/tree/57ffbd0982e2f8d7583bccbbe690446b1d2c911c",
+    "source": "Juice Shop default product catalog",
+    "unique_full_title_and_token_query_values": 352,
+    "values_available_after_all_overlap_removal": 340
+  },
+  "original_holdouts_opened": false,
+  "proposed_fresh_grouped_split": {
+    "approval_required_before_training": true,
+    "dataset_independence_limit": "Group-disjoint held-out source files within this pinned SecLists repository; not an independently collected malicious corpus. Ordinary controls are synthetic catalog terms, not captured user traffic.",
+    "manifest": {
+      "acceptance_limits": {
+        "benign_controls_per_category": 100,
+        "maximum_false_alerts_per_category": 1,
+        "minimum_detections_per_category": 114,
+        "minimum_recall_for_groups_at_least_minimum_size": 0.8,
+        "positive_group_minimum_size": 20,
+        "positives_per_category": 120
+      },
+      "acceptance_test_counts": {
+        "sqli": {
+          "benign": 100,
+          "positive_group_sizes": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20
+          ],
+          "positives": 120
+        },
+        "xss": {
+          "benign": 100,
+          "positive_group_sizes": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20
+          ],
+          "positives": 120
+        }
+      },
+      "benign_groups": {
+        "candidate_template_groups": 338,
+        "candidate_unique_query_values": 340,
+        "test_benign_per_category": {
+          "sqli": 100,
+          "xss": 100
+        },
+        "test_template_groups": 100,
+        "train_benign_per_category": {
+          "sqli": 140,
+          "xss": 140
+        },
+        "train_template_groups": 138,
+        "validation_benign_per_category": {
+          "sqli": 100,
+          "xss": 100
+        },
+        "validation_template_groups": 100
+      },
+      "dataset_version": "phase5-q-profile-group-split-20261120-v4",
+      "evaluation_scored": false,
+      "exact_input_overlap_across_splits": 0,
+      "group_overlap_across_splits": 0,
+      "grouping": "Malicious positives grouped by SecLists source file after exact/template overlap exclusions; benign controls grouped by normalized query template. Groups never cross train/validation/test. The largest remaining group anchors training; positive validation takes the next-largest whole source groups until its 20% row target and at least three groups, capped at one quarter of development groups; benign validation reserves at least 100 control rows.",
+      "input_fields": [
+        "method",
+        "target",
+        "body"
+      ],
+      "input_profile": "GET + fixed category route + one q parameter + empty body",
+      "original_holdouts_opened": false,
+      "positive_groups": {
+        "sqli": {
+          "candidate_positive_rows": 404,
+          "candidate_provenance_groups": 19,
+          "test_groups": {
+            "Fuzzing/Databases/SQLi/Generic-BlindSQLi.fuzzdb.txt": 29,
+            "Fuzzing/Databases/SQLi/sqlmap-risk-classified/High-Risk-Payloads/error_based.txt": 23,
+            "Fuzzing/Databases/SQLi/sqlmap-risk-classified/Low-Risk-Payloads/boolean_blind.txt": 56,
+            "Fuzzing/Databases/SQLi/sqlmap-risk-classified/Low-Risk-Payloads/error_based.txt": 52,
+            "Fuzzing/Databases/SQLi/sqlmap-risk-classified/Low-Risk-Payloads/time_blind.txt": 21,
+            "Fuzzing/Databases/SQLi/sqlmap-risk-classified/Medium-Risk-Payloads/time_blind.txt": 27
+          },
+          "test_positive_rows": 120,
+          "test_rows_reserved_but_not_sampled": 88,
+          "train_groups": {
+            "Fuzzing/Databases/SQLi/Generic-SQLi.txt": 114,
+            "Fuzzing/Databases/SQLi/MSSQL.fuzzdb.txt": 6,
+            "Fuzzing/Databases/SQLi/MySQL-SQLi-Login-Bypass.fuzzdb.txt": 2,
+            "Fuzzing/Databases/SQLi/MySQL.fuzzdb.txt": 4,
+            "Fuzzing/Databases/SQLi/Oracle.fuzzdb.txt": 1,
+            "Fuzzing/Databases/SQLi/SQLi-Polyglots.txt": 2,
+            "Fuzzing/Databases/SQLi/sqli.auth.bypass.txt": 6,
+            "Fuzzing/Databases/SQLi/sqlmap-risk-classified/Low-Risk-Payloads/stacked_queries.txt": 8,
+            "Fuzzing/Databases/SQLi/sqlmap-risk-classified/Medium-Risk-Payloads/stacked_queries.txt": 7
+          },
+          "train_positive_rows": 150,
+          "validation_groups": {
+            "Fuzzing/Databases/SQLi/quick-SQLi.txt": 11,
+            "Fuzzing/Databases/SQLi/sqlmap-risk-classified/High-Risk-Payloads/boolean_blind.txt": 9,
+            "Fuzzing/Databases/SQLi/sqlmap-risk-classified/High-Risk-Payloads/time_blind.txt": 18,
+            "Fuzzing/Databases/SQLi/sqlmap-risk-classified/Low-Risk-Payloads/inline_query.txt": 8
+          },
+          "validation_positive_rows": 46
+        },
+        "xss": {
+          "candidate_positive_rows": 7718,
+          "candidate_provenance_groups": 19,
+          "test_groups": {
+            "Fuzzing/XSS/Polyglots/XSS-innerht-ml.txt": 45,
+            "Fuzzing/XSS/robot-friendly/XSS-BruteLogic.txt": 105,
+            "Fuzzing/XSS/robot-friendly/XSS-EnDe-evation.txt": 143,
+            "Fuzzing/XSS/robot-friendly/XSS-EnDe-mario.txt": 27,
+            "Fuzzing/XSS/robot-friendly/XSS-Jhaddix.txt": 91,
+            "Fuzzing/XSS/robot-friendly/XSS-Vectors-Mario.txt": 105
+          },
+          "test_positive_rows": 120,
+          "test_rows_reserved_but_not_sampled": 396,
+          "train_groups": {
+            "Fuzzing/XSS/Polyglots/XSS-Polyglot-Ultimate-0xsobky.txt": 1,
+            "Fuzzing/XSS/Polyglots/XSS-Polyglots-Dmiessler.txt": 10,
+            "Fuzzing/XSS/Polyglots/XSS-Polyglots.txt": 2,
+            "Fuzzing/XSS/robot-friendly/XSS-Bypass-Strings-BruteLogic.txt": 15,
+            "Fuzzing/XSS/robot-friendly/XSS-Cheat-Sheet-PortSwigger.txt": 5782,
+            "Fuzzing/XSS/robot-friendly/XSS-EnDe-xssAttacks.txt": 9,
+            "Fuzzing/XSS/robot-friendly/XSS-RSNAKE.txt": 5,
+            "Fuzzing/XSS/robot-friendly/XSS-payloadbox.txt": 8,
+            "Fuzzing/XSS/robot-friendly/xss-without-parentheses-semi-colons-portswigger.txt": 5
+          },
+          "train_positive_rows": 5837,
+          "validation_groups": {
+            "Fuzzing/XSS/robot-friendly/XSS-EnDe-h4k.txt": 161,
+            "Fuzzing/XSS/robot-friendly/XSS-Fuzzing.txt": 385,
+            "Fuzzing/XSS/robot-friendly/XSS-OFJAAAH.txt": 802,
+            "Fuzzing/XSS/robot-friendly/XSS-Somdev.txt": 17
+          },
+          "validation_positive_rows": 1365
+        }
+      },
+      "runtime_projection": "SQLi value truncated to 200 JavaScript UTF-16 code units before encodeURIComponent; XSS value encoded without that truncate; target UTF-8 <= 2048; Detector request_text fields remain method,target,body with runtime byte bounds.",
+      "seed": "phase5-q-profile-group-split-20261120-v4",
+      "splits": {
+        "test.jsonl": {
+          "category_counts": {
+            "sqli": {
+              "benign": 100,
+              "positives": 120
+            },
+            "xss": {
+              "benign": 100,
+              "positives": 120
+            }
+          },
+          "groups": 112,
+          "rows": 440,
+          "sha256": "de9d184988b9417acda107697b1f9329bca2a5b8fa0b6ccc412694e5c5d72cee"
+        },
+        "train.jsonl": {
+          "category_counts": {
+            "sqli": {
+              "benign": 140,
+              "positives": 150
+            },
+            "xss": {
+              "benign": 140,
+              "positives": 5837
+            }
+          },
+          "groups": 156,
+          "rows": 6267,
+          "sha256": "d4e013e8aa3c082f8179aadc2ebfe533c06b50f17e837a23e087797e222fce68"
+        },
+        "validation.jsonl": {
+          "category_counts": {
+            "sqli": {
+              "benign": 100,
+              "positives": 46
+            },
+            "xss": {
+              "benign": 100,
+              "positives": 1365
+            }
+          },
+          "groups": 108,
+          "rows": 1611,
+          "sha256": "4cd281bb3313381c012c430564d49e350f923956d8e6161c1208bb038b03a38a"
+        }
+      },
+      "training_performed": false
+    },
+    "manifest_sha256": "d9de5062148fde7116fd81690efa5a36503a9a831ba6450f79fe1e4aa506c057",
+    "offline_data_directory": "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstonePhase5DataAudit\\proposed-splits-20261120-v4"
+  },
+  "seclists": {
+    "collection_method": "shallow sparse Git checkout pinned to this commit; only Fuzzing/Databases/SQLi, Fuzzing/XSS/robot-friendly, and Fuzzing/XSS/Polyglots were materialized",
+    "cross_label_exact_conflicting_values": 0,
+    "family_counts": {
+      "sqli": {
+        "cross_file_near_duplicate_rows_removed": 0,
+        "exact_value_overlap_with_approved_dev_fields": 220,
+        "source_group_counts_after_overlap_exclusion": {
+          "Fuzzing/Databases/SQLi/Generic-BlindSQLi.fuzzdb.txt": 29,
+          "Fuzzing/Databases/SQLi/Generic-SQLi.txt": 114,
+          "Fuzzing/Databases/SQLi/MSSQL.fuzzdb.txt": 6,
+          "Fuzzing/Databases/SQLi/MySQL-SQLi-Login-Bypass.fuzzdb.txt": 2,
+          "Fuzzing/Databases/SQLi/MySQL.fuzzdb.txt": 4,
+          "Fuzzing/Databases/SQLi/Oracle.fuzzdb.txt": 1,
+          "Fuzzing/Databases/SQLi/SQLi-Polyglots.txt": 2,
+          "Fuzzing/Databases/SQLi/quick-SQLi.txt": 11,
+          "Fuzzing/Databases/SQLi/sqli.auth.bypass.txt": 6,
+          "Fuzzing/Databases/SQLi/sqlmap-risk-classified/High-Risk-Payloads/boolean_blind.txt": 9,
+          "Fuzzing/Databases/SQLi/sqlmap-risk-classified/High-Risk-Payloads/error_based.txt": 23,
+          "Fuzzing/Databases/SQLi/sqlmap-risk-classified/High-Risk-Payloads/time_blind.txt": 18,
+          "Fuzzing/Databases/SQLi/sqlmap-risk-classified/Low-Risk-Payloads/boolean_blind.txt": 56,
+          "Fuzzing/Databases/SQLi/sqlmap-risk-classified/Low-Risk-Payloads/error_based.txt": 52,
+          "Fuzzing/Databases/SQLi/sqlmap-risk-classified/Low-Risk-Payloads/inline_query.txt": 8,
+          "Fuzzing/Databases/SQLi/sqlmap-risk-classified/Low-Risk-Payloads/stacked_queries.txt": 8,
+          "Fuzzing/Databases/SQLi/sqlmap-risk-classified/Low-Risk-Payloads/time_blind.txt": 21,
+          "Fuzzing/Databases/SQLi/sqlmap-risk-classified/Medium-Risk-Payloads/stacked_queries.txt": 7,
+          "Fuzzing/Databases/SQLi/sqlmap-risk-classified/Medium-Risk-Payloads/time_blind.txt": 27
+        },
+        "source_lines_within_bound": 801,
+        "template_groups_before_dev_overlap_exclusion": 551,
+        "template_groups_excluded_for_dev_overlap": 163,
+        "template_overlap_groups_with_approved_dev_fields": 163,
+        "template_overlap_rows_with_approved_dev_fields": 311,
+        "unique_before_dev_overlap_exclusion": 715,
+        "within_family_exact_duplicates_removed": 86
+      },
+      "xss": {
+        "cross_file_near_duplicate_rows_removed": 196,
+        "exact_value_overlap_with_approved_dev_fields": 452,
+        "source_group_counts_after_overlap_exclusion": {
+          "Fuzzing/XSS/Polyglots/XSS-Polyglot-Ultimate-0xsobky.txt": 1,
+          "Fuzzing/XSS/Polyglots/XSS-Polyglots-Dmiessler.txt": 10,
+          "Fuzzing/XSS/Polyglots/XSS-Polyglots.txt": 2,
+          "Fuzzing/XSS/Polyglots/XSS-innerht-ml.txt": 45,
+          "Fuzzing/XSS/robot-friendly/XSS-BruteLogic.txt": 105,
+          "Fuzzing/XSS/robot-friendly/XSS-Bypass-Strings-BruteLogic.txt": 15,
+          "Fuzzing/XSS/robot-friendly/XSS-Cheat-Sheet-PortSwigger.txt": 5782,
+          "Fuzzing/XSS/robot-friendly/XSS-EnDe-evation.txt": 143,
+          "Fuzzing/XSS/robot-friendly/XSS-EnDe-h4k.txt": 161,
+          "Fuzzing/XSS/robot-friendly/XSS-EnDe-mario.txt": 27,
+          "Fuzzing/XSS/robot-friendly/XSS-EnDe-xssAttacks.txt": 9,
+          "Fuzzing/XSS/robot-friendly/XSS-Fuzzing.txt": 385,
+          "Fuzzing/XSS/robot-friendly/XSS-Jhaddix.txt": 91,
+          "Fuzzing/XSS/robot-friendly/XSS-OFJAAAH.txt": 802,
+          "Fuzzing/XSS/robot-friendly/XSS-RSNAKE.txt": 5,
+          "Fuzzing/XSS/robot-friendly/XSS-Somdev.txt": 17,
+          "Fuzzing/XSS/robot-friendly/XSS-Vectors-Mario.txt": 105,
+          "Fuzzing/XSS/robot-friendly/XSS-payloadbox.txt": 8,
+          "Fuzzing/XSS/robot-friendly/xss-without-parentheses-semi-colons-portswigger.txt": 5
+        },
+        "source_lines_within_bound": 16601,
+        "template_groups_before_dev_overlap_exclusion": 7951,
+        "template_groups_excluded_for_dev_overlap": 381,
+        "template_overlap_groups_with_approved_dev_fields": 381,
+        "template_overlap_rows_with_approved_dev_fields": 676,
+        "unique_before_dev_overlap_exclusion": 8590,
+        "within_family_exact_duplicates_removed": 8011
+      }
+    },
+    "label_quality_limit": "The official XSS list README says some vectors need page interaction/context and must be understood/customized; no target-app execution was performed.",
+    "label_semantics": "SQLi/XSS test-payload intent from category directory; exploitability not asserted",
+    "license_path": "LICENSE",
+    "license_sha256": "7566d6866cb778dcdf495f41bc32d8b08e5b0eefbff45315e1fbac233085ec18",
+    "license_type": "MIT per repository LICENSE",
+    "license_url": "https://github.com/danielmiessler/SecLists/blob/1a89b46c204032247592a1626e29f841cb0fe2a5/LICENSE",
+    "repository_url": "https://github.com/danielmiessler/SecLists/tree/1a89b46c204032247592a1626e29f841cb0fe2a5",
+    "revision": "1a89b46c204032247592a1626e29f841cb0fe2a5",
+    "rights_limit": "Repository-level MIT terms verified; per-file upstream author rights and attribution were not independently re-established for this aggregated collection.",
+    "source_file_count_by_family": {
+      "sqli": 19,
+      "xss": 19
+    },
+    "source_file_manifest": {
+      "Fuzzing/Databases/SQLi/Generic-BlindSQLi.fuzzdb.txt": {
+        "bytes": 1231,
+        "candidate_rows": 41,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "88315ed740adbdec5ea211639341b9ce0191877da0b84fe3dc064e3d150973d7",
+        "source_nonempty_lines": 41,
+        "unique_values": 41
+      },
+      "Fuzzing/Databases/SQLi/Generic-SQLi.txt": {
+        "bytes": 5651,
+        "candidate_rows": 267,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "ad3ac3ffded287387805c90bd346784ed44f37338bd2fd13b1d3f5622bd00655",
+        "source_nonempty_lines": 267,
+        "unique_values": 259
+      },
+      "Fuzzing/Databases/SQLi/MSSQL.fuzzdb.txt": {
+        "bytes": 1075,
+        "candidate_rows": 16,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "3483e1589ef375ef813d0e0783b50da9b1f8f40df6760c2220cb473e98c6df67",
+        "source_nonempty_lines": 16,
+        "unique_values": 16
+      },
+      "Fuzzing/Databases/SQLi/MySQL-SQLi-Login-Bypass.fuzzdb.txt": {
+        "bytes": 381,
+        "candidate_rows": 5,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "2c068fc30eecda5b0ec7e6c469d13cef2ef5e0a77e49e2fab51bb4aa550bb913",
+        "source_nonempty_lines": 5,
+        "unique_values": 5
+      },
+      "Fuzzing/Databases/SQLi/MySQL.fuzzdb.txt": {
+        "bytes": 114,
+        "candidate_rows": 6,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "89bce04d45a522b128623238fa99b436b438bd9b54d5c92181546d6ee4ecd7f1",
+        "source_nonempty_lines": 6,
+        "unique_values": 6
+      },
+      "Fuzzing/Databases/SQLi/Oracle.fuzzdb.txt": {
+        "bytes": 7928,
+        "candidate_rows": 54,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "d597b139a36d58345717974e7653210e5aba036e8857fc7cdfb343bb51daff65",
+        "source_nonempty_lines": 54,
+        "unique_values": 54
+      },
+      "Fuzzing/Databases/SQLi/SQLi-Polyglots.txt": {
+        "bytes": 357,
+        "candidate_rows": 3,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "3000da42a9ccc992463a96c13ce379439cdeabe8f0d84410021b5a9b352c1c8f",
+        "source_nonempty_lines": 3,
+        "unique_values": 3
+      },
+      "Fuzzing/Databases/SQLi/quick-SQLi.txt": {
+        "bytes": 1257,
+        "candidate_rows": 77,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "2f25c208ea86943eb056f522b819730994bd4626ac2745cb86bb4e56e658752b",
+        "source_nonempty_lines": 77,
+        "unique_values": 77
+      },
+      "Fuzzing/Databases/SQLi/sqli.auth.bypass.txt": {
+        "bytes": 1870,
+        "candidate_rows": 96,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "3a699966a91de0d6bc2532d5919c1da6fd9c6761d470a04038ec05e90a44741b",
+        "source_nonempty_lines": 96,
+        "unique_values": 96
+      },
+      "Fuzzing/Databases/SQLi/sqlmap-risk-classified/High-Risk-Payloads/boolean_blind.txt": {
+        "bytes": 645,
+        "candidate_rows": 9,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "47ab6c36b1a17d326f5db1e0d9e776fa9c28c129925d0a7ea6874631d01ba3f5",
+        "source_nonempty_lines": 9,
+        "unique_values": 9
+      },
+      "Fuzzing/Databases/SQLi/sqlmap-risk-classified/High-Risk-Payloads/error_based.txt": {
+        "bytes": 3472,
+        "candidate_rows": 23,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "01ddcee4189f9db48291254f12d7d9f623994985e13f204c2b8314bd1c8ad97e",
+        "source_nonempty_lines": 23,
+        "unique_values": 23
+      },
+      "Fuzzing/Databases/SQLi/sqlmap-risk-classified/High-Risk-Payloads/time_blind.txt": {
+        "bytes": 1514,
+        "candidate_rows": 18,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "c6852042ee5d6c1e6456a74434fc13fcf367c1ae43622f7803a4c5a78a19cd6d",
+        "source_nonempty_lines": 18,
+        "unique_values": 18
+      },
+      "Fuzzing/Databases/SQLi/sqlmap-risk-classified/Low-Risk-Payloads/boolean_blind.txt": {
+        "bytes": 4775,
+        "candidate_rows": 56,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "5b4943a8b072b985a553940c34a9d080886bd344a72d649504d5f237c3ce88dc",
+        "source_nonempty_lines": 56,
+        "unique_values": 56
+      },
+      "Fuzzing/Databases/SQLi/sqlmap-risk-classified/Low-Risk-Payloads/error_based.txt": {
+        "bytes": 7947,
+        "candidate_rows": 52,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "da6b1ab32865220544b468690eebc8fd4758b55be4d38e2f7243f331018c82c2",
+        "source_nonempty_lines": 52,
+        "unique_values": 52
+      },
+      "Fuzzing/Databases/SQLi/sqlmap-risk-classified/Low-Risk-Payloads/inline_query.txt": {
+        "bytes": 883,
+        "candidate_rows": 8,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "b6768abae24059b43924a28ceffea582739743a80c94e3b4a0a77a42616b6a75",
+        "source_nonempty_lines": 8,
+        "unique_values": 8
+      },
+      "Fuzzing/Databases/SQLi/sqlmap-risk-classified/Low-Risk-Payloads/stacked_queries.txt": {
+        "bytes": 498,
+        "candidate_rows": 9,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "0a3c45b681c54968203559cfaadba8363d4889cb7258167a3e026e2c54719fe2",
+        "source_nonempty_lines": 9,
+        "unique_values": 9
+      },
+      "Fuzzing/Databases/SQLi/sqlmap-risk-classified/Low-Risk-Payloads/time_blind.txt": {
+        "bytes": 1497,
+        "candidate_rows": 21,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "b36850f49ce9d503cc0256d1a0772a3cd20df623b211c1b4d7482432f799370a",
+        "source_nonempty_lines": 21,
+        "unique_values": 21
+      },
+      "Fuzzing/Databases/SQLi/sqlmap-risk-classified/Medium-Risk-Payloads/stacked_queries.txt": {
+        "bytes": 719,
+        "candidate_rows": 9,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "300fac0a502342957f533fc27126f10bcb21461bdd8eef116bea87e9d6c5201a",
+        "source_nonempty_lines": 9,
+        "unique_values": 9
+      },
+      "Fuzzing/Databases/SQLi/sqlmap-risk-classified/Medium-Risk-Payloads/time_blind.txt": {
+        "bytes": 3877,
+        "candidate_rows": 31,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "2eed1efd392c2840e55ab78fe66f509dddc9a9e9b851753329089270b5a6fb3e",
+        "source_nonempty_lines": 31,
+        "unique_values": 31
+      },
+      "Fuzzing/XSS/Polyglots/XSS-Polyglot-Ultimate-0xsobky.txt": {
+        "bytes": 146,
+        "candidate_rows": 1,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "73271b83af74be39215d3b6e36b074781820124bf83dfd0f040e33933a6e83d4",
+        "source_nonempty_lines": 1,
+        "unique_values": 1
+      },
+      "Fuzzing/XSS/Polyglots/XSS-Polyglots-Dmiessler.txt": {
+        "bytes": 941,
+        "candidate_rows": 11,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "5c40fe60da6cc27de57485cf4f144eaf39acd9ee1615013f4e58d2722e921630",
+        "source_nonempty_lines": 11,
+        "unique_values": 11
+      },
+      "Fuzzing/XSS/Polyglots/XSS-Polyglots.txt": {
+        "bytes": 1590,
+        "candidate_rows": 14,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "c2e33e4e509382ce89b5080f49334aa7bd4672d69e961a5ed0c5c672b61e040e",
+        "source_nonempty_lines": 14,
+        "unique_values": 14
+      },
+      "Fuzzing/XSS/Polyglots/XSS-innerht-ml.txt": {
+        "bytes": 8845,
+        "candidate_rows": 49,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "4e8e3ffdd7c2316c8757377524fae1a52880d2b8e33214bfc39a76abd349e81f",
+        "source_nonempty_lines": 49,
+        "unique_values": 48
+      },
+      "Fuzzing/XSS/robot-friendly/XSS-BruteLogic.txt": {
+        "bytes": 4286,
+        "candidate_rows": 114,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "966e56d1322d9231a012c376e0c201c8778a4211db2a3772924f6ce1a5dc46e0",
+        "source_nonempty_lines": 114,
+        "unique_values": 113
+      },
+      "Fuzzing/XSS/robot-friendly/XSS-Bypass-Strings-BruteLogic.txt": {
+        "bytes": 393,
+        "candidate_rows": 17,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "a61f322ab5749c2c332b7ea835da4319d5c66b3a310abc5c4038c95e307fa707",
+        "source_nonempty_lines": 17,
+        "unique_values": 17
+      },
+      "Fuzzing/XSS/robot-friendly/XSS-Cheat-Sheet-PortSwigger.txt": {
+        "bytes": 416074,
+        "candidate_rows": 6047,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "ffe4ebdb6922b23b416b7f0be1845258140e7060604592ee4aa73cc3683b32f3",
+        "source_nonempty_lines": 6047,
+        "unique_values": 6047
+      },
+      "Fuzzing/XSS/robot-friendly/XSS-EnDe-evation.txt": {
+        "bytes": 6173,
+        "candidate_rows": 164,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "a7826a76f3c5f910983731a222c52fc2be9b883e95d4758eacfe90171e960dfd",
+        "source_nonempty_lines": 164,
+        "unique_values": 163
+      },
+      "Fuzzing/XSS/robot-friendly/XSS-EnDe-h4k.txt": {
+        "bytes": 15040,
+        "candidate_rows": 206,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "2e20211b4a162f155a0c9a484fc9b449d9c67ddead1164715b110796ed6bf1df",
+        "source_nonempty_lines": 206,
+        "unique_values": 204
+      },
+      "Fuzzing/XSS/robot-friendly/XSS-EnDe-mario.txt": {
+        "bytes": 2943,
+        "candidate_rows": 52,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "ba9c7806f32d16ae23a8e4c07d8f660cc62619ff18fe2e9e8da8c99a4bbd4e06",
+        "source_nonempty_lines": 52,
+        "unique_values": 52
+      },
+      "Fuzzing/XSS/robot-friendly/XSS-EnDe-xssAttacks.txt": {
+        "bytes": 7575,
+        "candidate_rows": 109,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "053493108b78778a30bf9dbb07038f058ebef8f647f3b260a843bb689327bfbb",
+        "source_nonempty_lines": 109,
+        "unique_values": 109
+      },
+      "Fuzzing/XSS/robot-friendly/XSS-Fuzzing.txt": {
+        "bytes": 263720,
+        "candidate_rows": 3807,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "e1a4b19aa503c37ab5b0563eb028c3bb7b7ee6a292c4d379c5cd641e8abd7d4b",
+        "source_nonempty_lines": 3807,
+        "unique_values": 554
+      },
+      "Fuzzing/XSS/robot-friendly/XSS-Jhaddix.txt": {
+        "bytes": 19174,
+        "candidate_rows": 110,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "908fcdea02e4e88c1e94ca0990f325f3733c2683a7a618290ec8c6d12b10f08f",
+        "source_nonempty_lines": 110,
+        "unique_values": 107
+      },
+      "Fuzzing/XSS/robot-friendly/XSS-OFJAAAH.txt": {
+        "bytes": 203582,
+        "candidate_rows": 2973,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 1,
+        "sha256": "cbc7449e25062de9fcb7e55d44f125a172b9031471185de5c5eab443f9a9642d",
+        "source_nonempty_lines": 2974,
+        "unique_values": 1797
+      },
+      "Fuzzing/XSS/robot-friendly/XSS-RSNAKE.txt": {
+        "bytes": 4256,
+        "candidate_rows": 73,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "85294cbe4b575762e136c46aaab1bd310a46b21fd4c9a7cba45f9cf5f5e937a0",
+        "source_nonempty_lines": 73,
+        "unique_values": 73
+      },
+      "Fuzzing/XSS/robot-friendly/XSS-Somdev.txt": {
+        "bytes": 849,
+        "candidate_rows": 22,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "1a3f20c4e8ffc4e9ffb1454592579e1355873ac2430dcf7fccd7fa09a21c8c77",
+        "source_nonempty_lines": 22,
+        "unique_values": 22
+      },
+      "Fuzzing/XSS/robot-friendly/XSS-Vectors-Mario.txt": {
+        "bytes": 17726,
+        "candidate_rows": 137,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "c23310e02f6d686a8435282ae9b611c408a2a94324759c35489966c6cc6fe79e",
+        "source_nonempty_lines": 137,
+        "unique_values": 137
+      },
+      "Fuzzing/XSS/robot-friendly/XSS-payloadbox.txt": {
+        "bytes": 186248,
+        "candidate_rows": 2687,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 1,
+        "sha256": "c91b5041f84a0c659ddaae790cdb3e1d2f1eecb6255d2bd3294a1143dbf9b9c6",
+        "source_nonempty_lines": 2688,
+        "unique_values": 1535
+      },
+      "Fuzzing/XSS/robot-friendly/xss-without-parentheses-semi-colons-portswigger.txt": {
+        "bytes": 602,
+        "candidate_rows": 8,
+        "not_reported_after_app_projection": 0,
+        "over_runtime_target_bound": 0,
+        "sha256": "1d4066c05f3fc116d994ded18a162d50f3d64ada603a627ed9da6ffce500da40",
+        "source_nonempty_lines": 8,
+        "unique_values": 8
+      }
+    },
+    "template_groups_after_overlap_checks": {
+      "sqli": {
+        "groups_with_at_least_20_positives": 0,
+        "largest_provenance_file_group": 114,
+        "largest_template_group": 4,
+        "near_duplicate_rows_in_files_beyond_canonical_file": 0,
+        "provenance_file_groups": 19,
+        "provenance_file_groups_with_at_least_20_positives": 7,
+        "provenance_group_counts": {
+          "Fuzzing/Databases/SQLi/Generic-BlindSQLi.fuzzdb.txt": 29,
+          "Fuzzing/Databases/SQLi/Generic-SQLi.txt": 114,
+          "Fuzzing/Databases/SQLi/MSSQL.fuzzdb.txt": 6,
+          "Fuzzing/Databases/SQLi/MySQL-SQLi-Login-Bypass.fuzzdb.txt": 2,
+          "Fuzzing/Databases/SQLi/MySQL.fuzzdb.txt": 4,
+          "Fuzzing/Databases/SQLi/Oracle.fuzzdb.txt": 1,
+          "Fuzzing/Databases/SQLi/SQLi-Polyglots.txt": 2,
+          "Fuzzing/Databases/SQLi/quick-SQLi.txt": 11,
+          "Fuzzing/Databases/SQLi/sqli.auth.bypass.txt": 6,
+          "Fuzzing/Databases/SQLi/sqlmap-risk-classified/High-Risk-Payloads/boolean_blind.txt": 9,
+          "Fuzzing/Databases/SQLi/sqlmap-risk-classified/High-Risk-Payloads/error_based.txt": 23,
+          "Fuzzing/Databases/SQLi/sqlmap-risk-classified/High-Risk-Payloads/time_blind.txt": 18,
+          "Fuzzing/Databases/SQLi/sqlmap-risk-classified/Low-Risk-Payloads/boolean_blind.txt": 56,
+          "Fuzzing/Databases/SQLi/sqlmap-risk-classified/Low-Risk-Payloads/error_based.txt": 52,
+          "Fuzzing/Databases/SQLi/sqlmap-risk-classified/Low-Risk-Payloads/inline_query.txt": 8,
+          "Fuzzing/Databases/SQLi/sqlmap-risk-classified/Low-Risk-Payloads/stacked_queries.txt": 8,
+          "Fuzzing/Databases/SQLi/sqlmap-risk-classified/Low-Risk-Payloads/time_blind.txt": 21,
+          "Fuzzing/Databases/SQLi/sqlmap-risk-classified/Medium-Risk-Payloads/stacked_queries.txt": 7,
+          "Fuzzing/Databases/SQLi/sqlmap-risk-classified/Medium-Risk-Payloads/time_blind.txt": 27
+        },
+        "smallest_nonempty_group": 1,
+        "template_fingerprints_spanning_multiple_files": 0,
+        "template_groups": 388,
+        "unique_rows_after_exact_dedupe_and_cross_label_conflicts": 404
+      },
+      "xss": {
+        "groups_with_at_least_20_positives": 0,
+        "largest_provenance_file_group": 5782,
+        "largest_template_group": 13,
+        "near_duplicate_rows_in_files_beyond_canonical_file": 0,
+        "provenance_file_groups": 19,
+        "provenance_file_groups_with_at_least_20_positives": 10,
+        "provenance_group_counts": {
+          "Fuzzing/XSS/Polyglots/XSS-Polyglot-Ultimate-0xsobky.txt": 1,
+          "Fuzzing/XSS/Polyglots/XSS-Polyglots-Dmiessler.txt": 10,
+          "Fuzzing/XSS/Polyglots/XSS-Polyglots.txt": 2,
+          "Fuzzing/XSS/Polyglots/XSS-innerht-ml.txt": 45,
+          "Fuzzing/XSS/robot-friendly/XSS-BruteLogic.txt": 105,
+          "Fuzzing/XSS/robot-friendly/XSS-Bypass-Strings-BruteLogic.txt": 15,
+          "Fuzzing/XSS/robot-friendly/XSS-Cheat-Sheet-PortSwigger.txt": 5782,
+          "Fuzzing/XSS/robot-friendly/XSS-EnDe-evation.txt": 143,
+          "Fuzzing/XSS/robot-friendly/XSS-EnDe-h4k.txt": 161,
+          "Fuzzing/XSS/robot-friendly/XSS-EnDe-mario.txt": 27,
+          "Fuzzing/XSS/robot-friendly/XSS-EnDe-xssAttacks.txt": 9,
+          "Fuzzing/XSS/robot-friendly/XSS-Fuzzing.txt": 385,
+          "Fuzzing/XSS/robot-friendly/XSS-Jhaddix.txt": 91,
+          "Fuzzing/XSS/robot-friendly/XSS-OFJAAAH.txt": 802,
+          "Fuzzing/XSS/robot-friendly/XSS-RSNAKE.txt": 5,
+          "Fuzzing/XSS/robot-friendly/XSS-Somdev.txt": 17,
+          "Fuzzing/XSS/robot-friendly/XSS-Vectors-Mario.txt": 105,
+          "Fuzzing/XSS/robot-friendly/XSS-payloadbox.txt": 8,
+          "Fuzzing/XSS/robot-friendly/xss-without-parentheses-semi-colons-portswigger.txt": 5
+        },
+        "smallest_nonempty_group": 1,
+        "template_fingerprints_spanning_multiple_files": 0,
+        "template_groups": 7570,
+        "unique_rows_after_exact_dedupe_and_cross_label_conflicts": 7718
+      }
+    },
+    "xss_readme_url": "https://github.com/danielmiessler/SecLists/blob/1a89b46c204032247592a1626e29f841cb0fe2a5/Fuzzing/XSS/robot-friendly/README.md"
+  },
+  "training_performed": false
+}

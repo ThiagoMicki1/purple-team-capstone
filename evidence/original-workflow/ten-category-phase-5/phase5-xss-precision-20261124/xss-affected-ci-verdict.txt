@@ -1,0 +1,5 @@
+status=PASS
+workflow_commit_pin=NOT_APPLICABLE_LOCAL_DIRTY_WORKTREE
+revision=local fixture SHA-256
+passed=True
+proxy_blocking=False

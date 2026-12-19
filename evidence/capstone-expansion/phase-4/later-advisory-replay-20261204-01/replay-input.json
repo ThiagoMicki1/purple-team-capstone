@@ -1,0 +1,18 @@
+{
+  "schema_version": "capstone-sbom-redacted-advisory-replay/v1",
+  "advisory_id": "CAPSTONE-SYNTHETIC-20261204-01",
+  "severity": "High",
+  "component": {
+    "name": "busybox",
+    "version": "1.37.0-r32",
+    "type": "apk",
+    "purl": "pkg:apk/alpine/busybox@1.37.0-r32?arch=x86_64&distro=alpine-3.24.4"
+  },
+  "fix_versions": [
+    "1.38.0-r9"
+  ],
+  "reason": "Synthetic later-advisory replay for monitor lifecycle testing. This is not a real advisory or scanner detection.",
+  "source_reference": "local://capstone-expansion/synthetic-advisory/CAPSTONE-SYNTHETIC-20261204-01",
+  "advisory_published_at_utc": "2026-12-04T18:55:49.0856167Z",
+  "replay_label": "synthetic future observation, explicitly not a real finding"
+}

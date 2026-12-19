@@ -1,0 +1,39 @@
+{
+  "checks": {
+    "all_qualifying_groups_recomputed": true,
+    "freeze_precedes_score_and_hashes_match": true,
+    "frozen_router_models_threshold_and_profile_match": true,
+    "independent_phase5_gate_not_misclaimed": true,
+    "manifest_has_120_positives_100_benign": true,
+    "original_holdouts_and_private_splits_stayed_sealed": true,
+    "scoring_was_offline_and_outputs_redacted": true,
+    "staging_profile_passed_before_freeze": true,
+    "tp_fn_fp_tn_recomputed": true
+  },
+  "raw_values_emitted": false,
+  "recomputed_confusion_counts": {
+    "fn": 0,
+    "fp": 19,
+    "tn": 81,
+    "tp": 120
+  },
+  "recomputed_positive_groups": {
+    "boolean_blind": {
+      "count": 30,
+      "detections": 30
+    },
+    "error_based": {
+      "count": 30,
+      "detections": 30
+    },
+    "inline_query": {
+      "count": 30,
+      "detections": 30
+    },
+    "union_query": {
+      "count": 30,
+      "detections": 30
+    }
+  },
+  "status": "PASS"
+}

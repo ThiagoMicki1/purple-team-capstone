@@ -1,0 +1,10 @@
+{
+  "check": "synthetic_defensive_regression",
+  "expected": "a failing defensive regression blocks and the temporary image is removed",
+  "result": "passed",
+  "exit_code": 1,
+  "report_result": "failed",
+  "test_result": "failed",
+  "image_removed": true,
+  "synthetic_test_name_redacted": true
+}

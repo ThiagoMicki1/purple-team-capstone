@@ -1,0 +1,11 @@
+{
+  "check": "approved local staging attempt",
+  "expected": "app becomes healthy, defensive test passes, and both are recorded before rollback",
+  "observed": "stage command exited 1 with isolated staging service did not become healthy; the stage function invoked compose down and returned no staging record",
+  "command": "python -B ci/secure_release.py stage --record candidate-release-3/release-record.json --approval promotion-approval.json --output staging",
+  "diagnosis": "Compose up --wait included the defensive one-shot service; it exited successfully before the app was marked healthy. The app health check and defensive test both pass when run separately.",
+  "service_state_evidence": "stage-wait-reproduction.json",
+  "next_action": "wait only for app and run defensive separately; obtain owner approval for the new release before staging",
+  "resolution_evidence": "stage-orchestration-diagnostic.json",
+  "result": "orchestration failure resolved; new candidate remains pending owner approval"
+}

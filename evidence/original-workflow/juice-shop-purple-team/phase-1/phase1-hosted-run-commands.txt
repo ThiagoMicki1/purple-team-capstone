@@ -1,0 +1,23 @@
+﻿Hosted Phase 1 commands — 2026-11-19 UTC
+
+Repository and workflow safety
+- git -C "C:\Users\Thiago Micki\School\Juice Shop Purple Team" rev-parse --show-toplevel
+- git -C "C:\Users\Thiago Micki\School\Juice Shop Purple Team" remote get-url origin
+- gh api repos/ThiagoMicki1/juice-shop-purple-team/actions/permissions
+- gh api repos/ThiagoMicki1/juice-shop-purple-team/actions/workflows --paginate
+- gh pr view 1 --repo ThiagoMicki1/juice-shop-purple-team --json state,isDraft,headRefOid,url
+
+Hosted run inspection
+- gh run view 44432838637 --repo ThiagoMicki1/juice-shop-purple-team --json status,conclusion,event,headSha,url,workflowName
+- gh run view 44432838732 --repo ThiagoMicki1/juice-shop-purple-team --json status,conclusion,event,headSha,url,workflowName
+- gh run view 44434202040 --repo ThiagoMicki1/juice-shop-purple-team --json status,conclusion,event,headSha,url,workflowName,jobs
+- gh run view 44434202105 --repo ThiagoMicki1/juice-shop-purple-team --json status,conclusion,event,headSha,url,workflowName
+- gh run download 44432838637 --repo ThiagoMicki1/juice-shop-purple-team --dir evidence/original-workflow/juice-shop-purple-team/phase-1/hosted/push/juice-shop-ci
+- gh run download 44432838732 --repo ThiagoMicki1/juice-shop-purple-team --dir evidence/original-workflow/juice-shop-purple-team/phase-1/hosted/push/generic-onboarding
+- gh run download 44434202040 --repo ThiagoMicki1/juice-shop-purple-team --dir evidence/original-workflow/juice-shop-purple-team/phase-1/hosted/pull-request/juice-shop-ci
+- gh run download 44434202105 --repo ThiagoMicki1/juice-shop-purple-team --dir evidence/original-workflow/juice-shop-purple-team/phase-1/hosted/pull-request/generic-onboarding
+
+Evidence validation
+- Parsed all four downloaded JSON reports and checked the run conclusion, event, checkout SHA, expected image ID, running image ID, isolated proxy HTTP status, image verification, pass state, and teardown.
+- App-specific reports also checked dependency setup, JS-LOGIN-SQLI-001, JS-SEARCH-XSS-001, and blocking_enabled=false.
+- The validation summary is phase1-hosted-runs.json; every record has verified=true.

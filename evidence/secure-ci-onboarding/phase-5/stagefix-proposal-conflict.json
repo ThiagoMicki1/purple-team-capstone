@@ -1,0 +1,10 @@
+{
+  "check": "updated-template proposal on a fresh clone",
+  "command": "python -B scripts/secure_ci_onboard.py discover --repo secure-ci-approved-express-stagefix-1 --output phase-5/reinstall-stagefix-proposal",
+  "expected": "the proposal is installable for the intended disposable Express fixture",
+  "observed": "the proposal was not installable and reported six managed-file conflicts",
+  "diagnosis": "the extra clone's origin points to the prior clean checkout, changing the repository identity used for the proposal and conflicting with the fixture's embedded identity",
+  "evidence": "reinstall-stagefix-proposal/proposal.json",
+  "next_action": "preserve the existing fixture identity, apply the one-line runner fix there, and generate the next release from a clean checkout",
+  "result": "resolved by selecting the original disposable fixture"
+}

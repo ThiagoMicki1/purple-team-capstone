@@ -1,0 +1,33 @@
+{
+  "algorithm": "separate char ngram TF-IDF context/value + binary value-presence feature; LogisticRegression",
+  "app_id_route_parameter_features": false,
+  "artifact_sha256": {
+    "context-vectorizer.joblib": "074858174df654c37f96491a565efbc345ed896d687af0744a7444b3e1f21c73",
+    "model.joblib": "a4b7e8714132d4d1619b16b82def8a36dc1fa114f7477474c62db81e889ca08e",
+    "value-vectorizer.joblib": "3cf21c1fe3c42eb949b6c5725d112a0c6f4465ca2ca5517e6517f67294741c6d"
+  },
+  "calibration_rows": 8459,
+  "caps": {
+    "app_value_utf16_code_units": 200,
+    "body_utf8": 8192,
+    "method_utf8": 32,
+    "value_utf8": 2048
+  },
+  "development_calibration_row_manifest_sha256": "ef58dd2400541a8a1251e1d349b0b47aae0684daa1cde9a9d377d077400e697b",
+  "features": {
+    "context": "method and body only; path/app/route/parameter excluded",
+    "missing": "no score; counted as negative within claimed profile",
+    "value": "one nonempty decoded user value"
+  },
+  "final_evaluation_performed": false,
+  "model_version": "pt-sqli-context-value-dev-ae4486d4a3c8",
+  "preprocessing": "UTF-16 truncate value to 200 units then UTF-8 cap at 2048; context method/body UTF-8 caps; no app/route/parameter IDs",
+  "schema": "purple-sqli-context-value/v1",
+  "threshold": 0.21497360907139404,
+  "threshold_selection": "development fit; calibration only, maximize recall under 1% FPR and qualifying-group recall >=80%",
+  "training_data": {
+    "mendeley_rows": 34125,
+    "synthetic_benign_rows": 200
+  },
+  "training_rows": 34325
+}

@@ -1,0 +1,32 @@
+{
+  "health": "healthy",
+  "http": {
+    "actual": {
+      "catalog": {
+        "media_type": "application/json",
+        "response_sha256": "2fd352b49fb7e98008981cad62618de941e54ba9958a2ecd5977f6bc13becd9e",
+        "status": 200
+      },
+      "search": {
+        "media_type": "application/json",
+        "response_sha256": "d7aa00dc54e132620658bf145f417b490e592abf6ddd36a6ba980bc4c98b0870",
+        "status": 200
+      },
+      "storefront": {
+        "media_type": "text/html",
+        "response_sha256": "1c40061dcfd594d53e03ed3d26c3d79c259cd351d0a02d0cdfd25d65aabb78d6",
+        "status": 200
+      }
+    },
+    "expected_statuses": [
+      200,
+      200,
+      200
+    ],
+    "stage": "model-decision"
+  },
+  "incidents_persisted": true,
+  "model_events_after": 4,
+  "model_events_before": 2,
+  "model_scoring_resumed": true
+}

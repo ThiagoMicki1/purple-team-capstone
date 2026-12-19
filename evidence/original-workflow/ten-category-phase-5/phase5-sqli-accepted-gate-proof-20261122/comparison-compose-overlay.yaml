@@ -1,0 +1,14 @@
+services:
+  detector:
+    volumes:
+      - ../evidence/original-workflow/ten-category-phase-5/phase5-sqli-superviz26-ids-staging-20261121/ids_compare.py:/protection/ids.py:ro
+      - ../evidence/original-workflow/ten-category-phase-5/phase5-sqli-ids-staging-20261121/ids_base.py:/staging/ids_base.py:ro
+      - ../evidence/original-workflow/ten-category-phase-5/phase5-sqli-superviz26-ids-staging-20261121/candidate-package-v1:/sqli-candidate:ro
+      - ../evidence/original-workflow/ten-category-phase-5/phase5-sqli-superviz26-ids-staging-20261121/score_offline_fixture.py:/staging/score_offline_fixture.py:ro
+      - ../evidence/original-workflow/ten-category-phase-5/phase5-sqli-superviz26-ids-staging-20261121/verify_candidate_incident.py:/staging/verify_candidate_incident.py:ro
+    environment:
+      PURPLE_TEAM_IDS_VERIFY_HANDOFF: "true"
+  checks:
+    command: ["python", "-B", "/checks/phase5_sqli_search_regression.py"]
+    volumes:
+      - ../evidence/original-workflow/ten-category-phase-5/phase5-sqli-superviz26-ids-staging-20261121/phase5_sqli_search_regression.py:/checks/phase5_sqli_search_regression.py:ro

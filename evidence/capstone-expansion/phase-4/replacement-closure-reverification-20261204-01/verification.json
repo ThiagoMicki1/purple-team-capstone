@@ -1,0 +1,36 @@
+{
+  "schema_version": "capstone-real-closure-reverification/v1",
+  "status": "passed",
+  "finding_id": "DEP-c06e147b6f64f7b72639",
+  "advisory_id": "CVE-2025-60876",
+  "original_closure_state": "closed",
+  "idempotent_result": "already_closed",
+  "replacement_release_digest": "77c9fa96769d87f8279a61e9d723a48be641c5eaa12eebd84d65778dcfaf0269",
+  "replacement_manifest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+  "pt_bac_001_retest_path": "phase-4/express-node22-scratch-proposal/staging-20261204-02/post-stage-retest.json",
+  "retest_sha256": "4eb8f60ae143980a16fecfa9ddea7a23f54921e54acd8f2045aaea1e1bb2f930",
+  "scan_path": "fresh-grype-scan.json",
+  "scan_id": "4d8f75915c0b4a8d9d200cbcca32fea8",
+  "scanner": {
+    "expected_version": "0.121.3",
+    "name": "Grype",
+    "version": "0.121.3"
+  },
+  "advisory_database": {
+    "age_hours": 15.266,
+    "built_at_utc": "2026-12-04T01:21:49-05:00",
+    "schema": 6,
+    "valid": true,
+    "version": "v6.1.10"
+  },
+  "match_count": 0,
+  "real_state_path": "phase-4/express-20261204-01/real-grype-state-rebuilt-20261204.json",
+  "real_state_sha256_before": "cdf1d8de497e5f674f3467495eb2d52a205141c4623eca3d45e265d598c49f2e",
+  "real_state_sha256_after": "cdf1d8de497e5f674f3467495eb2d52a205141c4623eca3d45e265d598c49f2e",
+  "real_state_unchanged": true,
+  "synthetic_replay_state_unchanged": true,
+  "started_at_utc": "2026-12-04T21:37:45.5582375+00:00",
+  "finished_at_utc": "2026-12-04T21:37:56.6035404+00:00",
+  "process_wall_seconds": 11.045,
+  "passed": true
+}

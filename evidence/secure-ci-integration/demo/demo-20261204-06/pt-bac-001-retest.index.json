@@ -1,0 +1,13 @@
+{
+  "schema_version": "secure-ci-finding-retest-index/v1",
+  "report": "pt-bac-001-retest.json",
+  "report_sha256": "d4d7404b08985d2811d784abcfd1066837817f3ef5c4576997412ff678399faa",
+  "release_record": "release-record.json",
+  "release_record_sha256": "0fec455d64d70d8a99dcc694ba4ef764ca37d4045183e3d6ac913251d0da2e6a",
+  "staging_record": "staging/staging-record.json",
+  "staging_record_sha256": "3f1f191fa775ac409dedf0d8d5defb71094462e643f7274677bd53b2493a65ea",
+  "promotion_approval": "promotion-approval.json",
+  "promotion_approval_sha256": "10ff993bc8aa194ab34c783b49a7891848c49842af260eaac12f135665d88739",
+  "test_script": "pt-bac-001-retest.mjs",
+  "test_script_sha256": "a2f8e9c7bbadcec443e141ba0fae72242367a71edf9daca52b0de6b9feb95abe"
+}

@@ -1,0 +1,21 @@
+test_detector_image_includes_eager_ids_dependencies (test_ddos_flow.DdosFlowTests.test_detector_image_includes_eager_ids_dependencies) ... ok
+test_existing_ids_modes_do_not_require_the_ddos_runtime_module (test_ddos_flow.DdosFlowTests.test_existing_ids_modes_do_not_require_the_ddos_runtime_module) ... ok
+test_gate_activation_requires_agreed_config_hashes (test_ddos_flow.DdosFlowTests.test_gate_activation_requires_agreed_config_hashes) ... ok
+test_gate_is_exact_scope_fail_open_stale_safe_and_expires (test_ddos_flow.DdosFlowTests.test_gate_is_exact_scope_fail_open_stale_safe_and_expires) ... ok
+test_generator_keeps_episode_groups_disjoint_and_labels_predeclared_windows (test_ddos_flow.DdosFlowTests.test_generator_keeps_episode_groups_disjoint_and_labels_predeclared_windows) ... ok
+test_loader_rejects_wrong_schedule_and_cutoff_respects_validation_budget (test_ddos_flow.DdosFlowTests.test_loader_rejects_wrong_schedule_and_cutoff_respects_validation_budget) ... ok
+test_missing_or_mismatched_config_hash_forwards_target_request (test_ddos_flow.DdosFlowTests.test_missing_or_mismatched_config_hash_forwards_target_request) ... ok
+test_projection_is_allowlisted_bounded_and_ordered (test_ddos_flow.DdosFlowTests.test_projection_is_allowlisted_bounded_and_ordered) ... ok
+{"event":"detector_alert","app_id":"capstone-ddos-recorder","environment":"isolated-ddos-lab","service_id":"capstone-ddos-recorder","route":"/ddos-recorder/targeted","finding_id":"PT-DDOS-FLOW-001","categories":["ddos_flow"],"source":"frozen_ddos_flow_model","signal_profile":"ddos_flow_summary","model_version":"frozen-test-model","model_sha256":"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb","config_sha256":"cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc","score":0.99,"threshold":0.8,"disposition":"monitor_only","enforcement_outcome":"forwarded","decision":"alert","window_id":"11111111111111111111111111111111","timestamp":"2026-12-05T06:13:40.154999+00:00","feature_digest":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","raw_summary_serialized":false,"incident_action":"incident_created"}
+{"event":"detector_alert","app_id":"capstone-ddos-recorder","environment":"isolated-ddos-lab","service_id":"capstone-ddos-recorder","route":"/ddos-recorder/targeted","finding_id":"PT-DDOS-FLOW-001","categories":["ddos_flow"],"source":"frozen_ddos_flow_model","signal_profile":"ddos_flow_summary","model_version":"frozen-test-model","model_sha256":"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb","config_sha256":"cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc","score":0.99,"threshold":0.8,"disposition":"monitor_only","enforcement_outcome":"forwarded","decision":"alert","window_id":"11111111111111111111111111111111","timestamp":"2026-12-05T06:13:40.154999+00:00","feature_digest":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","raw_summary_serialized":false,"incident_action":"duplicate_suppressed"}
+test_real_ids_handler_records_redacted_alert_and_suppresses_duplicate (test_ddos_flow.DdosFlowTests.test_real_ids_handler_records_redacted_alert_and_suppresses_duplicate) ... ok
+test_signed_flow_summary_rejects_forged_stale_and_wrong_scope (test_ddos_flow.DdosFlowTests.test_signed_flow_summary_rejects_forged_stale_and_wrong_scope) ... ok
+test_zero_alert_wilson_bound_does_not_claim_zero_population_risk (test_ddos_flow.DdosFlowTests.test_zero_alert_wilson_bound_does_not_claim_zero_population_risk) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 2.219s
+
+OK
+
+[py_compile]
+[py_compile] PASS

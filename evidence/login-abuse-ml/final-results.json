@@ -1,0 +1,579 @@
+{
+  "acceptance": {
+    "false_alert_rate_at_most_1_percent": true,
+    "group_support_pass": true,
+    "recall_at_least_70_percent": false,
+    "training_converged": true,
+    "warm_p95_at_most_20_ms": true
+  },
+  "claim": "Controlled synthetic login-abuse scenario benchmark only; no production accuracy claim",
+  "controlled_lab_evidence": true,
+  "dataset": {
+    "development_scenario_counts": {
+      "train": {
+        "benign_failures": 103,
+        "benign_rapid_failure_burst": 15,
+        "ordinary_success": 827,
+        "takeover_after_four_failures": 84,
+        "takeover_after_six_failures": 288,
+        "typo_retries": 307,
+        "valid_credential_takeover": 46
+      },
+      "validation": {
+        "benign_failures": 27,
+        "benign_rapid_failure_burst": 1,
+        "ordinary_success": 176,
+        "takeover_after_four_failures": 15,
+        "takeover_after_six_failures": 72,
+        "typo_retries": 82,
+        "valid_credential_takeover": 9
+      }
+    },
+    "label": "predeclared account-takeover scenario onset",
+    "source_archive_sha256": null,
+    "synthetic_feature_values": true,
+    "test_seed_sha256": "601652443d7531a93acfb1b0b380d0355efa54da2a450c358bc875d2cfd19d63",
+    "test_sha256": "26bfe57e69918acc8e0f4fa11f781c5a8ef6003a80f654d410f0366620f7ddae",
+    "type": "synthetic",
+    "version": "synthetic-scenarios-v2-random-test-seed"
+  },
+  "empty_prior_history_rows": 348,
+  "fixed_rule": {
+    "confusion": {
+      "fn": 87,
+      "fp": 0,
+      "tn": 907,
+      "tp": 0
+    },
+    "false_alert_groups": 0,
+    "false_alert_rate_per_benign_group": 0.0,
+    "false_alert_rate_per_benign_window": 0.0,
+    "missed_positive_events": 87,
+    "positive_group_recall": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "support": {
+      "benign_events": 907,
+      "benign_groups": 261,
+      "positive_events": 87,
+      "positive_groups": 87,
+      "scored_events": 994
+    },
+    "time_to_first_alert_seconds": {
+      "detected_groups": 0,
+      "median": null,
+      "p95": null
+    },
+    "uncertainty": {
+      "false_alert_rate_95_ci": [
+        0.0,
+        0.0
+      ],
+      "method": "account-group bootstrap",
+      "recall_95_ci": [
+        0.0,
+        0.0
+      ],
+      "replicates": 1000
+    }
+  },
+  "frozen": {
+    "baseline": {
+      "failed_attempts": 10,
+      "fires_on": "request arrival after 10 prior failures",
+      "name": "PT-LOGIN-RATE-001 fixed rate limit",
+      "window_seconds": 300
+    },
+    "config_sha256": "dc059c97045349b14dde42b29f34760e9380331a82f7ba4f5f83c9f564eabd88",
+    "cutoff": 0.8574210422508087,
+    "frozen_utc": "2026-12-05T03:30:07.291492+00:00",
+    "model_sha256": "2ee49c27c5c4b20d05201cd999297749684da60846f11fada5635b08bd75eaf1"
+  },
+  "latency": {
+    "measured_events": 131,
+    "p50_ms": 0.2725,
+    "p95_ms": 0.3228,
+    "scope": "warm per-event feature projection plus predict_proba; validation stream",
+    "target_ms": 20.0,
+    "warmup_events": 1000
+  },
+  "model": {
+    "confusion": {
+      "fn": 27,
+      "fp": 7,
+      "tn": 900,
+      "tp": 60
+    },
+    "false_alert_groups": 4,
+    "false_alert_rate_per_benign_group": 0.01532567049808429,
+    "false_alert_rate_per_benign_window": 0.007717750826901874,
+    "missed_positive_events": 27,
+    "positive_group_recall": 0.6896551724137931,
+    "precision": 0.8955223880597015,
+    "recall": 0.6896551724137931,
+    "support": {
+      "benign_events": 907,
+      "benign_groups": 261,
+      "positive_events": 87,
+      "positive_groups": 87,
+      "scored_events": 994
+    },
+    "time_to_first_alert_seconds": {
+      "detected_groups": 60,
+      "median": 0.0,
+      "p95": 0.0
+    },
+    "uncertainty": {
+      "false_alert_rate_95_ci": [
+        0.002317097074859957,
+        0.013453728857711702
+      ],
+      "method": "account-group bootstrap",
+      "recall_95_ci": [
+        0.5913856304985338,
+        0.7835197985004686
+      ],
+      "replicates": 1000
+    }
+  },
+  "model_size_bytes": 921,
+  "no_score_rows": 0,
+  "observed_label_prevalence": 0.0875251509054326,
+  "paired_disagreements": {
+    "both_alert": 0,
+    "model_only": 67,
+    "neither": 927,
+    "rule_only": 0
+  },
+  "per_scenario": {
+    "benign_failures": {
+      "events": 103,
+      "fixed_rule": {
+        "confusion": {
+          "fn": 0,
+          "fp": 0,
+          "tn": 103,
+          "tp": 0
+        },
+        "false_alert_groups": 0,
+        "false_alert_rate_per_benign_group": 0.0,
+        "false_alert_rate_per_benign_window": 0.0,
+        "missed_positive_events": 0,
+        "positive_group_recall": null,
+        "precision": 0.0,
+        "recall": 0.0,
+        "support": {
+          "benign_events": 103,
+          "benign_groups": 24,
+          "positive_events": 0,
+          "positive_groups": 0,
+          "scored_events": 103
+        },
+        "time_to_first_alert_seconds": {
+          "detected_groups": 0,
+          "median": null,
+          "p95": null
+        },
+        "uncertainty": null
+      },
+      "groups": 24,
+      "model": {
+        "confusion": {
+          "fn": 0,
+          "fp": 0,
+          "tn": 103,
+          "tp": 0
+        },
+        "false_alert_groups": 0,
+        "false_alert_rate_per_benign_group": 0.0,
+        "false_alert_rate_per_benign_window": 0.0,
+        "missed_positive_events": 0,
+        "positive_group_recall": null,
+        "precision": 0.0,
+        "recall": 0.0,
+        "support": {
+          "benign_events": 103,
+          "benign_groups": 24,
+          "positive_events": 0,
+          "positive_groups": 0,
+          "scored_events": 103
+        },
+        "time_to_first_alert_seconds": {
+          "detected_groups": 0,
+          "median": null,
+          "p95": null
+        },
+        "uncertainty": null
+      }
+    },
+    "benign_rapid_failure_burst": {
+      "events": 28,
+      "fixed_rule": {
+        "confusion": {
+          "fn": 0,
+          "fp": 0,
+          "tn": 28,
+          "tp": 0
+        },
+        "false_alert_groups": 0,
+        "false_alert_rate_per_benign_group": 0.0,
+        "false_alert_rate_per_benign_window": 0.0,
+        "missed_positive_events": 0,
+        "positive_group_recall": null,
+        "precision": 0.0,
+        "recall": 0.0,
+        "support": {
+          "benign_events": 28,
+          "benign_groups": 4,
+          "positive_events": 0,
+          "positive_groups": 0,
+          "scored_events": 28
+        },
+        "time_to_first_alert_seconds": {
+          "detected_groups": 0,
+          "median": null,
+          "p95": null
+        },
+        "uncertainty": null
+      },
+      "groups": 4,
+      "model": {
+        "confusion": {
+          "fn": 0,
+          "fp": 4,
+          "tn": 24,
+          "tp": 0
+        },
+        "false_alert_groups": 4,
+        "false_alert_rate_per_benign_group": 1.0,
+        "false_alert_rate_per_benign_window": 0.14285714285714285,
+        "missed_positive_events": 0,
+        "positive_group_recall": null,
+        "precision": 0.0,
+        "recall": 0.0,
+        "support": {
+          "benign_events": 28,
+          "benign_groups": 4,
+          "positive_events": 0,
+          "positive_groups": 0,
+          "scored_events": 28
+        },
+        "time_to_first_alert_seconds": {
+          "detected_groups": 0,
+          "median": null,
+          "p95": null
+        },
+        "uncertainty": null
+      }
+    },
+    "ordinary_success": {
+      "events": 175,
+      "fixed_rule": {
+        "confusion": {
+          "fn": 0,
+          "fp": 0,
+          "tn": 175,
+          "tp": 0
+        },
+        "false_alert_groups": 0,
+        "false_alert_rate_per_benign_group": 0.0,
+        "false_alert_rate_per_benign_window": 0.0,
+        "missed_positive_events": 0,
+        "positive_group_recall": null,
+        "precision": 0.0,
+        "recall": 0.0,
+        "support": {
+          "benign_events": 175,
+          "benign_groups": 175,
+          "positive_events": 0,
+          "positive_groups": 0,
+          "scored_events": 175
+        },
+        "time_to_first_alert_seconds": {
+          "detected_groups": 0,
+          "median": null,
+          "p95": null
+        },
+        "uncertainty": null
+      },
+      "groups": 175,
+      "model": {
+        "confusion": {
+          "fn": 0,
+          "fp": 0,
+          "tn": 175,
+          "tp": 0
+        },
+        "false_alert_groups": 0,
+        "false_alert_rate_per_benign_group": 0.0,
+        "false_alert_rate_per_benign_window": 0.0,
+        "missed_positive_events": 0,
+        "positive_group_recall": null,
+        "precision": 0.0,
+        "recall": 0.0,
+        "support": {
+          "benign_events": 175,
+          "benign_groups": 175,
+          "positive_events": 0,
+          "positive_groups": 0,
+          "scored_events": 175
+        },
+        "time_to_first_alert_seconds": {
+          "detected_groups": 0,
+          "median": null,
+          "p95": null
+        },
+        "uncertainty": null
+      }
+    },
+    "takeover_after_four_failures": {
+      "events": 85,
+      "fixed_rule": {
+        "confusion": {
+          "fn": 17,
+          "fp": 0,
+          "tn": 68,
+          "tp": 0
+        },
+        "false_alert_groups": 0,
+        "false_alert_rate_per_benign_group": null,
+        "false_alert_rate_per_benign_window": 0.0,
+        "missed_positive_events": 17,
+        "positive_group_recall": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "support": {
+          "benign_events": 68,
+          "benign_groups": 0,
+          "positive_events": 17,
+          "positive_groups": 17,
+          "scored_events": 85
+        },
+        "time_to_first_alert_seconds": {
+          "detected_groups": 0,
+          "median": null,
+          "p95": null
+        },
+        "uncertainty": null
+      },
+      "groups": 17,
+      "model": {
+        "confusion": {
+          "fn": 17,
+          "fp": 0,
+          "tn": 68,
+          "tp": 0
+        },
+        "false_alert_groups": 0,
+        "false_alert_rate_per_benign_group": null,
+        "false_alert_rate_per_benign_window": 0.0,
+        "missed_positive_events": 17,
+        "positive_group_recall": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "support": {
+          "benign_events": 68,
+          "benign_groups": 0,
+          "positive_events": 17,
+          "positive_groups": 17,
+          "scored_events": 85
+        },
+        "time_to_first_alert_seconds": {
+          "detected_groups": 0,
+          "median": null,
+          "p95": null
+        },
+        "uncertainty": null
+      }
+    },
+    "takeover_after_six_failures": {
+      "events": 420,
+      "fixed_rule": {
+        "confusion": {
+          "fn": 60,
+          "fp": 0,
+          "tn": 360,
+          "tp": 0
+        },
+        "false_alert_groups": 0,
+        "false_alert_rate_per_benign_group": null,
+        "false_alert_rate_per_benign_window": 0.0,
+        "missed_positive_events": 60,
+        "positive_group_recall": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "support": {
+          "benign_events": 360,
+          "benign_groups": 0,
+          "positive_events": 60,
+          "positive_groups": 60,
+          "scored_events": 420
+        },
+        "time_to_first_alert_seconds": {
+          "detected_groups": 0,
+          "median": null,
+          "p95": null
+        },
+        "uncertainty": null
+      },
+      "groups": 60,
+      "model": {
+        "confusion": {
+          "fn": 0,
+          "fp": 3,
+          "tn": 357,
+          "tp": 60
+        },
+        "false_alert_groups": 0,
+        "false_alert_rate_per_benign_group": null,
+        "false_alert_rate_per_benign_window": 0.008333333333333333,
+        "missed_positive_events": 0,
+        "positive_group_recall": 1.0,
+        "precision": 0.9523809523809523,
+        "recall": 1.0,
+        "support": {
+          "benign_events": 360,
+          "benign_groups": 0,
+          "positive_events": 60,
+          "positive_groups": 60,
+          "scored_events": 420
+        },
+        "time_to_first_alert_seconds": {
+          "detected_groups": 60,
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "uncertainty": null
+      }
+    },
+    "typo_retries": {
+      "events": 173,
+      "fixed_rule": {
+        "confusion": {
+          "fn": 0,
+          "fp": 0,
+          "tn": 173,
+          "tp": 0
+        },
+        "false_alert_groups": 0,
+        "false_alert_rate_per_benign_group": 0.0,
+        "false_alert_rate_per_benign_window": 0.0,
+        "missed_positive_events": 0,
+        "positive_group_recall": null,
+        "precision": 0.0,
+        "recall": 0.0,
+        "support": {
+          "benign_events": 173,
+          "benign_groups": 58,
+          "positive_events": 0,
+          "positive_groups": 0,
+          "scored_events": 173
+        },
+        "time_to_first_alert_seconds": {
+          "detected_groups": 0,
+          "median": null,
+          "p95": null
+        },
+        "uncertainty": null
+      },
+      "groups": 58,
+      "model": {
+        "confusion": {
+          "fn": 0,
+          "fp": 0,
+          "tn": 173,
+          "tp": 0
+        },
+        "false_alert_groups": 0,
+        "false_alert_rate_per_benign_group": 0.0,
+        "false_alert_rate_per_benign_window": 0.0,
+        "missed_positive_events": 0,
+        "positive_group_recall": null,
+        "precision": 0.0,
+        "recall": 0.0,
+        "support": {
+          "benign_events": 173,
+          "benign_groups": 58,
+          "positive_events": 0,
+          "positive_groups": 0,
+          "scored_events": 173
+        },
+        "time_to_first_alert_seconds": {
+          "detected_groups": 0,
+          "median": null,
+          "p95": null
+        },
+        "uncertainty": null
+      }
+    },
+    "valid_credential_takeover": {
+      "events": 10,
+      "fixed_rule": {
+        "confusion": {
+          "fn": 10,
+          "fp": 0,
+          "tn": 0,
+          "tp": 0
+        },
+        "false_alert_groups": 0,
+        "false_alert_rate_per_benign_group": null,
+        "false_alert_rate_per_benign_window": null,
+        "missed_positive_events": 10,
+        "positive_group_recall": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "support": {
+          "benign_events": 0,
+          "benign_groups": 0,
+          "positive_events": 10,
+          "positive_groups": 10,
+          "scored_events": 10
+        },
+        "time_to_first_alert_seconds": {
+          "detected_groups": 0,
+          "median": null,
+          "p95": null
+        },
+        "uncertainty": null
+      },
+      "groups": 10,
+      "model": {
+        "confusion": {
+          "fn": 10,
+          "fp": 0,
+          "tn": 0,
+          "tp": 0
+        },
+        "false_alert_groups": 0,
+        "false_alert_rate_per_benign_group": null,
+        "false_alert_rate_per_benign_window": null,
+        "missed_positive_events": 10,
+        "positive_group_recall": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "support": {
+          "benign_events": 0,
+          "benign_groups": 0,
+          "positive_events": 10,
+          "positive_groups": 10,
+          "scored_events": 10
+        },
+        "time_to_first_alert_seconds": {
+          "detected_groups": 0,
+          "median": null,
+          "p95": null
+        },
+        "uncertainty": null
+      }
+    }
+  },
+  "scored_utc": "2026-12-05T03:30:19.542659+00:00",
+  "status": "fail_predeclared_pilot_targets",
+  "support": {
+    "benign_events": 907,
+    "benign_groups": 261,
+    "positive_events": 87,
+    "positive_groups": 87,
+    "scored_events": 994
+  }
+}

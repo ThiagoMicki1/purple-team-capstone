@@ -1,0 +1,24 @@
+{
+  "advisory_id": "CAPSTONE-SYNTHETIC-DJANGO-COMPARISON-PT-BAC-001",
+  "closed_at_utc": "2026-12-04T22:35:40.402250+00:00",
+  "finding_id": "CAPSTONE-SYNTHETIC-DJANGO-COMPARISON-PT-BAC-001",
+  "pt_bac_001_retest": {
+    "finding_id": "PT-BAC-001",
+    "image_manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+    "passed": true,
+    "project": "capstone-django-integrated-passing-retest-20261204-01",
+    "results": {
+      "alice_other": 403,
+      "alice_own": 200,
+      "bob_other": 403,
+      "bob_own": 200
+    }
+  },
+  "replacement_deployment_id": "8fa4f67b5bae11a1b216d129795ad7072e65559767e1e5fbae63a6ef905b8288",
+  "replacement_image_manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "replacement_release_digest": "f9968399fa4f14f157b3d076648932076d0348bc7d6cf012e9c5ca661141e4b9",
+  "replacement_scan_id": "021f13ab526d4c3094ab4bd7a2ce7ec6",
+  "result": "closed",
+  "retest_sha256": "3cc80f08de126e7f742756774c4f95ab35ce39879682c6ec05f5ee4138a7141f",
+  "schema_version": "capstone-sbom-closure/v1"
+}

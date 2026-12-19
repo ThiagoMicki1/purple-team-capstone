@@ -1,0 +1,49 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Detector.JuiceShop.Dockerfile
+#1 transferring dockerfile: 3.28kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/purple-team/offline-ids:v1-17914f353edfc958
+#2 DONE 0.0s
+
+#3 [internal] load build context
+#3 transferring context: 1.99kB 0.0s done
+#3 DONE 0.0s
+
+#4 [1/8] FROM docker.io/purple-team/offline-ids:v1-17914f353edfc958@sha256:444d5a13e9713bb8885cd6933d6b8c8e03ec23154bcb7da201999d5798093b29
+#4 resolve docker.io/purple-team/offline-ids:v1-17914f353edfc958@sha256:444d5a13e9713bb8885cd6933d6b8c8e03ec23154bcb7da201999d5798093b29 0.0s done
+#4 DONE 0.0s
+
+#5 [5/8] COPY evidence/original-workflow/ten-category-phase-5/phase5-sqli-accepted-gate-proof-20261122/candidate-package-v1/model.joblib /bundle-b/model.joblib
+#5 CACHED
+
+#6 [3/8] COPY evidence/original-workflow/ten-category-phase-5/phase5-sqli-controlled-benchmark-20261122/step2-profile-router-freeze-v2.json evidence/original-workflow/ten-category-phase-5/phase5-sqli-controlled-benchmark-20261122/freeze_profile_router_v2.py /router/
+#6 CACHED
+
+#7 [4/8] COPY evidence/original-workflow/ten-category-phase-5/phase5-sqli-accepted-gate-proof-20261122/candidate-package-v1/contract.json /bundle-b/contract.json
+#7 CACHED
+
+#8 [6/8] COPY evidence/original-workflow/ten-category-phase-5/phase5-sqli-accepted-gate-proof-20261122/candidate-package-v1/vectorizer.joblib /bundle-b/vectorizer.joblib
+#8 CACHED
+
+#9 [2/8] COPY lab/protection/ids.py lab/protection/sqli_router_runtime.py lab/protection/xss_candidate_runtime.py lab/protection/juice_shop_onboarding_check.py /protection/
+#9 CACHED
+
+#10 [7/8] COPY evidence/original-workflow/ten-category-phase-5/phase5-xss-precision-20261124/artifacts/dedicated_decoded_c1-model.joblib /xss-candidate/model.joblib
+#10 CACHED
+
+#11 [8/8] COPY evidence/original-workflow/ten-category-phase-5/phase5-xss-precision-20261124/artifacts/dedicated_decoded_c1-vectorizer.joblib /xss-candidate/vectorizer.joblib
+#11 CACHED
+
+#12 exporting to image
+#12 exporting layers done
+#12 exporting manifest sha256:4324c31d9ab77c69c0f94b805b051b76b22ac3169d41591d32ef2539ccc3a659 done
+#12 exporting config sha256:3d2ab2dc73b38adb311c45d0dc841cec9e3a4f3b71833acc78414483ff803ebb done
+#12 exporting attestation manifest sha256:bc3c9a01cbca13af0c4fa8b9c3bbfe8c39bb693456eb4643c23509ed438bad8e 0.0s done
+#12 exporting manifest list sha256:38c7d6bcc1c97bef6314ed01c54fcc7c53017c0e62144aa9378db198503b9595 0.0s done
+#12 naming to docker.io/purple-team/offline-ids:juice-shop-sqli-xss-v1-20261124 done
+#12 unpacking to docker.io/purple-team/offline-ids:juice-shop-sqli-xss-v1-20261124 done
+#12 DONE 0.1s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/wquyyw7mdyz8i3kl3rn77p6sc

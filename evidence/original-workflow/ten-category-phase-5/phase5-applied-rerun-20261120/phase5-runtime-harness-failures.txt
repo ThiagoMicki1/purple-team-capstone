@@ -1,0 +1,7 @@
+Phase 5 runtime harness diagnosis
+
+Attempt 1: docker compose config failed before starting containers because compose.phase4.yaml adds a checks service whose image is supplied by the existing lab/compose.checks.yaml overlay. The runner had omitted that overlay. No container was started. The runner was corrected to reuse lab/compose.checks.yaml, and config validation passed.
+
+Attempt 2: the isolated app and detector containers started, but the probe exited before running any request because the production Juice Shop image does not include the development-only socket.io-client package. The Compose project cleanup check reported zero containers, networks, and volumes. The probe was corrected to use Node 22's built-in WebSocket with the existing Socket.IO event framing; no dependency or application source change was added.
+
+Final rerun: config validation, local app/detector startup, two HTTP search inputs, two socket inputs, four signed score-input records, raw-input redaction checks, monitor-only disposition, and cleanup all passed. See phase5-runtime-probe.log, phase5-runtime-detector.log, phase5-score-input-runtime-attestation.json, and phase5-runtime-cleanup-check.txt.

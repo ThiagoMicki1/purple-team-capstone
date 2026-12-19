@@ -1,0 +1,11 @@
+test_ambiguous_attack_ids_in_one_window_are_dropped (tests.test_portscan_flow_study.PortScanFlowStudyTests.test_ambiguous_attack_ids_in_one_window_are_dropped) ... ok
+test_cutoff_respects_benign_window_budget (tests.test_portscan_flow_study.PortScanFlowStudyTests.test_cutoff_respects_benign_window_budget) ... ok
+test_group_metrics_report_scan_episode_recall_and_benign_group_alerts (tests.test_portscan_flow_study.PortScanFlowStudyTests.test_group_metrics_report_scan_episode_recall_and_benign_group_alerts) ... ok
+test_group_split_is_deterministic_disjoint_and_70_30 (tests.test_portscan_flow_study.PortScanFlowStudyTests.test_group_split_is_deterministic_disjoint_and_70_30) ... ok
+test_labels_use_dataset_roles_and_ids_not_feature_thresholds (tests.test_portscan_flow_study.PortScanFlowStudyTests.test_labels_use_dataset_roles_and_ids_not_feature_thresholds) ... ok
+test_non_private_sources_do_not_enter_the_summary (tests.test_portscan_flow_study.PortScanFlowStudyTests.test_non_private_sources_do_not_enter_the_summary) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.002s
+
+OK

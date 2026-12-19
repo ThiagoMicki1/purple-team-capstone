@@ -1,0 +1,3 @@
+ Container purple-phase5-onboarding-20261124-detector-run-44716ac1b627 Creating 
+ Container purple-phase5-onboarding-20261124-detector-run-44716ac1b627 Created 
+{"time": "2026-11-25T04:09:47.503429+00:00", "action": "enable", "app_id": "shop-6f48204867209c48", "environment": "isolated-lab", "route": "/purple-fixtures/inventory", "category": "sqli", "rule_version": "fixture-gate-v1", "finding_id": "PT-SQLI-001", "previous": "ids", "mode": "active", "approval": "owner-approved-phase-4-lab"}

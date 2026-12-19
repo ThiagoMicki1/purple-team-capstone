@@ -1,0 +1,6 @@
+$ git switch -c purple-team/local-onboarding
+
+[stderr]
+Switched to a new branch 'purple-team/local-onboarding'
+
+[exit_code=0]

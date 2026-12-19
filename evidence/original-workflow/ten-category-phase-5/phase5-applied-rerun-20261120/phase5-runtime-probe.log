@@ -1,0 +1,5 @@
+Command: docker compose --project-name capstone-p5-sqli-xss-57ffbd0 -f lab/compose.yaml -f lab/compose.ids.yaml -f lab/compose.phase4.yaml -f lab/compose.isolated.yaml -f lab/compose.checks.yaml -f evidence/original-workflow/ten-category-phase-5/phase5-applied-rerun-20261120/phase5-runtime-compose-overlay.yaml exec -T app node /tmp/phase5-score-input-runtime-probe.cjs
+sqli_ordinary_control_status=200
+sqli_inert_false_condition_status=200
+xss_ordinary_control=sent
+xss_inert_markup_probe=sent

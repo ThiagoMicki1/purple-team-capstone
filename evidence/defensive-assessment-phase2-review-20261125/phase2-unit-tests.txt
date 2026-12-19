@@ -1,0 +1,9 @@
+test_report_status_and_revision_binding_are_validated (tests.test_assess_compose.AssessmentRedactionTests.test_report_status_and_revision_binding_are_validated) ... ok
+test_secret_candidates_have_stable_location_ids (tests.test_assess_compose.AssessmentRedactionTests.test_secret_candidates_have_stable_location_ids) ... ok
+test_secret_value_is_not_reported (tests.test_assess_compose.AssessmentRedactionTests.test_secret_value_is_not_reported) ... ok
+test_semgrep_source_snippet_is_not_reported (tests.test_assess_compose.AssessmentRedactionTests.test_semgrep_source_snippet_is_not_reported) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK

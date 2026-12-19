@@ -1,0 +1,15 @@
+{
+    "schema_version":  1,
+    "proposal_sha256":  "020ef41df018d8d5c0110ef1d2c6691c440e1fb4c408d62901318b603da2053b",
+    "approved_profiles":  [
+                              {
+                                  "id":  "form_search_sqli",
+                                  "method":  "POST",
+                                  "route":  "/lookup",
+                                  "field":  "q",
+                                  "input_type":  "form",
+                                  "detector":  "sqli",
+                                  "max_bytes":  2048
+                              }
+                          ]
+}

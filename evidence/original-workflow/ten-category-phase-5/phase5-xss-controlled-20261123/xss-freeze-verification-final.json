@@ -1,0 +1,31 @@
+{
+  "checks": {
+    "all_rows_attested_and_profile_compatible": true,
+    "class_counts": true,
+    "final_scoring_not_started": true,
+    "manifest_hash_matches_freeze": true,
+    "model_and_threshold_frozen": true,
+    "original_holdouts_and_private_rows_not_opened": true,
+    "positive_group_counts": true,
+    "raw_fixture_hash_matches_freeze": true,
+    "raw_fixture_outside_repository": true,
+    "source_license_hash_matches_audit": true,
+    "source_revision_pinned": true
+  },
+  "class_counts": {
+    "benign": 100,
+    "xss": 120
+  },
+  "detector_scoring_performed": false,
+  "freeze_sha256": "2072b937d0ddd38b08720a36aa32c1d2e95a95abbabc6f57b66edbf5c0975c68",
+  "manifest_sha256": "a50853e971f08ac2e700e21d93655e97317bcb9770a4adc4678de8c5e0d572cb",
+  "positive_group_counts": {
+    "XSS Injection/1 - XSS Filter Bypass.md": 60,
+    "XSS Injection/2 - XSS Polyglot.md": 20,
+    "XSS Injection/5 - XSS in Angular.md": 40
+  },
+  "raw_fixture_sha256": "6cfc9b17482bb1759a1944aad41c98b4e1087dce0a433227862e2cfa7c9625a4",
+  "raw_values_emitted": false,
+  "source_audit_privacy_flagged_lines_excluded": 1,
+  "verdict": "PASS_FROZEN_BEFORE_SCORING"
+}

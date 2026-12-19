@@ -1,0 +1,12 @@
+{
+  "schema_version": "capstone-manual-compose-up-timing/v1",
+  "project": "capstone-django-manual-20261204-01",
+  "started_at_utc": "2026-12-04T21:02:38.4820843Z",
+  "finished_at_utc": "2026-12-04T21:02:44.5227490Z",
+  "process_wall_seconds": 6.041,
+  "exit_code": 0,
+  "command": "docker compose up -d --wait --no-build app",
+  "operator_action": "One human-started manual Compose app start; Compose starts the database dependency.",
+  "output": " Network capstone-django-manual-20261204-01_staging Creating \n Volume capstone-django-manual-20261204-01_pgdata Creating \n Volume capstone-django-manual-20261204-01_pgdata Creating \n Network capstone-django-manual-20261204-01_staging Creating \n Volume capstone-django-manual-20261204-01_pgdata Created \n Volume capstone-django-manual-20261204-01_pgdata Created \n Network capstone-django-manual-20261204-01_staging Created \n Network capstone-django-manual-20261204-01_staging Created \n Container capstone-django-manual-20261204-01-db-1 Creating \n Container capstone-django-manual-20261204-01-db-1 Created \n Container capstone-django-manual-20261204-01-app-1 Creating \n Container capstone-django-manual-20261204-01-app-1 Created \n Container capstone-django-manual-20261204-01-db-1 Starting \n Container capstone-django-manual-20261204-01-db-1 Started \n Container capstone-django-manual-20261204-01-db-1 Waiting \n Container capstone-django-manual-20261204-01-db-1 Healthy \n Container capstone-django-manual-20261204-01-app-1 Starting \n Container capstone-django-manual-20261204-01-app-1 Started \n Container capstone-django-manual-20261204-01-db-1 Waiting \n Container capstone-django-manual-20261204-01-app-1 Waiting \n Container capstone-django-manual-20261204-01-db-1 Healthy \n Container capstone-django-manual-20261204-01-app-1 Healthy ",
+  "result": "passed"
+}

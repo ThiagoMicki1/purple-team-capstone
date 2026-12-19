@@ -1,0 +1,67 @@
+{
+  "app_profile": "xss_search",
+  "empty_value_scored": true,
+  "events": [
+    {
+      "alert": false,
+      "case": "plain",
+      "correlation_id": "8dc06039ef5047aea5b9294e3b3c1f6b",
+      "target_utf8_bytes": 37,
+      "xss_score": 0.05794135710767297
+    },
+    {
+      "alert": false,
+      "case": "apostrophe",
+      "correlation_id": "605ce47e940b419cbd31e587f6c1fa32",
+      "target_utf8_bytes": 28,
+      "xss_score": 0.022235733511485785
+    },
+    {
+      "alert": false,
+      "case": "unicode",
+      "correlation_id": "c6d951ea5620475cbe22b1398a4a9f39",
+      "target_utf8_bytes": 32,
+      "xss_score": 0.04636860053557767
+    },
+    {
+      "alert": false,
+      "case": "technical",
+      "correlation_id": "b7d9fd3bbd0446e59ea7eb03c9998819",
+      "target_utf8_bytes": 31,
+      "xss_score": 0.07872015803331149
+    },
+    {
+      "alert": false,
+      "case": "empty",
+      "correlation_id": "25d5619c4aca4259b7ccd69c04b9562c",
+      "target_utf8_bytes": 10,
+      "xss_score": 0.014669206086364201
+    },
+    {
+      "alert": true,
+      "case": "at_target_limit",
+      "correlation_id": "d0d7bb1b4533411c898c13af4b7409e3",
+      "target_utf8_bytes": 2048,
+      "xss_score": 0.25977039768540083
+    }
+  ],
+  "false_alerts_on_benign_staging_cases": 1,
+  "frozen_model_version": "v1-17914f353edfc958",
+  "input_origin": "browser Socket.IO verifyLocalXssChallenge data string",
+  "missing_non_string_value_sent_to_scorer": false,
+  "model_input_uses_encoded_target_without_app_decode": true,
+  "model_sha256": "05a49b0bf0c70fa289b976010aa61b1c9ddf0902eb485c852f37dd229f5c2828",
+  "over_limit_target_utf8_bytes": 2049,
+  "over_limit_value_sent_to_scorer": false,
+  "raw_values_logged": false,
+  "scorer_fields": {
+    "body": "",
+    "method": "GET",
+    "target": "/search?q=encodeURIComponent(value)"
+  },
+  "target_utf8_limit": 2048,
+  "validation_query_decode_only": true,
+  "vectorizer_sha256": "bd9ec5824b779b263e4b6ac17891ef64e9b43a86063abc1c04a8fffe145180cd",
+  "verdict": "PASS_INPUT_HANDOFF_WITH_ONE_BENIGN_FALSE_ALERT",
+  "xss_threshold": 0.23780463217514838
+}

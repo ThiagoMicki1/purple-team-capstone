@@ -1,0 +1,87 @@
+{
+  "created": "2026-11-18T18:02:43-05:00",
+  "repository": "ThiagoMicki1/juice-shop-purple-team",
+  "private": true,
+  "actions_enabled": false,
+  "default_branch": "main",
+  "inherited_workflows": [
+    {
+      "id": 423121825,
+      "name": "CI/CD Pipeline",
+      "path": ".github/workflows/ci.yml",
+      "state": "active"
+    },
+    {
+      "id": 423121828,
+      "name": "CodeQL Scan",
+      "path": ".github/workflows/codeql-analysis.yml",
+      "state": "active"
+    },
+    {
+      "id": 423121829,
+      "name": "Let me lint:fix that for you",
+      "path": ".github/workflows/lint-fixer.yml",
+      "state": "active"
+    },
+    {
+      "id": 423121832,
+      "name": "Lock Threads",
+      "path": ".github/workflows/lock.yml",
+      "state": "active"
+    },
+    {
+      "id": 423121834,
+      "name": "Automatic Rebase",
+      "path": ".github/workflows/rebase.yml",
+      "state": "active"
+    },
+    {
+      "id": 423121836,
+      "name": "Release Pipeline",
+      "path": ".github/workflows/release.yml",
+      "state": "active"
+    },
+    {
+      "id": 423121837,
+      "name": "Close stale issues and PR",
+      "path": ".github/workflows/stale.yml",
+      "state": "active"
+    },
+    {
+      "id": 423121838,
+      "name": "Update challenges in Companion Guide",
+      "path": ".github/workflows/update-challenges-ebook.yml",
+      "state": "active"
+    },
+    {
+      "id": 423121840,
+      "name": "Update challenges on owasp-juice.shop",
+      "path": ".github/workflows/update-challenges-www.yml",
+      "state": "active"
+    },
+    {
+      "id": 423121841,
+      "name": "Update news on owasp-juice.shop",
+      "path": ".github/workflows/update-news-www.yml",
+      "state": "active"
+    },
+    {
+      "id": 423121842,
+      "name": "ZAP Baseline Scan",
+      "path": ".github/workflows/zap_scan.yml",
+      "state": "active"
+    }
+  ],
+  "pending_remote_workflows": [
+    ".github/workflows/purple-team-compose.yml",
+    ".github/workflows/juice-shop-purple-team.yml"
+  ],
+  "safe_enable_plan": [
+    "Keep repository Actions disabled while pushing the reviewed branch.",
+    "Disable all 11 inherited workflows and .github/workflows/purple-team-compose.yml; verify each reports disabled_manually.",
+    "Keep .github/workflows/juice-shop-purple-team.yml enabled, then enable repository Actions.",
+    "Push a follow-up commit after enabling to trigger the push run, then open one draft PR to trigger the pull_request run.",
+    "If any inherited or generic workflow cannot be confirmed disabled, do not enable Actions."
+  ],
+  "mutations_performed": false
+}

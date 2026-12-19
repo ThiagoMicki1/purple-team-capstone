@@ -1,0 +1,32 @@
+{
+  "after": {
+    "JS-LOGIN-SQLI-001": "gate",
+    "JS-SEARCH-XSS-001": "gate"
+  },
+  "before": {
+    "JS-LOGIN-SQLI-001": "gate",
+    "JS-SEARCH-XSS-001": "gate"
+  },
+  "results": [
+    {
+      "evidence": "pr",
+      "reason": "Retest is not from a successful push",
+      "rejected": true
+    },
+    {
+      "evidence": "failed",
+      "reason": "Retest is not from a successful push",
+      "rejected": true
+    },
+    {
+      "evidence": "stale",
+      "reason": "Retest is stale, untrusted, or for another revision",
+      "rejected": true
+    },
+    {
+      "evidence": "wrong-revision",
+      "reason": "Retest is stale, untrusted, or for another revision",
+      "rejected": true
+    }
+  ]
+}

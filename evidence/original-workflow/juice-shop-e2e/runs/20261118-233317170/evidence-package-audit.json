@@ -1,0 +1,24 @@
+{
+  "checks": {
+    "all_attempts_resources_absent": true,
+    "all_run_json_parses": true,
+    "controlled_ids_alert_created_and_closed": true,
+    "detector_recovered_and_scoring_resumed": true,
+    "fixture_thresholds_benign": true,
+    "hosted_revision_and_runtime_attestation": true,
+    "invalid_retests_rejected_without_state_change": true,
+    "only_matching_finding_retired": true,
+    "outage_pass_through_and_health_alerts": true,
+    "proof_image_tags_removed_cache_preserved": true,
+    "proxy_received_unchanged_model_objects": true,
+    "rollback_rearmed_both_and_http_expected": true,
+    "step_statuses_are_honest": true,
+    "teardown_zero_resources": true,
+    "wrong_image_http_200_rejected": true
+  },
+  "json_files_checked": 27,
+  "passed": true,
+  "run_directory": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\original-workflow\\juice-shop-e2e\\runs\\20261118-233317170",
+  "summary_verdict": "Partial; do not claim full end-to-end model-driven blocking",
+  "unverified": "No approved inert fixture produced an eligible model decision."
+}

@@ -1,0 +1,1 @@
+{"demo_path": "/protection/demo.py", "demo_sha256": "de67a43cb6fca4a4a4312d4cacd742ccdfac99c067c95e0ecdfb1f353085a168", "has_gate_guard": false, "offline_model_branch_early_monitor": true}

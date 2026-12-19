@@ -7,7 +7,7 @@ git clone https://github.com/ThiagoMicki1/purple-team-capstone.git
 Set-Location purple-team-capstone
 ```
 
-The paper, research code, frozen core models, aggregate results, and the reviewed reproduction guide are stored here.
+The submitted PDF, editable LaTeX reconstruction, research code, frozen core models, study results, recovered detailed run evidence, and restore guides are stored here. The original editable Overleaf source for Final v3 was not found, so the checked-in TeX is the accepted reconstruction from the PDF.
 
 ## Set up the original study
 
@@ -19,19 +19,20 @@ The core study is recorded as complete in [`task_plan.md`](../task_plan.md). Its
 
 Use [`progress.md`](../progress.md) for the chronological record and [`docs/follow-up-studies.md`](follow-up-studies.md) for the study summaries, protocols, and runbooks. The current dispositions include a port-scan source-overlap limitation and several synthetic or controlled-lab results. Preserve those limitations when describing the work.
 
-Some run logs and evidence paths in the progress history refer to files from the previous laptop that were not included in this repository. The archived summaries and aggregate core-study evidence remain available. Do not assume a referenced local evidence file is present in a clean clone.
+The repository now includes the local-only evidence files recovered from the previous laptop, with hashes in [the evidence archive note](local-evidence-archive.md). The excluded files are rebuildable container-image archives, scanner executables, Python caches, temporary previews, and large or unlicensed source/audit data described in the archive guides. Historical progress notes may still refer to those excluded local artifacts.
 
 ## Data and evaluation boundary
 
-The post-evaluation staging archive includes raw source data, training and validation inputs, holdouts, row-level split membership, and private audit artifacts. Its files are visible to every collaborator with access to this private repository. From a clean clone, restore the exact staging layout to %LOCALAPPDATA%/CapstonePhase2Staging with this command. The script validates archive and reconstructed file hashes and refuses to write into a non-empty destination.
+The post-evaluation archives include original-study source data, training and validation inputs, holdouts, row-level split membership, private audit artifacts, and selected project-generated follow-up study data. Their contents are visible to every collaborator with access to this private repository. The Phase 2 restore script validates archive and reconstructed file hashes and refuses to write into a non-empty destination. The follow-up restore script verifies each bundle and file, skips identical existing files, and refuses conflicting files unless `--overwrite` is supplied.
 
 ~~~powershell
 python -B scripts/restore_phase2_staging_archive.py
+python -B scripts/restore_followup_archives.py
 ~~~
 
-The original holdouts were archived after Phase 6 and are now exposed to repository collaborators. Use the saved metrics for historical claims. Do not tune against these holdouts or present them as fresh confirmatory data. Future confirmatory work requires a new independent holdout and an approved protocol. Credentials and generated local outputs remain outside Git.
+The original and selected follow-up holdouts were archived after their evaluations and are exposed to repository collaborators. Use the saved metrics and artifacts for historical claims only. Do not tune against these holdouts or present them as fresh confirmatory data. Future confirmatory work requires a new independent holdout and an approved protocol. Public raw data can be retrieved from publisher links in [the dataset register](datasets.md). CIDDS-002 data are not redistributed because the reviewed materials did not state a standard redistribution license. Credentials and caches remain outside Git.
 
-The old laptop also had local drafts and generated folders. This handoff preserves selected runbooks and project notes, but it does not include unreviewed evidence directories, per-machine environment overrides, caches, temporary outputs, or the professor's sample project folder.
+The old laptop also had local drafts and generated folders. The checked-in handoff preserves the relevant source, evidence, protocols, and selected generated study inputs. It excludes per-machine environment overrides, caches, temporary outputs, redundant container archives, unlicensed dataset rows, and the professor's sample project folder.
 
 ## First checks on the new machine
 

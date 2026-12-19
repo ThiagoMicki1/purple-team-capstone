@@ -1,0 +1,237 @@
+diff --git a/lib/purpleTeamEvents.ts b/lib/purpleTeamEvents.ts
+index 4d4a360..383e0ef 100644
+--- a/lib/purpleTeamEvents.ts
++++ b/lib/purpleTeamEvents.ts
+@@ -3,7 +3,7 @@
+  * SPDX-License-Identifier: MIT
+  */
+ 
+-import { createHmac } from 'node:crypto'
++import { createHmac, randomUUID } from 'node:crypto'
+ 
+ const events = {
+   'PT-PATH-TRAVERSAL-001': { category: 'path_traversal', route: '/ftp/:file', operation: 'file.read', ruleVersion: 'juice-shop-policy-v1' },
+@@ -22,13 +22,13 @@ const events = {
+ 
+ let eventDeliveryUnavailable = false
+ 
+-function logDeliveryHealth (event: 'monitoring_health_alert' | 'monitoring_health_recovery', reason: string) {
++function logDeliveryHealth (event: 'monitoring_health_alert' | 'monitoring_health_recovery', reason: string, route = '/app-event', source = 'app_event_delivery') {
+   console.error(JSON.stringify({
+     event,
+     app_id: process.env.PURPLE_TEAM_APP_ID ?? 'juice-shop',
+     environment: process.env.PURPLE_TEAM_ENVIRONMENT ?? 'isolated-lab',
+-    route: '/app-event',
+-    source: 'app_event_delivery',
++    route,
++    source,
+     source_revision: process.env.PURPLE_TEAM_SOURCE_REVISION ?? 'unverified',
+     model_version: null,
+     categories: [],
+@@ -52,6 +52,20 @@ function markDeliveryRecovered () {
+   logDeliveryHealth('monitoring_health_recovery', 'delivery_restored')
+ }
+ 
++let scoreInputDeliveryUnavailable = false
++
++function markScoreInputUnavailable (reason: string) {
++  if (scoreInputDeliveryUnavailable) return
++  scoreInputDeliveryUnavailable = true
++  logDeliveryHealth('monitoring_health_alert', reason, '/score-input', 'score_input_delivery')
++}
++
++function markScoreInputRecovered () {
++  if (!scoreInputDeliveryUnavailable) return
++  scoreInputDeliveryUnavailable = false
++  logDeliveryHealth('monitoring_health_recovery', 'delivery_restored', '/score-input', 'score_input_delivery')
++}
++
+ export async function reportPolicyDenial (findingId: keyof typeof events) {
+   const secret = process.env.PURPLE_TEAM_EVENT_SECRET
+   if (!secret || secret.length < 32) return false
+@@ -91,3 +105,49 @@ export async function reportPolicyDenial (findingId: keyof typeof events) {
+     return false
+   }
+ }
++
++
++export async function reportScoredInput (profile: 'sqli_search' | 'xss_search', value: unknown) {
++  if (typeof value !== 'string') return false
++
++  const route = profile === 'sqli_search' ? '/rest/products/search' : '/search'
++  let target: string
++  try {
++    target = `${route}?q=${encodeURIComponent(value)}`
++  } catch {
++    return false
++  }
++  if (Buffer.byteLength(target, 'utf8') > 2048) return false
++
++  const secret = process.env.PURPLE_TEAM_EVENT_SECRET
++  if (!secret || secret.length < 32) return false
++  const event = {
++    app_id: process.env.PURPLE_TEAM_APP_ID ?? 'juice-shop',
++    environment: process.env.PURPLE_TEAM_ENVIRONMENT ?? 'isolated-lab',
++    input_profile: profile,
++    correlation_id: randomUUID().replace(/-/g, ''),
++    target,
++    source_revision: process.env.PURPLE_TEAM_SOURCE_REVISION ?? 'unverified',
++    timestamp: new Date().toISOString()
++  }
++  const body = JSON.stringify(event)
++  const signature = createHmac('sha256', secret).update(body).digest('hex')
++
++  try {
++    const response = await fetch('http://detector:9000/score-input', {
++      method: 'POST',
++      headers: { 'Content-Type': 'application/json', 'X-Purple-Signature': signature },
++      body,
++      signal: AbortSignal.timeout(500)
++    })
++    if (response.status === 204) {
++      markScoreInputRecovered()
++      return true
++    }
++    markScoreInputUnavailable('unexpected_status')
++    return false
++  } catch {
++    markScoreInputUnavailable('detector_unavailable')
++    return false
++  }
++}
+diff --git a/lib/startup/registerWebsocketEvents.ts b/lib/startup/registerWebsocketEvents.ts
+index e1dca4d..27c499b 100644
+--- a/lib/startup/registerWebsocketEvents.ts
++++ b/lib/startup/registerWebsocketEvents.ts
+@@ -9,6 +9,7 @@ import { Server } from 'socket.io'
+ import { notifications, challenges } from '../../data/datacache'
+ import * as challengeUtils from '../challengeUtils'
+ import * as security from '../insecurity'
++import { reportScoredInput } from '../purpleTeamEvents'
+ 
+ let firstConnectedSocket: any = null
+ 
+@@ -39,6 +40,7 @@ const registerWebsocketEvents = (server: any) => {
+     })
+ 
+     socket.on('verifyLocalXssChallenge', (data: any) => {
++      if (typeof data === 'string') void reportScoredInput('xss_search', data)
+       challengeUtils.solveIf(challenges.localXssChallenge, () => { return utils.contains(data, '<iframe src="javascript:alert(`xss`)">') })
+       challengeUtils.solveIf(challenges.xssBonusChallenge, () => { return utils.contains(data, config.get('challenges.xssBonusPayload')) })
+     })
+diff --git a/routes/search.ts b/routes/search.ts
+index e89922d..f72914d 100644
+--- a/routes/search.ts
++++ b/routes/search.ts
+@@ -10,6 +10,7 @@ import * as models from '../models/index'
+ import { UserModel } from '../models/user'
+ import { challenges } from '../data/datacache'
+ import * as challengeUtils from '../lib/challengeUtils'
++import { reportScoredInput } from '../lib/purpleTeamEvents'
+ 
+ class ErrorWithParent extends Error {
+   parent: Error | undefined
+@@ -20,6 +21,7 @@ export function searchProducts () {
+   return (req: Request, res: Response, next: NextFunction) => {
+     let criteria: any = req.query.q === 'undefined' ? '' : req.query.q ?? ''
+     criteria = (criteria.length <= 200) ? criteria : criteria.substring(0, 200)
++    if (typeof criteria === 'string' && criteria !== '') void reportScoredInput('sqli_search', criteria)
+     models.sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%${criteria}%' OR description LIKE '%${criteria}%') AND deletedAt IS NULL) ORDER BY name`) // vuln-code-snippet vuln-line unionSqlInjectionChallenge dbSchemaChallenge
+       .then(([products]: any) => {
+         const dataString = JSON.stringify(products)
+diff --git a/test/server/purpleTeamScoringSpec.ts b/test/server/purpleTeamScoringSpec.ts
+new file mode 100644
+index 0000000..87f6c05
+--- /dev/null
++++ b/test/server/purpleTeamScoringSpec.ts
+@@ -0,0 +1,90 @@
++import chai from 'chai'
++import { reportScoredInput } from '../../lib/purpleTeamEvents'
++
++const expect = chai.expect
++
++describe('purpleTeamScoring', () => {
++  it('sends a bounded, signed input profile without changing the request path', async () => {
++    const originalFetch = global.fetch
++    const originalSecret = process.env.PURPLE_TEAM_EVENT_SECRET
++    const originalRevision = process.env.PURPLE_TEAM_SOURCE_REVISION
++    const originalApp = process.env.PURPLE_TEAM_APP_ID
++    const originalEnvironment = process.env.PURPLE_TEAM_ENVIRONMENT
++    let payload: any
++    let signature = ''
++    process.env.PURPLE_TEAM_EVENT_SECRET = 'a'.repeat(32)
++    process.env.PURPLE_TEAM_SOURCE_REVISION = 'b'.repeat(40)
++    process.env.PURPLE_TEAM_APP_ID = 'juice-shop'
++    process.env.PURPLE_TEAM_ENVIRONMENT = 'isolated-lab'
++    global.fetch = async (_input, init) => {
++      payload = JSON.parse(String(init?.body))
++      signature = new Headers(init?.headers).get('X-Purple-Signature') ?? ''
++      return new Response(null, { status: 204 })
++    }
++
++    try {
++      expect(await reportScoredInput('xss_search', 'plain <text>')).to.equal(true)
++      expect(payload).to.include({
++        app_id: 'juice-shop', environment: 'isolated-lab', input_profile: 'xss_search',
++        target: '/search?q=plain%20%3Ctext%3E', source_revision: 'b'.repeat(40)
++      })
++      expect(payload.correlation_id).to.match(/^[0-9a-f]{32}$/)
++      expect(signature).to.match(/^[0-9a-f]{64}$/)
++    } finally {
++      global.fetch = originalFetch
++      if (originalSecret === undefined) delete process.env.PURPLE_TEAM_EVENT_SECRET
++      else process.env.PURPLE_TEAM_EVENT_SECRET = originalSecret
++      if (originalRevision === undefined) delete process.env.PURPLE_TEAM_SOURCE_REVISION
++      else process.env.PURPLE_TEAM_SOURCE_REVISION = originalRevision
++      if (originalApp === undefined) delete process.env.PURPLE_TEAM_APP_ID
++      else process.env.PURPLE_TEAM_APP_ID = originalApp
++      if (originalEnvironment === undefined) delete process.env.PURPLE_TEAM_ENVIRONMENT
++      else process.env.PURPLE_TEAM_ENVIRONMENT = originalEnvironment
++    }
++  })
++
++  it('alerts on score-input outage and recovery without logging input', async () => {
++    const originalFetch = global.fetch
++    const originalError = console.error
++    const originalSecret = process.env.PURPLE_TEAM_EVENT_SECRET
++    const logs: string[] = []
++    process.env.PURPLE_TEAM_EVENT_SECRET = 'a'.repeat(32)
++    console.error = (...values) => { logs.push(values.map(String).join(' ')) }
++
++    try {
++      global.fetch = async () => { throw new Error('offline') }
++      expect(await reportScoredInput('sqli_search', 'private-query-marker')).to.equal(false)
++      expect(logs).to.have.length(1)
++      expect(JSON.parse(logs[0])).to.include({
++        event: 'monitoring_health_alert', route: '/score-input',
++        source: 'score_input_delivery', reason: 'detector_unavailable'
++      })
++      expect(logs.join(' ')).not.to.include('private-query-marker')
++
++      global.fetch = async () => new Response(null, { status: 204 })
++      expect(await reportScoredInput('sqli_search', 'private-query-marker')).to.equal(true)
++      expect(JSON.parse(logs[1])).to.include({
++        event: 'monitoring_health_recovery', route: '/score-input',
++        source: 'score_input_delivery', reason: 'delivery_restored'
++      })
++      expect(logs.join(' ')).not.to.include('private-query-marker')
++    } finally {
++      global.fetch = originalFetch
++      console.error = originalError
++      if (originalSecret === undefined) delete process.env.PURPLE_TEAM_EVENT_SECRET
++      else process.env.PURPLE_TEAM_EVENT_SECRET = originalSecret
++    }
++  })
++
++  it('does not transmit a target beyond the detector contract bound', async () => {
++    const originalFetch = global.fetch
++    let calls = 0
++    global.fetch = async () => { calls++; return new Response(null, { status: 204 }) }
++    try {
++      expect(await reportScoredInput('xss_search', 'x'.repeat(2048))).to.equal(false)
++      expect(calls).to.equal(0)
++    } finally {
++      global.fetch = originalFetch
++    }
++  })
++})

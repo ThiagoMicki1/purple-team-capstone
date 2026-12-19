@@ -1,0 +1,12 @@
+{
+  "correlation_id": "9aacb0d1b158494db1fee6e2d7b380b7",
+  "model_version": "p5-xss-decoded-q-char-v1-20261124",
+  "prior_frozen_score": 0.9894518339967318,
+  "raw_values_emitted": false,
+  "record_id": "public-00473b29840f3886913bd432",
+  "record_value_sha256": "8981f740a41d48225a93180707d9643e59183da11816f34738c9a608dc5658c4",
+  "source": "approved_offline_fixture",
+  "status": "PASS_POSTED_TO_ISOLATED_SCORER",
+  "target_utf8_bytes": 225,
+  "threshold": 0.7574261506846934
+}

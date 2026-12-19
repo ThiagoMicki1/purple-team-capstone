@@ -1,0 +1,18 @@
+{
+  "schema_version": "capstone-package-verification-attempt/v1",
+  "attempt": "initial refreshed hash-ledger check",
+  "status": "failed_then_corrected",
+  "command": "One-off inline Python package verifier from the workspace root; output recorded in the refreshed package verification.",
+  "expected": "All package evidence checks and explicit SHA-256 comparisons pass.",
+  "actual": "Initial refresh marked 11 legacy hash rows failed: 10 rows lacked expected_sha256, and the Django pre-patch check still pointed at the now-patched live Dockerfile (actual 7a4186f9856c70dc64d519d1493263d94d3e4a268af6caa3fe46997dfc139be5 versus historical expected 9b2c8c456486ac3e08cfcb660f747d2f5d77ed2be0601ee70b1f9251e4004525).",
+  "diagnosis": "The previous package ledger was incomplete for those rows and retained a historical pre-patch path. No source or evidence artifacts were changed by verification. The refreshed ledger binds the original Dockerfile hash to preserved Dockerfile.original, binds exact hashes to approvals/release records, and gives the remaining records explicit snapshot hashes.",
+  "retry": "Rebuilt the SHA manifest and reran link, Django patch/release, Express closure/replay, teardown, regression-evidence and holdout assertions.",
+  "retry_result": {
+    "status": "passed",
+    "relative_links_checked": 112,
+    "evidence_checks": 12,
+    "hash_checks": 42
+  },
+  "evidence": "evidence/capstone-expansion/phase-6-package-verification.json",
+  "no_source_mutation": true
+}

@@ -1,0 +1,1 @@
+Command: docker cp <approved offline fixture> de286c0c41f9923b1f5a0e808df8fed08f467c74950bbcadbc3436c9554fa18a:/tmp/p5-sqli-fixture.json

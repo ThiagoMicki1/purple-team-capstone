@@ -1,0 +1,67 @@
+{
+  "calibration_rows": 5108,
+  "development_evaluation_rows": 5333,
+  "failed_finals_excluded": 2,
+  "final_benign_groups": {
+    "apostrophe_text": 16,
+    "documentation_snippet": 8,
+    "near_limit_prose": 16,
+    "ordinary_search": 8,
+    "ordinary_text": 8,
+    "technical_terms": 10,
+    "technical_text": 18,
+    "unicode_text": 16
+  },
+  "final_fixture_hash_verified_without_reading_rows": true,
+  "final_near_limit_target_bytes": {
+    "max": 2004,
+    "min": 1778
+  },
+  "final_positive_groups": {
+    "encoded_or_obfuscated": 24,
+    "event_handler": 24,
+    "javascript_uri": 24,
+    "markup_or_script": 24,
+    "other_malicious": 24
+  },
+  "final_rows": 220,
+  "fit_rows": 23058,
+  "holdouts_opened": false,
+  "manifest_sha256": "9278a6601a46c2c8ce08806da3ef7c296b6186996ccfb33aa00977d5b79af88e",
+  "near_limit_group_target_bytes": {
+    "calibration": {
+      "max": 2048,
+      "min": 1752
+    },
+    "development_evaluation": {
+      "max": 2042,
+      "min": 1753
+    },
+    "fit": {
+      "max": 2044,
+      "min": 1750
+    }
+  },
+  "near_limit_target_bytes": {
+    "calibration": {
+      "max": 2048,
+      "min": 11
+    },
+    "development_evaluation": {
+      "max": 2042,
+      "min": 17
+    },
+    "fit": {
+      "max": 2045,
+      "min": 11
+    }
+  },
+  "raw_values_emitted": false,
+  "technical_cohort": {
+    "source_derived": 18,
+    "synthetic_documentation": 8,
+    "synthetic_terms": 10,
+    "total": 36
+  },
+  "verification": "PASS_GROUPED_SPLIT_AND_FINAL_MANIFEST"
+}

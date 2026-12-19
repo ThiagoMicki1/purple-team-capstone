@@ -1,0 +1,45 @@
+services:
+  proxy:
+    volumes:
+      - ../evidence/original-workflow/ten-category-phase-5/phase5-xss-precision-20261124/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ../evidence/original-workflow/ten-category-phase-5/phase5-xss-precision-20261124/nginx/purple-gate:/etc/nginx/purple-gate:ro
+  detector:
+    image: purple-team/offline-ids:xss-precision-20261124
+    pull_policy: never
+    build:
+      context: ..
+      dockerfile: evidence/original-workflow/ten-category-phase-5/phase5-xss-precision-20261124/Dockerfile
+    command: ["serve-xss-lab"]
+    environment:
+      PURPLE_TEAM_XSS_LAB_GATE_ENABLED: ${PURPLE_TEAM_XSS_LAB_GATE_ENABLED:-0}
+      PYTHONPATH: /checks:/runtime
+    networks: [edge, app-events, xss-offline]
+    volumes:
+      - ../evidence/original-workflow/ten-category-phase-5/phase5-xss-precision-20261124/artifacts/dedicated_decoded_c1-model.joblib:/xss-candidate/model.joblib:ro
+      - ../evidence/original-workflow/ten-category-phase-5/phase5-xss-precision-20261124/artifacts/dedicated_decoded_c1-vectorizer.joblib:/xss-candidate/vectorizer.joblib:ro
+      - ../evidence/original-workflow/ten-category-phase-5/phase5-xss-precision-20261124/xss-lab-fixtures.py:/xss-lab-fixtures.py:ro
+  checks:
+    depends_on: [detector, fixture-release]
+    environment:
+      PURPLE_TEAM_SOURCE_REVISION: ${PURPLE_TEAM_SOURCE_REVISION:?set the pinned app revision}
+    volumes:
+      - ../evidence/original-workflow/ten-category-phase-5/phase5-xss-precision-20261124/run_xss_staging_checks.py:/xss-checks.py:ro
+      - ../evidence/original-workflow/ten-category-phase-5/phase5-xss-precision-20261124/xss-lab-fixtures.py:/xss-lab-fixtures.py:ro
+  offline-checks:
+    image: docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177
+    platform: linux/amd64
+    depends_on: [detector]
+    environment:
+      PURPLE_TEAM_APP_EVENT_SECRET: ${PURPLE_TEAM_EVENT_SECRET:?set a temporary event signing key}
+      PURPLE_TEAM_SOURCE_REVISION: ${PURPLE_TEAM_SOURCE_REVISION:?set the pinned app revision}
+    volumes:
+      - ../evidence/original-workflow/ten-category-phase-5/phase5-xss-precision-20261124/run_xss_staging_checks.py:/xss-checks.py:ro
+      - ../evidence/original-workflow/ten-category-phase-5/phase5-xss-precision-20261124/xss-precision-offline-results.json:/offline/xss-results.json:ro
+      - type: bind
+        source: ${PURPLE_TEAM_XSS_FINAL_FIXTURE:?set the sealed controlled XSS fixture path}
+        target: /offline/xss-final-fixture.json
+        read_only: true
+    networks: [xss-offline]
+networks:
+  xss-offline:
+    internal: true

@@ -1,0 +1,15 @@
+App: express; tested checkout 167faefd6141cecfe6e5b03839effb6b7ad49cba
+Command: python -B <installer> inspect --compose compose.yaml --status <owner status> [--defensive-service defensive]
+{
+  "candidates": [
+    "web"
+  ],
+  "defensive_service": "defensive",
+  "health": "/health",
+  "live_status": "prelaunch",
+  "next_action": "Review the isolated result. Confirm launch before any live action.",
+  "port": 3000,
+  "service": "web"
+}
+Command (twice): python -B <installer> install --compose compose.yaml --status <owner status> --confirm-lab-inputs [--defensive-service defensive]
+Installed 6 managed files; reinstall added 0 and preserved all hashes and source Compose.

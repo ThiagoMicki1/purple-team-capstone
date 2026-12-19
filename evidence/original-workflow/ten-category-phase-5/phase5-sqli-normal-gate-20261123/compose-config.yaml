@@ -1,0 +1,180 @@
+name: capstone-p5-sqli-normal-gate-20261123
+services:
+  app:
+    dns:
+      - 127.0.0.1
+    image: docker.io/bkimminich/juice-shop@sha256:547bd3fef4a6d7e25e131da68f454e6dc4a59d281f8793df6853e6796c9bbf58
+    networks:
+      origin: null
+    platform: linux/amd64
+  checks:
+    command:
+      - python
+      - -B
+      - /checks/checks.py
+    dns:
+      - 127.0.0.1
+    environment:
+      GITHUB_SHA: null
+    image: docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177
+    networks:
+      edge: null
+    platform: linux/amd64
+    volumes:
+      - type: bind
+        source: C:\Users\Thiago Micki\School\Capstone\lab\checks
+        target: /checks
+        read_only: true
+        bind: {}
+    depends_on:
+      proxy:
+        condition: service_started
+        required: true
+  detector:
+    command:
+      - serve-gate-lab
+    dns:
+      - 127.0.0.1
+    environment:
+      PURPLE_TEAM_APP_ID: capstone-juice-shop
+      PURPLE_TEAM_ENVIRONMENT: isolated-lab
+      PYTHONPATH: /checks:/runtime
+    image: purple-team/offline-ids:v1-17914f353edfc958
+    logging:
+      driver: local
+      options:
+        max-file: "2"
+        max-size: 1m
+    networks:
+      edge: null
+    platform: linux/amd64
+    volumes:
+      - type: volume
+        source: ids-state
+        target: /state
+        volume: {}
+      - type: bind
+        source: C:\Users\Thiago Micki\School\Capstone\lab\checks
+        target: /checks
+        read_only: true
+        bind: {}
+      - type: volume
+        source: gate-state
+        target: /gate-state
+        volume: {}
+      - type: bind
+        source: C:\Users\Thiago Micki\School\Capstone\evidence\original-workflow\phase-2\ci-push.json
+        target: /retests/push.json
+        read_only: true
+        bind: {}
+      - type: bind
+        source: C:\Users\Thiago Micki\School\Capstone\evidence\original-workflow\phase-2\ci-pull-request.json
+        target: /retests/pr.json
+        read_only: true
+        bind: {}
+      - type: bind
+        source: C:\Users\Thiago Micki\School\Capstone\evidence\original-workflow\phase-1\defensive.json
+        target: /retests/stale.json
+        read_only: true
+        bind: {}
+    build:
+      context: C:\Users\Thiago Micki\School\Capstone
+      dockerfile: lab/Detector.Dockerfile
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - import urllib.request; urllib.request.urlopen('http://127.0.0.1:9000/ready',
+          timeout=1).close()
+      timeout: 2s
+      interval: 2s
+      retries: 10
+  fixture-release:
+    command:
+      - python
+      - -B
+      - /release/fixture_release.py
+      - previous
+    dns:
+      - 127.0.0.1
+    environment:
+      PYTHONPATH: /checks
+    image: docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177
+    networks:
+      edge: null
+    platform: linux/amd64
+    volumes:
+      - type: bind
+        source: C:\Users\Thiago Micki\School\Capstone\lab\checks
+        target: /checks
+        read_only: true
+        bind: {}
+      - type: bind
+        source: C:\Users\Thiago Micki\School\Capstone\lab\gate
+        target: /release
+        read_only: true
+        bind: {}
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/revision',
+          timeout=1).close()
+      timeout: 2s
+      interval: 2s
+      retries: 10
+  proxy:
+    dns:
+      - 127.0.0.1
+    image: docker.io/library/nginx@sha256:0dcc88822d45581e65ae329f8be769762bf628d3b2bb7d2a077d4aa5c98b30e3
+    logging:
+      driver: local
+      options:
+        max-file: "2"
+        max-size: 1m
+    networks:
+      edge: null
+      origin: null
+    platform: linux/amd64
+    volumes:
+      - type: bind
+        source: C:\Users\Thiago Micki\School\Capstone\lab\nginx.ids.conf
+        target: /etc/nginx/conf.d/default.conf
+        read_only: true
+        bind: {}
+      - type: bind
+        source: C:\Users\Thiago Micki\School\Capstone\lab\gate\nginx
+        target: /etc/nginx/purple-gate
+        read_only: true
+        bind: {}
+      - type: volume
+        source: gate-state
+        target: /gate-state
+        read_only: true
+        volume: {}
+    depends_on:
+      app:
+        condition: service_started
+        required: true
+networks:
+  edge:
+    name: capstone-p5-sqli-normal-gate-20261123_edge
+    driver: bridge
+    driver_opts:
+      com.docker.network.bridge.gateway_mode_ipv4: isolated
+    internal: true
+    enable_ipv6: false
+  origin:
+    name: capstone-p5-sqli-normal-gate-20261123_origin
+    driver: bridge
+    driver_opts:
+      com.docker.network.bridge.gateway_mode_ipv4: isolated
+    internal: true
+    enable_ipv6: false
+volumes:
+  gate-state:
+    name: capstone-p5-sqli-normal-gate-20261123_gate-state
+  ids-state:
+    name: capstone-p5-sqli-normal-gate-20261123_ids-state

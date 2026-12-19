@@ -1,0 +1,50 @@
+{
+  "deployments": {
+    "054fe84c68c0e632948ba768b57d18ec4f340acbb65bf6fb5fbef132bacf62cd": {
+      "image_manifest_digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+      "release_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+      "sbom_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "8fa4f67b5bae11a1b216d129795ad7072e65559767e1e5fbae63a6ef905b8288": {
+      "image_manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+      "release_digest": "f9968399fa4f14f157b3d076648932076d0348bc7d6cf012e9c5ca661141e4b9",
+      "sbom_sha256": "15b5413d42ae443b05a538ad12b50890ca68a4c02f3f4a6f61b52d3e9f6fbcae"
+    }
+  },
+  "findings": {
+    "CAPSTONE-SYNTHETIC-DJANGO-COMPARISON-PT-BAC-001": {
+      "advisory_id": "CAPSTONE-SYNTHETIC-DJANGO-COMPARISON-PT-BAC-001",
+      "closed_advisory_id": "CAPSTONE-SYNTHETIC-DJANGO-COMPARISON-PT-BAC-001",
+      "closed_at_utc": "2026-12-04T22:35:40.402250+00:00",
+      "closure_retest_sha256": "3cc80f08de126e7f742756774c4f95ab35ce39879682c6ec05f5ee4138a7141f",
+      "closure_scan_id": "021f13ab526d4c3094ab4bd7a2ce7ec6",
+      "components": [
+        {
+          "fix_versions": [],
+          "name": ".python-runtime-keep",
+          "purl": "pkg:apk/alpine/.python-runtime-keep@20261204.184628?arch=noarch&distro=alpine-3.24.4",
+          "type": "library",
+          "version": "20261204.184628"
+        }
+      ],
+      "deployment_id": "054fe84c68c0e632948ba768b57d18ec4f340acbb65bf6fb5fbef132bacf62cd",
+      "finding_id": "CAPSTONE-SYNTHETIC-DJANGO-COMPARISON-PT-BAC-001",
+      "first_seen_utc": "2026-12-04T22:35:27.558306+00:00",
+      "first_source": "synthetic_comparison_control",
+      "image_manifest_digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+      "last_seen_utc": "2026-12-04T22:35:27.558306+00:00",
+      "last_source": "synthetic_comparison_control",
+      "observations": 1,
+      "release_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+      "replacement_deployment_id": "8fa4f67b5bae11a1b216d129795ad7072e65559767e1e5fbae63a6ef905b8288",
+      "replacement_image_manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+      "replacement_release_digest": "f9968399fa4f14f157b3d076648932076d0348bc7d6cf012e9c5ca661141e4b9",
+      "replacement_sbom_sha256": "15b5413d42ae443b05a538ad12b50890ca68a4c02f3f4a6f61b52d3e9f6fbcae",
+      "repository_id": "local:capstone-secure-ci-django-django-20261204-09",
+      "severity": "Medium",
+      "source_revision": "synthetic-comparison-control",
+      "status": "closed"
+    }
+  },
+  "schema_version": "capstone-sbom-finding-state/v1"
+}

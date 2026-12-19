@@ -1,0 +1,51 @@
+Compose args: -p purple-phase3-faults-29588 --env-file lab/onboarding.env -f lab/compose.yaml -f lab/compose.checks.yaml -f lab/compose.isolated.yaml -f lab/compose.ids.yaml
+#1 [internal] load local bake definitions
+#1 reading from stdin 647B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Detector.Dockerfile
+#2 transferring dockerfile: 406B 0.0s done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177
+#3 DONE 0.0s
+
+#4 [1/3] FROM docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177
+#4 resolve docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 46B done
+#5 DONE 0.0s
+
+#6 [2/3] COPY requirements-detector.txt /tmp/requirements-detector.txt
+#6 CACHED
+
+#7 [3/3] RUN python -m pip install --disable-pip-version-check --no-cache-dir -r /tmp/requirements-detector.txt
+#7 CACHED
+
+#8 exporting to image
+#8 exporting layers done
+#8 exporting manifest sha256:fa8e22f9ca0aca6e2d03d6919ca0c5de028b38ffe3d2f24befb6eec88233f642 0.0s done
+#8 exporting config sha256:f522e98871f156a4aa8486df7158c7d5e50be554e0c32c8b15472c4b6c46990f 0.0s done
+#8 exporting attestation manifest sha256:6eb67a4cb334c8a4890fdad763240efe611bfe763d04b6233b202b21570c6a36 0.0s done
+#8 exporting manifest list sha256:35e035bd495279ec838e453a7f6b104fd6e19417cc3c965339592456ed76751b 0.0s done
+#8 naming to docker.io/library/purple-phase3-faults-29588-detector:latest done
+#8 unpacking to docker.io/library/purple-phase3-faults-29588-detector:latest 0.0s done
+#8 DONE 0.1s
+
+#9 resolving provenance for metadata file
+#9 DONE 0.0s
+Detector HTTP readiness: True
+Application search ready: HTTP 200 on attempt 4.
+HEAD / and GET /favicon.ico forwarded with zero scores. External score endpoint returned HTTP 404.
+Stopped detector via docker compose stop detector
+Detector HTTP readiness: False
+Detector HTTP readiness: True
+Stop/start recovered scoring on the existing container.
+Paused detector via docker pause <detector id>
+Detector HTTP readiness: False
+Paused detector health events: 1
+Detector HTTP readiness: True
+Detector HTTP readiness: True
+Retry exit 1: the guarded internal URI produced an unrelated empty-route health alert; unavailable and timeout were both emitted.

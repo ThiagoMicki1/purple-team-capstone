@@ -1,0 +1,72 @@
+{
+  "advisory_database": {
+    "built_at_utc": "2026-12-04T06:21:49+00:00",
+    "max_age_hours": 168,
+    "schema": 6,
+    "valid": true,
+    "version": "v6.1.10"
+  },
+  "checks": {
+    "build": "passed",
+    "compose": "passed",
+    "image_test": "passed",
+    "secrets": "passed",
+    "semgrep": "passed"
+  },
+  "created_at_utc": "2026-12-04T19:21:41.193300+00:00",
+  "decision": "eligible",
+  "diagnostics": {},
+  "evidence": {
+    "database_status": {
+      "path": "grype-db-status.json",
+      "sha256": "e61ce3928f66ff1f77f7af21ae9a05f0d3b0f0f1679439aa7ffa9bd92571964b"
+    },
+    "grype_scan": {
+      "path": "grype.json",
+      "sha256": "06e9f67d499c1ac85406c628aff79784bd3717a8d7b2fa06416baa0607be6128"
+    },
+    "sbom": {
+      "format": "CycloneDX JSON",
+      "path": "candidate.cdx.json",
+      "sha256": "cd844bc36ad9b03e17cc7daa325bf19456b5426c00ed5f4a8c954456138a0517"
+    }
+  },
+  "hold_reasons": [],
+  "image": {
+    "archive_sha256": "cf2f3265b3a3cb7aa2ec8b5cad8b97e3cb82817232e9af6f011aa83e0e55065d",
+    "config_digest": "sha256:146e98b43f35446b2f55ae71fe1030ae3d14e51448c6e592cfd80638adefbf59",
+    "manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+    "media_type": "application/vnd.oci.image.manifest.v1+json",
+    "platform": "linux/amd64",
+    "reference": "purple-onboarding-django:release-36f2bccd9e00"
+  },
+  "policy_sha256": "bb42d4bf2177a450cc5b68779ba8dc91135cf0ed59fb11809e6b1b844f1f65e5",
+  "policy_version": "secure-ci/v1",
+  "release_digest": "0e1024dd96c39fba5f63f4470335f75b2789dfa5b609f879c07ed558f8123c97",
+  "repository_id": "local:capstone-secure-ci-django-django-20261204-02",
+  "schema_version": "secure-ci-release/v1",
+  "severity_counts": {
+    "Critical": 0,
+    "High": 0,
+    "Low": 3,
+    "Medium": 18,
+    "Negligible": 2,
+    "Unknown": 0
+  },
+  "source_revision": "36f2bccd9e00406f08f5cd95b7a5bf76906a615f",
+  "test_harness": {
+    "dockerfile": {
+      "path": "ci/Dockerfile.test",
+      "sha256": "bdc18377f59d867ca31cc41c8ca9109424e94109bcfc398a14aaea0bb2c502d6"
+    },
+    "mode": "django-client",
+    "script": {
+      "path": "ci/django_defensive_test.py",
+      "sha256": "38e6ac64fba63a2a72fc44a5a814c4f10c8c9dd4f1c9e3e8df317fad679bc6c8"
+    }
+  },
+  "tools": {
+    "grype": "0.121.3",
+    "syft": "1.57.2"
+  }
+}

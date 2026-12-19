@@ -1,0 +1,10 @@
+{
+  "schema_version": "capstone-manual-pt-bac001-attempt/v1",
+  "attempt": 2,
+  "status": "probe_import_failed_before_http_requests",
+  "expected": "Independent Django Client probe imports the fixture app and runs four read-only basket checks.",
+  "actual": "Probe started from container working directory / and failed ModuleNotFoundError for app before any client request; project health remained healthy.",
+  "compose_or_finding_state_changed": false,
+  "diagnosis": "The script requires the app root on Python import path.",
+  "next_action": "Run docker exec with working directory /app and verify four response codes."
+}

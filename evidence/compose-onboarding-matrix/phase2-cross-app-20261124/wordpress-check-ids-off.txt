@@ -1,0 +1,175 @@
+{
+  "app_id": "web-124648b59f113b02",
+  "app_image": "purple-team/local/wordpress-catalog:phase5-sqli-json-profile-20261122",
+  "app_image_expected_id": "sha256:86c6c5f08956d3cfef88c638e1f52d3fb8c8e3062c352f8cc4876437d6595246",
+  "app_profile": "wordpress",
+  "app_source_revision": "952c5387e9099cab904034f4c64fffe1a9382c37",
+  "blocking_enabled": false,
+  "blocking_readiness": "not_assessed",
+  "catalog_response": null,
+  "ci": "workflow_installed",
+  "ci_checkout_verified": false,
+  "cleanup": {
+    "containers_remaining": [],
+    "expected_volumes": [
+      "purple-cca34494f2b4_wordpress-db",
+      "purple-cca34494f2b4_wordpress-files"
+    ],
+    "networks_remaining": [],
+    "passed": true,
+    "project": "purple-cca34494f2b4",
+    "volumes_before_teardown": [
+      "purple-cca34494f2b4_wordpress-db",
+      "purple-cca34494f2b4_wordpress-files"
+    ],
+    "volumes_remaining": []
+  },
+  "compose_sha256": "124648b59f113b02387e0da21bb90a07c1b3d5e794502d6cd694c8f6475768c2",
+  "coverage": {
+    "app_hook": {
+      "enabled_only_with_ids_overlay": true,
+      "event": "WordPress REST post creation hook; test-only MU plugin mounted by IDS overlay",
+      "image": "purple-team/local/wordpress-catalog:phase5-sqli-json-profile-20261122",
+      "required": true,
+      "source_revision": "952c5387e9099cab904034f4c64fffe1a9382c37"
+    },
+    "categories": {
+      "broken_access_control": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "credential_stuffing": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "csrf": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "os_command_injection": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "path_traversal": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "sqli": {
+        "check": "check --ids verifies decoded app input, selected model, and redaction",
+        "enforcement": "monitor_only",
+        "missing_prerequisites": [],
+        "routes": [
+          "/wp-json/wp/v2/posts"
+        ],
+        "signal": "Signed WordPress REST after-insert hook forwards POST JSON body; frozen router extracts title and caps at 2,048 UTF-8 bytes",
+        "status": "configured"
+      },
+      "ssrf": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "unsafe_deserialization": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "unsafe_file_uploads": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "xss": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      }
+    },
+    "detectors": {
+      "sqli_router": "profile-router-sqli-v2; Juice Shop query selects B, VAmPI username path selects A, WordPress JSON title selects B; no-value requests fall back to A when request context exists"
+    },
+    "telemetry_redaction": "No raw values, query strings, bodies, credentials, cookies, or client addresses are logged or retained."
+  },
+  "defensive_checks": "not_provided",
+  "defensive_image": null,
+  "environment": "isolated-lab",
+  "expected_image_id": "sha256:86c6c5f08956d3cfef88c638e1f52d3fb8c8e3062c352f8cc4876437d6595246",
+  "health": "/wp-json/catalog/v1/health",
+  "http_status": 200,
+  "image_id_verified": true,
+  "isolated_bridges": [
+    "edge",
+    "origin"
+  ],
+  "isolated_startup": true,
+  "live_status": "prelaunch",
+  "monitoring_mode": "not_enabled",
+  "monitoring_readiness": "not_assessed",
+  "passed": true,
+  "port": 80,
+  "profile_seed": "passed; disposable WordPress data initialized",
+  "proxy_access": true,
+  "revision": "cbaee7bd66472c08935b473062a35e0e341d5fab",
+  "running_image_id": "sha256:86c6c5f08956d3cfef88c638e1f52d3fb8c8e3062c352f8cc4876437d6595246",
+  "service": "web",
+  "teardown": true
+}

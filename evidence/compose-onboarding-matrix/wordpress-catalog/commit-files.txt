@@ -1,0 +1,6 @@
+$ git diff --name-only 2d4fd88dbf0b631215874aa5bfa6a1068d4ca3ca f582a134ca79ddf9c49c37f05bdf7f2f3a7b0472
+lab/Dockerfile.seed
+lab/compose.purple-team.yaml
+lab/seed-before-web.sh
+
+[exit_code=0]

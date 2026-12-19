@@ -1,0 +1,47 @@
+{
+  "status": "BLOCKED_ON_RELOCATED_BUNDLE_IDENTITY",
+  "docker_context_restored": "default",
+  "phase1_dind_container_remaining": false,
+  "phase1_dind_image_remaining": false,
+  "phase1_dind_context_remaining": false,
+  "phase1_dind_socket_directories_remaining": false,
+  "compose_profile_containers_volumes_networks_remaining": false,
+  "final_portable_bundle_preserved": true,
+  "local_temp_cleanup": {
+    "command": "Remove-Item -LiteralPath <verified task-specific %TEMP% path> -Recurse -Force",
+    "original_agent_attempt": "REJECTED by the command policy as blocked by policy",
+    "paths_remaining_after_user_cleanup_verification": [],
+    "paths_present_before_user_cleanup": [
+      "purple-team-phase1-fresh-runner-20261124",
+      "purple-team-phase1-fresh-runner2-20261124",
+      "purple-team-phase1-fresh-runner3-20261124",
+      "purple-team-phase1-portable-20261124-bundle-final",
+      "purple-team-phase1-portable-20261124-bundle",
+      "purple-team-phase1-portable-20261124-clean-bundle",
+      "capstone-superviz26-sqli-monitor-fixture-20261121-v2.json"
+    ],
+    "details": "The original cleanup attempt covered the scratch roots, superseded bundles, and restored fixture. The final clean bundle was preserved then as the requested portable deliverable. After the user requested cleanup, the second path-verified attempt included that bundle too, but the command was rejected before execution."
+  },
+  "user_requested_cleanup_retry": {
+    "requested": true,
+    "attempt": "Revalidated the named task-scoped targets under %TEMP%, checked resolved paths and reparse points, then invoked Remove-Item on those exact targets.",
+    "targets": [
+      "purple-team-phase1-fresh-runner-20261124",
+      "purple-team-phase1-fresh-runner2-20261124",
+      "purple-team-phase1-fresh-runner3-20261124",
+      "purple-team-phase1-portable-20261124-bundle-final",
+      "purple-team-phase1-portable-20261124-bundle",
+      "purple-team-phase1-portable-20261124-clean-bundle",
+      "capstone-superviz26-sqli-monitor-fixture-20261121-v2.json"
+    ],
+    "result": "REJECTED before execution by the local command policy as blocked by policy",
+    "paths_removed": false
+  },
+  "cleanup_verification_after_user_action": {
+    "status": "PASS",
+    "all_seven_temp_paths_absent": true,
+    "purple_team_containers_volumes_networks_remaining": false,
+    "artifact_check": "See relocated-bundle-cleanup-verification.json; the bundle moved by the user does not match the recorded image manifest."
+  },
+  "action_needed": "Replace or move the portable archive whose SHA-256 is e1d2e3d184a5cc8d77d7450ed2650817cdc860bb24ab3f1698193ca41a6e7a84 and whose ten image IDs match artifact-manifest.json. The moved bundle is present but contains eight different IDs and omits the NGINX/Python aliases."
+}

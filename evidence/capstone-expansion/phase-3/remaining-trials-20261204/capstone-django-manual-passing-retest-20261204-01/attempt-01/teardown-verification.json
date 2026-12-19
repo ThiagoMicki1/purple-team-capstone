@@ -1,0 +1,13 @@
+{
+  "fixture_secrets_stored": false,
+  "passed": true,
+  "project": "capstone-django-manual-passing-retest-20261204-01",
+  "remaining": {
+    "containers": 0,
+    "networks": 0,
+    "volumes": 0
+  },
+  "schema_version": "capstone-compose-trial-teardown/v1",
+  "temporary_test_image_removed": true,
+  "verified_at_utc": "2026-12-04T22:33:55.435218+00:00"
+}

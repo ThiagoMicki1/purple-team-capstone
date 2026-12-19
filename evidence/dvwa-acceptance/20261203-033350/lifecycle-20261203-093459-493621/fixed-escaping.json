@@ -1,0 +1,14 @@
+{
+  "finding_id": "DVWA-XSS-001",
+  "revision": "fa3b212a3fdf5860651ca7708befd367ac90e5af",
+  "image_id": "sha256:cb693f7498ac71f67afa262aa20aee79c5468e34488c56ce33ad7403d7159ffe",
+  "passed": true,
+  "blocking_disabled": true,
+  "escaping": {
+    "assertion_passed": true,
+    "ordinary_text_cases": 2,
+    "escaped_text_cases": 2,
+    "positive_control_passed": true
+  },
+  "sql_binding_preserved": true
+}

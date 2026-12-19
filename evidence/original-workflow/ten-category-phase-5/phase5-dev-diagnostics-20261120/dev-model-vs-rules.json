@@ -1,0 +1,284 @@
+{
+  "authorized_train_split_shape": {
+    "label_counts": {
+      "benign": 7211,
+      "sqli": 2208,
+      "xss": 1811
+    },
+    "path_basename": "train-inputs.jsonl",
+    "rows": 11230,
+    "runtime_input_shape": {
+      "compatible_benign_controls": 0,
+      "compatible_benign_controls_by_route": {
+        "/rest/products/search": 0,
+        "/search": 0
+      },
+      "compatible_positive_rows": {
+        "sqli": 0,
+        "xss": 0
+      },
+      "counts_by_label": {
+        "benign:either_runtime_route_q_profile": 0,
+        "benign:get_empty_body": 6711,
+        "benign:one_nonempty_q": 11,
+        "benign:rows": 7211,
+        "benign:runtime_route_q_profile": 0,
+        "sqli:get_empty_body": 1573,
+        "sqli:one_nonempty_q": 3,
+        "sqli:rows": 2208,
+        "sqli:runtime_route_q_profile": 0,
+        "xss:get_empty_body": 1550,
+        "xss:one_nonempty_q": 838,
+        "xss:rows": 1811,
+        "xss:runtime_route_q_profile": 0
+      },
+      "deployed_category_routes": {
+        "sqli": "/rest/products/search",
+        "xss": "/search"
+      },
+      "note": "Counts are shape-only; no target, query value, or body content is emitted."
+    },
+    "sha256": "34ecdde8fc9153419e1414377bce6408f0c124b7433feba8d317c5c14acdc88b"
+  },
+  "bounds_utf8_bytes": {
+    "body": 8192,
+    "method": 32,
+    "target": 2048
+  },
+  "development_only": true,
+  "diagnostic_limits": [
+    "The validation export is development data previously used for model selection and threshold selection.",
+    "Development acceptance is not the final independent evaluation.",
+    "The syntax baseline is hand-authored for comparison and is not deployed or tuned on the Phase 5 evaluation set.",
+    "Group IDs are payload-template groups; CRS rule-group criteria are not equivalent to these groups."
+  ],
+  "families": {
+    "sqli": {
+      "model": {
+        "benign_controls": 1546,
+        "benign_false_alert_rate": 0.000646830530401035,
+        "benign_false_alerts": 1,
+        "development_acceptance": "PASS",
+        "eligible_groups_below_80_percent": 0,
+        "false_negatives": 3,
+        "false_positives_all_negative": 3,
+        "groups_with_at_least_20_positives": 0,
+        "minimum_eligible_group_recall": null,
+        "positives": 474,
+        "recall": 0.9936708860759493,
+        "true_positives": 471
+      },
+      "model_or_rules": {
+        "benign_controls": 1546,
+        "benign_false_alert_rate": 0.000646830530401035,
+        "benign_false_alerts": 1,
+        "development_acceptance": "PASS",
+        "eligible_groups_below_80_percent": 0,
+        "false_negatives": 3,
+        "false_positives_all_negative": 3,
+        "groups_with_at_least_20_positives": 0,
+        "minimum_eligible_group_recall": null,
+        "positives": 474,
+        "recall": 0.9936708860759493,
+        "true_positives": 471
+      },
+      "rules": {
+        "benign_controls": 1546,
+        "benign_false_alert_rate": 0.0,
+        "benign_false_alerts": 0,
+        "development_acceptance": "FAIL",
+        "eligible_groups_below_80_percent": 0,
+        "false_negatives": 474,
+        "false_positives_all_negative": 0,
+        "groups_with_at_least_20_positives": 0,
+        "minimum_eligible_group_recall": null,
+        "positives": 474,
+        "recall": 0.0,
+        "true_positives": 0
+      }
+    },
+    "xss": {
+      "model": {
+        "benign_controls": 1546,
+        "benign_false_alert_rate": 0.0,
+        "benign_false_alerts": 0,
+        "development_acceptance": "PASS",
+        "eligible_groups_below_80_percent": 0,
+        "false_negatives": 1,
+        "false_positives_all_negative": 0,
+        "groups_with_at_least_20_positives": 0,
+        "minimum_eligible_group_recall": null,
+        "positives": 388,
+        "recall": 0.9974226804123711,
+        "true_positives": 387
+      },
+      "model_or_rules": {
+        "benign_controls": 1546,
+        "benign_false_alert_rate": 0.0,
+        "benign_false_alerts": 0,
+        "development_acceptance": "PASS",
+        "eligible_groups_below_80_percent": 0,
+        "false_negatives": 1,
+        "false_positives_all_negative": 0,
+        "groups_with_at_least_20_positives": 0,
+        "minimum_eligible_group_recall": null,
+        "positives": 388,
+        "recall": 0.9974226804123711,
+        "true_positives": 387
+      },
+      "rules": {
+        "benign_controls": 1546,
+        "benign_false_alert_rate": 0.0,
+        "benign_false_alerts": 0,
+        "development_acceptance": "FAIL",
+        "eligible_groups_below_80_percent": 0,
+        "false_negatives": 314,
+        "false_positives_all_negative": 0,
+        "groups_with_at_least_20_positives": 0,
+        "minimum_eligible_group_recall": null,
+        "positives": 388,
+        "recall": 0.19072164948453607,
+        "true_positives": 74
+      }
+    }
+  },
+  "fields": [
+    "method",
+    "target",
+    "body"
+  ],
+  "holdout_files_opened": false,
+  "input_values_or_payloads_printed": false,
+  "label_counts": {
+    "benign": 1546,
+    "sqli": 474,
+    "xss": 388
+  },
+  "model_false_negative_shape": {
+    "sqli": {
+      "body_byte_lengths": [
+        0,
+        0,
+        0
+      ],
+      "count": 3,
+      "method_counts": {
+        "GET": 3
+      },
+      "nonempty_body_count": 0,
+      "target_byte_lengths": [
+        17,
+        20,
+        80
+      ]
+    },
+    "xss": {
+      "body_byte_lengths": [
+        0
+      ],
+      "count": 1,
+      "method_counts": {
+        "GET": 1
+      },
+      "nonempty_body_count": 0,
+      "target_byte_lengths": [
+        69
+      ]
+    }
+  },
+  "model_thresholds_unchanged": {
+    "sqli": 0.20708153611682614,
+    "xss": 0.23780463217514838
+  },
+  "model_version": "v1-17914f353edfc958",
+  "rows": 2408,
+  "rows_over_runtime_bound_by_field": {},
+  "rule_attribution": {
+    "sqli": {
+      "stacked_statement": {
+        "benign_matches": 0,
+        "positive_matches": 0
+      },
+      "tautology": {
+        "benign_matches": 0,
+        "positive_matches": 0
+      },
+      "time_delay": {
+        "benign_matches": 0,
+        "positive_matches": 0
+      },
+      "union_select": {
+        "benign_matches": 0,
+        "positive_matches": 0
+      }
+    },
+    "xss": {
+      "active_element": {
+        "benign_matches": 0,
+        "positive_matches": 15
+      },
+      "event_attribute": {
+        "benign_matches": 0,
+        "positive_matches": 58
+      },
+      "javascript_uri": {
+        "benign_matches": 0,
+        "positive_matches": 0
+      },
+      "script_element": {
+        "benign_matches": 0,
+        "positive_matches": 16
+      }
+    }
+  },
+  "rules": {
+    "sqli": [
+      "union_select",
+      "tautology",
+      "stacked_statement",
+      "time_delay"
+    ],
+    "xss": [
+      "script_element",
+      "event_attribute",
+      "javascript_uri",
+      "active_element"
+    ]
+  },
+  "rules_version": "phase5-dev-syntax-baseline-v1",
+  "runtime_input_shape": {
+    "compatible_benign_controls": 0,
+    "compatible_benign_controls_by_route": {
+      "/rest/products/search": 0,
+      "/search": 0
+    },
+    "compatible_positive_rows": {
+      "sqli": 0,
+      "xss": 0
+    },
+    "counts_by_label": {
+      "benign:either_runtime_route_q_profile": 0,
+      "benign:get_empty_body": 1468,
+      "benign:one_nonempty_q": 2,
+      "benign:rows": 1546,
+      "benign:runtime_route_q_profile": 0,
+      "sqli:get_empty_body": 327,
+      "sqli:one_nonempty_q": 0,
+      "sqli:rows": 474,
+      "sqli:runtime_route_q_profile": 0,
+      "xss:get_empty_body": 328,
+      "xss:one_nonempty_q": 202,
+      "xss:rows": 388,
+      "xss:runtime_route_q_profile": 0
+    },
+    "deployed_category_routes": {
+      "sqli": "/rest/products/search",
+      "xss": "/search"
+    },
+    "note": "Counts are shape-only; no target, query value, or body content is emitted."
+  },
+  "training_performed": false,
+  "unique_groups": 2210,
+  "validation_path_basename": "validation-inputs.jsonl",
+  "validation_sha256": "94b734e18cf9dd608cf9defbc117f5180e369bbcb57ba5e097383c68fc565bfc"
+}

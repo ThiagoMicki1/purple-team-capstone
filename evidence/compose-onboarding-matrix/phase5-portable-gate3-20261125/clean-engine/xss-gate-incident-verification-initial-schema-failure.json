@@ -1,0 +1,29 @@
+{
+  "category": "xss",
+  "finding": "PT-XSS-001",
+  "route": "/purple-fixtures/display",
+  "model_sha256": "700aec00d810ccdc9b6e7790566d91076c161ced1715033c088af244dcb31ef5",
+  "model_fingerprint": "86664e7f60734b0d4e4bb1084ad9b7c8242bacc68c995f684febb399c3bedff5",
+  "threshold": 0.757426150684693,
+  "incident_count": 2,
+  "checks": [
+    {
+      "mode": "active",
+      "request_id": "2dc77a305e2217246817dab3b35718a4",
+      "http_status": 403,
+      "recorder_calls": 0,
+      "model_events": [],
+      "passed": false
+    },
+    {
+      "mode": "monitor",
+      "request_id": "7e8a9fdab32536aab89dd408478b142c",
+      "http_status": 200,
+      "recorder_calls": 1,
+      "model_events": [],
+      "passed": false
+    }
+  ],
+  "passed": false,
+  "raw_values_in_summary": false
+}

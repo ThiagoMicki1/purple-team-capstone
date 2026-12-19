@@ -1,0 +1,13 @@
+py_compile: PASS  focused unittest: PASS test_cutoff_uses_validation_and_respects_incident_budget (tests.test_portscan_episode_study.PortScanEpisodeStudyTests.test_cutoff_uses_validation_and_respects_incident_budget) ... ok
+test_duplicate_alerts_suppress_until_sixty_seconds_of_silence (tests.test_portscan_episode_study.PortScanEpisodeStudyTests.test_duplicate_alerts_suppress_until_sixty_seconds_of_silence) ... ok
+test_episode_and_benign_incident_metrics (tests.test_portscan_episode_study.PortScanEpisodeStudyTests.test_episode_and_benign_incident_metrics) ... ok
+test_flow_start_uses_record_uptime (tests.test_portscan_episode_study.PortScanEpisodeStudyTests.test_flow_start_uses_record_uptime) ... ok
+test_labels_features_and_redaction (tests.test_portscan_episode_study.PortScanEpisodeStudyTests.test_labels_features_and_redaction) ... ok
+test_mixed_label_window_is_positive_and_idle_gap_starts_episode (tests.test_portscan_episode_study.PortScanEpisodeStudyTests.test_mixed_label_window_is_positive_and_idle_gap_starts_episode) ... ok
+test_source_groups_are_disjoint_and_deterministic (tests.test_portscan_episode_study.PortScanEpisodeStudyTests.test_source_groups_are_disjoint_and_deterministic) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.004s
+
+OK
+

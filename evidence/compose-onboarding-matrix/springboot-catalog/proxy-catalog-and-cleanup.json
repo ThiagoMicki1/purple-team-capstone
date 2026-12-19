@@ -1,0 +1,41 @@
+{
+  "image_id": "sha256:788157544c22130b190f19319838e33c29316f31502cc46dc200e8b2f32628f6",
+  "probe": {
+    "passed": true,
+    "results": [
+      {
+        "attempts": 3,
+        "check": "health",
+        "http_status": 200,
+        "passed": true,
+        "path": "/health"
+      },
+      {
+        "attempts": 1,
+        "check": "products",
+        "http_status": 200,
+        "passed": true,
+        "path": "/api/products"
+      }
+    ]
+  },
+  "project": "pt-matrix-springboot-catalog",
+  "resources_after_teardown": {
+    "containers": [],
+    "networks": [],
+    "volumes": []
+  },
+  "resources_before_teardown": {
+    "containers": [
+      "52e1b892d934",
+      "ef61ed9a25ee"
+    ],
+    "networks": [
+      "cf859cbe95a4",
+      "0d5eb49a9537"
+    ],
+    "volumes": []
+  },
+  "revision": "1b0fa76132a48c2ecbfb3d29b17d07f5c712e249",
+  "teardown": true
+}

@@ -1,0 +1,1140 @@
+{
+  "commands": [
+    {
+      "command": [
+        "git",
+        "init",
+        "-q"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/juice-shop",
+      "exit_code": 0,
+      "name": "juice-shop-git-init"
+    },
+    {
+      "command": [
+        "git",
+        "add",
+        "compose.yaml"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/juice-shop",
+      "exit_code": 0,
+      "name": "juice-shop-git-add"
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.autocrlf=false",
+        "-c",
+        "user.name=Purple Team Test",
+        "-c",
+        "user.email=purple-team-local@example.invalid",
+        "commit",
+        "-q",
+        "-m",
+        "isolated fixture"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/juice-shop",
+      "exit_code": 0,
+      "name": "juice-shop-git-commit"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "/mnt/c/Users/Thiago Micki/School/Capstone/scripts/onboard_compose.py",
+        "inspect",
+        "--compose",
+        "compose.yaml",
+        "--status",
+        "prelaunch",
+        "--ids-profile",
+        "juice-shop"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/juice-shop",
+      "exit_code": 0,
+      "name": "juice-shop-inspect"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "/mnt/c/Users/Thiago Micki/School/Capstone/scripts/onboard_compose.py",
+        "install",
+        "--compose",
+        "compose.yaml",
+        "--status",
+        "prelaunch",
+        "--ids-profile",
+        "juice-shop",
+        "--confirm-lab-inputs"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/juice-shop",
+      "exit_code": 0,
+      "name": "juice-shop-install-first"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "/mnt/c/Users/Thiago Micki/School/Capstone/scripts/onboard_compose.py",
+        "install",
+        "--compose",
+        "compose.yaml",
+        "--status",
+        "prelaunch",
+        "--ids-profile",
+        "juice-shop",
+        "--confirm-lab-inputs"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/juice-shop",
+      "exit_code": 0,
+      "name": "juice-shop-install-repeat"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        ".purple-team/onboard.py",
+        "check"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/juice-shop",
+      "exit_code": 0,
+      "name": "juice-shop-check-ids-off"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        ".purple-team/onboard.py",
+        "check",
+        "--ids"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/juice-shop",
+      "exit_code": 0,
+      "name": "juice-shop-check-ids"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        ".purple-team/onboard.py",
+        "check",
+        "--ids",
+        "--ids-alert-test",
+        "--approved-sqli-fixture",
+        "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-portable-20261124-clean-bundle/approved-sqli-fixture.json"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/juice-shop",
+      "exit_code": 0,
+      "name": "juice-shop-check-offline-fixture"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        ".purple-team/onboard.py",
+        "rollback"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/juice-shop",
+      "exit_code": 0,
+      "name": "juice-shop-rollback"
+    },
+    {
+      "command": [
+        "git",
+        "status",
+        "--porcelain"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/juice-shop",
+      "exit_code": 0,
+      "name": "juice-shop-git-status-after-rollback"
+    },
+    {
+      "command": [
+        "git",
+        "init",
+        "-q"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/vampi",
+      "exit_code": 0,
+      "name": "vampi-git-init"
+    },
+    {
+      "command": [
+        "git",
+        "add",
+        "compose.yaml"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/vampi",
+      "exit_code": 0,
+      "name": "vampi-git-add"
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.autocrlf=false",
+        "-c",
+        "user.name=Purple Team Test",
+        "-c",
+        "user.email=purple-team-local@example.invalid",
+        "commit",
+        "-q",
+        "-m",
+        "isolated fixture"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/vampi",
+      "exit_code": 0,
+      "name": "vampi-git-commit"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "/mnt/c/Users/Thiago Micki/School/Capstone/scripts/onboard_compose.py",
+        "inspect",
+        "--compose",
+        "compose.yaml",
+        "--status",
+        "prelaunch",
+        "--ids-profile",
+        "vampi"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/vampi",
+      "exit_code": 0,
+      "name": "vampi-inspect"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "/mnt/c/Users/Thiago Micki/School/Capstone/scripts/onboard_compose.py",
+        "install",
+        "--compose",
+        "compose.yaml",
+        "--status",
+        "prelaunch",
+        "--ids-profile",
+        "vampi",
+        "--confirm-lab-inputs"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/vampi",
+      "exit_code": 0,
+      "name": "vampi-install-first"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "/mnt/c/Users/Thiago Micki/School/Capstone/scripts/onboard_compose.py",
+        "install",
+        "--compose",
+        "compose.yaml",
+        "--status",
+        "prelaunch",
+        "--ids-profile",
+        "vampi",
+        "--confirm-lab-inputs"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/vampi",
+      "exit_code": 0,
+      "name": "vampi-install-repeat"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        ".purple-team/onboard.py",
+        "check"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/vampi",
+      "exit_code": 0,
+      "name": "vampi-check-ids-off"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        ".purple-team/onboard.py",
+        "check",
+        "--ids"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/vampi",
+      "exit_code": 0,
+      "name": "vampi-check-ids"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        ".purple-team/onboard.py",
+        "check",
+        "--ids",
+        "--approved-sqli-fixture",
+        "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-portable-20261124-clean-bundle/approved-sqli-fixture.json"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/vampi",
+      "exit_code": 0,
+      "name": "vampi-check-offline-fixture"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        ".purple-team/onboard.py",
+        "rollback"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/vampi",
+      "exit_code": 0,
+      "name": "vampi-rollback"
+    },
+    {
+      "command": [
+        "git",
+        "status",
+        "--porcelain"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/vampi",
+      "exit_code": 0,
+      "name": "vampi-git-status-after-rollback"
+    },
+    {
+      "command": [
+        "git",
+        "init",
+        "-q"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/wordpress",
+      "exit_code": 0,
+      "name": "wordpress-git-init"
+    },
+    {
+      "command": [
+        "git",
+        "add",
+        "compose.yaml"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/wordpress",
+      "exit_code": 0,
+      "name": "wordpress-git-add"
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.autocrlf=false",
+        "-c",
+        "user.name=Purple Team Test",
+        "-c",
+        "user.email=purple-team-local@example.invalid",
+        "commit",
+        "-q",
+        "-m",
+        "isolated fixture"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/wordpress",
+      "exit_code": 0,
+      "name": "wordpress-git-commit"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "/mnt/c/Users/Thiago Micki/School/Capstone/scripts/onboard_compose.py",
+        "inspect",
+        "--compose",
+        "compose.yaml",
+        "--status",
+        "prelaunch",
+        "--ids-profile",
+        "wordpress"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/wordpress",
+      "exit_code": 0,
+      "name": "wordpress-inspect"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "/mnt/c/Users/Thiago Micki/School/Capstone/scripts/onboard_compose.py",
+        "install",
+        "--compose",
+        "compose.yaml",
+        "--status",
+        "prelaunch",
+        "--ids-profile",
+        "wordpress",
+        "--confirm-lab-inputs"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/wordpress",
+      "exit_code": 0,
+      "name": "wordpress-install-first"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "/mnt/c/Users/Thiago Micki/School/Capstone/scripts/onboard_compose.py",
+        "install",
+        "--compose",
+        "compose.yaml",
+        "--status",
+        "prelaunch",
+        "--ids-profile",
+        "wordpress",
+        "--confirm-lab-inputs"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/wordpress",
+      "exit_code": 0,
+      "name": "wordpress-install-repeat"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        ".purple-team/onboard.py",
+        "check"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/wordpress",
+      "exit_code": 0,
+      "name": "wordpress-check-ids-off"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        ".purple-team/onboard.py",
+        "check",
+        "--ids"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/wordpress",
+      "exit_code": 0,
+      "name": "wordpress-check-ids"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        ".purple-team/onboard.py",
+        "check",
+        "--ids",
+        "--approved-sqli-fixture",
+        "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-portable-20261124-clean-bundle/approved-sqli-fixture.json"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/wordpress",
+      "exit_code": 0,
+      "name": "wordpress-check-offline-fixture"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        ".purple-team/onboard.py",
+        "rollback"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/wordpress",
+      "exit_code": 0,
+      "name": "wordpress-rollback"
+    },
+    {
+      "command": [
+        "git",
+        "status",
+        "--porcelain"
+      ],
+      "cwd": "/mnt/c/Users/THIAGO~1/AppData/Local/Temp/purple-team-phase1-fresh-runner2-20261124/retry2/scratch/wordpress",
+      "exit_code": 0,
+      "name": "wordpress-git-status-after-rollback"
+    }
+  ],
+  "profiles": {
+    "juice-shop": {
+      "app_image_id": "sha256:bc25927bf367e5163c87efc8c2f90b8c952f0f1d9b1dfe42c58f7809539bb70c",
+      "app_source_revision": "57ffbd0982e2f8d7583bccbbe690446b1d2c911c",
+      "benign_input_handoff": {
+        "raw_values_in_scoring_logs": false,
+        "sqli_benign_flags": 0,
+        "sqli_proxy_router_decisions": [
+          {
+            "case": "apostrophe",
+            "flag": false,
+            "http_status": 200,
+            "input_bytes": 16,
+            "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+            "request_id": "c4031a0aceff4d90d96f6cb45ce59cc3",
+            "selected_model": "B"
+          },
+          {
+            "case": "empty",
+            "flag": false,
+            "http_status": 200,
+            "input_bytes": 0,
+            "model_version": "v1-17914f353edfc958",
+            "request_id": "7b1190e0c4d8a53e07dc2db746d1cd7b",
+            "selected_model": "A"
+          },
+          {
+            "case": "exact_200_utf16_units",
+            "flag": false,
+            "http_status": 200,
+            "input_bytes": 200,
+            "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+            "request_id": "c53c6fbec80d55f83274be61e0ac768b",
+            "selected_model": "B"
+          },
+          {
+            "case": "missing",
+            "flag": false,
+            "http_status": 200,
+            "input_bytes": 0,
+            "model_version": "v1-17914f353edfc958",
+            "request_id": "87780da748f7b9a6c5251bb51d3f29bf",
+            "selected_model": "A"
+          },
+          {
+            "case": "over_200_utf16_units",
+            "flag": false,
+            "http_status": 200,
+            "input_bytes": 200,
+            "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+            "request_id": "521d93465852c5ad793e69540b4bd485",
+            "selected_model": "B"
+          },
+          {
+            "case": "plain",
+            "flag": false,
+            "http_status": 200,
+            "input_bytes": 23,
+            "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+            "request_id": "cd4e3ead1a0c8143ca798072b1537320",
+            "selected_model": "B"
+          },
+          {
+            "case": "technical",
+            "flag": false,
+            "http_status": 200,
+            "input_bytes": 13,
+            "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+            "request_id": "a9ba384727490ca410d83c8a4727e020",
+            "selected_model": "B"
+          },
+          {
+            "case": "unicode",
+            "flag": false,
+            "http_status": 200,
+            "input_bytes": 12,
+            "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+            "request_id": "dfe6bfaad9196bd67e086dfae67733ea",
+            "selected_model": "B"
+          }
+        ],
+        "sqli_signed_decoded_value_handoffs": [
+          {
+            "case": "apostrophe",
+            "flag": false,
+            "input_bytes": 16,
+            "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+            "selected_model": "B"
+          },
+          {
+            "case": "exact_200_utf16_units",
+            "flag": false,
+            "input_bytes": 200,
+            "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+            "selected_model": "B"
+          },
+          {
+            "case": "over_200_utf16_units",
+            "flag": false,
+            "input_bytes": 200,
+            "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+            "selected_model": "B"
+          },
+          {
+            "case": "plain",
+            "flag": false,
+            "input_bytes": 23,
+            "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+            "selected_model": "B"
+          },
+          {
+            "case": "technical",
+            "flag": false,
+            "input_bytes": 13,
+            "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+            "selected_model": "B"
+          },
+          {
+            "case": "unicode",
+            "flag": false,
+            "input_bytes": 12,
+            "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+            "selected_model": "B"
+          }
+        ],
+        "sqli_signed_value_no_score_cases": [
+          "empty",
+          "missing"
+        ],
+        "status": "PASS",
+        "xss_false_alerts_on_benign_cases": 0,
+        "xss_no_score_cases": [
+          "missing",
+          "over_target_limit"
+        ],
+        "xss_scored_cases": [
+          "apostrophe",
+          "at_target_limit",
+          "empty",
+          "plain",
+          "technical",
+          "unicode"
+        ]
+      },
+      "check_cleanup": {
+        "containers_remaining": [],
+        "expected_volumes": [
+          "purple-a6a25dac1ded_ids-state"
+        ],
+        "networks_remaining": [],
+        "passed": true,
+        "project": "purple-a6a25dac1ded",
+        "volumes_before_teardown": [
+          "purple-a6a25dac1ded_ids-state"
+        ],
+        "volumes_remaining": []
+      },
+      "checkout_clean": true,
+      "compose_sha256": "6f48204867209c4802b9eab150c96701e235857b8d2159c2828cd79c4b8a1615",
+      "detector_image_id": "sha256:b5819ce4e768312593904bfd8ee970f5eea69344f03a7b48c56e37a8c3be3866",
+      "detector_startup_identity": {
+        "sqli_router": {
+          "event": "frozen_sqli_router_ready",
+          "models": {
+            "A": {
+              "model_sha256": "05a49b0bf0c70fa289b976010aa61b1c9ddf0902eb485c852f37dd229f5c2828",
+              "threshold": 0.20708153611682614,
+              "vectorizer_sha256": "bd9ec5824b779b263e4b6ac17891ef64e9b43a86063abc1c04a8fffe145180cd",
+              "version": "v1-17914f353edfc958"
+            },
+            "B": {
+              "contract_sha256": "82a450fde161f3f86dbda103eb0839ef75fafea1dcd99084b6d29fc0e0a1b0f3",
+              "fingerprint": "b6a234a6bab4b2b10c99a1f814a91e92e014c594eec6a2d24bece5c497421804",
+              "model_sha256": "e8f8e610ae56f9d9169b1a8bff582ec9c22bf27738e0659408a3716839d76f76",
+              "threshold": 0.35786529154200997,
+              "vectorizer_sha256": "daf8b2330557e9ca4feb28a340417626bc4c9394f0b4474891ec28c7fce184cb",
+              "version": "sqli-superviz26-char-superviz26-v1-dev"
+            }
+          },
+          "raw_values_logged": false,
+          "router_code_sha256": "e6230660fbd881cac4030f559356556e811630c71ce387de10ef3e0150973d6a",
+          "router_sha256": "96153eb4570091d8ca8de05e0c721dc35770ecdd91ecafd6e16f9e2d895beac5",
+          "router_version": "profile-router-sqli-v2",
+          "selected_model_by_profile": {
+            "juice_shop_query": "B",
+            "vampi_username_path": "A",
+            "wordpress_json_title": "B"
+          }
+        },
+        "xss_detector": {
+          "event": "xss_candidate_ready",
+          "fingerprint": "86664e7f60734b0d4e4bb1084ad9b7c8242bacc68c995f684febb399c3bedff5",
+          "input": "decoded q only; single query value; target cap 2048 UTF-8 bytes",
+          "model_sha256": "700aec00d810ccdc9b6e7790566d91076c161ced1715033c088af244dcb31ef5",
+          "model_version": "p5-xss-decoded-q-char-v1-20261124",
+          "raw_values_logged": false,
+          "threshold": 0.7574261506846934,
+          "vectorizer_sha256": "ef172c210a8bd8b178c7c90342565edeaa9462a9682bf92ea2e12d32822ba7ed"
+        }
+      },
+      "first_install_files_added": 11,
+      "fixture_check_http_status": 200,
+      "fixture_source": {
+        "destination": "read-only detector mount; offline scorer only",
+        "mounted_to_app_or_proxy": false,
+        "source": "previously_approved_offline_fixture",
+        "value_bytes": 26,
+        "value_sha256": "824a362b55d17e550c2f0b2c7e503861b45c9296fa805d97d1ab9a0ae546988d"
+      },
+      "ids_off_http_status": 200,
+      "ids_on_http_status": 200,
+      "real_fixture_alerts": {
+        "sqli": {
+          "app_id": "shop-6f48204867209c48",
+          "categories": [
+            "sqli"
+          ],
+          "classification": [
+            "sqli"
+          ],
+          "correlation_id": "4ecc7c21ebf84463bf6abefece7cc77f",
+          "decision_source": "offline_model",
+          "disposition": "monitor_only",
+          "enforcement_outcome": "monitor_only",
+          "environment": "isolated-lab",
+          "event": "detector_alert",
+          "finding_id": "PT-SQLI-001",
+          "input_available": true,
+          "input_bytes": 26,
+          "input_profile": "juice_shop_query",
+          "model_fingerprint": "b6a234a6bab4b2b10c99a1f814a91e92e014c594eec6a2d24bece5c497421804",
+          "model_sha256": "e8f8e610ae56f9d9169b1a8bff582ec9c22bf27738e0659408a3716839d76f76",
+          "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+          "models_scored": 1,
+          "reason": "model_score",
+          "route": "/rest/products/search",
+          "router_version": "profile-router-sqli-v2",
+          "rule_version": null,
+          "score": 0.882592759733467,
+          "scores": {
+            "sqli": 0.882592759733467
+          },
+          "selected_model": "B",
+          "signal_category": "sqli",
+          "signal_profile": "sqli_search",
+          "source": "approved_offline_fixture",
+          "source_revision": "57ffbd0982e2f8d7583bccbbe690446b1d2c911c",
+          "target_utf8_bytes": 62,
+          "threshold": 0.35786529154200997,
+          "timestamp": "2026-11-24T21:15:45Z"
+        },
+        "xss": {
+          "app_id": "shop-6f48204867209c48",
+          "categories": [
+            "xss"
+          ],
+          "classification": [
+            "xss"
+          ],
+          "correlation_id": "02a5260ddd994b87bb546da813fcb233",
+          "disposition": "monitor_only",
+          "enforcement_outcome": "monitor_only",
+          "environment": "isolated-lab",
+          "event": "detector_alert",
+          "finding_id": "PT-XSS-001",
+          "model_fingerprint": "86664e7f60734b0d4e4bb1084ad9b7c8242bacc68c995f684febb399c3bedff5",
+          "model_sha256": "700aec00d810ccdc9b6e7790566d91076c161ced1715033c088af244dcb31ef5",
+          "model_version": "p5-xss-decoded-q-char-v1-20261124",
+          "reason": "model_score",
+          "route": "/#/search",
+          "rule_version": null,
+          "scores": {
+            "sqli": 0.0,
+            "xss": 0.8851886545276458
+          },
+          "signal_category": "xss",
+          "signal_profile": "xss_search",
+          "source": "approved_offline_fixture",
+          "source_revision": "57ffbd0982e2f8d7583bccbbe690446b1d2c911c",
+          "target_utf8_bytes": 140,
+          "threshold": 0.7574261506846934,
+          "timestamp": "2026-11-24T21:15:45Z",
+          "vectorizer_sha256": "ef172c210a8bd8b178c7c90342565edeaa9462a9682bf92ea2e12d32822ba7ed"
+        }
+      },
+      "repeat_install_files_added": 0,
+      "rollback_removed_files": 11,
+      "runtime_images": {
+        "probe": {
+          "image_id": "sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177",
+          "reference": "purple-team/local/python-pinned:05a994d2344e"
+        },
+        "proxy": {
+          "image_id": "sha256:0dcc88822d45581e65ae329f8be769762bf628d3b2bb7d2a077d4aa5c98b30e3",
+          "reference": "purple-team/local/nginx-pinned:0dcc88822d45"
+        }
+      },
+      "verdict": "PASS"
+    },
+    "vampi": {
+      "app_image_id": "sha256:02969bf9de186e73b80c882e716440c14039b8f8558b1c4834ab32c9605e6873",
+      "app_source_revision": "f16052dce83f05847133ec98f01c5193a41de7d8",
+      "benign_input_handoff": {
+        "cleanup": null,
+        "decisions": [
+          {
+            "case": "ordinary",
+            "flagged": false,
+            "http_status": 200,
+            "input_bytes": 5,
+            "model_version": "v1-17914f353edfc958",
+            "models_scored": 1,
+            "no_score": false,
+            "request_id": "40154892f661790813012d661a81c783",
+            "selected_model": "A"
+          },
+          {
+            "case": "percent_encoded",
+            "flagged": false,
+            "http_status": 200,
+            "input_bytes": 5,
+            "model_version": "v1-17914f353edfc958",
+            "models_scored": 1,
+            "no_score": false,
+            "request_id": "511ae21bc4cdbcb82e4c70a75a7051b9",
+            "selected_model": "A"
+          },
+          {
+            "case": "apostrophe",
+            "flagged": false,
+            "http_status": 404,
+            "input_bytes": 8,
+            "model_version": "v1-17914f353edfc958",
+            "models_scored": 1,
+            "no_score": false,
+            "request_id": "99f547c281397297f6e4ad4c1daebe65",
+            "selected_model": "A"
+          },
+          {
+            "case": "unicode",
+            "flagged": false,
+            "http_status": 404,
+            "input_bytes": 6,
+            "model_version": "v1-17914f353edfc958",
+            "models_scored": 1,
+            "no_score": false,
+            "request_id": "414e073e1dfe392329ae45f96ea7aedd",
+            "selected_model": "A"
+          },
+          {
+            "case": "technical",
+            "flagged": false,
+            "http_status": 404,
+            "input_bytes": 12,
+            "model_version": "v1-17914f353edfc958",
+            "models_scored": 1,
+            "no_score": false,
+            "request_id": "dc07dc7e7a0c0b7b50e34364b70a48f4",
+            "selected_model": "A"
+          },
+          {
+            "case": "long",
+            "flagged": false,
+            "http_status": 404,
+            "input_bytes": 2048,
+            "model_version": "v1-17914f353edfc958",
+            "models_scored": 1,
+            "no_score": false,
+            "request_id": "a0a45e1446bf97951ecf18544f24b7cd",
+            "selected_model": "A"
+          },
+          {
+            "case": "empty",
+            "flagged": false,
+            "http_status": 404,
+            "input_bytes": 0,
+            "model_version": "v1-17914f353edfc958",
+            "models_scored": 1,
+            "no_score": true,
+            "request_id": "f5bc6bb3b04f52fe2b19c53656fd6c4c",
+            "selected_model": "A"
+          },
+          {
+            "case": "missing",
+            "http_status": 200,
+            "models_scored": 0,
+            "no_score": true,
+            "selected_model": null
+          }
+        ],
+        "profile": "vampi",
+        "raw_values_in_scoring_logs": false,
+        "status": "PASS"
+      },
+      "check_cleanup": {
+        "containers_remaining": [],
+        "expected_volumes": [
+          "purple-038682f37bc7_ids-state"
+        ],
+        "networks_remaining": [],
+        "passed": true,
+        "project": "purple-038682f37bc7",
+        "volumes_before_teardown": [
+          "purple-038682f37bc7_ids-state"
+        ],
+        "volumes_remaining": []
+      },
+      "checkout_clean": true,
+      "compose_sha256": "a5b34ab3e735bc70dfb6d9a6136ccb6ac4a1d30161e1c49d6c4299a4363f51e5",
+      "detector_image_id": "sha256:731c3da16331e201f3d72c6a13685fb181376640c0ed4897a665d97edb9d51de",
+      "detector_startup_identity": {
+        "event": "frozen_sqli_router_ready",
+        "models": {
+          "A": {
+            "model_sha256": "05a49b0bf0c70fa289b976010aa61b1c9ddf0902eb485c852f37dd229f5c2828",
+            "threshold": 0.20708153611682614,
+            "vectorizer_sha256": "bd9ec5824b779b263e4b6ac17891ef64e9b43a86063abc1c04a8fffe145180cd",
+            "version": "v1-17914f353edfc958"
+          },
+          "B": {
+            "contract_sha256": "82a450fde161f3f86dbda103eb0839ef75fafea1dcd99084b6d29fc0e0a1b0f3",
+            "fingerprint": "b6a234a6bab4b2b10c99a1f814a91e92e014c594eec6a2d24bece5c497421804",
+            "model_sha256": "e8f8e610ae56f9d9169b1a8bff582ec9c22bf27738e0659408a3716839d76f76",
+            "threshold": 0.35786529154200997,
+            "vectorizer_sha256": "daf8b2330557e9ca4feb28a340417626bc4c9394f0b4474891ec28c7fce184cb",
+            "version": "sqli-superviz26-char-superviz26-v1-dev"
+          }
+        },
+        "raw_values_logged": false,
+        "router_code_sha256": "e6230660fbd881cac4030f559356556e811630c71ce387de10ef3e0150973d6a",
+        "router_sha256": "96153eb4570091d8ca8de05e0c721dc35770ecdd91ecafd6e16f9e2d895beac5",
+        "router_version": "profile-router-sqli-v2",
+        "selected_model_by_profile": {
+          "juice_shop_query": "B",
+          "vampi_username_path": "A",
+          "wordpress_json_title": "B"
+        }
+      },
+      "first_install_files_added": 11,
+      "fixture_check_http_status": 200,
+      "fixture_source": {
+        "destination": "read-only detector mount; isolated scorer only",
+        "mounted_to_app_or_proxy": false,
+        "source": "previously_approved_offline_fixture",
+        "value_bytes": 26,
+        "value_sha256": "824a362b55d17e550c2f0b2c7e503861b45c9296fa805d97d1ab9a0ae546988d"
+      },
+      "ids_off_http_status": 200,
+      "ids_on_http_status": 200,
+      "real_fixture_alerts": {
+        "fixture": {
+          "destination": "read-only detector mount; isolated scorer only",
+          "mounted_to_app_or_proxy": false,
+          "source": "previously_approved_offline_fixture",
+          "value_bytes": 26,
+          "value_sha256": "824a362b55d17e550c2f0b2c7e503861b45c9296fa805d97d1ab9a0ae546988d"
+        },
+        "incident_id": "59f4d2b6960148c5bd37f890644f9429",
+        "incident_status": "open",
+        "model_decision": {
+          "app_id": "vampi-a5b34ab3e735bc70",
+          "classification": [
+            "sqli"
+          ],
+          "disposition": "monitor_only",
+          "enforcement_outcome": "monitor_only",
+          "environment": "isolated-lab",
+          "event": "detector_alert",
+          "input_bytes": 26,
+          "input_profile": "vampi_username_path",
+          "model_sha256": "05a49b0bf0c70fa289b976010aa61b1c9ddf0902eb485c852f37dd229f5c2828",
+          "model_version": "v1-17914f353edfc958",
+          "models_scored": 1,
+          "request_id": "39cdf7fea9844a9fa9485707f68e1d38",
+          "route": "/users/v1/",
+          "router_version": "profile-router-sqli-v2",
+          "score": 0.3046812171931422,
+          "selected_model": "A",
+          "source": "offline_model",
+          "target_utf8_bytes": 48,
+          "threshold": 0.20708153611682614
+        },
+        "profile": "vampi",
+        "raw_value_logged": false,
+        "status": "PASS"
+      },
+      "repeat_install_files_added": 0,
+      "rollback_removed_files": 11,
+      "runtime_images": {
+        "probe": {
+          "image_id": "sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177",
+          "reference": "purple-team/local/python-pinned:05a994d2344e"
+        },
+        "proxy": {
+          "image_id": "sha256:0dcc88822d45581e65ae329f8be769762bf628d3b2bb7d2a077d4aa5c98b30e3",
+          "reference": "purple-team/local/nginx-pinned:0dcc88822d45"
+        }
+      },
+      "verdict": "PASS"
+    },
+    "wordpress": {
+      "app_image_id": "sha256:86c6c5f08956d3cfef88c638e1f52d3fb8c8e3062c352f8cc4876437d6595246",
+      "app_source_revision": "952c5387e9099cab904034f4c64fffe1a9382c37",
+      "benign_input_handoff": {
+        "cleanup": {
+          "drafts_created": 5,
+          "drafts_removed": 5
+        },
+        "decisions": [
+          {
+            "case": "title_present",
+            "correlation_id": "b0b9360bf0457828824bcae65b5934da",
+            "flagged": false,
+            "http_status": 201,
+            "input_bytes": 35,
+            "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+            "models_scored": 1,
+            "no_score": false,
+            "selected_model": "B"
+          },
+          {
+            "case": "title_long",
+            "correlation_id": "67fa3df8b601a23144d10d131af6f687",
+            "flagged": false,
+            "http_status": 201,
+            "input_bytes": 2048,
+            "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+            "models_scored": 1,
+            "no_score": false,
+            "selected_model": "B"
+          },
+          {
+            "case": "title_empty",
+            "correlation_id": "905d28b51ad2e3ea7f3a3a4a2362152a",
+            "flagged": false,
+            "http_status": 201,
+            "input_bytes": 0,
+            "model_version": "v1-17914f353edfc958",
+            "models_scored": 1,
+            "no_score": false,
+            "selected_model": "A"
+          },
+          {
+            "case": "title_missing",
+            "correlation_id": "ca00d45438a6f8da7534e997c2bf6d4d",
+            "flagged": false,
+            "http_status": 201,
+            "input_bytes": 0,
+            "model_version": "v1-17914f353edfc958",
+            "models_scored": 1,
+            "no_score": false,
+            "selected_model": "A"
+          },
+          {
+            "case": "body_over_limit",
+            "http_status": 201,
+            "input_bytes": 0,
+            "models_scored": 0,
+            "no_score": true,
+            "selected_model": null
+          }
+        ],
+        "profile": "wordpress",
+        "raw_values_in_scoring_logs": false,
+        "status": "PASS"
+      },
+      "check_cleanup": {
+        "containers_remaining": [],
+        "expected_volumes": [
+          "purple-60bdf223bd3f_ids-state",
+          "purple-60bdf223bd3f_wordpress-db",
+          "purple-60bdf223bd3f_wordpress-files"
+        ],
+        "networks_remaining": [],
+        "passed": true,
+        "project": "purple-60bdf223bd3f",
+        "volumes_before_teardown": [
+          "purple-60bdf223bd3f_ids-state",
+          "purple-60bdf223bd3f_wordpress-db",
+          "purple-60bdf223bd3f_wordpress-files"
+        ],
+        "volumes_remaining": []
+      },
+      "checkout_clean": true,
+      "compose_sha256": "124648b59f113b02387e0da21bb90a07c1b3d5e794502d6cd694c8f6475768c2",
+      "detector_image_id": "sha256:731c3da16331e201f3d72c6a13685fb181376640c0ed4897a665d97edb9d51de",
+      "detector_startup_identity": {
+        "event": "frozen_sqli_router_ready",
+        "models": {
+          "A": {
+            "model_sha256": "05a49b0bf0c70fa289b976010aa61b1c9ddf0902eb485c852f37dd229f5c2828",
+            "threshold": 0.20708153611682614,
+            "vectorizer_sha256": "bd9ec5824b779b263e4b6ac17891ef64e9b43a86063abc1c04a8fffe145180cd",
+            "version": "v1-17914f353edfc958"
+          },
+          "B": {
+            "contract_sha256": "82a450fde161f3f86dbda103eb0839ef75fafea1dcd99084b6d29fc0e0a1b0f3",
+            "fingerprint": "b6a234a6bab4b2b10c99a1f814a91e92e014c594eec6a2d24bece5c497421804",
+            "model_sha256": "e8f8e610ae56f9d9169b1a8bff582ec9c22bf27738e0659408a3716839d76f76",
+            "threshold": 0.35786529154200997,
+            "vectorizer_sha256": "daf8b2330557e9ca4feb28a340417626bc4c9394f0b4474891ec28c7fce184cb",
+            "version": "sqli-superviz26-char-superviz26-v1-dev"
+          }
+        },
+        "raw_values_logged": false,
+        "router_code_sha256": "e6230660fbd881cac4030f559356556e811630c71ce387de10ef3e0150973d6a",
+        "router_sha256": "96153eb4570091d8ca8de05e0c721dc35770ecdd91ecafd6e16f9e2d895beac5",
+        "router_version": "profile-router-sqli-v2",
+        "selected_model_by_profile": {
+          "juice_shop_query": "B",
+          "vampi_username_path": "A",
+          "wordpress_json_title": "B"
+        }
+      },
+      "first_install_files_added": 12,
+      "fixture_check_http_status": 200,
+      "fixture_source": {
+        "destination": "read-only detector mount; isolated scorer only",
+        "mounted_to_app_or_proxy": false,
+        "source": "previously_approved_offline_fixture",
+        "value_bytes": 26,
+        "value_sha256": "824a362b55d17e550c2f0b2c7e503861b45c9296fa805d97d1ab9a0ae546988d"
+      },
+      "ids_off_http_status": 200,
+      "ids_on_http_status": 200,
+      "real_fixture_alerts": {
+        "fixture": {
+          "destination": "read-only detector mount; isolated scorer only",
+          "mounted_to_app_or_proxy": false,
+          "source": "previously_approved_offline_fixture",
+          "value_bytes": 26,
+          "value_sha256": "824a362b55d17e550c2f0b2c7e503861b45c9296fa805d97d1ab9a0ae546988d"
+        },
+        "incident_id": "8a5aaefcbccc404bb53a3eb7840bb629",
+        "incident_status": "open",
+        "model_decision": {
+          "app_id": "web-124648b59f113b02",
+          "body_utf8_bytes": 38,
+          "classification": [
+            "sqli"
+          ],
+          "correlation_id": "e70dcd2d3a154cefad87c0ca35dcc215",
+          "disposition": "monitor_only",
+          "enforcement_outcome": "monitor_only",
+          "environment": "isolated-lab",
+          "event": "detector_alert",
+          "input_bytes": 26,
+          "input_profile": "wordpress_json_title",
+          "model_fingerprint": "b6a234a6bab4b2b10c99a1f814a91e92e014c594eec6a2d24bece5c497421804",
+          "model_sha256": "e8f8e610ae56f9d9169b1a8bff582ec9c22bf27738e0659408a3716839d76f76",
+          "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+          "models_scored": 1,
+          "route": "/wp-json/wp/v2/posts",
+          "router_version": "profile-router-sqli-v2",
+          "score": 0.882592759733467,
+          "selected_model": "B",
+          "signal_profile": "wordpress_json_title",
+          "source": "offline_model",
+          "target_utf8_bytes": 20,
+          "threshold": 0.35786529154200997
+        },
+        "profile": "wordpress",
+        "raw_value_logged": false,
+        "status": "PASS"
+      },
+      "repeat_install_files_added": 0,
+      "rollback_removed_files": 12,
+      "runtime_images": {
+        "probe": {
+          "image_id": "sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177",
+          "reference": "purple-team/local/python-pinned:05a994d2344e"
+        },
+        "proxy": {
+          "image_id": "sha256:0dcc88822d45581e65ae329f8be769762bf628d3b2bb7d2a077d4aa5c98b30e3",
+          "reference": "purple-team/local/nginx-pinned:0dcc88822d45"
+        }
+      },
+      "verdict": "PASS"
+    }
+  },
+  "runner": {
+    "docker_context": "isolated phase1 clean Docker Engine",
+    "fixture_value_bytes": 26,
+    "fixture_value_sha256": "824a362b55d17e550c2f0b2c7e503861b45c9296fa805d97d1ab9a0ae546988d",
+    "python": "3.14.4",
+    "raw_value_in_evidence": false
+  },
+  "status": "PASS"
+}

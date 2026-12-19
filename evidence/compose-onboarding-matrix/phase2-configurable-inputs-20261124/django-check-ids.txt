@@ -1,0 +1,747 @@
+{
+  "app_id": "web-bdea06f447ec474f",
+  "app_image": null,
+  "app_image_expected_id": null,
+  "app_profile": "configured-inputs",
+  "app_source_revision": null,
+  "blocking_enabled": false,
+  "blocking_readiness": "not_assessed",
+  "catalog_response": null,
+  "ci": "workflow_installed",
+  "ci_checkout_verified": false,
+  "cleanup": {
+    "containers_remaining": [],
+    "expected_volumes": [
+      "purple-fd469abb7beb_ids-state",
+      "purple-fd469abb7beb_pgdata"
+    ],
+    "networks_remaining": [],
+    "passed": true,
+    "project": "purple-fd469abb7beb",
+    "volumes_before_teardown": [
+      "purple-fd469abb7beb_ids-state",
+      "purple-fd469abb7beb_pgdata"
+    ],
+    "volumes_remaining": []
+  },
+  "compose_sha256": "bdea06f447ec474f01a594debfd77beafc15dce5f9b32b22aea9e2c3cc6a91b1",
+  "configured_input_events": [
+    {
+      "correlation_id": "87dd9fee3504414fa71f687512ef60d7",
+      "disposition": "monitor_only",
+      "error_type": null,
+      "event": "detector_alert",
+      "input_bytes": 23,
+      "input_profile": "form_search_sqli",
+      "input_truncated": false,
+      "input_type": "form",
+      "model_version": "v1-17914f353edfc958",
+      "models_scored": 1,
+      "profile_id": null,
+      "reason": "model_score",
+      "route": "/lookup",
+      "source": "signed_app_input",
+      "stage": null
+    },
+    {
+      "correlation_id": "a086fb6c5faa4b8da5d1cc12de9b83af",
+      "disposition": "monitor_only",
+      "error_type": null,
+      "event": "detector_alert",
+      "input_bytes": 15,
+      "input_profile": "form_search_sqli",
+      "input_truncated": false,
+      "input_type": "form",
+      "model_version": "v1-17914f353edfc958",
+      "models_scored": 1,
+      "profile_id": null,
+      "reason": "model_score",
+      "route": "/lookup",
+      "source": "signed_app_input",
+      "stage": null
+    },
+    {
+      "correlation_id": "7a96b329a17543ed9e51fc979fb31646",
+      "disposition": "monitor_only",
+      "error_type": null,
+      "event": "decision",
+      "input_bytes": 12,
+      "input_profile": "form_search_sqli",
+      "input_truncated": false,
+      "input_type": "form",
+      "model_version": "v1-17914f353edfc958",
+      "models_scored": 1,
+      "profile_id": null,
+      "reason": "model_score",
+      "route": "/lookup",
+      "source": "signed_app_input",
+      "stage": null
+    },
+    {
+      "correlation_id": "71cd0a5bc0cd485f914ff322c7210ed6",
+      "disposition": "monitor_only",
+      "error_type": null,
+      "event": "detector_alert",
+      "input_bytes": 23,
+      "input_profile": "form_search_sqli",
+      "input_truncated": false,
+      "input_type": "form",
+      "model_version": "v1-17914f353edfc958",
+      "models_scored": 1,
+      "profile_id": null,
+      "reason": "model_score",
+      "route": "/lookup",
+      "source": "signed_app_input",
+      "stage": null
+    },
+    {
+      "correlation_id": "d12bc957b55f487db147973e53f5cf7d",
+      "disposition": "monitor_only",
+      "error_type": null,
+      "event": "decision",
+      "input_bytes": 2048,
+      "input_profile": "form_search_sqli",
+      "input_truncated": true,
+      "input_type": "form",
+      "model_version": "v1-17914f353edfc958",
+      "models_scored": 1,
+      "profile_id": null,
+      "reason": "model_score",
+      "route": "/lookup",
+      "source": "signed_app_input",
+      "stage": null
+    },
+    {
+      "correlation_id": "d9d4785de73949588e0bede996da5808",
+      "disposition": "monitor_only",
+      "error_type": null,
+      "event": "decision",
+      "input_bytes": 0,
+      "input_profile": "form_search_sqli",
+      "input_truncated": false,
+      "input_type": "form",
+      "model_version": null,
+      "models_scored": 0,
+      "profile_id": null,
+      "reason": "empty",
+      "route": "/lookup",
+      "source": "signed_app_input",
+      "stage": null
+    },
+    {
+      "correlation_id": "cfcf502e3e2448518202a49ae89b15ed",
+      "disposition": "monitor_only",
+      "error_type": null,
+      "event": "decision",
+      "input_bytes": 0,
+      "input_profile": "form_search_sqli",
+      "input_truncated": false,
+      "input_type": "form",
+      "model_version": null,
+      "models_scored": 0,
+      "profile_id": null,
+      "reason": "missing",
+      "route": "/lookup",
+      "source": "signed_app_input",
+      "stage": null
+    },
+    {
+      "correlation_id": "ea3c43c21cec4bc594a33f9dad033c96",
+      "disposition": "monitor_only",
+      "error_type": null,
+      "event": "decision",
+      "input_bytes": 0,
+      "input_profile": "form_search_sqli",
+      "input_truncated": false,
+      "input_type": "form",
+      "model_version": null,
+      "models_scored": 0,
+      "profile_id": null,
+      "reason": "repeated",
+      "route": "/lookup",
+      "source": "signed_app_input",
+      "stage": null
+    },
+    {
+      "correlation_id": "9c5b9141320a40329c11730edac7ad7e",
+      "disposition": "monitor_only",
+      "error_type": null,
+      "event": "decision",
+      "input_bytes": 0,
+      "input_profile": "form_search_sqli",
+      "input_truncated": false,
+      "input_type": "form",
+      "model_version": null,
+      "models_scored": 0,
+      "profile_id": null,
+      "reason": "unsupported",
+      "route": "/lookup",
+      "source": "signed_app_input",
+      "stage": null
+    },
+    {
+      "correlation_id": "b43a8add9e7e4cedb170738e957b49f7",
+      "disposition": "monitor_only",
+      "error_type": null,
+      "event": "detector_alert",
+      "input_bytes": 25,
+      "input_profile": "form_search_sqli",
+      "input_truncated": false,
+      "input_type": "form",
+      "model_version": "v1-17914f353edfc958",
+      "models_scored": 1,
+      "profile_id": null,
+      "reason": "model_score",
+      "route": "/lookup",
+      "source": "signed_app_input",
+      "stage": null
+    }
+  ],
+  "configured_input_probe": {
+    "cases": [
+      {
+        "case": "ordinary",
+        "correlation_id": "87dd9fee3504414fa71f687512ef60d7",
+        "http_status": 200,
+        "scorer_status": "204"
+      },
+      {
+        "case": "apostrophe",
+        "correlation_id": "a086fb6c5faa4b8da5d1cc12de9b83af",
+        "http_status": 200,
+        "scorer_status": "204"
+      },
+      {
+        "case": "unicode",
+        "correlation_id": "7a96b329a17543ed9e51fc979fb31646",
+        "http_status": 200,
+        "scorer_status": "204"
+      },
+      {
+        "case": "technical",
+        "correlation_id": "71cd0a5bc0cd485f914ff322c7210ed6",
+        "http_status": 200,
+        "scorer_status": "204"
+      },
+      {
+        "case": "long",
+        "correlation_id": "d12bc957b55f487db147973e53f5cf7d",
+        "http_status": 200,
+        "scorer_status": "204"
+      },
+      {
+        "case": "empty",
+        "correlation_id": "d9d4785de73949588e0bede996da5808",
+        "http_status": 200,
+        "scorer_status": "204"
+      },
+      {
+        "case": "missing",
+        "correlation_id": "cfcf502e3e2448518202a49ae89b15ed",
+        "http_status": 200,
+        "scorer_status": "204"
+      },
+      {
+        "case": "repeated",
+        "correlation_id": "ea3c43c21cec4bc594a33f9dad033c96",
+        "http_status": 200,
+        "scorer_status": "204"
+      },
+      {
+        "case": "unsupported_content_type",
+        "correlation_id": "9c5b9141320a40329c11730edac7ad7e",
+        "http_status": 200,
+        "scorer_status": "204"
+      },
+      {
+        "case": "client_metadata_ignored",
+        "correlation_id": "b43a8add9e7e4cedb170738e957b49f7",
+        "http_status": 200,
+        "scorer_status": "204"
+      },
+      {
+        "case": "out_of_scope_health",
+        "correlation_id": null,
+        "http_status": 200,
+        "scorer_status": null
+      }
+    ],
+    "profile_id": "form_search_sqli",
+    "raw_values_written": false,
+    "status": "PASS"
+  },
+  "coverage": {
+    "categories": {
+      "broken_access_control": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "credential_stuffing": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "csrf": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "os_command_injection": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "path_traversal": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "sqli": {
+        "check": null,
+        "enforcement": "monitor_only",
+        "missing_prerequisites": [
+          "payload-bearing signal",
+          "independent category-specific app check"
+        ],
+        "routes": [
+          "/lookup"
+        ],
+        "signal": null,
+        "status": "configured"
+      },
+      "ssrf": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "unsafe_deserialization": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "unsafe_file_uploads": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "xss": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      }
+    },
+    "input_profiles": {
+      "integration": "Signed app-side handoff over the private app-events bridge; client routing headers are ignored.",
+      "profiles": [
+        {
+          "detector": "sqli",
+          "field": "q",
+          "id": "form_search_sqli",
+          "input_type": "form",
+          "max_bytes": 2048,
+          "method": "POST",
+          "route": "/lookup"
+        }
+      ],
+      "schema_version": 1
+    },
+    "telemetry_redaction": "No raw values, query strings, bodies, credentials, cookies, or client addresses are logged or retained."
+  },
+  "defensive_checks": "not_provided",
+  "defensive_image": null,
+  "detector_decision_summary": [
+    {
+      "app_id": "web-bdea06f447ec474f",
+      "correlation_id": "87dd9fee3504414fa71f687512ef60d7",
+      "disposition": "monitor_only",
+      "enforcement_outcome": "monitor_only",
+      "event": "detector_alert",
+      "input_bytes": 23,
+      "input_profile": "form_search_sqli",
+      "input_truncated": false,
+      "input_type": "form",
+      "model_version": "v1-17914f353edfc958",
+      "models_scored": 1,
+      "reason": "model_score",
+      "route": "/lookup",
+      "signal_category": "sqli",
+      "source": "signed_app_input",
+      "threshold": 0.20708153611682614
+    },
+    {
+      "app_id": "web-bdea06f447ec474f",
+      "correlation_id": "a086fb6c5faa4b8da5d1cc12de9b83af",
+      "disposition": "monitor_only",
+      "enforcement_outcome": "monitor_only",
+      "event": "detector_alert",
+      "input_bytes": 15,
+      "input_profile": "form_search_sqli",
+      "input_truncated": false,
+      "input_type": "form",
+      "model_version": "v1-17914f353edfc958",
+      "models_scored": 1,
+      "reason": "model_score",
+      "route": "/lookup",
+      "signal_category": "sqli",
+      "source": "signed_app_input",
+      "threshold": 0.20708153611682614
+    },
+    {
+      "app_id": "web-bdea06f447ec474f",
+      "correlation_id": "7a96b329a17543ed9e51fc979fb31646",
+      "disposition": "monitor_only",
+      "enforcement_outcome": "monitor_only",
+      "event": "decision",
+      "input_bytes": 12,
+      "input_profile": "form_search_sqli",
+      "input_truncated": false,
+      "input_type": "form",
+      "model_version": "v1-17914f353edfc958",
+      "models_scored": 1,
+      "reason": "model_score",
+      "route": "/lookup",
+      "signal_category": "sqli",
+      "source": "signed_app_input",
+      "threshold": 0.20708153611682614
+    },
+    {
+      "app_id": "web-bdea06f447ec474f",
+      "correlation_id": "71cd0a5bc0cd485f914ff322c7210ed6",
+      "disposition": "monitor_only",
+      "enforcement_outcome": "monitor_only",
+      "event": "detector_alert",
+      "input_bytes": 23,
+      "input_profile": "form_search_sqli",
+      "input_truncated": false,
+      "input_type": "form",
+      "model_version": "v1-17914f353edfc958",
+      "models_scored": 1,
+      "reason": "model_score",
+      "route": "/lookup",
+      "signal_category": "sqli",
+      "source": "signed_app_input",
+      "threshold": 0.20708153611682614
+    },
+    {
+      "app_id": "web-bdea06f447ec474f",
+      "correlation_id": "d12bc957b55f487db147973e53f5cf7d",
+      "disposition": "monitor_only",
+      "enforcement_outcome": "monitor_only",
+      "event": "decision",
+      "input_bytes": 2048,
+      "input_profile": "form_search_sqli",
+      "input_truncated": true,
+      "input_type": "form",
+      "model_version": "v1-17914f353edfc958",
+      "models_scored": 1,
+      "reason": "model_score",
+      "route": "/lookup",
+      "signal_category": "sqli",
+      "source": "signed_app_input",
+      "threshold": 0.20708153611682614
+    },
+    {
+      "app_id": "web-bdea06f447ec474f",
+      "correlation_id": "d9d4785de73949588e0bede996da5808",
+      "disposition": "monitor_only",
+      "enforcement_outcome": "monitor_only",
+      "event": "decision",
+      "input_bytes": 0,
+      "input_profile": "form_search_sqli",
+      "input_truncated": false,
+      "input_type": "form",
+      "model_version": null,
+      "models_scored": 0,
+      "reason": "empty",
+      "route": "/lookup",
+      "signal_category": "sqli",
+      "source": "signed_app_input",
+      "threshold": null
+    },
+    {
+      "app_id": "web-bdea06f447ec474f",
+      "correlation_id": "cfcf502e3e2448518202a49ae89b15ed",
+      "disposition": "monitor_only",
+      "enforcement_outcome": "monitor_only",
+      "event": "decision",
+      "input_bytes": 0,
+      "input_profile": "form_search_sqli",
+      "input_truncated": false,
+      "input_type": "form",
+      "model_version": null,
+      "models_scored": 0,
+      "reason": "missing",
+      "route": "/lookup",
+      "signal_category": "sqli",
+      "source": "signed_app_input",
+      "threshold": null
+    },
+    {
+      "app_id": "web-bdea06f447ec474f",
+      "correlation_id": "ea3c43c21cec4bc594a33f9dad033c96",
+      "disposition": "monitor_only",
+      "enforcement_outcome": "monitor_only",
+      "event": "decision",
+      "input_bytes": 0,
+      "input_profile": "form_search_sqli",
+      "input_truncated": false,
+      "input_type": "form",
+      "model_version": null,
+      "models_scored": 0,
+      "reason": "repeated",
+      "route": "/lookup",
+      "signal_category": "sqli",
+      "source": "signed_app_input",
+      "threshold": null
+    },
+    {
+      "app_id": "web-bdea06f447ec474f",
+      "correlation_id": "9c5b9141320a40329c11730edac7ad7e",
+      "disposition": "monitor_only",
+      "enforcement_outcome": "monitor_only",
+      "event": "decision",
+      "input_bytes": 0,
+      "input_profile": "form_search_sqli",
+      "input_truncated": false,
+      "input_type": "form",
+      "model_version": null,
+      "models_scored": 0,
+      "reason": "unsupported",
+      "route": "/lookup",
+      "signal_category": "sqli",
+      "source": "signed_app_input",
+      "threshold": null
+    },
+    {
+      "app_id": "web-bdea06f447ec474f",
+      "correlation_id": "b43a8add9e7e4cedb170738e957b49f7",
+      "disposition": "monitor_only",
+      "enforcement_outcome": "monitor_only",
+      "event": "detector_alert",
+      "input_bytes": 25,
+      "input_profile": "form_search_sqli",
+      "input_truncated": false,
+      "input_type": "form",
+      "model_version": "v1-17914f353edfc958",
+      "models_scored": 1,
+      "reason": "model_score",
+      "route": "/lookup",
+      "signal_category": "sqli",
+      "source": "signed_app_input",
+      "threshold": 0.20708153611682614
+    }
+  ],
+  "detector_image_id": "sha256:35b69258112f35dfc0afa2d0a4126c74cdf95b96ac0b5a9ba4aaa9f6d6a13472",
+  "detector_startup_identity": {
+    "config_sha256": "2d419fc706ba95933daadd3378e7be08d0c8a321328a2a04889c8466024dd28c",
+    "event": "configured_input_profiles_ready",
+    "model_version": "v1-17914f353edfc958",
+    "profiles": [
+      {
+        "detector": "sqli",
+        "field": "q",
+        "id": "form_search_sqli",
+        "input_type": "form",
+        "max_bytes": 2048,
+        "method": "POST",
+        "route": "/lookup"
+      }
+    ],
+    "raw_values_logged": false
+  },
+  "environment": "isolated-lab",
+  "expected_image_id": null,
+  "health": "/healthz",
+  "http_status": 200,
+  "image_id_verified": null,
+  "input_handoff": {
+    "benign_alert_cases": [
+      "ordinary",
+      "apostrophe",
+      "technical",
+      "client_metadata_ignored"
+    ],
+    "decision_count": 10,
+    "decisions": [
+      {
+        "case": "ordinary",
+        "classification": [
+          "sqli"
+        ],
+        "correlation_id": "87dd9fee3504414fa71f687512ef60d7",
+        "input_bytes": 23,
+        "models_scored": 1,
+        "reason": "model_score"
+      },
+      {
+        "case": "apostrophe",
+        "classification": [
+          "sqli"
+        ],
+        "correlation_id": "a086fb6c5faa4b8da5d1cc12de9b83af",
+        "input_bytes": 15,
+        "models_scored": 1,
+        "reason": "model_score"
+      },
+      {
+        "case": "unicode",
+        "classification": [],
+        "correlation_id": "7a96b329a17543ed9e51fc979fb31646",
+        "input_bytes": 12,
+        "models_scored": 1,
+        "reason": "model_score"
+      },
+      {
+        "case": "technical",
+        "classification": [
+          "sqli"
+        ],
+        "correlation_id": "71cd0a5bc0cd485f914ff322c7210ed6",
+        "input_bytes": 23,
+        "models_scored": 1,
+        "reason": "model_score"
+      },
+      {
+        "case": "long",
+        "classification": [],
+        "correlation_id": "d12bc957b55f487db147973e53f5cf7d",
+        "input_bytes": 2048,
+        "models_scored": 1,
+        "reason": "model_score"
+      },
+      {
+        "case": "empty",
+        "classification": [],
+        "correlation_id": "d9d4785de73949588e0bede996da5808",
+        "input_bytes": 0,
+        "models_scored": 0,
+        "reason": "empty"
+      },
+      {
+        "case": "missing",
+        "classification": [],
+        "correlation_id": "cfcf502e3e2448518202a49ae89b15ed",
+        "input_bytes": 0,
+        "models_scored": 0,
+        "reason": "missing"
+      },
+      {
+        "case": "repeated",
+        "classification": [],
+        "correlation_id": "ea3c43c21cec4bc594a33f9dad033c96",
+        "input_bytes": 0,
+        "models_scored": 0,
+        "reason": "repeated"
+      },
+      {
+        "case": "unsupported_content_type",
+        "classification": [],
+        "correlation_id": "9c5b9141320a40329c11730edac7ad7e",
+        "input_bytes": 0,
+        "models_scored": 0,
+        "reason": "unsupported"
+      },
+      {
+        "case": "client_metadata_ignored",
+        "classification": [
+          "sqli"
+        ],
+        "correlation_id": "b43a8add9e7e4cedb170738e957b49f7",
+        "input_bytes": 25,
+        "models_scored": 1,
+        "reason": "model_score"
+      }
+    ],
+    "input_type": "form",
+    "no_score_cases": [
+      "empty",
+      "missing",
+      "repeated",
+      "unsupported_content_type"
+    ],
+    "profile_id": "form_search_sqli",
+    "raw_values_in_telemetry": false,
+    "status": "PASS"
+  },
+  "isolated_bridges": [
+    "app-events",
+    "edge",
+    "origin"
+  ],
+  "isolated_startup": true,
+  "live_status": "prelaunch",
+  "monitoring_mode": "offline_model",
+  "monitoring_readiness": "ready",
+  "passed": true,
+  "port": 8000,
+  "proxy_access": true,
+  "revision": "c10433372c2ebf8795487675b4f4275211b4ec39",
+  "running_image_id": "sha256:8108906fd06f1a57bd1a3f03aa854a2a717b0aca1ddcb8f264773757a89f8ee3",
+  "runtime_images": {
+    "probe": {
+      "image_id": "sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177",
+      "reference": "purple-team/local/python-pinned:05a994d2344e"
+    },
+    "proxy": {
+      "image_id": "sha256:0dcc88822d45581e65ae329f8be769762bf628d3b2bb7d2a077d4aa5c98b30e3",
+      "reference": "purple-team/local/nginx-pinned:0dcc88822d45"
+    }
+  },
+  "service": "web",
+  "teardown": true
+}

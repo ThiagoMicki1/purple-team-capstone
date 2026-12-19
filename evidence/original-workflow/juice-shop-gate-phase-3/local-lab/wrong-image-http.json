@@ -1,0 +1,25 @@
+﻿{
+    "stage":  "wrong-image",
+    "expected_statuses":  [
+                              200,
+                              200,
+                              200
+                          ],
+    "actual":  {
+                   "storefront":  {
+                                      "status":  200,
+                                      "media_type":  "text/html",
+                                      "response_sha256":  "4e0acd50a58d0c1c80db4bc659acaac2b5a6b181b28e396d8939f2d762aa0e96"
+                                  },
+                   "catalog":  {
+                                   "status":  200,
+                                   "media_type":  "application/json",
+                                   "response_sha256":  "df4248f93266b0bcf5730a69a8cb43fa5138a26b8d72af8114eabed0b80352a5"
+                               },
+                   "search":  {
+                                  "status":  200,
+                                  "media_type":  "application/json",
+                                  "response_sha256":  "a1b8261373b343a1bf738c0886e51d6815c0bc76fa293d7b19225b59003de5fd"
+                              }
+               }
+}

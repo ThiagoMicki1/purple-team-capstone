@@ -1,0 +1,49 @@
+{
+  "schema_version": "capstone-retest-bound-closure-verification/v1",
+  "status": "passed",
+  "finding_id": "DEP-c06e147b6f64f7b72639",
+  "advisory_id": "CVE-2025-60876",
+  "replacement_release_digest": "77c9fa96769d87f8279a61e9d723a48be641c5eaa12eebd84d65778dcfaf0269",
+  "replacement_manifest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+  "replacement_deployment_id": "af43e644d345a526bddfbaa83c77d28c64d1e61e7ba2998e9a1f24c018633950",
+  "retest_path": "../../phase-4/express-node22-scratch-proposal/staging-20261204-02/post-stage-retest.json",
+  "retest_sha256": "4eb8f60ae143980a16fecfa9ddea7a23f54921e54acd8f2045aaea1e1bb2f930",
+  "pt_bac_001_retest": {
+    "finding_id": "PT-BAC-001",
+    "image_manifest_digest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+    "passed": true,
+    "project": "secure-staging",
+    "results": {
+      "alice_other": 403,
+      "alice_own": 200,
+      "bob_other": 403,
+      "bob_own": 200
+    }
+  },
+  "scan_path": "fresh-grype-scan.json",
+  "scan_id": "a96db79a96de462a85b69dd74fecc91a",
+  "scanner": {
+    "expected_version": "0.121.3",
+    "name": "Grype",
+    "version": "0.121.3"
+  },
+  "database": {
+    "age_hours": 15.21,
+    "built_at_utc": "2026-12-04T01:21:49-05:00",
+    "schema": 6,
+    "valid": true,
+    "version": "v6.1.10"
+  },
+  "match_count": 0,
+  "closure_path": "closure.json",
+  "closure_result": "closed",
+  "state_path": "finding-state.json",
+  "state_before_sha256": "6a691cdb3f25728e030a5af43a0ea4cea2a95ac5a081dff019f466a710a57971",
+  "state_after_sha256": "0402497aef117cffbee8d7131210d2daf83bd9657606e1fa2fd8746549153589",
+  "closed_state_retest_sha256": "4eb8f60ae143980a16fecfa9ddea7a23f54921e54acd8f2045aaea1e1bb2f930",
+  "started_at_utc": "2026-12-04T21:34:24.0949842+00:00",
+  "finished_at_utc": "2026-12-04T21:34:35.2226738+00:00",
+  "process_wall_seconds": 11.128,
+  "test_state_isolated_from_operational_state": true,
+  "passed": true
+}

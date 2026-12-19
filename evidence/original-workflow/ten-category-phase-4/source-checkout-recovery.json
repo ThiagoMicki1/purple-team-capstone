@@ -1,0 +1,39 @@
+{
+  "checked_on": "2026-11-19",
+  "expected": "Recover the clean Phase 3 Juice Shop source checkout for Phase 4 review.",
+  "previous_checkout": "C:/Users/Thiago Micki/AppData/Local/Temp/capstone-ten-category-phase2-juice-shop-20261119",
+  "previous_checkout_present": false,
+  "cached_phase3_image": {
+    "tag": "purple-team/juice-shop-phase3:eebf5f697b14502c00fa17b24972c28a4a94198c",
+    "image_id": "sha256:fc84eb88d18c27536114ed4e578150b9033a7f3e460babd9bad6daf8b87a865d",
+    "source_revision_label": "eebf5f697b14502c00fa17b24972c28a4a94198c"
+  },
+  "attempts": [
+    {
+      "command": "git -C \"C:/Users/Thiago Micki/AppData/Local/Temp/capstone-ten-category-phase4-juice-shop-20261119\" fetch --depth 1 origin 8f2e5ba71bd43d8cf03fb6a7f1e642a34e8bc497",
+      "expected": "Fetch the Phase 2 base revision from upstream.",
+      "actual": "Failed: upstream returned not our ref.",
+      "diagnosis": "The recorded Phase 2 source revision is not fetchable from the public upstream repository; do not substitute a different revision silently."
+    },
+    {
+      "command": "docker create --name capstone-phase4-source-recovery-eeb --pull=never 'purple-team/juice-shop-phase3:eebf5f697b14502c00fa17b24972c28a4a94198c'; docker cp 'capstone-phase4-source-recovery-eeb:/juice-shop/.' 'C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-ten-category-phase4-juice-shop-review-20261119'",
+      "expected": "Copy the image filesystem into a review checkout.",
+      "actual": "Full copy stopped at node_modules/.bin/acorn because Windows could not create a symlink. The created container was stopped and later removed.",
+      "correction": "Selective docker cp of routes, lib, server.ts, models, data, package.json, and tsconfig.json succeeded. The runtime image contains no test directory or npm-shrinkwrap.json, so the recovered tree is for review only, not a test checkout."
+    }
+  ],
+  "recovered_source_snapshot": "C:/Users/Thiago Micki/AppData/Local/Temp/capstone-ten-category-phase4-juice-shop-review-20261119",
+  "recovered_files_sha256": {
+    "server.ts": "84de403a7ea9cc798cc2fc1f36b866562054b901f4492ac4d6b4f2bf621238d9",
+    "routes/profileImageUrlUpload.ts": "48da0c08657cb577392f9a3e5e361b4a666a9a3279ae9681066adf1173506e93",
+    "routes/profileImageFileUpload.ts": "6d1f9b94c06188e584f4782eb7ab78562f66a67070c4340e8da09089c8cc912a",
+    "routes/memory.ts": "fcda4b4ea73f6f95dee8439f3925b59a15336ec17e5f6b4a25dd78135fd4978a",
+    "routes/fileUpload.ts": "daacba2ebc0026c3c72745339e16b19b73d27461d6b24cfc79f92398ad198f86",
+    "routes/login.ts": "481908e0b1a2436c41cab61c26abb45036d5ce42c7d9fc6f81d9c8353fb9ba7d",
+    "lib/purpleTeamEvents.ts": "d87a67f825151cf53188097bc855243ef9c8eb159d995eb4963938e1618fecab",
+    "lib/requestOrigin.ts": "5c1be7881404df1ff0040de253a4d50277d2c26d0dddd02164bc5157b9d6abf5"
+  },
+  "phase4_source_changes_applied": false,
+  "tests_run": false,
+  "holdouts_accessed": false
+}

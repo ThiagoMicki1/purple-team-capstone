@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "image_count": 10,
+  "image_bundle_bytes": 1198991360,
+  "image_bundle_sha256": "6f65e747302f730c67d11bec25c96e2771e18b4b345c8804420ddc84b95ad5d5",
+  "fixture_sha256": "824a362b55d17e550c2f0b2c7e503861b45c9296fa805d97d1ab9a0ae546988d",
+  "fixture_bytes": 26,
+  "manifest": "C:\\Users\\Thiago Micki\\School\\Purple Team Artifacts\\purple-team-phase5-gate3-portable-20261125\\artifact-manifest.json",
+  "bundle_directory": "C:\\Users\\Thiago Micki\\School\\Purple Team Artifacts\\purple-team-phase5-gate3-portable-20261125"
+}

@@ -1,0 +1,17 @@
+ Container capstone-ddos-flow-lab-monitor-run-ffabeb2379b2 Creating 
+ Container capstone-ddos-flow-lab-monitor-run-ffabeb2379b2 Created 
+{"decision": "alert", "disposition": "monitor_only", "http_status": 200, "incident_action": "incident_created", "input_values_serialized": false, "model_version": "pt-ddos-flow-logreg-synthetic-v1", "score": 0.99998932, "threshold": 0.95946843334675}
+{"decision": "alert", "disposition": "monitor_only", "http_status": 200, "incident_action": "duplicate_suppressed", "input_values_serialized": false, "model_version": "pt-ddos-flow-logreg-synthetic-v1", "score": 0.99998932, "threshold": 0.95946843334675}
+{"decision": "benign", "disposition": "monitor_only", "http_status": 200, "incident_action": "not_required", "input_values_serialized": false, "model_version": "pt-ddos-flow-logreg-synthetic-v1", "score": 0.00069599, "threshold": 0.95946843334675}
+{"body": {"recorded": true, "route": "targeted"}, "path": "/ddos-recorder/targeted", "status": 200}
+{"body": {"recorded": true, "route": "control"}, "path": "/ddos-recorder/control", "status": 200}
+{"body": {"recorded": true, "route": "below_threshold"}, "path": "/ddos-recorder/below-threshold", "status": 200}
+snapshot {"targeted":1,"control":1,"below_threshold":1}
+capstone-ddos-flow-lab-monitor-1
+monitor outage: target/control must fail open
+{"body": {"recorded": true, "route": "targeted"}, "path": "/ddos-recorder/targeted", "status": 200}
+{"body": {"recorded": true, "route": "control"}, "path": "/ddos-recorder/control", "status": 200}
+status=running health=healthy
+{"body": {"recorded": true, "route": "targeted"}, "path": "post-recovery-target", "status": 200}
+final snapshot {"targeted":3,"control":2,"below_threshold":1}
+outage forward and monitor recovery: PASS

@@ -1,0 +1,79 @@
+Purple Team reusable onboarding — Phase 2 command record
+Date: 2026-11-18
+
+Capstone root: C:\Users\Thiago Micki\School\Capstone
+Capstone base revision: 585a853dff45c21475fa375bf0bd27b6026ac834
+Shared generator SHA-256: 385B813B8FF2A6ECC55AF5CAC3C426A98CCE96D039950FDBC3B31C3BFCF466C0
+Installer test SHA-256: BBAA86E8650D3C4D09BB64FB3E2D9B867AEFECF19A2C3F0640909758B96FDF27
+
+Verified app checkouts from their roots:
+  git rev-parse --show-toplevel
+  git rev-parse HEAD
+  git remote get-url origin
+  git status --short
+  git diff --exit-code -- compose.yaml
+  git diff --cached --exit-code -- compose.yaml
+Juice Shop HEAD: b27525b911b8bbf9f7b83131149197e2461d2964
+Juice Shop origin: https://github.com/ThiagoMicki1/juice-shop-purple-team.git
+Sample Catalog HEAD: 6c231a1e5fa719eb1bebf1076053175d9e73b88e
+Sample Catalog origin: https://github.com/ThiagoMicki1/sample-catalog.git
+Both actual app worktrees were clean, and both normal compose.yaml files were unchanged.
+
+From the Capstone root:
+  python -B tests/test_onboard_compose.py -v
+Expected: all installer tests pass.
+Actual: 9 tests passed.
+
+From the Capstone root, build the pinned detector image:
+  docker build --file lab/Detector.Dockerfile --tag purple-team/offline-ids:v1-17914f353edfc958 .
+Actual image ID:
+  sha256:220117c4ba77141a57f7a3dc7d69f908838666ee574e1fe40b5815507ce98f23
+Model version: v1-17914f353edfc958
+
+Temporary isolated harness roots and revisions:
+  Juice Shop: C:\Users\Thiago Micki\AppData\Local\Temp\purple-team-phase2-reuse-20261119\juice-shop
+    harness revision 4398f10692029637f8ad50523e61ef79fe8a6bb5
+  Sample Catalog: C:\Users\Thiago Micki\AppData\Local\Temp\purple-team-phase2-reuse-20261119\sample-catalog
+    harness revision 2f6075a89b14531fef1bb59a6c89bfb2bcf47849
+Both generated .purple-team/onboard.py files have the shared generator SHA-256 above.
+
+From each temporary app root, install and immediately repeat the same install:
+  $installer = 'C:\Users\Thiago Micki\School\Capstone\scripts\onboard_compose.py'
+
+Juice Shop install arguments:
+  --compose compose.purple-lab.yaml --status prelaunch --service shop --port 3000 --health /
+  --defensive-service checks
+  --ids-route / --ids-route /api/Products --ids-route /rest/products/search
+  --ids-route /api/Products/1 --ids-route /rest/products/1/reviews
+  --ids-test-route /rest/products/search --confirm-lab-inputs
+Commands:
+  python -B $installer install --compose compose.purple-lab.yaml --status prelaunch --service shop --port 3000 --health / --defensive-service checks --ids-route / --ids-route /api/Products --ids-route /rest/products/search --ids-route /api/Products/1 --ids-route /rest/products/1/reviews --ids-test-route /rest/products/search --confirm-lab-inputs
+  python -B $installer install --compose compose.purple-lab.yaml --status prelaunch --service shop --port 3000 --health / --defensive-service checks --ids-route / --ids-route /api/Products --ids-route /rest/products/search --ids-route /api/Products/1 --ids-route /rest/products/1/reviews --ids-test-route /rest/products/search --confirm-lab-inputs
+Actual: both invocations reported files_added=0 because the generated files were already present; configuration remained unchanged.
+
+Sample Catalog install arguments:
+  --compose compose.purple-lab.yaml --status prelaunch --service web --port 3000 --health /health
+  --defensive-service checks
+  --ids-route / --ids-route /health --ids-route /api/products
+  --ids-test-route /api/products --confirm-lab-inputs
+Commands:
+  python -B $installer install --compose compose.purple-lab.yaml --status prelaunch --service web --port 3000 --health /health --defensive-service checks --ids-route / --ids-route /health --ids-route /api/products --ids-test-route /api/products --confirm-lab-inputs
+  python -B $installer install --compose compose.purple-lab.yaml --status prelaunch --service web --port 3000 --health /health --defensive-service checks --ids-route / --ids-route /health --ids-route /api/products --ids-test-route /api/products --confirm-lab-inputs
+Actual: both invocations reported files_added=0 because the generated files were already present; configuration remained unchanged.
+
+From each temporary app root:
+  python -B .purple-team/onboard.py check
+Expected: isolated startup, HTTP 200 through proxy, app checks pass, IDS off, teardown succeeds.
+Actual: passed for both apps. Reports:
+  juice-shop-compose-check-final.json
+  sample-catalog-compose-check-final.json
+
+From each temporary app root:
+  python -B .purple-team/onboard.py check --ids --ids-alert-test
+Expected: detector ready; inert route returns HTTP 200 and creates a redacted monitor-only incident; detector outage leaves app HTTP 200 and emits a proxy health alert; detector restart restores readiness and preserves the incident; teardown succeeds.
+Actual: passed for both apps. Reports:
+  juice-shop-ids-lifecycle-final.json
+  sample-catalog-ids-lifecycle-final.json
+
+All four final reports are under evidence/original-workflow/reusable-onboarding/phase-2/.
+The lifecycle command uses a controlled inert detector decision and ordinary HTTP requests only. It does not test attack payloads, live detection accuracy, hosted CI, gate retirement, live routing, or blocking.

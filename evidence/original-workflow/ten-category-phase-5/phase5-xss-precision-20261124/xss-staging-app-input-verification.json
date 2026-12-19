@@ -1,0 +1,26 @@
+{
+  "model_sha256": "700aec00d810ccdc9b6e7790566d91076c161ced1715033c088af244dcb31ef5",
+  "detector_image_id": "sha256:1a7e49ecb79dc567f6c9b989c8d356d2c1f94790e7f8461517222e9334e8092d",
+  "vectorizer_sha256": "ef172c210a8bd8b178c7c90342565edeaa9462a9682bf92ea2e12d32822ba7ed",
+  "app_image_id": "sha256:f34f94e810c61d6b96330832101795174c038093123617c49aae81be3a208daf",
+  "threshold": 0.7574261506846934,
+  "model_version": "p5-xss-decoded-q-char-v1-20261124",
+  "exact_limit_target_bytes": 2048,
+  "no_event_cases": [
+    "missing",
+    "over_target_limit"
+  ],
+  "raw_values_logged": false,
+  "signed_app_input_events": 6,
+  "fingerprint": "86664e7f60734b0d4e4bb1084ad9b7c8242bacc68c995f684febb399c3bedff5",
+  "status": "PASS",
+  "scored_cases": [
+    "plain",
+    "apostrophe",
+    "unicode",
+    "technical",
+    "empty",
+    "at_target_limit"
+  ],
+  "app_revision": "57ffbd0982e2f8d7583bccbbe690446b1d2c911c"
+}

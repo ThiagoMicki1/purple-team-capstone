@@ -1,0 +1,11 @@
+{
+  "check": "unit",
+  "checked_at_utc": "2026-12-04T02:13:54.050458+00:00",
+  "docker_version": "29.9.3/29.9.3",
+  "image_removed": true,
+  "policy_sha256": "811245d1429b7aaa2ca4e8479790d9e985cd72a1b5d687eb8b6ea0fb135a5375",
+  "pull_request_head": "edeaac2a4f124785b325ca8f30e48883d2763ed0",
+  "result": "passed",
+  "revision": "edeaac2a4f124785b325ca8f30e48883d2763ed0",
+  "test_result": "passed"
+}

@@ -1,0 +1,10 @@
+test_approved_proposal_generates_only_matching_runtime_profile (test_input_discovery.InputDiscoveryTest.test_approved_proposal_generates_only_matching_runtime_profile) ... ok
+test_express_and_django_reviewed_manifests_are_deterministic_and_read_only (test_input_discovery.InputDiscoveryTest.test_express_and_django_reviewed_manifests_are_deterministic_and_read_only) ... ok
+test_installer_cli_returns_same_proposals_without_installing (test_input_discovery.InputDiscoveryTest.test_installer_cli_returns_same_proposals_without_installing) ... ok
+test_openapi_scoped_local_refs_sensitive_fields_and_unsupported_shapes (test_input_discovery.InputDiscoveryTest.test_openapi_scoped_local_refs_sensitive_fields_and_unsupported_shapes) ... ok
+test_route_manifest_rejects_duplicate_routes_and_project_escape (test_input_discovery.InputDiscoveryTest.test_route_manifest_rejects_duplicate_routes_and_project_escape) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.339s
+
+OK

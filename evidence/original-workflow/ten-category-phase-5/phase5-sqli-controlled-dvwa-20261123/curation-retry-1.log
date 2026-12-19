@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\evidence\original-workflow\ten-category-phase-5\phase5-sqli-controlled-dvwa-20261123\curate_dvwa_benchmark.py", line 477, in <module>
+    main()
+  File "C:\Users\Thiago Micki\School\Capstone\evidence\original-workflow\ten-category-phase-5\phase5-sqli-controlled-dvwa-20261123\curate_dvwa_benchmark.py", line 472, in main
+    result = curate(args.archive_dir, args.raw_out, args.manifest_out, args.audit_out)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Thiago Micki\School\Capstone\evidence\original-workflow\ten-category-phase-5\phase5-sqli-controlled-dvwa-20261123\curate_dvwa_benchmark.py", line 348, in curate
+    raise ValueError(diagnostic["failure"])
+ValueError: Insufficient distinct reviewed rows for time_blind: 0/24

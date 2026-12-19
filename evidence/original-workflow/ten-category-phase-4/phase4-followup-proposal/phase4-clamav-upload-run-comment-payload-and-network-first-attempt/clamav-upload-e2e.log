@@ -1,0 +1,19 @@
+ Container capstone-clamav-upload-1f98d24-checks-run-c236f17b37b6 Creating 
+ Container capstone-clamav-upload-1f98d24-checks-run-c236f17b37b6 Created 
+Traceback (most recent call last):
+  File "/evidence/clamav-upload-e2e.py", line 125, in <module>
+    main()
+  File "/evidence/clamav-upload-e2e.py", line 53, in main
+    "raw_eicar": clamd_scan(EICAR),
+                 ^^^^^^^^^^^^^^^^^
+  File "/evidence/clamav-upload-e2e.py", line 17, in clamd_scan
+    with socket.create_connection(("clamav", 3310), timeout=10) as scanner:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/socket.py", line 841, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/socket.py", line 978, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno -3] Temporary failure in name resolution
+System.Management.Automation.RemoteException

@@ -1,0 +1,7 @@
+{
+    "project":  "capstone-ten-category-phase5-ci-1f98d",
+    "gate_service":  false,
+    "published_ports":  0,
+    "source_revision":  "585a853dff45c21475fa375bf0bd27b6026ac834",
+    "image_pull":  "never"
+}

@@ -1,0 +1,3 @@
+Protection demo: 24 controlled decisions, zero unintended benign blocks, invalid retests and second finding preserved.
+Before/after restart state SHA-256: 70ecc9c24397dfc845171b6e1d5437731caedd7f6fa7b303f8ea3c7149ff05d2
+Capstone verify_lab.ps1 completed, including proxy restart, ordinary health recovery and direct origin isolation.

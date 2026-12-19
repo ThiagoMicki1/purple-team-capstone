@@ -1,0 +1,89 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 98B 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/docker:29-dind
+#2 DONE 0.1s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/2] FROM docker.io/library/docker:29-dind@sha256:1c90c08b6c8fc312aa4afd066d19edeb94b0c25384e9e7f2cd9e74a28a670be8
+#4 resolve docker.io/library/docker:29-dind@sha256:1c90c08b6c8fc312aa4afd066d19edeb94b0c25384e9e7f2cd9e74a28a670be8 0.0s done
+#4 DONE 0.4s
+
+#4 [1/2] FROM docker.io/library/docker:29-dind@sha256:1c90c08b6c8fc312aa4afd066d19edeb94b0c25384e9e7f2cd9e74a28a670be8
+#4 extracting sha256:cfc1f0cdd7f42c5f21073e051b29b9071d64129a87167083764eca4c4c8e7fd6
+#4 extracting sha256:cfc1f0cdd7f42c5f21073e051b29b9071d64129a87167083764eca4c4c8e7fd6 0.2s done
+#4 extracting sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+#4 extracting sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1 0.0s done
+#4 extracting sha256:71a8352ed419d470cf819e9c2f8a90f941ab7567545771dac0fc81cf3d54d703 0.0s done
+#4 extracting sha256:c270e2480dbc55f98c9730dd65b6df575be7d51a35a4057e9588f0dff7dd1bd3
+#4 extracting sha256:c270e2480dbc55f98c9730dd65b6df575be7d51a35a4057e9588f0dff7dd1bd3 0.2s done
+#4 DONE 0.9s
+
+#4 [1/2] FROM docker.io/library/docker:29-dind@sha256:1c90c08b6c8fc312aa4afd066d19edeb94b0c25384e9e7f2cd9e74a28a670be8
+#4 extracting sha256:0930855bc3e189346fc3f88f0a23f0c98b934a63e46cdf3e04f8783dfff2db90
+#4 extracting sha256:0930855bc3e189346fc3f88f0a23f0c98b934a63e46cdf3e04f8783dfff2db90 0.4s done
+#4 DONE 1.3s
+
+#4 [1/2] FROM docker.io/library/docker:29-dind@sha256:1c90c08b6c8fc312aa4afd066d19edeb94b0c25384e9e7f2cd9e74a28a670be8
+#4 extracting sha256:afe7cd39c64ab1873e0e59ac5ea808ba20656aa7598cb6c79241ee4542563aea
+#4 extracting sha256:afe7cd39c64ab1873e0e59ac5ea808ba20656aa7598cb6c79241ee4542563aea 0.2s done
+#4 DONE 1.5s
+
+#4 [1/2] FROM docker.io/library/docker:29-dind@sha256:1c90c08b6c8fc312aa4afd066d19edeb94b0c25384e9e7f2cd9e74a28a670be8
+#4 extracting sha256:f2b983fa9c9f0de70add4d7b2a0d1667c20739fc7e86c79a20ed46e35bd19914 0.0s done
+#4 extracting sha256:1f74bdd6b59620a5bd72f8f06ad1c4003106bc2ac509f648644293716923c779 0.0s done
+#4 extracting sha256:f692515334909d09a267ac659ffd84732fc9990e75adcca33acde9dcd4da97a3 0.0s done
+#4 extracting sha256:cbf96f73e3681ea3745c88b8f6e26f6fe75e7fd58e60944aca11692386e2d77c 0.1s done
+#4 extracting sha256:b5d254628e9e3b59f956b41953dab908bb206a4f15c5e0f4aa81e0f6ef357031
+#4 extracting sha256:b5d254628e9e3b59f956b41953dab908bb206a4f15c5e0f4aa81e0f6ef357031 0.0s done
+#4 extracting sha256:e31844a8236f9f66f7f424727846f67264901215a8ef788b997e39fd3ea15203 0.0s done
+#4 extracting sha256:fdf62cd757ced966ec0323b1833d18f93a1e6617705d825d43af900dfd662910
+#4 extracting sha256:fdf62cd757ced966ec0323b1833d18f93a1e6617705d825d43af900dfd662910 0.7s done
+#4 DONE 2.5s
+
+#4 [1/2] FROM docker.io/library/docker:29-dind@sha256:1c90c08b6c8fc312aa4afd066d19edeb94b0c25384e9e7f2cd9e74a28a670be8
+#4 extracting sha256:21f6d15792afa1fa17a8ae24fea133929514be58ade0f07e0589d55c54a97f33 0.0s done
+#4 extracting sha256:5147b33e9fa191a1070cb605766a209d8f91711fde486db6a31c11acb9d5f817 0.0s done
+#4 DONE 2.5s
+
+#5 [2/2] RUN apk add --no-cache python3 py3-yaml
+#5 0.986 ( 1/17) Installing libbz2 (1.0.8-r6)
+#5 1.011 ( 2/17) Installing libffi (3.8.1-r0)
+#5 1.028 ( 3/17) Installing libgcc (15.2.0-r5)
+#5 1.060 ( 4/17) Installing libstdc++ (15.2.0-r5)
+#5 1.160 ( 5/17) Installing mpdecimal (4.0.1-r0)
+#5 1.181 ( 6/17) Installing libpanelw (6.6_p20260516-r0)
+#5 1.203 ( 7/17) Installing readline (8.3.3-r1)
+#5 1.244 ( 8/17) Installing sqlite-libs (3.53.4-r0)
+#5 1.334 ( 9/17) Installing python3 (3.14.10-r2)
+#5 2.048 (10/17) Installing gdbm (1.26-r0)
+#5 2.064 (11/17) Installing python3-ndbm (3.14.10-r3)
+#5 2.082 (12/17) Installing python3-pycache-pyc0 (3.14.10-r2)
+#5 2.464 (13/17) Installing pyc (3.14.10-r2)
+#5 2.464 (14/17) Installing py3-yaml-pyc (6.0.3-r2)
+#5 2.509 (15/17) Installing python3-pyc (3.14.10-r2)
+#5 2.509 (16/17) Installing yaml (0.2.5-r2)
+#5 2.609 (17/17) Installing py3-yaml (6.0.3-r2)
+#5 2.646 Executing busybox-1.37.0-r31.trigger
+#5 2.671 OK: 69.5 MiB in 70 packages
+#5 DONE 3.1s
+
+#6 exporting to image
+#6 exporting layers
+#6 exporting layers 1.7s done
+#6 exporting manifest sha256:de9328561d1aaf40afe7b9428a3a712e5d8f551cb05378b54a33a1ea34c7def4 0.0s done
+#6 exporting config sha256:0b9fafb7f2bc3805a53de1745d8ae021ca6f58d16957c6d3cc11b33a12367251 0.0s done
+#6 exporting attestation manifest sha256:f147343b81dcef8526dba607b992cdf69546335ab2b53a7db0bcb1df32b27ebb 0.0s done
+#6 exporting manifest list sha256:cc9d942884e715cdf778a5fed5babd3461b5348f733e158d91139f037c3b05ee 0.0s done
+#6 naming to docker.io/purple-team/clean-runner:gate3-20261125 done
+#6 unpacking to docker.io/purple-team/clean-runner:gate3-20261125
+#6 unpacking to docker.io/purple-team/clean-runner:gate3-20261125 0.4s done
+#6 DONE 2.3s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/vq3sr2r415xpvl81ahn8ztbi8

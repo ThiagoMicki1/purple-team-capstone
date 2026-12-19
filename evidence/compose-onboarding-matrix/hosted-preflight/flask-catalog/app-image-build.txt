@@ -1,0 +1,50 @@
+$ docker build --label org.opencontainers.image.revision=5d24779b2e9eb730a06dbc60e7cec2a09a9c2536 --tag purple-team/onboarded-app:5d24779b2e9eb730a06dbc60e7cec2a09a9c2536 .
+
+[stderr]
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 202B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.13-slim
+#2 DONE 0.1s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 63B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 63B done
+#4 DONE 0.0s
+
+#5 [1/5] FROM docker.io/library/python:3.13-slim@sha256:e48f59cdba69a3cbd9ed2cf0f348d90d45a8d350d98134cf1070bc106ee9ed90
+#5 resolve docker.io/library/python:3.13-slim@sha256:e48f59cdba69a3cbd9ed2cf0f348d90d45a8d350d98134cf1070bc106ee9ed90 0.0s done
+#5 DONE 0.0s
+
+#6 [3/5] COPY requirements.txt ./
+#6 CACHED
+
+#7 [4/5] RUN pip install --no-cache-dir -r requirements.txt
+#7 CACHED
+
+#8 [2/5] WORKDIR /app
+#8 CACHED
+
+#9 [5/5] COPY app.py ./
+#9 CACHED
+
+#10 exporting to image
+#10 exporting layers done
+#10 exporting manifest sha256:144d2e794491b31a10573967a8a0dd4cb6f743d1931c45919aced680bc950dcd 0.0s done
+#10 exporting config sha256:983ea2987f004c18f45c706913de13318e02c93c485dcb43460f25fc0e1c7c03 0.0s done
+#10 exporting attestation manifest sha256:a5cfd358be7063c6e3d8c030cfa12a6625ec3fff579ff56c9421124c475dd4a7 0.0s done
+#10 exporting manifest list sha256:022ed9b2ea6b17132c58e14aa77f84838d5be546fd27605a918897978fc4af98
+#10 exporting manifest list sha256:022ed9b2ea6b17132c58e14aa77f84838d5be546fd27605a918897978fc4af98 0.0s done
+#10 naming to docker.io/purple-team/onboarded-app:5d24779b2e9eb730a06dbc60e7cec2a09a9c2536 done
+#10 unpacking to docker.io/purple-team/onboarded-app:5d24779b2e9eb730a06dbc60e7cec2a09a9c2536 done
+#10 DONE 0.1s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/zps4qj80qwkykmf8gkuww2149
+
+[exit_code=0]

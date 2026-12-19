@@ -1,0 +1,22 @@
+release	Build once, test, generate CycloneDX, and scan the OCI artifact	﻿2026-12-04T08:39:15.9624368Z ##[group]Run python3 ci/secure_release.py run --revision "$GITHUB_SHA" --output "$RUNNER_TEMP/secure-release"
+release	Build once, test, generate CycloneDX, and scan the OCI artifact	2026-12-04T08:39:15.9625194Z ^[[36;1mpython3 ci/secure_release.py run --revision "$GITHUB_SHA" --output "$RUNNER_TEMP/secure-release"^[[0m
+release	Build once, test, generate CycloneDX, and scan the OCI artifact	2026-12-04T08:39:15.9668801Z shell: /usr/bin/bash -e {0}
+release	Build once, test, generate CycloneDX, and scan the OCI artifact	2026-12-04T08:39:15.9669064Z env:
+release	Build once, test, generate CycloneDX, and scan the OCI artifact	2026-12-04T08:39:15.9669393Z   SYFT_BIN: /home/runner/work/_temp/secure-tools/syft
+release	Build once, test, generate CycloneDX, and scan the OCI artifact	2026-12-04T08:39:15.9669783Z   GRYPE_BIN: /home/runner/work/_temp/secure-tools/grype
+release	Build once, test, generate CycloneDX, and scan the OCI artifact	2026-12-04T08:39:15.9670096Z ##[endgroup]
+release	Build once, test, generate CycloneDX, and scan the OCI artifact	2026-12-04T08:39:16.0370217Z {"reason": "trusted release requires a clean checkout", "result": "failed"}
+release	Build once, test, generate CycloneDX, and scan the OCI artifact	2026-12-04T08:39:16.0459478Z ##[error]Process completed with exit code 1.
+release	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	﻿2026-12-04T08:39:16.0541636Z ##[group]Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+release	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-04T08:39:16.0542066Z with:
+release	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-04T08:39:16.0542354Z   name: secure-release-8fcf49c06517ae4632693abf2a64460fa8197344
+release	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-04T08:39:16.0542746Z   path: /home/runner/work/_temp/secure-release/
+release	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-04T08:39:16.0543051Z   if-no-files-found: error
+release	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-04T08:39:16.0543629Z   retention-days: 30
+release	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-04T08:39:16.0543872Z   compression-level: 6
+release	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-04T08:39:16.0544093Z   overwrite: false
+release	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-04T08:39:16.0544315Z   include-hidden-files: false
+release	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-04T08:39:16.0544564Z ##[endgroup]
+release	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-04T08:39:16.2734710Z (node:2277) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+release	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-04T08:39:16.2736709Z (Use `node --trace-deprecation ...` to show where the warning was created)
+release	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-04T08:39:16.2832499Z ##[error]No files were found with the provided path: /home/runner/work/_temp/secure-release/. No artifacts will be uploaded.

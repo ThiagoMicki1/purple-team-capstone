@@ -1,0 +1,5065 @@
+{
+  "raw_values_serialized": false,
+  "rows": [
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "cfccf8ffa6fbeefd949253c78fbab461b1ce53aad39aa5bd107de8252d70a3d2",
+      "sample_hash": "0039e2ee8c11ab5ccc8869c4400b80ff67c30be5cefa1ec286147fde434e114b",
+      "score": {
+        "A": 0.26953245377423546,
+        "B": 0.5616609532882548,
+        "C_normalized_max": 1.5694759077308318,
+        "D": 0.7960204837013871
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "e2ef4c35a485e4f0b07fbb2788d74eb1bc8188172dc73e1f09b3259d8ae9dafc"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "union",
+      "positive_group_id": "union",
+      "related_group_hash": "cc430b0bd820238763e4e7a4416b25f1cb2a1d2627f9dcb423e4d394e7e35d71",
+      "sample_hash": "00492602c24478df5b42a9b853a8dca91bc2856aed11e8d46a5fd8bbea026fb5",
+      "score": {
+        "A": 0.6785616489238652,
+        "B": 0.9862170999652208,
+        "C_normalized_max": 3.2767848918266234,
+        "D": 0.9993556926339935
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "6df0b92e2616ebaff76ad0763b8dfb10eca2afb2f873a7fa3032584381b59d0c"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "4d996111848c3c9168e9d66f7e4fda869f153ab9af50a7974c6d5c9ee529f38b",
+      "sample_hash": "00626d667569ef9f64e5723cf6b2e160f30aa9634bd64d0d73f84a23f81ee123",
+      "score": {
+        "A": 0.6614530697477139,
+        "B": 0.8004202006926209,
+        "C_normalized_max": 3.194167293478795,
+        "D": 0.7210937797843866
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "a126352a87c409004b3a3d000a93fc7c7fb11f350bb41ef28cc210aa109f6b31"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "e4760591a389843bc0f19e721337ab6a0b896754dd1ff1c7737b392cf88ff710",
+      "sample_hash": "00c0e15db6806ecfbf2a4662fa7c46c09848b2b3588786f4fc1a7c0684528826",
+      "score": {
+        "A": 0.6561958733647355,
+        "B": 0.9808583662515434,
+        "C_normalized_max": 3.168780209330392,
+        "D": 0.9891445314688173
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "c1a5290e422ab0ab5eee89024f0771825e97547d8eafa96ffcbb8e1db2759174"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "union",
+      "positive_group_id": "union",
+      "related_group_hash": "e5208f21bbd35c013b153378fa853b3ef65cd088334e6ea6f64f94800dedaf9a",
+      "sample_hash": "016b9378cece1839584b7f40f29b66a937b98ad0845bca799db32b7ef810a34f",
+      "score": {
+        "A": 0.6646479320006896,
+        "B": 0.9815470095302493,
+        "C_normalized_max": 3.2095953336260985,
+        "D": 0.9977177551824606
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "ffb47026cfb90c561a351ce2ba3325c279b587947d02f4711ee3e048854e5af2"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "60c75b4ec2cf18849c89fc70993b9de81d2bafc0820c010f47c2b02977f99ae6",
+      "sample_hash": "01728c2fa16cccf8f3304d51c1a40e4fdc031391d784b5ba67ff080a20cd01c8",
+      "score": {
+        "A": 0.5983176822719919,
+        "B": 0.9940391399308808,
+        "C_normalized_max": 2.8892855128061625,
+        "D": 0.9846093659741939
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "d239acb9a621f4eb9d95dce64e95d81897af002304189fdb2071b111ef8dfa7f"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "union",
+      "positive_group_id": "union",
+      "related_group_hash": "475a17796f6dc4c375d70a51badf664258bd87671bbaf772f73c8b0f48b42391",
+      "sample_hash": "01a7bc555652053dba02a797b03230bccd256631b0c8fceaea085094ff1eeab4",
+      "score": {
+        "A": 0.6589834827205814,
+        "B": 0.9576324174920883,
+        "C_normalized_max": 3.182241618822126,
+        "D": 0.9977780749541566
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "6a7bf1857a4fd625d40b6b3160930f37710b848879b081c07412ada19c23d8bc"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "2d86222f489be28e6de1a98cb0f18f875c674f497a2ad2bfc25291932ed0a7cc",
+      "sample_hash": "022131621f1aa96cff58919767575e702029e5817dc666119f7933d6aff30b8a",
+      "score": {
+        "A": 0.051632758437213655,
+        "B": 0.214726052357346,
+        "C_normalized_max": 0.6000192179356382,
+        "D": 0.17553485805386634
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "82ae406e33c9ac562a4932183a62231c13122b47796d95ab641d454b6f89be86"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "eee543f621767c2e2d70e13251806f4d0a47228dca680a167d8593218a85dc43",
+      "sample_hash": "02294d870cb9b78b97d74bff894b7f15163a36e462d17e93611b6b58bcfa4c63",
+      "score": {
+        "A": 0.587156557366133,
+        "B": 0.9922740110220671,
+        "C_normalized_max": 2.835388264817997,
+        "D": 0.982395816216442
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "9ceb60cfd1b60d69cd3bb9f472bc7da7e5eee35c654f821c14bdf1e3f9d47619"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "04214cad51df8166806cb22d0a080dfed04e1854ae299cc86fa3c51b2c0cfb0d",
+      "sample_hash": "036e0422073c5c4c53acb94935f57e18416c2cec3a4ec599fc67834f9a01c717",
+      "score": {
+        "A": 0.055346536752081565,
+        "B": 0.17471504769124102,
+        "C_normalized_max": 0.4882145651465927,
+        "D": 0.04395826479527327
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "04214cad51df8166806cb22d0a080dfed04e1854ae299cc86fa3c51b2c0cfb0d"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "union",
+      "positive_group_id": "union",
+      "related_group_hash": "bf24091130ca2d2bd471c8b73ccc875e7ab5398263bd9f81d9b7ad4c22faa0e0",
+      "sample_hash": "040d3a5e19b0c94c10b46f91f00094aa5513f450f953f5ba9587253ed7ab540b",
+      "score": {
+        "A": 0.6971311574597163,
+        "B": 0.9722843443498401,
+        "C_normalized_max": 3.366457341066014,
+        "D": 0.9984533708729982
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "7bd21e87d671e048b54e8d0e391294a2f672f04a58281218a4b4831b633136fb"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "06ad8cc9b1f79e2af65d8398d219a3f30d435c9291db68ce78233276c7be140b",
+      "sample_hash": "047ea3f868338ca50ff77c9599d6e3e467789207b0a305951a9697c998500ca9",
+      "score": {
+        "A": 0.041644648050997976,
+        "B": 0.09891588332876684,
+        "C_normalized_max": 0.2764053560560373,
+        "D": 0.11166680267312383
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "06ad8cc9b1f79e2af65d8398d219a3f30d435c9291db68ce78233276c7be140b"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "e95f858ffa8593051e23dda4a473d0264dc4e21503ae0c6cb37253f87da646c0",
+      "sample_hash": "04eeef85f6f63342483f3f17655f94c829725f7bc31c3ae8a03c2fc671d80e61",
+      "score": {
+        "A": 0.2415864586393125,
+        "B": 0.764126092088065,
+        "C_normalized_max": 2.1352338719284933,
+        "D": 0.8587094647517307
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "f6c7aeb6fcd556fc07910b2aa169c4559957f87dd762513d818ad3c68f9b37e5"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "2a961e0ba64fd8f5a32b665dff1ab89ac168c7d1973088c642077332467d5c68",
+      "sample_hash": "066e438edd29ee4397cff1407a703cd735a22838d4c3da00f834038302f56a09",
+      "score": {
+        "A": 0.038907176931569774,
+        "B": 0.14057497649976283,
+        "C_normalized_max": 0.3928153409179126,
+        "D": 0.2068807550737523
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "4c4d2b5b4065cd80009c0a1820d2e5d15c7c7375e3165b65d6859e4240f4c961"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "dc53bd87a51a6bcf55183405b08681d313891179837e7f9bb5f8714a68b099ee",
+      "sample_hash": "077a69187eec635164e11be6908a0bb062c0d177d3d4ddd87e50312f1e81a245",
+      "score": {
+        "A": 0.5505639962523096,
+        "B": 0.9902738856345593,
+        "C_normalized_max": 2.767169404352002,
+        "D": 0.9938785153018694
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "b731c3cb1fec6cf5677651de41625fb2c45aae95831b01ba6021ea98182a7695"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "477c85b27202564a11886aaaa4addafe662f9722e531a42eba40b9201c158b49",
+      "sample_hash": "082b4d1708d5ce5371dcd1aedffa8dcbd099c7cd62a9b27c7b948566dc0fc8d6",
+      "score": {
+        "A": 0.5891346344495776,
+        "B": 0.9831622320838428,
+        "C_normalized_max": 2.8449404302139913,
+        "D": 0.9882740716894677
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "7765ea4d4097cee445e6e38b4a5ec55a58b6df4f4271cfb036559295e4c9f6ff"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "union",
+      "positive_group_id": "union",
+      "related_group_hash": "f116c319891c4b46ca5e8e1c9308064bad2fe8d192108f2bb57c9fa7fd22dc10",
+      "sample_hash": "08b639a883a2dfc1d4b18fc49ed4827e1e4d08bd2fe233570262decbe0354307",
+      "score": {
+        "A": 0.6278673952720011,
+        "B": 0.9682465173457636,
+        "C_normalized_max": 3.0319815423707617,
+        "D": 0.996463160267356
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "88391e5abab9e2f75b4c01b20ffb65ccf32b092791f6d5b7b52e821142a45b5e"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "039560ebed45a566bfb6e176dc938c891f85d2f5fe3ada37f3b8360a2d2333b4",
+      "sample_hash": "08b7a6e59c1cbe069fdda4788e0a89aa6ae4566d4b40f5cec0859a39f3751532",
+      "score": {
+        "A": 0.040135317369474656,
+        "B": 0.1879227098151978,
+        "C_normalized_max": 0.525121363419893,
+        "D": 0.10168201342139731
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "039560ebed45a566bfb6e176dc938c891f85d2f5fe3ada37f3b8360a2d2333b4"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "union",
+      "positive_group_id": "union",
+      "related_group_hash": "50569b3e5a3f2477b302ece955e02308df5f8cce2d92a025e801ad0796636ab9",
+      "sample_hash": "0a179b48096019325bea792be29fc95c9ea7380e40d871affede7863dba0428c",
+      "score": {
+        "A": 0.6035541466349568,
+        "B": 0.9656221596973907,
+        "C_normalized_max": 2.914572481703335,
+        "D": 0.9923589645279501
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "b5492e0061bd4266df50329313b1b12856103a9e167d1a2d024b0063ab24b748"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "5b7e6bf2dc4a32a6aa4770cd5639c2c7af890fc86c273b5c8567fe5382086bf3",
+      "sample_hash": "0a9b36ef33b027176dd90cc03cc03e730c694e11f5647f3819ec51750f298fcc",
+      "score": {
+        "A": 0.04684353534791013,
+        "B": 0.20805405330189894,
+        "C_normalized_max": 0.5813753337335744,
+        "D": 0.04739370427227443
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "5b7e6bf2dc4a32a6aa4770cd5639c2c7af890fc86c273b5c8567fe5382086bf3"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "union",
+      "positive_group_id": "union",
+      "related_group_hash": "e5208f21bbd35c013b153378fa853b3ef65cd088334e6ea6f64f94800dedaf9a",
+      "sample_hash": "0ad68a05b77ab5d77305d1864d017babd2a18156ab9e40be4d2fc3d632546262",
+      "score": {
+        "A": 0.6656225044154311,
+        "B": 0.9794799982161977,
+        "C_normalized_max": 3.2143015591690256,
+        "D": 0.9973130751079267
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "65312ae8a0c12890494946d84f1a02fff9db9ea581b59d6cda9d42ee97d52260"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "union",
+      "positive_group_id": "union",
+      "related_group_hash": "744e21cd7ea845b496f5ce9cc70a845aa311f64f7d36264e139cff72d674ffe8",
+      "sample_hash": "0b22530f688a00fda046f1b19f8d4e9df8014007712e3115463dd5af4dc70da7",
+      "score": {
+        "A": 0.7016235507398377,
+        "B": 0.981657805779498,
+        "C_normalized_max": 3.388151178983012,
+        "D": 0.9992064207849016
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "f7ca69cb85e94b1b4b4d12d66a588cb2125f0e3abc977b3072527d22ab912e9b"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "0651863bf5d902262b17c4621ec340544ff016752543d99a92d7d22872d8a455",
+      "sample_hash": "0b90acce3f25dd9a8d13c30b8ea2d9b8ec33e17d8a23b5298ba424c58b1b0a51",
+      "score": {
+        "A": 0.048458341147168946,
+        "B": 0.1973594855196719,
+        "C_normalized_max": 0.5514909944724377,
+        "D": 0.032366430335588
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "0651863bf5d902262b17c4621ec340544ff016752543d99a92d7d22872d8a455"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "union",
+      "positive_group_id": "union",
+      "related_group_hash": "dc7b674e2c8107f3b73298daa440299b26a1cf223eec7b1363d2f074f4ed2e77",
+      "sample_hash": "0bbe4f8700ef5da969addc1d22bc0441f91382037e673c1caa8a08262e135b11",
+      "score": {
+        "A": 0.6540816230502151,
+        "B": 0.9798958469498091,
+        "C_normalized_max": 3.158570461256437,
+        "D": 0.9992613222644434
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "9774d97ded43ce7b77e8f1fc60776bc5b64f808cc8a5aef7074bab370006f891"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "0a983025dcc0a5d9845138b54f2964804c4f7a825998830ba19ad00cc5332351",
+      "sample_hash": "0d0dc550b0993a5075152721e70eaba159c404c5199c00902e0b067513e871dc",
+      "score": {
+        "A": 0.024756098573928496,
+        "B": 0.1211215515138226,
+        "C_normalized_max": 0.3384557105047,
+        "D": 0.14825577364664982
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "0a983025dcc0a5d9845138b54f2964804c4f7a825998830ba19ad00cc5332351"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "union",
+      "positive_group_id": "union",
+      "related_group_hash": "89f6252e76c7af5eea9bcb2a8d40d6d1b83057c9973295804aaf109e00f196a3",
+      "sample_hash": "0d754708967d37794f2852eaa08c70366c24044674fb556cdc11adca909dda4a",
+      "score": {
+        "A": 0.5950940967360445,
+        "B": 0.9826872725553256,
+        "C_normalized_max": 2.8737187674729197,
+        "D": 0.9985227581935935
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "77f99b889b2cfbf86c986171ec935196667399c5c89ed2052759c304860191c7"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "union",
+      "positive_group_id": "union",
+      "related_group_hash": "f2512dcfbafbf254688d21823aa4d12db28b9a85271a1bbe462e1b4800a2e1aa",
+      "sample_hash": "0ebe3c3ccaff9c20babf01c840bf48ac14c4ad919c660e6d4a3128cb75190d6d",
+      "score": {
+        "A": 0.6761439779489368,
+        "B": 0.9793580427356344,
+        "C_normalized_max": 3.265109920603866,
+        "D": 0.9988768159986837
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "45193b34fae07a06b922b22b14853e4dc775a98cd6692587c2032b60bad270ae"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "dc53bd87a51a6bcf55183405b08681d313891179837e7f9bb5f8714a68b099ee",
+      "sample_hash": "0f376ec2b16afb41f8c9a41e3308a1cf2014f37e027ee53ae2f67fcec6c0728e",
+      "score": {
+        "A": 0.5560075852917762,
+        "B": 0.9922331217851333,
+        "C_normalized_max": 2.772644191085669,
+        "D": 0.9930877984571158
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "422ad066c7a121405087cb14880688f448713db42ed3fa2f51362b76803730fd"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "b5d523b7b9dffdf1447546fe78751b860b20d7451a49acd0b2739f17b024e7ca",
+      "sample_hash": "0f3a7c1cfe017788c4988b2351627cacccf6f36ea4beff1d9ef4af026e1ecfb4",
+      "score": {
+        "A": 0.5781535796586696,
+        "B": 0.9756263223921017,
+        "C_normalized_max": 2.7919127436475133,
+        "D": 0.9883439437592163
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "f92e23ae0161fbc25947f3b7c80dcc2b54774900709f1e30f6f8f238029b79ad"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "1ccb0b3d7695e22f62c72a0f875af29ccb1dc80cc9d7f455147f3aea70629e43",
+      "sample_hash": "0f5854827030f11598325141c12d2ee1ac634ec68d85c632b0c26ad44bd7ed3b",
+      "score": {
+        "A": 0.5851273414646542,
+        "B": 0.9891718596994439,
+        "C_normalized_max": 2.8255891492641405,
+        "D": 0.9745475829249406
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "648a71b55e868006b564b556a2eacc5ffc835bcd48e00808ce4b2ba4707ae79c"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "67a911774ca0113eccab6b6ab38cec3272f3c0f374959f5ead69e4bd28e28e70",
+      "sample_hash": "101374db08dc1cf617bed8925867e8450be8f0d0d4b35113a2a3078008f7303f",
+      "score": {
+        "A": 0.5848368575117202,
+        "B": 0.9904296917292186,
+        "C_normalized_max": 2.824186397679518,
+        "D": 0.9785379854220922
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "d643720c829d6d646d4e436420b7c620dac2899c918c0590ea9a701d7a724bdb"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "3e313b9d4a186304c6497cbd2566cd866b201d0c123d39a0dc5bdfe2a9c6b6b5",
+      "sample_hash": "102aae12f015ad85951ccc7e4fc34d618827e784f80f6ac487d40dff26a34a2b",
+      "score": {
+        "A": 0.6571931800060113,
+        "B": 0.9898314058577764,
+        "C_normalized_max": 3.1735962188113787,
+        "D": 0.9887457502676407
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "f45d91c66b6ed78e0d5bffcd159ed5abfb0a0e52342e5533b5c1803c79e1afc0"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "e6d59b67e6b2ebc472e706c2b241dca0f2050074a84e6735e00f7334f5118bb4",
+      "sample_hash": "10deb03dc45816556d8329b3eeb1f251108446188d64a1fc9675c5bde118df0d",
+      "score": {
+        "A": 0.5892219130162499,
+        "B": 0.9916052694703735,
+        "C_normalized_max": 2.8453618997873247,
+        "D": 0.9928065171226447
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "eb62c5bff7ed7964d046a07fdcdad209087747abdac43e4f4025a54132af76cf"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "99bc9c3bd83c1316d311c20b7b91bff9dca961359307f116332924abda150583",
+      "sample_hash": "1201586fa1f1a05d5ca854dbdc05ec958e434b0102ada183bc82b6e2b5c78f57",
+      "score": {
+        "A": 0.61020552788294,
+        "B": 0.9947629129201152,
+        "C_normalized_max": 2.946692106527012,
+        "D": 0.9944076453551601
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "14e22ae7bccce6d5746b38265b218d50d57bb1c0f9a575373d9842884def9b4d"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "5defda2def1be710bec11682a977fb2948d0f6f522703fe2f5040348117efe8f",
+      "sample_hash": "1254a2cf18a60d04916897ea5ed3cd09a93d65ebaa87112ff89a54fa6c1a7d3f",
+      "score": {
+        "A": 0.6359847647497548,
+        "B": 0.9890861136389503,
+        "C_normalized_max": 3.071180447449263,
+        "D": 0.976515925647614
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "b374558ab565baa1b11c87e25a2bb1ea436a5184898dacaf53103a9e0a1a18a8"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "2e9c205be527749e2c1d73b05b6ebb3c7ddfba3b53561d698e549b64cb898f4c",
+      "sample_hash": "1256cbfe2ad918fb3219694c1edf88744c69861d41a9cd515cac563a32926446",
+      "score": {
+        "A": 0.03602652726064582,
+        "B": 0.10288125856876397,
+        "C_normalized_max": 0.2874859926355465,
+        "D": 0.16968691001290895
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "2e9c205be527749e2c1d73b05b6ebb3c7ddfba3b53561d698e549b64cb898f4c"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "union",
+      "positive_group_id": "union",
+      "related_group_hash": "dc7b674e2c8107f3b73298daa440299b26a1cf223eec7b1363d2f074f4ed2e77",
+      "sample_hash": "125a0953dfffe34d420c164522111b631829306d96308e83433a9175d3bf0ae1",
+      "score": {
+        "A": 0.6461668417499743,
+        "B": 0.9763468021548906,
+        "C_normalized_max": 3.120349857678455,
+        "D": 0.9991361699303858
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "9ea4be6df66d4c59fcdd3d7dc272c5bbc47118c460a994334ba689bdfc09bc67"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "586326efdefc2fe65229643ca43d74e2f8d41331568e394ed949fbeaf2bf1b59",
+      "sample_hash": "12bd93d6fca57a4f7cdf025ed6fe9d798f7522c20ad21d18129350b2d8d1ed9a",
+      "score": {
+        "A": 0.55785671754641,
+        "B": 0.9922324938575102,
+        "C_normalized_max": 2.7726424364376547,
+        "D": 0.9949534127362583
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "e94ccd39eb998f9a344aefec7ff9f3fafcce88aa940f13273e346e3cc0d349b9"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "935e40823810587a4632978900ae4cec44a954a1a0f31949f0e85ff18c02b56e",
+      "sample_hash": "13aefbcef38ba9a943cd466a7226134a9fbcdf6737a56229024327b88a6f7797",
+      "score": {
+        "A": 0.5229634019822503,
+        "B": 0.9796222015026199,
+        "C_normalized_max": 2.7374048969139038,
+        "D": 0.9771176289898894
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "ed7748be951aa467bc97a24369ff81bf9b9607ae71ef8d7a61cbeba4421b953d"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "923fcace37dd9ce4e7d859cb6202b240bf02b84da3e983e9da27b9c2ca681b66",
+      "sample_hash": "1418d2bb0cf07d113bc4a9a3fec921a483072f7dc8c8ff82fc03812b8e182341",
+      "score": {
+        "A": 0.6135603739104318,
+        "B": 0.9866930790631696,
+        "C_normalized_max": 2.9628927108416296,
+        "D": 0.9933114547889211
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "f5bc459cb0db62ea3864138a854fabb6118eb6af1e05627e69b67a136584370e"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "477c85b27202564a11886aaaa4addafe662f9722e531a42eba40b9201c158b49",
+      "sample_hash": "147d856b04a7c425f8353bbe751a6f31439ed47b41aa6662745092fb35d4e7f6",
+      "score": {
+        "A": 0.5875811575952165,
+        "B": 0.9858899680404591,
+        "C_normalized_max": 2.837438666012838,
+        "D": 0.9887762445607213
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "a1e31223b434d36b4dc782462021038b5b83eff915e0a076284c1e8a229e5438"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "union",
+      "positive_group_id": "union",
+      "related_group_hash": "530bc61cc019c72f416ac7110b863ccf809a6edc23183c84142111d8d6dc37ba",
+      "sample_hash": "172ab8246f41a38d44d119bf4c0f3c15c35cd3eb5591825833b60cedce733bba",
+      "score": {
+        "A": 0.6836061425017285,
+        "B": 0.9907603599155937,
+        "C_normalized_max": 3.3011448307784836,
+        "D": 0.999436952573274
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "439da90d4318a8a52a0f6f07ac6f7ffe5d94a321b08a4f2b662cfd4e4024d6d9"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "union",
+      "positive_group_id": "union",
+      "related_group_hash": "438dd9cf3a5f67c57ae2cf47b019bd95385821fb1691cc3ecddb04916813dcb4",
+      "sample_hash": "1792edfad65505feb102d76c6298454ec170107dbba48ea98f35bf44a51beff4",
+      "score": {
+        "A": 0.32529049923623526,
+        "B": 0.7349153513655565,
+        "C_normalized_max": 2.0536089102099595,
+        "D": 0.9068690829877337
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "438dd9cf3a5f67c57ae2cf47b019bd95385821fb1691cc3ecddb04916813dcb4"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "226282e2b63cfd8c4c21795cda42ef07810d13f27e1494ca1e98a55457ea47e7",
+      "sample_hash": "17c0416079e78528f3eed233356bda131526d8914d6752f4c832248773a57a0c",
+      "score": {
+        "A": 0.539178102893476,
+        "B": 0.974508014984312,
+        "C_normalized_max": 2.7231140823555227,
+        "D": 0.9723785860039244
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "fe81af784173e2ba2cf75b3464adf5ff11ac548810c0088de95d8c402310eb41"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "433ae3849d46897e86fda2c8abe49de6aec32584ab8827ab545244f4551a8acb",
+      "sample_hash": "17c7a1e5dea710d2a1c0ee7e44426141155539e0dec57bf67a1a9adac8b26f03",
+      "score": {
+        "A": 0.04130596776467841,
+        "B": 0.17040450575949018,
+        "C_normalized_max": 0.47616941286826725,
+        "D": 0.24324241038068106
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "433ae3849d46897e86fda2c8abe49de6aec32584ab8827ab545244f4551a8acb"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "e6d59b67e6b2ebc472e706c2b241dca0f2050074a84e6735e00f7334f5118bb4",
+      "sample_hash": "17d47b466e4028811808c3517359e23c4c81cfcfc4305634e6701f9df57314dd",
+      "score": {
+        "A": 0.587029633051029,
+        "B": 0.9912318695535542,
+        "C_normalized_max": 2.8347753453009594,
+        "D": 0.9907822472710903
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "32c295093d4ffee8011ecb58d320c865c4f35e524b9468f6414a01aa298e65b9"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "477c85b27202564a11886aaaa4addafe662f9722e531a42eba40b9201c158b49",
+      "sample_hash": "181ea850ea2df32a91c29cd52169f73c43143d05b362407d13fbd3dbb8740e26",
+      "score": {
+        "A": 0.6013878948354244,
+        "B": 0.9873879287329774,
+        "C_normalized_max": 2.904111617639094,
+        "D": 0.9879255572914701
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "5504db54d9e7cf87133192ec9ce5d1d39c04faff8a7cf4cc0aceaa04cbb87146"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "28d9e7bbbf81137ec80d8e02241329c02d7f629960e3afd7379d4e3855d7d662",
+      "sample_hash": "1903648e7905a6d744c8bb42409ba1f7346fe765105bec98b0e28126692941ee",
+      "score": {
+        "A": 0.05069294990778521,
+        "B": 0.22785206135102626,
+        "C_normalized_max": 0.636697848984549,
+        "D": 0.0387619883801239
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "28d9e7bbbf81137ec80d8e02241329c02d7f629960e3afd7379d4e3855d7d662"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "07c570aeeb463956cead077272ba4f9e689dfc94335bc506f74005f5f47d0d33",
+      "sample_hash": "19085b41ce9ef5663d71a9c21b3f376c85ac4e7d2cc3f93efba8d8cbefefe35c",
+      "score": {
+        "A": 0.06265618779607207,
+        "B": 0.2928755587872844,
+        "C_normalized_max": 0.8183960996198023,
+        "D": 0.09103179024752585
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "6af962e91ca03bb94dff46e1ee02225386f2a01397a250dd5551f3580dcf9671"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "cd0dd1a752e99a5caf56f4bea8226ee0c1aedf47269a9a9944783db4dc77e221",
+      "sample_hash": "19c8af9a4caaaf97822c08b2c1d3a82b9e00ec6cc2acfb2919e4b8f6ff853adc",
+      "score": {
+        "A": 0.680887363455259,
+        "B": 0.8439695496210573,
+        "C_normalized_max": 3.288015803934991,
+        "D": 0.8212617100279641
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "6a2e423c287987a0a3945847f1e4d1357260370934d734198ce26d63824a16c0"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "32bb6e1e7e9d064ee808f0742ecded980fcd2ab30fd5a88397d5cab0e0cb360d",
+      "sample_hash": "1a5f33179c718bb07d9dd78f2a87090b77268111cbb5b84f5dbf6aecafbefee1",
+      "score": {
+        "A": 0.5490283764106145,
+        "B": 0.9883074535998863,
+        "C_normalized_max": 2.761674509817246,
+        "D": 0.9848956134882154
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "073cf9f7f2c3f34b5e5677cfed2761a739cfa2a7ba3256cd4d4524fb85786c32"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "4bfa3d784d49f23021bea3298ff35b226aa876611f4e47d734e206a7b4d5605f",
+      "sample_hash": "1a5f43a58716c758258644c0ba3e0e10c8882120eb7fa3d30cc842e3b12f4de5",
+      "score": {
+        "A": 0.055662359307269045,
+        "B": 0.21431854653151736,
+        "C_normalized_max": 0.5988805050303639,
+        "D": 0.09633974150247149
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "6df8e4b4ab9511f7abdfb079fc897976f47c61734fb5082e2df13a89f8a0fb05"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "d239af044381a63ebb09d11f1b9c634b0b0c8f53f3ca3127be3e554a5ae80404",
+      "sample_hash": "1a82f322c3c73dade6ff4dac4e15a7844b7a163098aaeb60c988d390bdbd080e",
+      "score": {
+        "A": 0.5630368319505935,
+        "B": 0.9897210145307063,
+        "C_normalized_max": 2.7656244903384897,
+        "D": 0.9855905391749897
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "ae6cfeae6526b163b7df623130aeb2754f42a1b771e54515ddf9513217fe3909"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "union",
+      "positive_group_id": "union",
+      "related_group_hash": "e5208f21bbd35c013b153378fa853b3ef65cd088334e6ea6f64f94800dedaf9a",
+      "sample_hash": "1a9f71a9e924eda761f88d1c2ccf631c1e39d44052fabf7430b50cab20c26691",
+      "score": {
+        "A": 0.6851409222209041,
+        "B": 0.9839954751968291,
+        "C_normalized_max": 3.308556306219296,
+        "D": 0.9985497183488468
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "a6acb9dcf8d1f1693cd773e3206173a5e61172641a1fcba32400e7cf7611b86f"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "477c85b27202564a11886aaaa4addafe662f9722e531a42eba40b9201c158b49",
+      "sample_hash": "1acb5334d3260c8354c5031f61ba5b263e22d0ba3f685987682f21599085234e",
+      "score": {
+        "A": 0.5963342986426009,
+        "B": 0.989516480228808,
+        "C_normalized_max": 2.8797077220162004,
+        "D": 0.9867568327528674
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "301173e287df09d4ddb3595523a1e188f0d3d8ea6cde4031aabe59d1f830de62"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "477c85b27202564a11886aaaa4addafe662f9722e531a42eba40b9201c158b49",
+      "sample_hash": "1afbb4273a0a07ab741fcc50e6af2c497899978458820c2bcc379c52c48cc399",
+      "score": {
+        "A": 0.602661625186708,
+        "B": 0.9849034091122444,
+        "C_normalized_max": 2.910262481570125,
+        "D": 0.9864735930721914
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "68205c89081c7fd63b1bf645fa749a53be8366f3a013664fee8c11dd591839cb"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "151665e73918878ed665f03c873797438cb807a29bfe244dc906366c9d85d8e1",
+      "sample_hash": "1b64e28dd28694a8783b086f3240e624d86dfd71d3e5dc3d7b96ecc8df9b834c",
+      "score": {
+        "A": 0.040642136838258534,
+        "B": 0.1406377102830851,
+        "C_normalized_max": 0.3929906409115274,
+        "D": 0.21759650093354194
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "151665e73918878ed665f03c873797438cb807a29bfe244dc906366c9d85d8e1"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "4945a70fa7f9c13fe1931a3372ac5798140d42eba74d0dd805a4a216ed3a8142",
+      "sample_hash": "1b8dc7f4e30249cd10b347ad2aad01356da853cf61b641cb7ee2034bc2b45be1",
+      "score": {
+        "A": 0.051147721699880515,
+        "B": 0.24609878890686682,
+        "C_normalized_max": 0.6876855473925645,
+        "D": 0.060106406841063734
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "4945a70fa7f9c13fe1931a3372ac5798140d42eba74d0dd805a4a216ed3a8142"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "3f9eee0f3ddec5b37f9bd4807aaa83e054d579101b96acf1a440926d982a8cf1",
+      "sample_hash": "1ba849d1c127b22a07e5ec2ffd8df815402f167ec5346543060a1c07b85addc2",
+      "score": {
+        "A": 0.5060268329727121,
+        "B": 0.9910895424039549,
+        "C_normalized_max": 2.769448632845721,
+        "D": 0.9880482914972951
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "c602ca767a723a1c6f1bb86719dbfd6744f5d28a573db60b2cb477a7b6080ed5"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "c0fe1bf2b9dfc3ac83844f4e45e6ce145a69be204afa8e9063c7f34eea5d0b50",
+      "sample_hash": "1be07f0831ac2ec49de0cba7ae49c98a1da8a93fe642333ff8027f2adf55e853",
+      "score": {
+        "A": 0.6391798609750814,
+        "B": 0.9948512988026089,
+        "C_normalized_max": 3.0866096174527344,
+        "D": 0.99446149389929
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "7a61b06c0275be2699f4045f7d2995082bd540b0b278a652b67ce355f61824d2"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "union",
+      "positive_group_id": "union",
+      "related_group_hash": "dc7b674e2c8107f3b73298daa440299b26a1cf223eec7b1363d2f074f4ed2e77",
+      "sample_hash": "1c38e5d080987b4637f88d4611ae5b8daac3af3ccba6b5157d0e6f4a459f6c2e",
+      "score": {
+        "A": 0.6629185616605742,
+        "B": 0.9795858995900032,
+        "C_normalized_max": 3.2012441770114415,
+        "D": 0.9992216631936109
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "24a82317bc8e9b4da6fc304ebcc77d7ae2bb4013f23477ada390dd0ffa2115bb"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "union",
+      "positive_group_id": "union",
+      "related_group_hash": "bf24091130ca2d2bd471c8b73ccc875e7ab5398263bd9f81d9b7ad4c22faa0e0",
+      "sample_hash": "1c3ea852bca756e12ec3565acaa7f0e1fc3b884d4838026ea2b98f04c5f1b399",
+      "score": {
+        "A": 0.6781208358143016,
+        "B": 0.9670146915150898,
+        "C_normalized_max": 3.2746561983765474,
+        "D": 0.996759170431274
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "49578c8ab51b6587e099e8a8b277dea8fe072c5d97d5da7effa7293ff618c464"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "22397ec856684c8851823d18b67ea12dd892f998dc10aaf27dcc35c09c98f0b0",
+      "sample_hash": "1d7a2f0136008fe2cca41fc1dcfa17afcb81aa0ba419697e0ce0560be5254a06",
+      "score": {
+        "A": 0.6024505027007858,
+        "B": 0.995068225108874,
+        "C_normalized_max": 2.9092429677598597,
+        "D": 0.9871207439968791
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "d9822916af8a3bc627265b9195399eafb8a02f22e1a1fce5fd3c41296391175d"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "719093aca8e97059b30bca067ca3ff3ae3bc31f7855eb1944d29055051d13df7",
+      "sample_hash": "1dcd7530d02def165b2997f458b5746e1ac5c235e3e2252d2c27e5be8aac7176",
+      "score": {
+        "A": 0.26009009588194953,
+        "B": 0.8232619351511792,
+        "C_normalized_max": 2.3004799700016063,
+        "D": 0.8921199349605134
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "f4237a30d62037ef028207df79cecfccceed757a57e823167781ff32cab7212b"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "3e313b9d4a186304c6497cbd2566cd866b201d0c123d39a0dc5bdfe2a9c6b6b5",
+      "sample_hash": "1df3902edf716a7df676e0c1f228943d8a30fff3a494638918ada0181841930b",
+      "score": {
+        "A": 0.6388938839763925,
+        "B": 0.9888180141112495,
+        "C_normalized_max": 3.0852286300211578,
+        "D": 0.991280708771047
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "ff348f10423ef522eb629feb16ca6ab3cc6ef8b73dabada8e32a996109dcc325"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "512afb6c763173d396baa0d08494e5845682df53d11f056110221a6601973e2c",
+      "sample_hash": "1f9492d1201b0af3db3f7fbe33bee852172c8178300b05a1e14352f6b9c6cd76",
+      "score": {
+        "A": 0.04236235102026097,
+        "B": 0.1711238655046806,
+        "C_normalized_max": 0.4781795540085012,
+        "D": 0.07781180592329714
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "512afb6c763173d396baa0d08494e5845682df53d11f056110221a6601973e2c"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "38d3dbf2d2ad98e98d39f8240fe7c011d702508aa1b2ea38bc9518daac9e17b1",
+      "sample_hash": "1fc9174b9b2f3e87fada1a8e7730143e8db7163ecbf56182a1d207894d42f4fd",
+      "score": {
+        "A": 0.5384170140295687,
+        "B": 0.989651251076364,
+        "C_normalized_max": 2.7654295470008954,
+        "D": 0.9620296320365226
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "0d4eac49e70fc97bd3d14f4e188f19aa736dfd84f037f2cf462f39401cb827ff"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "dc53bd87a51a6bcf55183405b08681d313891179837e7f9bb5f8714a68b099ee",
+      "sample_hash": "1fecf1ceb3ae88d94874b60a605a7e8c5c9351684a40ec3afcc8296a78773471",
+      "score": {
+        "A": 0.5599209691693834,
+        "B": 0.9917317114774699,
+        "C_normalized_max": 2.771243076421816,
+        "D": 0.9943309755584454
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "301fc0b0108e65979883de25fba58bfea48298f11ce35e8357673d488201b649"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "union",
+      "positive_group_id": "union",
+      "related_group_hash": "f2512dcfbafbf254688d21823aa4d12db28b9a85271a1bbe462e1b4800a2e1aa",
+      "sample_hash": "2047781fc342117bad44ce36dbba616dbd425c1ebdd4be84199b336b7047d89c",
+      "score": {
+        "A": 0.671365832664329,
+        "B": 0.9802222840260779,
+        "C_normalized_max": 3.24203618175584,
+        "D": 0.9991137104901363
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "4c37facc6cc8db82b9746c5b63de0914fb418e845ba33a773fa9b6b74779021f"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "a83beb7a2879261cbbbfd8dd11aef867e17e4188ec311c23c868e626068c78b6",
+      "sample_hash": "2074a2d6d82666eb31cfaa991d194185f4bfcd611ddaa9077a33e6bc7dae1ce2",
+      "score": {
+        "A": 0.5816541215367431,
+        "B": 0.9884929709220481,
+        "C_normalized_max": 2.808816915519691,
+        "D": 0.990527520611679
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "6cf2dc12842f0253210c40303b211b421091cf09d550d98afc5418edfac38ad6"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "e4760591a389843bc0f19e721337ab6a0b896754dd1ff1c7737b392cf88ff710",
+      "sample_hash": "207da460fd051ace5f304cfab776a0e440f44e4067fd4145e6cb306d15e9dafa",
+      "score": {
+        "A": 0.6524897658485241,
+        "B": 0.9837165134952077,
+        "C_normalized_max": 3.150883357753434,
+        "D": 0.9901056670157137
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "b64d77931e2586a448b8329f9e4eab6db854dca3d6baf4eb18c1526438114f04"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "1044dec7206e8d7c9fbb4ae8f766668406d2567fc7fc1a160a9d4700fcf8f8e9",
+      "sample_hash": "2166c2672e7194c525a1b92818692cb23dabf6fa1445b2cc76852a164a1084f3",
+      "score": {
+        "A": 0.0508460121512651,
+        "B": 0.10494786784389644,
+        "C_normalized_max": 0.29326081719656394,
+        "D": 0.06699559328306205
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "1044dec7206e8d7c9fbb4ae8f766668406d2567fc7fc1a160a9d4700fcf8f8e9"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "union",
+      "positive_group_id": "union",
+      "related_group_hash": "33e42601bbd42cead3c86a352253e69ef910f7d74cfbbff6a6e9b37bb0d60c87",
+      "sample_hash": "22ae5e4a763ba135bba70cafb949ddb25f154c75b3b3de75f7c887673738aee4",
+      "score": {
+        "A": 0.6743590500541331,
+        "B": 0.9900172541245043,
+        "C_normalized_max": 3.2564904756824378,
+        "D": 0.9989111791972712
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "33e42601bbd42cead3c86a352253e69ef910f7d74cfbbff6a6e9b37bb0d60c87"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "0a77001e82eaabaae7850991a539161570cbfb29fa158abe1794c97c84d929ac",
+      "sample_hash": "22bc47e6b26f7810a31abb4c6909edf5c19f9b9a1aa4f3b2e2490569fca57fe6",
+      "score": {
+        "A": 0.569078534274385,
+        "B": 0.9870471202753374,
+        "C_normalized_max": 2.7581527004819004,
+        "D": 0.9930765096776326
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "d3e9bc7bc24205a47f1367fd4a90f76d338983fc1acedb56ee88ecfb938e3576"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "5c8fb1461048bfb945224fae967c8bc6ad108aaf9b353e21529f443d13ecba56",
+      "sample_hash": "23485754bd456800e9c787e15f2f32154a701d8a095eadac3f412ae1c06e30ce",
+      "score": {
+        "A": 0.038376487124865945,
+        "B": 0.0910628910406008,
+        "C_normalized_max": 0.25446136630970506,
+        "D": 0.23293192604373766
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "5c8fb1461048bfb945224fae967c8bc6ad108aaf9b353e21529f443d13ecba56"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "e01a08eb09e59a222a49094b7be7b5892dab4e198d2536d51cef20a8972d1337",
+      "sample_hash": "23e23beda00ea5abc3f7b8cf2515bbceb9f919422a708350a6fbe9c241eb6e17",
+      "score": {
+        "A": 0.5729003017122014,
+        "B": 0.981718160271916,
+        "C_normalized_max": 2.7665445816907437,
+        "D": 0.9649768869550892
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "b46aefd2395f4d45d030f7bc92187ef03945da952762edbcefb697bf4fe0255b"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "04ed56eddc22d61806567b052b57cbe542620f9ee7f3ab874456a114f1f6d3ae",
+      "sample_hash": "23ea777dc24f2609157945636f73b72b33d03eeae9c0b03c701d435ec68d25a8",
+      "score": {
+        "A": 0.6283768451840616,
+        "B": 0.9901306509469121,
+        "C_normalized_max": 3.0344416840213095,
+        "D": 0.9938343628672838
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "921bda2f8c76bba0bec26debe6fe14e99f40be06b2fc6b41321299c8dc5d3849"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "55d980b88dbe7cc4c7776faad9ded02ceb37fa624fdd41a5a3d5c05a876b50f7",
+      "sample_hash": "2416f289c3738c6ebbe2321f5b147d33963efc09676b15e75d5238a159d169bc",
+      "score": {
+        "A": 0.0351806901188212,
+        "B": 0.20323820368523488,
+        "C_normalized_max": 0.567918176164834,
+        "D": 0.15962437393302328
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "55d980b88dbe7cc4c7776faad9ded02ceb37fa624fdd41a5a3d5c05a876b50f7"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "c4c23c34fae65a6d7a4318b81b91709724b73b9c9a9804af2276fbc73ed6cf4e",
+      "sample_hash": "244e207cb1fc29ba78c31bc3915bce4ada5012dfe7e25a9d1e514d2c6becf788",
+      "score": {
+        "A": 0.6018147599728069,
+        "B": 0.9952693447747347,
+        "C_normalized_max": 2.906172956111789,
+        "D": 0.9931352088250306
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "242210fffcf8b7713413f233a19958ea5ade7cf3c2c52a0a86393c9df8ded1e5"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "union",
+      "positive_group_id": "union",
+      "related_group_hash": "e5208f21bbd35c013b153378fa853b3ef65cd088334e6ea6f64f94800dedaf9a",
+      "sample_hash": "245a076fa2b93cdad67a14e0a76aaf9faafa5f9160ba6b441efb19ea59fc3c98",
+      "score": {
+        "A": 0.676675148104864,
+        "B": 0.9829428494617658,
+        "C_normalized_max": 3.2676749496541984,
+        "D": 0.9985083347690691
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "85ab4bfcf3ed9820cb55bdc73543b1f5650fdddef3b1e108281849979934ca8d"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "dc53bd87a51a6bcf55183405b08681d313891179837e7f9bb5f8714a68b099ee",
+      "sample_hash": "24aaebc35fb2f79150a105abbe889f74d0860ba5c4e1571b359e8191d18b2a3e",
+      "score": {
+        "A": 0.5477803489524274,
+        "B": 0.9925086224512135,
+        "C_normalized_max": 2.7734140356964527,
+        "D": 0.9933372523857524
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "246315fcc4c1bf154896cbb2c7d16043590ba875ad0c68d535e303ac77a39086"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "11a62c23412b77477a71481aa2dc7323bcc61d076c8449076c4c58a8356c1bb1",
+      "sample_hash": "2515c354515d1e0de74a06ba762f48a26f30ba6ecd6efc9ab04e7a7bd7818cd3",
+      "score": {
+        "A": 0.04540474378374089,
+        "B": 0.1620845659601467,
+        "C_normalized_max": 0.4529206094889465,
+        "D": 0.020261823692644072
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "11a62c23412b77477a71481aa2dc7323bcc61d076c8449076c4c58a8356c1bb1"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "61fd092823f9ac09a626c0723e189f2cc8a96a02a21cd10f63b8df3ca6990fce",
+      "sample_hash": "256bca3b51aeb4da365117823f67873b2159605c44834e954d67fcaec93db84b",
+      "score": {
+        "A": 0.5823308680482737,
+        "B": 0.9829612529388025,
+        "C_normalized_max": 2.8120849350844526,
+        "D": 0.9883099933850213
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "f5dcf5b2240f35caa501802cacc67c0e861fd186008a3bc0cf6a686ee4258342"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "ddc78ed830f4fa35579d75949fae3129cd080fc893b53b2c770d3bf155b29c50",
+      "sample_hash": "25d232315311dec7e394563b1fe187fdf4326ca427663eeb5f618f05bc888270",
+      "score": {
+        "A": 0.6150217314053557,
+        "B": 0.9905422683322082,
+        "C_normalized_max": 2.9699496292049328,
+        "D": 0.9856772940348679
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "0418169aa48863b0f6d40efa010761322618b740a938ae363f54ec5cc7c6f0f4"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "181aad7911ed187104ab2e2a9e31aa2c8e0f9e7f1e9e2635b88953335f395d24",
+      "sample_hash": "25e04c69c98f404b9c524f619f96473524da0c32548b319b398e3fffdf562c5e",
+      "score": {
+        "A": 0.04774041733103151,
+        "B": 0.16241547883937396,
+        "C_normalized_max": 0.4538452950816772,
+        "D": 0.1525147772647962
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "181aad7911ed187104ab2e2a9e31aa2c8e0f9e7f1e9e2635b88953335f395d24"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "c4341dc81ac76603f6c9df4bf401e013a1611e0a09c443858a2992b605594ccf",
+      "sample_hash": "2762d0c5da5bd1f47807d6be0eb794b4f0a1d6d64925d73a38b21c57d47a79bc",
+      "score": {
+        "A": 0.5188397507381327,
+        "B": 0.9868283720712094,
+        "C_normalized_max": 2.757541441974026,
+        "D": 0.9915752843760414
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "f064087aa3016a3fb66b3c0fef8f4dca862741bfd39885088fcd9f55a14ca8cd"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "2d91322b2f81edce34ca274e370def0568c81a9f845df7a19047771d1693d1de",
+      "sample_hash": "28935fd0e31bed025e9de99fdafe74f55a418a69d97c123eb8242c32de6d5d71",
+      "score": {
+        "A": 0.031575299284385475,
+        "B": 0.18771380928244202,
+        "C_normalized_max": 0.524537622728373,
+        "D": 0.13182026111078465
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "2d91322b2f81edce34ca274e370def0568c81a9f845df7a19047771d1693d1de"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "48c385afb44a14a30783ccd357cc2a8649bfac86499e1e51b8fb72a71a504427",
+      "sample_hash": "28d7eb1b5659b8ba55009d17676b5e4193d6f0c80fb669d3c01b225c34d9fa09",
+      "score": {
+        "A": 0.6425961200226964,
+        "B": 0.9806747633039192,
+        "C_normalized_max": 3.103106786208947,
+        "D": 0.9914245892656565
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "abf67faed1182505f187e3ae8c823c1c837e50018e74dc56b0c08e1185c11f08"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "a4710b6734fb88088f47b5bcf4b493d655bb6e0321c7500ebbe64400d990d904",
+      "sample_hash": "29a66c468644acaa41205dc555c8cfdca7deb20ef3ee8a77b4bc053b60f4d0f5",
+      "score": {
+        "A": 0.6579025863685625,
+        "B": 0.7670923001497182,
+        "C_normalized_max": 3.1770219533111983,
+        "D": 0.7267156132616666
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "e6af937aa5f4e67d21b876b671214ac657dec93dcffd27b5a5f3514e0be9b738"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "7f8fc9e055a09191709fda5d1a507f7e2f363894b6d6337a6a8674a87070ee94",
+      "sample_hash": "29cd825479405974b0657df613b982e15bbe2dfea1d2a715556ac97bbd16045f",
+      "score": {
+        "A": 0.443359057514585,
+        "B": 0.7998679626217269,
+        "C_normalized_max": 2.2351090802216844,
+        "D": 0.8108464705730652
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "150f765046004deaa07acf324f9d767bd95f6a29787fda755234b2e6a73bfd5e"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "8c5d08e2354b11d903a39842c1750b6d011ad5114959088514055f5bbbe6c823",
+      "sample_hash": "2ad92d1b95dcd71c0eece887056ddbded4c160a27542228a71d58539a7eae5e3",
+      "score": {
+        "A": 0.605691059701215,
+        "B": 0.9960058594900429,
+        "C_normalized_max": 2.924891668562431,
+        "D": 0.9946042930866169
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "f251ae5919988767e09e1ffe976c759670b4d9f86353d018c092e944749c4aed"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "04ed56eddc22d61806567b052b57cbe542620f9ee7f3ab874456a114f1f6d3ae",
+      "sample_hash": "2af1301ed396e73eb24438566ffe5a0836f92830e4c031de3f22f26dc519ac0a",
+      "score": {
+        "A": 0.6228855790020489,
+        "B": 0.9906497247718471,
+        "C_normalized_max": 3.0079242731261404,
+        "D": 0.9938705090371024
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "cecb4e24525dddaf993f143762c7d77de72584f6cbf6f81d4ebda2efe3add2a9"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "455721e49a2a3d81d30880906cce9197923c2ddcc3c389dc094781be0312e20a",
+      "sample_hash": "2b9a241fff1d1f4bad1a71e1ebacd587593382ebd7ad3c32298b16c1f3a00e01",
+      "score": {
+        "A": 0.5473793941665243,
+        "B": 0.9875498261491081,
+        "C_normalized_max": 2.7595574354077286,
+        "D": 0.9802576860459811
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "1ea4942fe1fb1ab8c9a70a80af3037452d974f9029a8fa2033f384194366a2aa"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "7f8fc9e055a09191709fda5d1a507f7e2f363894b6d6337a6a8674a87070ee94",
+      "sample_hash": "2bf30f1af1225cef4ab370e012e2cd19720c2ae8778158961d2dfea02764ce3a",
+      "score": {
+        "A": 0.4420914459131811,
+        "B": 0.7957429404828996,
+        "C_normalized_max": 2.2235823347218546,
+        "D": 0.7898835126741106
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "4413bf99f388104f5706975ca459f50f7fbd86bd2ea2630faefa254aaeeeea43"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "3bbfac9ba7f338c4f0222a4d64b54bab1d135b83e6e3890233fdc25009cd3bec",
+      "sample_hash": "2c16b35fdb5e0316e31b5005032420028644fb9c4d0859b9e79375919de83503",
+      "score": {
+        "A": 0.5478993425404795,
+        "B": 0.9810239635029783,
+        "C_normalized_max": 2.7413219071227406,
+        "D": 0.9881163016309958
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "b279b357244bec386d6be66efe932aa936ec6053e7c0f59650548262384de5a2"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "5dcec76117f10d0cbde49fd7ccdf56acd2c43f3560d50b4b0925b2f431463760",
+      "sample_hash": "2c99af0c13e4356363b37b7bd959445c7b951eca03f8d9c1f9a8c3b81f43f599",
+      "score": {
+        "A": 0.593583702207082,
+        "B": 0.9836483512328335,
+        "C_normalized_max": 2.8664250484997784,
+        "D": 0.9773089807376791
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "8f6823490cf4d132d3495c8c8673e504c84e99b24f8613400b21b15345d25a02"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "0000f010c0585feb1b56e47c3e091b17b14a12440b38cf81417fab5e994203d3",
+      "sample_hash": "2deef68faa1c167814da5293ad1f519342244d52e060b52ee677d2006dd52d1e",
+      "score": {
+        "A": 0.6655099863545701,
+        "B": 0.7390115029832974,
+        "C_normalized_max": 3.2137582076806654,
+        "D": 0.8204767355501272
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "b7da38859da6497a2e22d12c679983bc61a56ee26e78b323cdffa1fad5d487c9"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "e55b28305adc5f7d6a2a7902e735b20ad03afa9d4ce27b4c386df87a742f0e15",
+      "sample_hash": "2ed5c8d9f644cec707ec07ccc4d1fab3b446a2441d1540799ffdb2de94c3f0fc",
+      "score": {
+        "A": 0.5550103108282423,
+        "B": 0.9867843436513641,
+        "C_normalized_max": 2.7574184112669813,
+        "D": 0.9868233225936538
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "d76fae04dc8e3862aa112018eb85577412efd31b4e53e8e8cdd65c92f83beb71"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "3e313b9d4a186304c6497cbd2566cd866b201d0c123d39a0dc5bdfe2a9c6b6b5",
+      "sample_hash": "303681389ec78ab3b965a409324d25ab614de877eb0d2b761acc1788ee23ffdc",
+      "score": {
+        "A": 0.660162058527595,
+        "B": 0.9908346575283388,
+        "C_normalized_max": 3.1879329799599376,
+        "D": 0.9912767734046026
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "966c5db2caa43bd23b4645250e253eb8c8fc42d941d47ab1b104bc948eb95c5e"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "29494588e494949901ad0cb5d635d45307e489e88af6381171e2aa8ad11274ae",
+      "sample_hash": "3081586204c1e88924676630694a3d0e11e04c4c94b5738153b5fa32226582cd",
+      "score": {
+        "A": 0.03894706119138354,
+        "B": 0.10881858533524692,
+        "C_normalized_max": 0.3040769471282259,
+        "D": 0.18824141514256923
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "29494588e494949901ad0cb5d635d45307e489e88af6381171e2aa8ad11274ae"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "efc573779dabd45275c8ae805d8be17318d7369c508265bd070fa5f3401adddb",
+      "sample_hash": "30eda20ab3bc9f38663a941f3e00d9a5966bf8795c36092c166ac4daf510aefc",
+      "score": {
+        "A": 0.4968344074135837,
+        "B": 0.9846735037301687,
+        "C_normalized_max": 2.7515199909085832,
+        "D": 0.9690134406491605
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "8f52e90797b992a6f333665d410d3358c81b0640b58642178f9eeb6d62517cf7"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "e4760591a389843bc0f19e721337ab6a0b896754dd1ff1c7737b392cf88ff710",
+      "sample_hash": "3112516a84786bd3b4f97cb889f7ec017e6f6b64fe5ecc617dcf28656d5976ac",
+      "score": {
+        "A": 0.6333994388651516,
+        "B": 0.9815643633914735,
+        "C_normalized_max": 3.0586958680266694,
+        "D": 0.9916779810484746
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "0030d10184f6935319ee0c8a961eb1b2afb389e8d6fff4bf9ccdd4899542000a"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "e4760591a389843bc0f19e721337ab6a0b896754dd1ff1c7737b392cf88ff710",
+      "sample_hash": "31cafe63e457a06042f71d023b74cb505ef5a6e1ee79f1ae18fc38618cdb8dcb",
+      "score": {
+        "A": 0.657824670109037,
+        "B": 0.9858165437942034,
+        "C_normalized_max": 3.176645694466559,
+        "D": 0.9919456568609178
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "e5416a3271c04e884692e7c4078b0e4339bd5d4797534fd45fbde2e7154a73cb"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "482bb2a207e19a0b62a9e3aae9fa21fd4a3696a9194dd4aff31bdb3230b3e75f",
+      "sample_hash": "325bc7aa5f6b458ebefcf70551cfdcdbe3243479c837580446cbe24768502cba",
+      "score": {
+        "A": 0.04016112260275486,
+        "B": 0.14451492406491634,
+        "C_normalized_max": 0.4038249237365666,
+        "D": 0.19955709467384938
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "482bb2a207e19a0b62a9e3aae9fa21fd4a3696a9194dd4aff31bdb3230b3e75f"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "a83beb7a2879261cbbbfd8dd11aef867e17e4188ec311c23c868e626068c78b6",
+      "sample_hash": "32b3937643ef83dc89a53811e0726055ea998a048270dddaccbc40c7037c86ce",
+      "score": {
+        "A": 0.6023203547747343,
+        "B": 0.9912415199067588,
+        "C_normalized_max": 2.9086144813747765,
+        "D": 0.9931320223141347
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "d54c1a99453368b8c6509cf9578e82468aa2aa15639621a8d877dd6aae4f2053"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "fb2063ca664624858ff39e1b20cf358602955e970f27731c5f19fa1aadfdf78b",
+      "sample_hash": "32c982b67bfcdd45395ad31290b32211c51764f64c50c72dc280c811efd13f77",
+      "score": {
+        "A": 0.5861382306314034,
+        "B": 0.9943778595505186,
+        "C_normalized_max": 2.830470748974599,
+        "D": 0.9951984652231989
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "142a45a4f55ea827bd0ac278b21bac2dabedb143d2f997b7e4972be3c1669896"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "55d9417b43d31549e39fc83e94e5070b6453c171475a7bf05d9884ee61e27764",
+      "sample_hash": "343c039df00aa32c261834ba01949ed8a3ed6d541f99b040669a321df8878909",
+      "score": {
+        "A": 0.6658203891962903,
+        "B": 0.8657323911303147,
+        "C_normalized_max": 3.2152571478930123,
+        "D": 0.8321183979393497
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "a50a4a4623110618070b6aa8bb73e086ab427e44c399951e47563dcf05c4cce3"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "b5d523b7b9dffdf1447546fe78751b860b20d7451a49acd0b2739f17b024e7ca",
+      "sample_hash": "34ced3f60e6b00d011cbdcbbe72333ebbdec56dea77c8d0be37336cd999335c9",
+      "score": {
+        "A": 0.5861469468595449,
+        "B": 0.9824358821807787,
+        "C_normalized_max": 2.8305128397775987,
+        "D": 0.9909634017398484
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "c80fe92c3be43452dba49c635732fb553112df8b75936a4a79e4d1bf5cba583e"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "bcaf67be1e6876a74764c15be8b98c52060cf14281b299df395d87ca5d9ffc85",
+      "sample_hash": "35b929baa05c120033f033d5f8debe9861be0dc3c13f7c75da6a478ca1bebd1b",
+      "score": {
+        "A": 0.5487482699951617,
+        "B": 0.985858211738756,
+        "C_normalized_max": 2.754830476827691,
+        "D": 0.9653622020349778
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "40af1a36a0da619eea116d8e9096c56f0bb8e80407ef8fc78a894c325cd2a0f2"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "477c85b27202564a11886aaaa4addafe662f9722e531a42eba40b9201c158b49",
+      "sample_hash": "36e568203f0898c590e661ce04b842299facf0a7539dfa1d6f695798505cec91",
+      "score": {
+        "A": 0.5993385757399552,
+        "B": 0.9848667360387959,
+        "C_normalized_max": 2.894215423444779,
+        "D": 0.9886140218869457
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "283695a11ecaeafcde70c0c45ad49cd0d3cca30a26782fff282690b727155006"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "0c62f9136d87ef5391fcc3f2078b0fa0e9f5f876169a5136cd687dfbc23bb985",
+      "sample_hash": "36f0ba2f9567d8dd6e29546ec2a25cebfc6e7e4fe6d67ac2d0d82b53c3e85b5e",
+      "score": {
+        "A": 0.041290104834469675,
+        "B": 0.14160009674684262,
+        "C_normalized_max": 0.3956798831669322,
+        "D": 0.17920450924437545
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "0c62f9136d87ef5391fcc3f2078b0fa0e9f5f876169a5136cd687dfbc23bb985"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "04ed56eddc22d61806567b052b57cbe542620f9ee7f3ab874456a114f1f6d3ae",
+      "sample_hash": "37187468a74ebd028681a46f587f37fa5ab2c1fba033542d6ecc8374a99dcc31",
+      "score": {
+        "A": 0.622843558946727,
+        "B": 0.9880262029946257,
+        "C_normalized_max": 3.0077213576170623,
+        "D": 0.991523164080484
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "be82c0a93f9f46f801d57c391402ad152c90f9e9499a2bd36a563acc1436c9d2"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "04ed56eddc22d61806567b052b57cbe542620f9ee7f3ab874456a114f1f6d3ae",
+      "sample_hash": "375af68bfeaa5b2e8388504d5f67a6d45ec6add4323c473529bbdcd979e1638d",
+      "score": {
+        "A": 0.6510568312419897,
+        "B": 0.9914531848638972,
+        "C_normalized_max": 3.1439636939659,
+        "D": 0.9944945323458337
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "7785dd9050b88400313c9abc34408d26b1248ab9f0c49669332de1e64e4d3a9d"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "34a747d887ec5b0b4b558f9654255515795ba08fab17e87953e870d6e648ca3b",
+      "sample_hash": "37c975f101f0d56153a8e60fa13a36093928f76575f39583a3c08812230338b0",
+      "score": {
+        "A": 0.3900586132495001,
+        "B": 0.8533446522665313,
+        "C_normalized_max": 2.3845415368155556,
+        "D": 0.7835730524290533
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "abd82487f3a305a7b199846e49596f03c7dce38f66d04fd6c783b3315992cf29"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "508e9f1d9b22d5705a4eda7b70c585c6b32dc4d5598ab93de256eb10001e71a1",
+      "sample_hash": "37e4bce7caad36312648abc0317bd5f114e9e156d941274e0b18b5c29d857cf7",
+      "score": {
+        "A": 0.049296658099721904,
+        "B": 0.248591709489965,
+        "C_normalized_max": 0.6946516339117584,
+        "D": 0.12699720635660938
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "508e9f1d9b22d5705a4eda7b70c585c6b32dc4d5598ab93de256eb10001e71a1"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "24a4bc6a770fffd1fa329fb75f7d76c1b90d42181be8481f3b0d6233c1273a93",
+      "sample_hash": "37f13b45aeb1a21de1ebbfddae1317e6baf38c54cdf1aa6bbb02a38a460d3c0e",
+      "score": {
+        "A": 0.502892440270074,
+        "B": 0.9726563517734653,
+        "C_normalized_max": 2.7179398918022337,
+        "D": 0.9849453143126011
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "109fc7345fc03f23e3d90393bea9ca485d0af45aa132c3580f40f2e1de8c1e2f"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "167d4b09d014f218c42abf5ebb397a2fc819401fe709223fbd729f1f8e9e790e",
+      "sample_hash": "38a7b714bea542f9c272b8d80982f2e66ee48e1c4334f9637c503cd3b7b50ea3",
+      "score": {
+        "A": 0.042389673644459176,
+        "B": 0.15855158405561917,
+        "C_normalized_max": 0.4430482301662572,
+        "D": 0.022281469721375204
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "167d4b09d014f218c42abf5ebb397a2fc819401fe709223fbd729f1f8e9e790e"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "35390f5453e810b6248028c63e5860ce4b2ec6401d3849a7f4f871c0d183c22b",
+      "sample_hash": "39981bc7edb9f0c44019fe6a64f0c0d161c649a60f6e979059d8d1f03b6b8986",
+      "score": {
+        "A": 0.05301808151646525,
+        "B": 0.14215356683162342,
+        "C_normalized_max": 0.3972264709413317,
+        "D": 0.044332033553887304
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "35390f5453e810b6248028c63e5860ce4b2ec6401d3849a7f4f871c0d183c22b"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "31827f3dd3ff6f8290f7b90e9f74841aad2aef18c843b190f5b2c998b54f3912",
+      "sample_hash": "39e6699df0cb83e2f839d75300dccff46f9f7ce1b9e4f8837f097b75d67f6bda",
+      "score": {
+        "A": 0.06143682240430977,
+        "B": 0.1652174242275199,
+        "C_normalized_max": 0.46167490430718383,
+        "D": 0.855662438666047
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "31827f3dd3ff6f8290f7b90e9f74841aad2aef18c843b190f5b2c998b54f3912"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "0e0f4a1ffd02d4fff4cc92e35d2ad529e06d9d3334eb74f37e02869b69194aad",
+      "sample_hash": "3aa829c4d891f98bdfee5e2f613baae8bcf2fc45ad254a5cf85cdad34b6f636b",
+      "score": {
+        "A": 0.0367207532891852,
+        "B": 0.07745578327629127,
+        "C_normalized_max": 0.21643837809065286,
+        "D": 0.336505006406714
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "8da2f4c340d805439fb0696b344bbf7f6a11c51f7e5b7d6ee6ad22967b92ae7b"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "a83beb7a2879261cbbbfd8dd11aef867e17e4188ec311c23c868e626068c78b6",
+      "sample_hash": "3b90d4c5acc550a63752457e62c952e7970d7700dc65f1cb9533b88b864679eb",
+      "score": {
+        "A": 0.5678321722282647,
+        "B": 0.9858529070762369,
+        "C_normalized_max": 2.7548156537569866,
+        "D": 0.9918248984856787
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "aed8e953ea0cabf1f7a1ced73e63eedd28d73b0604c86bbac3096c7893f931b4"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "e6d59b67e6b2ebc472e706c2b241dca0f2050074a84e6735e00f7334f5118bb4",
+      "sample_hash": "3c4de4838b2a47b0c24bfe8e5474d51d6923cfc3766c1729ef6b9ba460949b02",
+      "score": {
+        "A": 0.5839272774171047,
+        "B": 0.9932262236096188,
+        "C_normalized_max": 2.8197940210742836,
+        "D": 0.9920439492416883
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "54bbd292dec5549e5a695dd326fed085ba1fc6153a812ad97a0c02907c907511"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "dc53bd87a51a6bcf55183405b08681d313891179837e7f9bb5f8714a68b099ee",
+      "sample_hash": "3d32800db9a727cb079fb44823782ea0a7883318dff8f3cdb952f4882aac9143",
+      "score": {
+        "A": 0.5675937604386835,
+        "B": 0.993281218718176,
+        "C_normalized_max": 2.7755729381807743,
+        "D": 0.9949884354953988
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "b9c173f87f3efc6037c608af4d444f79ea40715189ffcc4197576839cbed485c"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "dc53bd87a51a6bcf55183405b08681d313891179837e7f9bb5f8714a68b099ee",
+      "sample_hash": "3d6390238d955288af77be82773360049fd5daaed636f6db11316cbea74eec62",
+      "score": {
+        "A": 0.5396283129899809,
+        "B": 0.9929014189648862,
+        "C_normalized_max": 2.7745116456713683,
+        "D": 0.9951518178354432
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "aefae18e5d95a64026920c05822e5fe7b0281a1a3c7562f473bac81a73cc3195"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "557e258829516e24d05ac4ea0769e49fc1f5e56a2d7bbedb3ec741738db8cd94",
+      "sample_hash": "3d81b33df234a8c4c32517d6dddd067766a1e00ef423dd8a2f3db3bbd3fb5506",
+      "score": {
+        "A": 0.04172101213952441,
+        "B": 0.18388294033900215,
+        "C_normalized_max": 0.5138328434888636,
+        "D": 0.22492786138742196
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "557e258829516e24d05ac4ea0769e49fc1f5e56a2d7bbedb3ec741738db8cd94"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "477c85b27202564a11886aaaa4addafe662f9722e531a42eba40b9201c158b49",
+      "sample_hash": "3f7b83c6d3aec8e151f05791f227e7d74dd7e9b16c1ecfa08d545730b548b967",
+      "score": {
+        "A": 0.6206024939524517,
+        "B": 0.9885889585269338,
+        "C_normalized_max": 2.996899219456898,
+        "D": 0.9902534382377026
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "f53e78a0c28962761828c4991127df76db2791ca1bda2f1c4abc0d57db5fe61a"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "04ed56eddc22d61806567b052b57cbe542620f9ee7f3ab874456a114f1f6d3ae",
+      "sample_hash": "40428ad569ce813e0690d3736ff24c855225c7156c558561873a093bece2ea6b",
+      "score": {
+        "A": 0.6180541746668373,
+        "B": 0.9891249100583683,
+        "C_normalized_max": 2.984593345483775,
+        "D": 0.9936576034235981
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "9bd5cac80bf767ce0d264872127c85f40056d817b738be0126a48e997f9895a8"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "290a5149835d6d47dcd55cb703e372b22d2cb89fe844e08c0eeff8e78368d8b3",
+      "sample_hash": "407e0e35860ccb82e8fbb34ec16bddc086ad5ca19a0c8a5bc2dde5c9ed30db78",
+      "score": {
+        "A": 0.0323240459461808,
+        "B": 0.08301965982317226,
+        "C_normalized_max": 0.2319857828778194,
+        "D": 0.18203694428811343
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "290a5149835d6d47dcd55cb703e372b22d2cb89fe844e08c0eeff8e78368d8b3"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "919a98265b3ebfdccec94f642c3a50caa3e612171e9e6f615878e8ac4cdd825e",
+      "sample_hash": "4080f91161b6f625ea0ba5f60f7bac832b8d812bd6dd5dc6f048206d32d43e5d",
+      "score": {
+        "A": 0.6588689356006858,
+        "B": 0.992898510858429,
+        "C_normalized_max": 3.1816884689757248,
+        "D": 0.9874499626834895
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "f454c70d84ac02e8ac3119c05c8ff680b19614d65e2ec6c09ebc08bdcccd6458"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "878e3c2aa4fe0e754577a01627e4a53262b219c1cd2802dabb208f756512bc5b",
+      "sample_hash": "40c672800318e1b4e8e0a6d579c44a6d915859e395f66f5927ae27372f005e56",
+      "score": {
+        "A": 0.6285750664477953,
+        "B": 0.8150496182171539,
+        "C_normalized_max": 3.0353988976263984,
+        "D": 0.8691106018594034
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "888f2c659847cec4c36b0468594e79b5b8d0870620fa1f6bb9584042352a9319"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "0000f010c0585feb1b56e47c3e091b17b14a12440b38cf81417fab5e994203d3",
+      "sample_hash": "41c3c511532b1bf687a6e99b0a3c0f62e812d13de2db679807c88a623f938e68",
+      "score": {
+        "A": 0.6928500558684202,
+        "B": 0.7999951442940906,
+        "C_normalized_max": 3.3457838340427664,
+        "D": 0.8513951276350744
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "2de1990126a9b83172a14d4f10f7a43f72d750ee71a5d8c963de274e8fbfd9cc"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "80c529ce209963c0dcd8d0379ddcccd6769b3088e106fc8ad8288f07934ca6ca",
+      "sample_hash": "41f076af82fbbd11c2fce8fc797a7ea18eb662ec4800e30a4a3e41580ecad605",
+      "score": {
+        "A": 0.2879175771969304,
+        "B": 0.7148485694447768,
+        "C_normalized_max": 1.9975353473497175,
+        "D": 0.7154075203920346
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "0217dca968cac970f46f839c6e1b4c0630a28423aa52fa72b642e4d31361c12e"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "a83beb7a2879261cbbbfd8dd11aef867e17e4188ec311c23c868e626068c78b6",
+      "sample_hash": "4321731746023de0bd85c6a14005aca86708c88be72d03c50a4b3b55267f7c7a",
+      "score": {
+        "A": 0.5941263522913409,
+        "B": 0.9892526857532731,
+        "C_normalized_max": 2.8690455143048648,
+        "D": 0.9920932408873867
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "f4f0b34f7a2b86aa040640d1e558a99519de67b74b0bf71220f1327f5afd17d7"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "82db3dc40d10a431a701cf8106ded73195282591af8b10dbc98387c5404a6e57",
+      "sample_hash": "438194407fbc0fa2e62ff496ad152a6c76064ff1785845cc9b4337d003736599",
+      "score": {
+        "A": 0.24757019668328473,
+        "B": 0.808380123218787,
+        "C_normalized_max": 2.2588950153158147,
+        "D": 0.8415841256220561
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "84a9a261120d62f9672d2cbe4ad70fe6b67c211513918cddddc922035f0ec502"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "04b447783afe5bfd4b48e8db067137319526a98e029c37b2559154ceccc1067e",
+      "sample_hash": "44f0e36613322e4109c65fd8745076f8cbf5ab9423b8cf92528c1d3491a8edb6",
+      "score": {
+        "A": 0.05202853300832331,
+        "B": 0.13137279105615093,
+        "C_normalized_max": 0.3671012365856358,
+        "D": 0.04847850897687408
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "04b447783afe5bfd4b48e8db067137319526a98e029c37b2559154ceccc1067e"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "0a77001e82eaabaae7850991a539161570cbfb29fa158abe1794c97c84d929ac",
+      "sample_hash": "455b15f1edfac7a552e0bf89fc211bc8bff658c6d3184da067856d4df9650839",
+      "score": {
+        "A": 0.5634308066502076,
+        "B": 0.9871643398564637,
+        "C_normalized_max": 2.7584802527310197,
+        "D": 0.9938497720264383
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "5dd9a2334f99f92c8600130a90e845ad962b2097ae68b4164622783038108092"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "455846b259c6da14315f91b32ecc5f3be2af60d5d37a2baea61b3b899137a723",
+      "sample_hash": "45a78a2d8278a7901ce931a3fae3a300f71c1f5089e287f8e2469c90ba1bc57c",
+      "score": {
+        "A": 0.04264255837454301,
+        "B": 0.15602256670963982,
+        "C_normalized_max": 0.435981276746209,
+        "D": 0.22972730091304172
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "e643f2f77c8ee117884cdf69b8b6dcc2e60309b66eb078e11ac5118ac8954efb"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "04ed56eddc22d61806567b052b57cbe542620f9ee7f3ab874456a114f1f6d3ae",
+      "sample_hash": "45ace6cb7eafbc7c511b8c4f1995a799cc609de7c671acc8e0fc286ff68b9647",
+      "score": {
+        "A": 0.6167777475427589,
+        "B": 0.989839304578749,
+        "C_normalized_max": 2.978429458794436,
+        "D": 0.9931253166266195
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "90e6a7b3c3c72f2c8c64bb6ebda14b0cf7816c11bcc45dc761da63c5c6a80585"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "9dec9ca2e052d77da8babc2e8cfd81b250bf265f2bc238e0c09f6f1022b8fa62",
+      "sample_hash": "4808596d0c59c4f9dad8b9fe0523e3f835c98eca73f77b46c06240178424f32c",
+      "score": {
+        "A": 0.6146628776106855,
+        "B": 0.9842388804532801,
+        "C_normalized_max": 2.968216718577557,
+        "D": 0.9905664377800434
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "eaf3a6629ebe9c0a38747cd06eea1a4c36640d45b770b390966960a56e823faf"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "0a77001e82eaabaae7850991a539161570cbfb29fa158abe1794c97c84d929ac",
+      "sample_hash": "4917a6e795bfa15663cc3fe033a62b4f29d2c2249d899038911587c493b0228c",
+      "score": {
+        "A": 0.5635092732863137,
+        "B": 0.9863656097812241,
+        "C_normalized_max": 2.7562483233036144,
+        "D": 0.9914584699892514
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "bd325445d9a754040d33c289015b07d8c051985f6fc9343277f42c4973a386f6"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "0cae1a3bf17cac2911a3c0ac4380973e0f3256832edd10fe2104b95eae4ce992",
+      "sample_hash": "492449dca4b5570e39bcef8f6dec05c36b5ec20972584937d18d8d1f5d82629b",
+      "score": {
+        "A": 0.57350355722729,
+        "B": 0.9897911559125475,
+        "C_normalized_max": 2.7694577120760053,
+        "D": 0.9892360747280443
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "682214a0537469f1f79821bf18da8763a28452a5f78d7db96f6ed68abd51ec26"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "3e313b9d4a186304c6497cbd2566cd866b201d0c123d39a0dc5bdfe2a9c6b6b5",
+      "sample_hash": "4a89d19ee33ace8b075481ea1c1943312e1823dad53b8d3ea1894385de1c7aa3",
+      "score": {
+        "A": 0.6569357848954881,
+        "B": 0.9911612131078429,
+        "C_normalized_max": 3.1723532537679957,
+        "D": 0.9929828237844136
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "340a293e676deab36666595711d47fb9a4d7ad0ead1d6eb90d688f6f1ee0b7bc"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "ce2871f354951a6035c2e1d40d3e73bd5b539d3e0c2b4d36e5c889fc148d1dcc",
+      "sample_hash": "4ade66a486e2ed53a2785616b87071c2766ae7090d498ed5876678e4d7d2c3ad",
+      "score": {
+        "A": 0.5642301457475015,
+        "B": 0.9955617124952708,
+        "C_normalized_max": 2.7819454303754445,
+        "D": 0.9885268560617132
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "e012634f4b92ae2bf107b9ca98a9765c88a1d585a8a5f7810cd27f8501a2f4b1"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "3e313b9d4a186304c6497cbd2566cd866b201d0c123d39a0dc5bdfe2a9c6b6b5",
+      "sample_hash": "4b840a8e3fb7ad4d6c4a09ac3eabac91a8b856bb3122ccdb752a5867c6a07789",
+      "score": {
+        "A": 0.656007305620671,
+        "B": 0.9897420850926183,
+        "C_normalized_max": 3.167869612723855,
+        "D": 0.9905074236783471
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "cef6f88726c8a662dc837f1a8c15a863fbf93b0df4299f4dbc5f4ad0600560c7"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "4c8d076a1ca9f6a4ec41bc3c7bb349a66e7beca539770c132d9cc6d9062a10ae",
+      "sample_hash": "4daa6a5711eeef1461acd80c1cb91da9b0c8a9be844511687b947b024223a317",
+      "score": {
+        "A": 0.05800606430423386,
+        "B": 0.24251424063383692,
+        "C_normalized_max": 0.6776690737144819,
+        "D": 0.13274676086237397
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "4c8d076a1ca9f6a4ec41bc3c7bb349a66e7beca539770c132d9cc6d9062a10ae"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "3e313b9d4a186304c6497cbd2566cd866b201d0c123d39a0dc5bdfe2a9c6b6b5",
+      "sample_hash": "4f43844948194748bc353b7ee09d50e30295aa423973fb712466b73fd414bb0d",
+      "score": {
+        "A": 0.6627289842453467,
+        "B": 0.9915167988410535,
+        "C_normalized_max": 3.2003287046869526,
+        "D": 0.9916010214815921
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "e4e4a2124e72d7527a107320ab7d6b062ecfd8984584c3771cb4c1b7220fc4a0"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "e4760591a389843bc0f19e721337ab6a0b896754dd1ff1c7737b392cf88ff710",
+      "sample_hash": "4f4e9fda8b792f9e8c02b0ff46c8bddc00cb10c43762f20e8efdb5f2ef7a07da",
+      "score": {
+        "A": 0.6508724212205961,
+        "B": 0.9849190146066391,
+        "C_normalized_max": 3.143073175067636,
+        "D": 0.9893900566520544
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "a606044f45f965b4616d78ca0f81fdba83f17bc1c17139af5cf30d7cb4a8b86f"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "6aedb096240194b856ea08f4ae2ea64cb5f194180631bcea1d80363fc18e5ef4",
+      "sample_hash": "4f5c54029f2ab0e63fd575623ae258fe452dbe0740325c280967424f8f27b90a",
+      "score": {
+        "A": 0.5119327287337053,
+        "B": 0.9896328923472072,
+        "C_normalized_max": 2.7653782463310885,
+        "D": 0.9912251601167933
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "3402a3332e42aaebcb443f0efc2622946ac905c4766166f847bf43e0e99e2c56"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "32c870923fced53850ca46019948ffac0a578ddd8696ad2c112cdd4ed37a5aa9",
+      "sample_hash": "512efd958c3c5707de79b1e80b938ebb8238d91489602c89ebbe40f09c9af023",
+      "score": {
+        "A": 0.04719097690806112,
+        "B": 0.2007728487303727,
+        "C_normalized_max": 0.5610291175913155,
+        "D": 0.06923952497179471
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "32c870923fced53850ca46019948ffac0a578ddd8696ad2c112cdd4ed37a5aa9"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "0e8c387215af6c9180eec0f11a395fc5640cb028eae773f33403b5ab43574ae9",
+      "sample_hash": "54463f08396bcdb33bb90d61315454ef36681136290dc72f8ef2c2bc2625de6f",
+      "score": {
+        "A": 0.5186055944739577,
+        "B": 0.9887641374209718,
+        "C_normalized_max": 2.7629506431329913,
+        "D": 0.9910224975959692
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "9bca4210d43e868d5b9689d969967de2b3cd1362c3304ed7079f0fb87e4d2250"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "47d89e2d5bfeb099a8315c3794d35fdd58a26b912d649956bfa17231c64f1c7c",
+      "sample_hash": "5526a87fb4c2d76e473dc8463c1c8a40b7e1d1a51e2d50f3439e01972e9bc758",
+      "score": {
+        "A": 0.07890062832566731,
+        "B": 0.27051340631016185,
+        "C_normalized_max": 0.7559084736732736,
+        "D": 0.20803155268390341
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "3f864e9498cc82178a52b95c8a665d3ea93895b9d46a16a57af13dcb20a54f14"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "477c85b27202564a11886aaaa4addafe662f9722e531a42eba40b9201c158b49",
+      "sample_hash": "5742e3d689c9941d3c0fdcaccbc7a5a1434ddc3e14999e0ce913847947e52eb2",
+      "score": {
+        "A": 0.5828867986357454,
+        "B": 0.9832465904387,
+        "C_normalized_max": 2.814769532648757,
+        "D": 0.989409790869455
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "b10ca46e90cf2d64ca22175fb02ef8e131f8c957dbfa07f908e6228b4cec6aa4"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "3e313b9d4a186304c6497cbd2566cd866b201d0c123d39a0dc5bdfe2a9c6b6b5",
+      "sample_hash": "575ec4f107efe2fae36c37f19ef7789e477dbdb298f52181902c8a17147ca64b",
+      "score": {
+        "A": 0.661198856278276,
+        "B": 0.9859508422992554,
+        "C_normalized_max": 3.1929396926303326,
+        "D": 0.9905554010043645
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "50138f968c7620d253641a33a1597d277b95f1a61459db43765828a15e86cb83"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "c157cadef9ee4f46cd0dabeb9b181ece209757b488f6dfc73f6825222cd1f4f7",
+      "sample_hash": "578dae64007dae32cb9ea64cdbe20494956c39f16286f2d85a964d40874d4ccc",
+      "score": {
+        "A": 0.5531502374359102,
+        "B": 0.986704302918864,
+        "C_normalized_max": 2.7571947496423648,
+        "D": 0.9773991428272529
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "acaa2b6816c20343d0a4b9b01db3c05c5e100879274749879d5a08eba8c7be88"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "1d6f04754f9f8c5464cbdd2db0f5dff60b5e4f289b2c3d70a64c35a2cb54e297",
+      "sample_hash": "588966873dfcf57e317fb62a1d7de888e44084226ff48683ccd42c05425b1187",
+      "score": {
+        "A": 0.039662670099851166,
+        "B": 0.15876200231507356,
+        "C_normalized_max": 0.4436362119136564,
+        "D": 0.0338590191066825
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "1d6f04754f9f8c5464cbdd2db0f5dff60b5e4f289b2c3d70a64c35a2cb54e297"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "d88c795007425f4bc0c8eec0e399c9394396642bac792f9dddf8c2797604d5ec",
+      "sample_hash": "591263e2dd8fd2ce2390765cd7b0ecf30559679416f4023ae94b18d6e65769f6",
+      "score": {
+        "A": 0.567438625723458,
+        "B": 0.9892373825078113,
+        "C_normalized_max": 2.7642730543810905,
+        "D": 0.9928750256525298
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "f43ec13efbd8a20661fb91eba8ee84b7ef2342287c28c6f21661a18e247e3ca5"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "16d34b5e7bcb341ee6cb3d16495d90e93fbe57c46d3827432613210a24ebca30",
+      "sample_hash": "595d948dc87dd9d2a65202a47937cea78fbd09d995439d1e52debbae572ba985",
+      "score": {
+        "A": 0.05290906604445075,
+        "B": 0.15591310063771446,
+        "C_normalized_max": 0.4356753904965152,
+        "D": 0.02170363561046924
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "16d34b5e7bcb341ee6cb3d16495d90e93fbe57c46d3827432613210a24ebca30"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "2a6d17ee4f8a3aeed3e7ac0ff1bd3ef07c114fd8954005d1de911803a1706904",
+      "sample_hash": "5b65a17e2f978775b0a076f2ca375ebf933d04f45208262e3433d67e6c1a298e",
+      "score": {
+        "A": 0.6258229102545548,
+        "B": 0.9942027488205802,
+        "C_normalized_max": 3.022108692015369,
+        "D": 0.9891235150040262
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "e263c63570dd123d9aefdec2eb6d29492a91a45c66c69a32b829d20b206a2a8e"
+    },
+    {
+      "alert": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 1,
+      "pattern_family": "time",
+      "positive_group_id": "time",
+      "related_group_hash": "477c85b27202564a11886aaaa4addafe662f9722e531a42eba40b9201c158b49",
+      "sample_hash": "5bafd512dde6cabd58627b6531de62694a2f9bb40fc197af6c3dfb0d16b8f270",
+      "score": {
+        "A": 0.6030409936287122,
+        "B": 0.9855260562564602,
+        "C_normalized_max": 2.912094457752638,
+        "D": 0.988252652274504
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "c7231a7451bfcf17621ee4e679697eb5c824dfcb33f7fea05cf4158a16ea22fd"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "5697abca7a318e6871d9519dbc0742f13935d3fbfe4939d140eedd83696f765b",
+      "sample_hash": "5d9d2cb6ef27027018203c66ec68bb453473970051bdff1eb392dc6b3feccf1f",
+      "score": {
+        "A": 0.050290801639995976,
+        "B": 0.21756913862929123,
+        "C_normalized_max": 0.6079637890889195,
+        "D": 0.019439866987233975
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "5697abca7a318e6871d9519dbc0742f13935d3fbfe4939d140eedd83696f765b"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "22ab7fd9c2bb254095183296d55cd710e3ba7d0495cc55f6fb587f8d3567a7c8",
+      "sample_hash": "5e500820eee6a145be999e140904d8889b58a6e279649d4e1e3e82b05283b9ae",
+      "score": {
+        "A": 0.06780991581880563,
+        "B": 0.16785228171574412,
+        "C_normalized_max": 0.4690376118692133,
+        "D": 0.1162741712870896
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "f37fa746212f759a59af40e41a1786eef5a42a34f25e30d00813c232bb52e8be"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "3b9c4346fbead3ae18ec46b6e9a2094dc56a50a8396f02322897f224cf3078d6",
+      "sample_hash": "6625da459e2f82398f4fdc5a2f12e96cb939d2f5b7124837992eede23fd38f55",
+      "score": {
+        "A": 0.03996428863527989,
+        "B": 0.28059863216759584,
+        "C_normalized_max": 0.7840900998208602,
+        "D": 0.04256151103129553
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "3b9c4346fbead3ae18ec46b6e9a2094dc56a50a8396f02322897f224cf3078d6"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "29bc934a3011f37a337bef0b0d6d5c363f83e89ca09c0de194425ab97d35394a",
+      "sample_hash": "6c64f00e3714a27d4bf5965d577015abc0ae6e46ba7bf134601031ad37fbb335",
+      "score": {
+        "A": 0.04074088435284338,
+        "B": 0.15534327827970704,
+        "C_normalized_max": 0.43408310878751766,
+        "D": 0.20807855019378008
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "29bc934a3011f37a337bef0b0d6d5c363f83e89ca09c0de194425ab97d35394a"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "1ddd2ca91c5371a72443fd96af459ddfb902f9145a5b10fd28bb66172459ca4b",
+      "sample_hash": "6cc4232c6a091d7faccb82fd30f6dd1af21c5a5dc8d43927fcf6298ed4a8f908",
+      "score": {
+        "A": 0.03951967905657199,
+        "B": 0.15473270689442378,
+        "C_normalized_max": 0.4323769601340611,
+        "D": 0.1952351237368723
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "1ddd2ca91c5371a72443fd96af459ddfb902f9145a5b10fd28bb66172459ca4b"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "319f1d200b40604138b145331c6aafed81153bb5e2c6cbd5a5a811a067791de4",
+      "sample_hash": "6eb0885e56778c3187f5d11c72a10b17bab2299510d627e5663430bd7cdf4419",
+      "score": {
+        "A": 0.04232345447447258,
+        "B": 0.16896938844535173,
+        "C_normalized_max": 0.47215919632015035,
+        "D": 0.4278809085435316
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "f9aa53571637bda58f51811c6ece724c75132c43e652e8d932ec16b2d424ccbc"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "38ac6718ea5f02db1242a82bdbd923b525d357e62a777836f0489773dbfdd477",
+      "sample_hash": "79e07d10b09befae13f7f72c3976a8deaadeea077fcb14f9d09c3119922fa408",
+      "score": {
+        "A": 0.02546562603220917,
+        "B": 0.14098630852989952,
+        "C_normalized_max": 0.39396474556781397,
+        "D": 0.07455416752508903
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "38ac6718ea5f02db1242a82bdbd923b525d357e62a777836f0489773dbfdd477"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "3dc8472eaebe1a9d728dd16aab7e8a9b3f693e08045c242d7bca625e867aebee",
+      "sample_hash": "7afb5da330a8c538568ca9a322ced6746dfa7a8d8fc00e36e5dee5a97067a91b",
+      "score": {
+        "A": 0.05040570317571009,
+        "B": 0.20443711736531486,
+        "C_normalized_max": 0.5712683576672478,
+        "D": 0.15987895457717977
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "3dc8472eaebe1a9d728dd16aab7e8a9b3f693e08045c242d7bca625e867aebee"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "1057a9604e04b274da5a4de0c8f4b4868d9b230989f8c8c6a28221143cc5a755",
+      "sample_hash": "7c917582ab3c70a2d8e9424ea86566231ab789f7ec11938cd96e35fdec7ae3a5",
+      "score": {
+        "A": 0.04866628099955731,
+        "B": 0.18697118913867292,
+        "C_normalized_max": 0.5224624839504008,
+        "D": 0.02650378269581906
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "1057a9604e04b274da5a4de0c8f4b4868d9b230989f8c8c6a28221143cc5a755"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "3b0771e56fddf1fd8c91bec7ad635d6f7b130557731d1b4b8cd1b4d573a26204",
+      "sample_hash": "859c98e7e05e6466fafa7b376d4e7ed48e6b6cbbe203b41f8482c97450d5eef2",
+      "score": {
+        "A": 0.048441445176184386,
+        "B": 0.2207449639422545,
+        "C_normalized_max": 0.6168381487656541,
+        "D": 0.1720633041060394
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "3b0771e56fddf1fd8c91bec7ad635d6f7b130557731d1b4b8cd1b4d573a26204"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "3f254191ba8ea825626dc33f841b9d9119f2958a50d9a91c2fd84ff5b2f95299",
+      "sample_hash": "86ce249f5df90eb01d5054231c1d928ffec61d8787f0a3c61f47b57665339a67",
+      "score": {
+        "A": 0.039718757496928436,
+        "B": 0.1834780212742327,
+        "C_normalized_max": 0.5127013588930128,
+        "D": 0.21226068244239413
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "3f254191ba8ea825626dc33f841b9d9119f2958a50d9a91c2fd84ff5b2f95299"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "07d715edb696fb5f628f7298e5d7217ed4d2bdfc5347a1c55fee30832267f21d",
+      "sample_hash": "86d7b91465d697436106700900d7709e95d4b192837701d480df34d0bd0c810a",
+      "score": {
+        "A": 0.04174203323695955,
+        "B": 0.09615733677375349,
+        "C_normalized_max": 0.26869701825348863,
+        "D": 0.03144769765843879
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "07d715edb696fb5f628f7298e5d7217ed4d2bdfc5347a1c55fee30832267f21d"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "4cb4ea25583c25647247ae96fc90225d99ad7a6fabc3e2c2fd13c502e323cd9e",
+      "sample_hash": "876c3b58180eb7225ff97664ff3546a1264b52f05bf23fe959bc16eb7d878474",
+      "score": {
+        "A": 0.0445689292416902,
+        "B": 0.10208823142543255,
+        "C_normalized_max": 0.28526999918193624,
+        "D": 0.024767277954772425
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "4cb4ea25583c25647247ae96fc90225d99ad7a6fabc3e2c2fd13c502e323cd9e"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "4c1029697ee358715d3a14a2add817c4b01651440de808371f78165ac90dc581",
+      "sample_hash": "87af33b4d14ef0b4c5eb8d0af0bcf9e7197551ba1bc8964bea91bf8ed10183c8",
+      "score": {
+        "A": 0.04235881887275339,
+        "B": 0.10999930152793605,
+        "C_normalized_max": 0.30737627852636606,
+        "D": 0.04510602814745325
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "4c1029697ee358715d3a14a2add817c4b01651440de808371f78165ac90dc581"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "52f3d292deecdab59cc98bb466837606e28391d0d51e99f5698c52565c319435",
+      "sample_hash": "8be6a1b5ec069bf5230d89139891a620e5202a6c14a4e68055c06922241cd8de",
+      "score": {
+        "A": 0.04601464334246905,
+        "B": 0.22638978556819986,
+        "C_normalized_max": 0.6326117422360416,
+        "D": 0.17337836070337106
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "52f3d292deecdab59cc98bb466837606e28391d0d51e99f5698c52565c319435"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "3721d4cc0b781a18b7fb53c50aab3d1fb3442c998a6e43911145f89ca9dd589c",
+      "sample_hash": "8e9342d380e6ce10a42db0fcfb576ea0e6f1f2c9e25a07d9e52d4f0f4e055341",
+      "score": {
+        "A": 0.04422032780168467,
+        "B": 0.15125445590760164,
+        "C_normalized_max": 0.4226575180170716,
+        "D": 0.22004730672179604
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "3721d4cc0b781a18b7fb53c50aab3d1fb3442c998a6e43911145f89ca9dd589c"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824",
+      "sample_hash": "925ba8cc971da540c87f88214a2183f91a7b117b888fb61e1fbd1f9d25cf41a1",
+      "score": {
+        "A": 0.0472709800392881,
+        "B": 0.2024834812434488,
+        "C_normalized_max": 0.5658092193600708,
+        "D": 0.02970420615697117
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "35b265de3ab6ee6f1185cf91dffed223c8ec98bfd731c36aef87a803991841cc",
+      "sample_hash": "972b8e4f09f869dbd92f3bcde14a9c09d9ecb12dfecdd05130a58722082becf5",
+      "score": {
+        "A": 0.04043767999168512,
+        "B": 0.20432000936597516,
+        "C_normalized_max": 0.5709411172164204,
+        "D": 0.21478654576882725
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "35b265de3ab6ee6f1185cf91dffed223c8ec98bfd731c36aef87a803991841cc"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "3a91d1c5459a37a24b6e91de301d2c389af5c78f93a52f41f7fb7da1d04fccb9",
+      "sample_hash": "97dba5b52282cfd680ea77bb727d861d9fe836fa0d90eaa5f007f561114d5c5b",
+      "score": {
+        "A": 0.05577312373733498,
+        "B": 0.1812861553218912,
+        "C_normalized_max": 0.5065765236431429,
+        "D": 0.09167818084794006
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "eae27ab2a5f1f370ec5903dec08017dc6b97299f7374fefaacfc5912b7970418"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "2d66a18f46ef73289253f0fba8fffb2524ff4535835d1a60532cc16ea0797496",
+      "sample_hash": "9a57518fe68cecb6c2a727c8f08042f5037c165bc057e0f2f9af91c8fc731760",
+      "score": {
+        "A": 0.04576301793767492,
+        "B": 0.19087851959980465,
+        "C_normalized_max": 0.5333809232444028,
+        "D": 0.19196175299064236
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "2d66a18f46ef73289253f0fba8fffb2524ff4535835d1a60532cc16ea0797496"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "3f35cb8f75301e4094bee6b905669b9006ba835f8bc47e453d773aa804159ca8",
+      "sample_hash": "9e6144a35670cbdf3a0ef10faa0990156b10930ff03dd3113777637118ded53d",
+      "score": {
+        "A": 0.035490223376071973,
+        "B": 0.07197485829875643,
+        "C_normalized_max": 0.2011227688179066,
+        "D": 0.31803122100954184
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "683f3d46ebaa4cd4b14c8057a12d450476ccf1477f16a1cec6a356b46ac49eba"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "3932e629278b53b5415599e60b292f5761183f75d7921fa448be7ca786c621a0",
+      "sample_hash": "a1b32deff00829402531e04a79254559fa40dd4c37548de213cc61a9d365b138",
+      "score": {
+        "A": 0.04336397791481636,
+        "B": 0.1984915925706096,
+        "C_normalized_max": 0.5546544950345055,
+        "D": 0.07668199543267877
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "3932e629278b53b5415599e60b292f5761183f75d7921fa448be7ca786c621a0"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "17ba80c4d9b2ed3f04754f189729bb0877541c7fb94982b2f03b1e80ff988345",
+      "sample_hash": "a4c49e7b707b91eafb9f625055cfcc24f934fa4fec0dc73d9de1a15b9149ab13",
+      "score": {
+        "A": 0.03171227232533166,
+        "B": 0.07945399695113019,
+        "C_normalized_max": 0.22202208157368356,
+        "D": 0.08605227606993134
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "17ba80c4d9b2ed3f04754f189729bb0877541c7fb94982b2f03b1e80ff988345"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "30f6ac6dd431ef0750b40234916e0e985298dd6e8b8371f8a0cb06d52cb22bf7",
+      "sample_hash": "a63b478d47f6ee09f79f2b89c1784f21fcbdcf5b213aa9cb9c076ab34c6d635b",
+      "score": {
+        "A": 0.04976900866361998,
+        "B": 0.17367811884313786,
+        "C_normalized_max": 0.48531702556225603,
+        "D": 0.15806383648322406
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "30f6ac6dd431ef0750b40234916e0e985298dd6e8b8371f8a0cb06d52cb22bf7"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "208be34b55c3475df168f93331e3c32b718fab092c6dfa72d31464a710a6c8d9",
+      "sample_hash": "a9c29ce8a813bbb6e5de4160738daef8298973c93b1fff8609b888968d720f1e",
+      "score": {
+        "A": 0.05637995749025148,
+        "B": 0.08780355589037171,
+        "C_normalized_max": 0.27225970285658124,
+        "D": 0.028012993876878448
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "208be34b55c3475df168f93331e3c32b718fab092c6dfa72d31464a710a6c8d9"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "52f0375ffef0ed30170cf487093faf3490dfdeb716ef72b636611f0c449bdee5",
+      "sample_hash": "aa7e87f2abc21b0a750d8e61ccbc40f6751bb095cf0255c3ba2ab806d364d795",
+      "score": {
+        "A": 0.03472807163467991,
+        "B": 0.16989339799482728,
+        "C_normalized_max": 0.4747412001392245,
+        "D": 0.15629787469313264
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "52f0375ffef0ed30170cf487093faf3490dfdeb716ef72b636611f0c449bdee5"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "1509d02493660b3ce84b43973b785a2657046da381291be70562e68f0166a9a0",
+      "sample_hash": "aaca24ee92296daee9f7aaa9350bdb83d42edfec4a8ae58d841a90e5fc6bddbf",
+      "score": {
+        "A": 0.04037346045030751,
+        "B": 0.20146127173687844,
+        "C_normalized_max": 0.5629528107316571,
+        "D": 0.21828607446101056
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "1509d02493660b3ce84b43973b785a2657046da381291be70562e68f0166a9a0"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "44c5e7071f3a75a22457bc5f06d3e2ba564b4d6ee8165fb0e9087bacf953bcc3",
+      "sample_hash": "afb492b889eecb3ccc12a0a317df348d92207f2f8ea36be936dddb70cb22bd05",
+      "score": {
+        "A": 0.04523447641605102,
+        "B": 0.08090341030556462,
+        "C_normalized_max": 0.22607224622695027,
+        "D": 0.13794203751471595
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "44c5e7071f3a75a22457bc5f06d3e2ba564b4d6ee8165fb0e9087bacf953bcc3"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "263a4dbe41488fb87214b0032339dbb9f0c8da14c16dfcf13084bf3c2552eca5",
+      "sample_hash": "b81f392d9abae841d46a44e34bcaca63916a0c5e9238b378b32273ba00960349",
+      "score": {
+        "A": 0.05136492057231188,
+        "B": 0.1577212270141707,
+        "C_normalized_max": 0.4407279240033697,
+        "D": 0.020070686346344197
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "263a4dbe41488fb87214b0032339dbb9f0c8da14c16dfcf13084bf3c2552eca5"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "4a91ee5f0106c2b35c11c168352f0abfbf4fc86165c62d6fb51b5232dfc692e6",
+      "sample_hash": "b875052c5da27f3fa6d2a56e346b1c2e858cb34a49aec20038e61a2f79aa112e",
+      "score": {
+        "A": 0.052696323447748876,
+        "B": 0.16270824366633357,
+        "C_normalized_max": 0.45466338175808585,
+        "D": 0.011661023315677376
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "4a91ee5f0106c2b35c11c168352f0abfbf4fc86165c62d6fb51b5232dfc692e6"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "2e113027f7c2c5f8833b14f81135618c7d18aeab558de657c91c71fb9e2d9ddf",
+      "sample_hash": "b96af99b7fa670e56c659a3f492d5ea47694495316bc6e43af4166272a067ef8",
+      "score": {
+        "A": 0.0410714275277665,
+        "B": 0.2003554239318749,
+        "C_normalized_max": 0.5598626876290825,
+        "D": 0.07605949024031851
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "2e113027f7c2c5f8833b14f81135618c7d18aeab558de657c91c71fb9e2d9ddf"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "55c64d0fcd6f9d5f7c828093857e3fdfda68478bb4e9bd24d481ef391c7804e8",
+      "sample_hash": "ba000e21b41eeadd8bc25d15c4a218fc8d1fe3aced5e1451478a493af8b5337b",
+      "score": {
+        "A": 0.04381003947033916,
+        "B": 0.11657079241527912,
+        "C_normalized_max": 0.32573930797531625,
+        "D": 0.043304357551885414
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "55c64d0fcd6f9d5f7c828093857e3fdfda68478bb4e9bd24d481ef391c7804e8"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "4908abbcc9666d67bb3e67feafaad6c9856a0646cc8a6e62e001d630b309c5fd",
+      "sample_hash": "bab37ea83893cab5d32bfc87a994e0baf748c5a8335299454058ddde6afd9c90",
+      "score": {
+        "A": 0.041700221275418295,
+        "B": 0.15653580717228954,
+        "C_normalized_max": 0.4374154489746423,
+        "D": 0.05570939622053605
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "4908abbcc9666d67bb3e67feafaad6c9856a0646cc8a6e62e001d630b309c5fd"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "0f82aca66af91493b1ff401de5f1f7e3e24e14560df3f6f7e465dbc915b9947d",
+      "sample_hash": "bcdfa14b3595114b076a0f438e180674f04d57802df0dc63fb3a3d9ce3d6f55c",
+      "score": {
+        "A": 0.05258856931008652,
+        "B": 0.22190278321654064,
+        "C_normalized_max": 0.6200734982159939,
+        "D": 0.04798221750698315
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "0f82aca66af91493b1ff401de5f1f7e3e24e14560df3f6f7e465dbc915b9947d"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "5826de71624c1a6b958522cd024db212c2fe0b0595b355544eb4248c50928f90",
+      "sample_hash": "bd70b4b1d67235e6c2a9bca0690802796a8d436ccaf654a3f7f20fa8868c292b",
+      "score": {
+        "A": 0.043980942185994354,
+        "B": 0.1536065450649789,
+        "C_normalized_max": 0.4292300725870951,
+        "D": 0.23790746355534778
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "5826de71624c1a6b958522cd024db212c2fe0b0595b355544eb4248c50928f90"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "40d4cfaf7153746578fb594b1fcd0fb55b00b511e368d933c0d2072c3fd5d7cc",
+      "sample_hash": "be30deb56cec9555f4601f770444d4ff6c0566b16b429e756655ed1c79e0ae5a",
+      "score": {
+        "A": 0.03297416102262608,
+        "B": 0.12197475697098843,
+        "C_normalized_max": 0.34083986308202724,
+        "D": 0.08668466548556537
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "40d4cfaf7153746578fb594b1fcd0fb55b00b511e368d933c0d2072c3fd5d7cc"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "1b51a07feea1f958c4eaa6478ed87b6665bfc93dbf86c6db10e8e2d9e9f168f0",
+      "sample_hash": "c105391bed5a8ed0b8aa8a7092248ba47b4c76a1c3205f723c0f20407eb8dfba",
+      "score": {
+        "A": 0.031901567074681725,
+        "B": 0.08479792357758312,
+        "C_normalized_max": 0.23695486983997902,
+        "D": 0.09777440605260118
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "1b51a07feea1f958c4eaa6478ed87b6665bfc93dbf86c6db10e8e2d9e9f168f0"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "20c2f69af572f2e3be06f1ea0e6726519a6f63fccbe012142a574e16388f5dfb",
+      "sample_hash": "c109a9050d3db18b2c0ad084461f938521fef1f138ebbb41549dc1300f31091c",
+      "score": {
+        "A": 0.04015164093541817,
+        "B": 0.17739727274603712,
+        "C_normalized_max": 0.49570963415213565,
+        "D": 0.19656154683704796
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "20c2f69af572f2e3be06f1ea0e6726519a6f63fccbe012142a574e16388f5dfb"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "2898a07b2cf23dda8530b14b6aa522e67b002886d170c02219acc3598fdb50f3",
+      "sample_hash": "c173f2e1a5ef78e4652a23cd56dea54f158d887cd73e1d176927e81b869103b0",
+      "score": {
+        "A": 0.04505018766782549,
+        "B": 0.09324901580159281,
+        "C_normalized_max": 0.26057015867560396,
+        "D": 0.05108057192526924
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "2898a07b2cf23dda8530b14b6aa522e67b002886d170c02219acc3598fdb50f3"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "0fcd568a5cb9bdb4677b69354b11ee415af8f784519cff3da49a26f84eaee7f2",
+      "sample_hash": "c1c6871de937db8bc20139614e654f4faddf6b615dca91d944c39a3b721dc9ba",
+      "score": {
+        "A": 0.03942179711309964,
+        "B": 0.156522405950879,
+        "C_normalized_max": 0.43737800130445104,
+        "D": 0.02154652441839808
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "0fcd568a5cb9bdb4677b69354b11ee415af8f784519cff3da49a26f84eaee7f2"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "46a81739c6ee7c1d5ed084e7de843a7ed79435cd445513e4dd5c4e5ac395fb4b",
+      "sample_hash": "c3cb64f1ff4a57ed1d44003efda4e8394f6a4b3cd260c918d0b0aa822c59424b",
+      "score": {
+        "A": 0.04804842763273288,
+        "B": 0.16260678308539186,
+        "C_normalized_max": 0.4543798656324942,
+        "D": 0.026216632719712276
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "46a81739c6ee7c1d5ed084e7de843a7ed79435cd445513e4dd5c4e5ac395fb4b"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "4721819b2bf3e332787f1f24ae4ac77237e6cae3df24427ee3a7acdcd808fe23",
+      "sample_hash": "c640a49b55830ee6ac373c46564db4ce9b5f2e973ab85f9912c9c0708612b285",
+      "score": {
+        "A": 0.039077076976949836,
+        "B": 0.195440147708536,
+        "C_normalized_max": 0.5461276975657562,
+        "D": 0.021853707771423796
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "4721819b2bf3e332787f1f24ae4ac77237e6cae3df24427ee3a7acdcd808fe23"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "1a1d1484d3cbc721070469e555f6a0cc89c03d60181e1f13694014e9249d19b6",
+      "sample_hash": "c6e2eae74cdf2ef5fd3824d3c11ef6d0560a468c8a37894fcde41804cc6127ad",
+      "score": {
+        "A": 0.04342722585530794,
+        "B": 0.14275715083162532,
+        "C_normalized_max": 0.3989130944118592,
+        "D": 0.031273341344298544
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "1a1d1484d3cbc721070469e555f6a0cc89c03d60181e1f13694014e9249d19b6"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "493682d56312776e482dad7c4b6805c3c3fa7939b848c29eb0e002af1e70caa9",
+      "sample_hash": "c858fc40ca18010b365d64983757e8cd9f912d9af3638931ae1b2cf373e734da",
+      "score": {
+        "A": 0.031677962770395224,
+        "B": 0.1289872821836608,
+        "C_normalized_max": 0.3604352957166256,
+        "D": 0.18165849945020035
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "493682d56312776e482dad7c4b6805c3c3fa7939b848c29eb0e002af1e70caa9"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "20960697e2850bc9b45e67cbfcb351818b0014b271a7876bc0fe0c8b51476ac4",
+      "sample_hash": "ca66a0c33eb0aba91d3fb32fbdc532d8d5dfd0647a1b92b7e2e6f0fa349425c5",
+      "score": {
+        "A": 0.04600384608984759,
+        "B": 0.15617226334942996,
+        "C_normalized_max": 0.4363995811845777,
+        "D": 0.19809532955124182
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "20960697e2850bc9b45e67cbfcb351818b0014b271a7876bc0fe0c8b51476ac4"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "0d3a213729abb146c4cf4b888a5f55d25f15b20e3d41dc3dd45ae77df1e6d36b",
+      "sample_hash": "cb6918e3cf43df646a5eb15c3a3c5ee40e9287b5c7606f9845684245bccb0b1a",
+      "score": {
+        "A": 0.047414119346678,
+        "B": 0.19591923296295624,
+        "C_normalized_max": 0.5474664282718158,
+        "D": 0.1580735204217461
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "0d3a213729abb146c4cf4b888a5f55d25f15b20e3d41dc3dd45ae77df1e6d36b"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "1c09f5a7f47df2ee11dac3abd4010d9b70fb62c46446fd0c872c67a37609a52d",
+      "sample_hash": "d1057579792994fdb04518ff706e6b7a969ee20e1fa137247fde5a6fdf7eb790",
+      "score": {
+        "A": 0.048805278585447094,
+        "B": 0.18378113052458014,
+        "C_normalized_max": 0.5135483514835526,
+        "D": 0.040336722115649405
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "1c09f5a7f47df2ee11dac3abd4010d9b70fb62c46446fd0c872c67a37609a52d"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "57e9fdefd0f253579afe8409b20165a96f6b6879eeba3d17e562c07076f4a73d",
+      "sample_hash": "d5248917f215490397081ea99800d6f21fedb2e31bbce4a3339f863ed1e6c5af",
+      "score": {
+        "A": 0.04132623835665491,
+        "B": 0.18074371674986914,
+        "C_normalized_max": 0.5050607617493734,
+        "D": 0.20787627600068184
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "57e9fdefd0f253579afe8409b20165a96f6b6879eeba3d17e562c07076f4a73d"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": true
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "101055b2b76d5a6bb5548d5ad175532b515e8860ff671404dc7c245bd9fda0e8",
+      "sample_hash": "d772a63a1f2d1c14aff9bc25ed4edbdca69bf60694948f939f5c2496747c80cb",
+      "score": {
+        "A": 0.06648203019683249,
+        "B": 0.30479779058497736,
+        "C_normalized_max": 0.8517109588125481,
+        "D": 0.23193141767792588
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "b86e1f19d11d0cda2ff28221b4b3ccec17d68b0bb7c2bb7cbdff23a202bfb703"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "24499cd2fd2495ace0c4c2066305a83b9927cbac554c1c7d869b6c0190982bb5",
+      "sample_hash": "dacd0480b07b879f93f21a8887156ca735f036e82d30d4b5e27c30aa7078e1cc",
+      "score": {
+        "A": 0.06311781674897982,
+        "B": 0.2526305569719826,
+        "C_normalized_max": 0.705937577470617,
+        "D": 0.15376875217448588
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "d96d9cb15c2c79adc186f53a019b4ea1fc766820ffe484673325fe0f5039ccd9"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "41762bcf88c5e7148181df374b2e9ecff9bc9e64d67e032ebeea1a6d5a26eda8",
+      "sample_hash": "dc415364b87969f78f2f5e2767e164e712a1107fbebeec3d3e8f3bc7e578bcec",
+      "score": {
+        "A": 0.05083942875481374,
+        "B": 0.2970922397710801,
+        "C_normalized_max": 0.8301789717883393,
+        "D": 0.02249088634000596
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "41762bcf88c5e7148181df374b2e9ecff9bc9e64d67e032ebeea1a6d5a26eda8"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "14d24f98ae39d2990b2777a4dcfb7211a30ccf9d0017374bcc05bc273fe7a918",
+      "sample_hash": "e04cd71f2ba05367c09a5e06adb66183dcc380b04ba23c094c58506c5790bd43",
+      "score": {
+        "A": 0.04672353516546417,
+        "B": 0.16633598010822342,
+        "C_normalized_max": 0.4648005381899328,
+        "D": 0.052734130340088094
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "14d24f98ae39d2990b2777a4dcfb7211a30ccf9d0017374bcc05bc273fe7a918"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "03b6b3e9163de296faebe3502b998148ae0a756cbb82382a18622a4c19e1cbee",
+      "sample_hash": "e177c3c2a1eac460031d36f8eafbcef0b63af3a022bf59bb1fb38b299ae73ab7",
+      "score": {
+        "A": 0.05083737581920221,
+        "B": 0.11824360944221453,
+        "C_normalized_max": 0.330413740133091,
+        "D": 0.04426046941679163
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "03b6b3e9163de296faebe3502b998148ae0a756cbb82382a18622a4c19e1cbee"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "176473d7313395b6e209bc6b1d57aa160b628706860aa0554d7af60a1d40ab87",
+      "sample_hash": "eadbbc0f688071d29fc5755711df24e18173660768431941cfbffe2e5e17fbc8",
+      "score": {
+        "A": 0.05078593962237052,
+        "B": 0.12872457910943955,
+        "C_normalized_max": 0.35970121202527544,
+        "D": 0.05255928591311483
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "176473d7313395b6e209bc6b1d57aa160b628706860aa0554d7af60a1d40ab87"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "56202d34bf3e5c654fc2f330f26fb23333a81e8742815742c1b5ce47c1b9c0d1",
+      "sample_hash": "ec52c06ba357d1a7c89b55569fac1d11f3f8258226d48adc6382e4274ba0b3a1",
+      "score": {
+        "A": 0.033468158270775344,
+        "B": 0.1975607933071862,
+        "C_normalized_max": 0.5520535183949082,
+        "D": 0.1238987706419846
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "56202d34bf3e5c654fc2f330f26fb23333a81e8742815742c1b5ce47c1b9c0d1"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "1f288923dc3d3c1f9563a37d357161a0eabb6b5e6050277fffac9b2945b407f0",
+      "sample_hash": "edbfde3118e921752a952e4fd82c12321601437233a88bbe9927a2451d41cfc1",
+      "score": {
+        "A": 0.03783267082698852,
+        "B": 0.08567366145261995,
+        "C_normalized_max": 0.23940198582393868,
+        "D": 0.10758479911635621
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "1f288923dc3d3c1f9563a37d357161a0eabb6b5e6050277fffac9b2945b407f0"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "4f4b08a69741aba2082bc79af234e9a94d45e140c7c423e0e567b144f3d8839a",
+      "sample_hash": "ee9ea3f33bcd1738477ddd901180b1da88bdc290df4bc1a570f08b9cfdbbe662",
+      "score": {
+        "A": 0.0395989870722484,
+        "B": 0.14808691978408703,
+        "C_normalized_max": 0.41380632121654926,
+        "D": 0.17844485549402606
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "4f4b08a69741aba2082bc79af234e9a94d45e140c7c423e0e567b144f3d8839a"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "0ecf4bae4e4a488175eebc0ef630b55ee0bde6af7abc66915b2b43cb399a9abe",
+      "sample_hash": "f09c6d167bfa5791e050ae4d949e9061144537fd9baf8e5476635834e57e0bad",
+      "score": {
+        "A": 0.017856840193974346,
+        "B": 0.09931392449567425,
+        "C_normalized_max": 0.27751762141486064,
+        "D": 0.20519328113170587
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "0ecf4bae4e4a488175eebc0ef630b55ee0bde6af7abc66915b2b43cb399a9abe"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "4a1898716ef67796fcc80c7426c4f876d398de27da5c73a3accf425e42a7f412",
+      "sample_hash": "f5f54ff62895d976d17cfc64408347ae98581bb58e868e5dbac46eabcee791f5",
+      "score": {
+        "A": 0.05288673410290672,
+        "B": 0.1519014425172716,
+        "C_normalized_max": 0.4244654234635097,
+        "D": 0.06387947551733598
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "4a1898716ef67796fcc80c7426c4f876d398de27da5c73a3accf425e42a7f412"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "136c446553f9eee1d910506369062bb8978bd972aa49df4bf4d95f8900caa634",
+      "sample_hash": "fe1a1f29f950826c170543305f91d6d9db6cccbb146fd9d26ae80cee41504fd1",
+      "score": {
+        "A": 0.06291475720557624,
+        "B": 0.21529874396907123,
+        "C_normalized_max": 0.6016195173367272,
+        "D": 0.11709965361171319
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "136c446553f9eee1d910506369062bb8978bd972aa49df4bf4d95f8900caa634"
+    },
+    {
+      "alert": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "app_group_hash": "4dc26d25b84d",
+      "input_profile": "single_query_value_projected_to_juice_shop_q",
+      "label": 0,
+      "pattern_family": "benign",
+      "positive_group_id": "benign",
+      "related_group_hash": "5c975db12127059ecd33daca7b5370b47646a4a3eafa20a7b899a39a032bfef9",
+      "sample_hash": "fea91b9e7839bdc1f43a4529244d5a80fedcba28e1c6b0498d5fda4a1c311ae7",
+      "score": {
+        "A": 0.04024607883522964,
+        "B": 0.14044897466831202,
+        "C_normalized_max": 0.3924632480091315,
+        "D": 0.19063480453006457
+      },
+      "source": "WAMM_DS_Augmented_v2",
+      "value_hash": "5c975db12127059ecd33daca7b5370b47646a4a3eafa20a7b899a39a032bfef9"
+    }
+  ]
+}

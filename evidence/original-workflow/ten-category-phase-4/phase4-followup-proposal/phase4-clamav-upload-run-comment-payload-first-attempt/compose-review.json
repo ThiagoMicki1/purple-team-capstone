@@ -1,0 +1,10 @@
+{
+    "gate_service":  false,
+    "app_published_ports":  1,
+    "proxy_published_ports":  1,
+    "scanner_published_ports":  1,
+    "app_mode":  "production",
+    "scanner_image":  "clamav/clamav@sha256:e852c9a5cb14d39edb1b6ceb0eb7cd1dc220daa0418ac0261087c55d22c00a55",
+    "source_revision":  "1f98d2496e17271a0b99e20f107ede94cb012397",
+    "app_image_id":  "sha256:fbe3e2ed0d73e97cf9dcc62e5ffd6bbb5f4ffa6979f8db318a132a1860652045"
+}

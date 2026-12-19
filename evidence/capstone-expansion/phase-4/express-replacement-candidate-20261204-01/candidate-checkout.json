@@ -1,0 +1,9 @@
+{
+  "candidate_checkout": "C:\\Users\\THIAGO~1\\AppData\\Local\\Temp\\capstone-secure-ci-express-busybox-remediation-20261204-01",
+  "source_base_revision": "cd8e42b5a3d223b840c7806900db909af0150493",
+  "candidate_revision": "03df19fbb588c400dc496929c2ff398431b4a9f8",
+  "repository_id": "local:capstone-secure-ci-demo-20261204-06",
+  "checkout_clean": true,
+  "dockerfile_sha256": "4cbe994eee28ff3581760a65dde8438424ba1d2ada96bc1a327f12048a4472c1",
+  "policy_sha256": "0881b2fafc8faec623b4a146818ab3205d97898b0bf192a79dc8c2bcbeae88ea"
+}

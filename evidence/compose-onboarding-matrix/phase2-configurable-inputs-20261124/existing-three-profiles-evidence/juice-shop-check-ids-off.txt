@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\evidence\compose-onboarding-matrix\phase2-configurable-inputs-20261124\existing-three-profiles-scratch\juice-shop\.purple-team\onboard.py", line 23, in <module>
+    from input_profiles import ProfileError, extract_value, parse_config, public_config
+ModuleNotFoundError: No module named 'input_profiles'

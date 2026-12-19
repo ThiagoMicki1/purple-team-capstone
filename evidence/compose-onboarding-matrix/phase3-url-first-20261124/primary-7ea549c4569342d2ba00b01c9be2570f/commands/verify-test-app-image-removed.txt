@@ -1,0 +1,10 @@
+
+docker : Error response from daemon: No such image: 
+purple-team/url-first-reference:phase3-7ea549c4569342d2ba00b01c9be2570f
+At C:\Users\Thiago 
+Micki\School\Capstone\evidence\compose-onboarding-matrix\phase3-url-first-20261124\run_url_first_lab.ps1:112 char:59
++ ... age-removed' { docker image inspect --format '{{.Id}}' $image } -Allo ...
++                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Error response ...a00b01c9be2570f:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

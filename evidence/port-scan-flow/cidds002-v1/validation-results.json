@@ -1,0 +1,172 @@
+{
+  "fixed_rule": {
+    "confusion": {
+      "fn": 3452,
+      "fp": 517,
+      "tn": 103102,
+      "tp": 1263
+    },
+    "false_alerted_benign_groups": 65,
+    "false_alerts_per_benign_group": 0.04596888260254597,
+    "false_alerts_per_benign_group_95_wilson_ci": [
+      0.036229302541451715,
+      0.058168740334243484
+    ],
+    "false_alerts_per_benign_window": 0.004989432439996526,
+    "false_alerts_per_benign_window_95_wilson_ci": [
+      0.004578388503079887,
+      0.005437177989884198
+    ],
+    "per_scenario": {
+      "benign": {
+        "false_alert_rate_per_source_hour_group": 0.04596888260254597,
+        "false_alert_rate_per_source_hour_group_95_wilson_ci": [
+          0.036229302541451715,
+          0.058168740334243484
+        ],
+        "false_alert_rate_per_window": 0.004989432439996526,
+        "false_alert_rate_per_window_95_wilson_ci": [
+          0.004578388503079887,
+          0.005437177989884198
+        ],
+        "false_alerts": 517,
+        "groups_alerted": 65,
+        "source_hour_groups": 1414,
+        "windows": 103619
+      },
+      "scan": {
+        "episode_groups": 6,
+        "episode_recall": 1.0,
+        "episode_recall_95_wilson_ci": [
+          0.6096657120978346,
+          1.0
+        ],
+        "groups_detected": 6,
+        "true_positives": 1263,
+        "window_recall": 0.26786850477200425,
+        "window_recall_95_wilson_ci": [
+          0.2554207564587244,
+          0.280694194826996
+        ],
+        "windows": 4715
+      }
+    },
+    "positive_episode_recall": 1.0,
+    "positive_episode_recall_95_wilson_ci": [
+      0.6096657120978346,
+      1.0
+    ],
+    "precision": 0.7095505617977528,
+    "precision_95_wilson_ci": [
+      0.6880277478902698,
+      0.730170851716886
+    ],
+    "support": {
+      "benign_source_hour_groups": 1414,
+      "benign_windows": 103619,
+      "positive_episode_groups": 6,
+      "positive_windows": 4715,
+      "windows": 108334
+    },
+    "time_to_first_alert_seconds": {
+      "detected_episodes": 6,
+      "median": 995.0,
+      "missed_episodes": 0,
+      "p95": 65545.0
+    },
+    "uncertainty": "Wilson 95% intervals; group support is small and all flows share one emulated source.",
+    "window_recall": 0.26786850477200425,
+    "window_recall_95_wilson_ci": [
+      0.2554207564587244,
+      0.280694194826996
+    ]
+  },
+  "model": {
+    "confusion": {
+      "fn": 2519,
+      "fp": 1013,
+      "tn": 102606,
+      "tp": 2196
+    },
+    "false_alerted_benign_groups": 151,
+    "false_alerts_per_benign_group": 0.10678925035360678,
+    "false_alerts_per_benign_group_95_wilson_ci": [
+      0.09174345339990667,
+      0.12396575507187921
+    ],
+    "false_alerts_per_benign_window": 0.009776199345679847,
+    "false_alerts_per_benign_window_95_wilson_ci": [
+      0.009195034726806568,
+      0.010393710671835539
+    ],
+    "per_scenario": {
+      "benign": {
+        "false_alert_rate_per_source_hour_group": 0.10678925035360678,
+        "false_alert_rate_per_source_hour_group_95_wilson_ci": [
+          0.09174345339990667,
+          0.12396575507187921
+        ],
+        "false_alert_rate_per_window": 0.009776199345679847,
+        "false_alert_rate_per_window_95_wilson_ci": [
+          0.009195034726806568,
+          0.010393710671835539
+        ],
+        "false_alerts": 1013,
+        "groups_alerted": 151,
+        "source_hour_groups": 1414,
+        "windows": 103619
+      },
+      "scan": {
+        "episode_groups": 6,
+        "episode_recall": 1.0,
+        "episode_recall_95_wilson_ci": [
+          0.6096657120978346,
+          1.0
+        ],
+        "groups_detected": 6,
+        "true_positives": 2196,
+        "window_recall": 0.4657476139978791,
+        "window_recall_95_wilson_ci": [
+          0.4515430438730133,
+          0.4800079516798819
+        ],
+        "windows": 4715
+      }
+    },
+    "positive_episode_recall": 1.0,
+    "positive_episode_recall_95_wilson_ci": [
+      0.6096657120978346,
+      1.0
+    ],
+    "precision": 0.6843253349953257,
+    "precision_95_wilson_ci": [
+      0.6680320003837326,
+      0.7001778895727524
+    ],
+    "support": {
+      "benign_source_hour_groups": 1414,
+      "benign_windows": 103619,
+      "positive_episode_groups": 6,
+      "positive_windows": 4715,
+      "windows": 108334
+    },
+    "time_to_first_alert_seconds": {
+      "detected_episodes": 6,
+      "median": 40.0,
+      "missed_episodes": 0,
+      "p95": 112.5
+    },
+    "uncertainty": "Wilson 95% intervals; group support is small and all flows share one emulated source.",
+    "window_recall": 0.4657476139978791,
+    "window_recall_95_wilson_ci": [
+      0.4515430438730133,
+      0.4800079516798819
+    ]
+  },
+  "paired_disagreements": {
+    "both_alert": 1746,
+    "model_only": 1463,
+    "neither": 105091,
+    "rule_only": 34
+  }
+}

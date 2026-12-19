@@ -1,0 +1,191 @@
+{
+  "approval_inputs": [
+    "decision",
+    "approved_by",
+    "approved_at_utc",
+    "repository_id",
+    "target_root",
+    "base_revision",
+    "proposal_digest",
+    "scope",
+    "simulation"
+  ],
+  "approval_scope": [
+    ".github/workflows/security-ci.yml",
+    ".github/workflows/security-release.yml",
+    "ci/compose.ci.yaml",
+    "ci/secure_release.py",
+    "ci/security-policy.json",
+    "ci/security_ci.py",
+    "ci/semgrep.yml"
+  ],
+  "checks": [
+    {
+      "id": "unit",
+      "policy": "run the fixture test inside its network-disabled container",
+      "status": "managed addition"
+    },
+    {
+      "id": "semgrep",
+      "policy": "local reviewed rules; ERROR blocks, lower severities are reported candidates",
+      "status": "managed addition"
+    },
+    {
+      "id": "secrets",
+      "policy": "pinned detect-secrets; every new candidate blocks; reports omit values and hashes",
+      "status": "managed addition"
+    },
+    {
+      "id": "compose",
+      "policy": "render Compose and reject host ports, host network, privileged mode, external networks, and bind mounts",
+      "status": "managed addition"
+    },
+    {
+      "id": "required",
+      "policy": "all four jobs must be success; missing, skipped, canceled, or failed holds the change",
+      "status": "managed addition"
+    }
+  ],
+  "file_changes": [
+    {
+      "action": "add",
+      "path": ".github/workflows/security-ci.yml",
+      "sha256": "703654d32d20382eb978ca3fe964dec5cdf5887dfe5bcdb2c6323ae424f3444d",
+      "size": 3981
+    },
+    {
+      "action": "add",
+      "path": ".github/workflows/security-release.yml",
+      "sha256": "5f93ca62e2f8c5c34daa71954aba4a0db4400c070b940f1a213aaec2d91ca79c",
+      "size": 1262
+    },
+    {
+      "action": "add",
+      "path": "ci/compose.ci.yaml",
+      "sha256": "ee427812a7ff1bb9ac885b7a2ec6f07ac2e247767b190274543dbb77819878b1",
+      "size": 46
+    },
+    {
+      "action": "add",
+      "path": "ci/secure_release.py",
+      "sha256": "8c4be158a65320177de831da34462df8d3763f926f8a0c0824d242fd59b712ab",
+      "size": 26373
+    },
+    {
+      "action": "add",
+      "path": "ci/security-policy.json",
+      "sha256": "66fe42b7a0f0550c07dfc93908170ffece413a2eb7982839f11d3e237a0500b1",
+      "size": 2759
+    },
+    {
+      "action": "add",
+      "path": "ci/security_ci.py",
+      "sha256": "7cbfe5bdf3ce54f05e42f0d0588f2a6524b285a7b9a9b54f57856ecf3e57b038",
+      "size": 12402
+    },
+    {
+      "action": "add",
+      "path": "ci/semgrep.yml",
+      "sha256": "44127d89e9f9bd3592738db3be4d04d32dc738f4e0a17eb412656bf4813662be",
+      "size": 686
+    }
+  ],
+  "gaps": [
+    {
+      "detail": "no workflow directory exists",
+      "item": "GitHub Actions",
+      "status": "managed addition"
+    },
+    {
+      "detail": "no npm lockfile; the candidate image is scanned after build, but builds are not dependency-reproducible",
+      "item": "Node dependency lock",
+      "status": "gap"
+    },
+    {
+      "detail": "Dockerfile uses a mutable base-image tag; exact built OCI bytes are still recorded and scanned",
+      "item": "base image identity",
+      "status": "gap"
+    }
+  ],
+  "github_settings": {
+    "branch_protection": "unknown",
+    "push_protection": "unknown",
+    "required_status_checks": "unknown",
+    "staging_environment_approval": "unknown"
+  },
+  "input_snapshot_sha256": "504eb247269df0575ab4e487470c1feffb1c1ea23a3a2aea6d50043e7da45cdc",
+  "installable": true,
+  "inventory": {
+    "branch": "main",
+    "compose_test_file": "health.test.mjs",
+    "compose_test_service": "defensive",
+    "default_branch": null,
+    "existing_decisions": {
+      "security_ci": {
+        "path": ".github/workflows/security-ci.yml",
+        "status": "managed addition"
+      }
+    },
+    "existing_test": "docker compose run --rm -T defensive",
+    "health_path": "/health",
+    "revision": "c2e878e7332429c4898d31c1b2189a7570217151",
+    "source_files": [
+      {
+        "path": "Dockerfile",
+        "sha256": "d77698d5c7a32070958bf44d77a579c163a735136b5883fc6cc7de94ec313819",
+        "size": 147
+      },
+      {
+        "path": "Dockerfile.phase2",
+        "sha256": "c29305bb0cb7e8f0e5caa2291a186fa88cc7ec9fdcba8634897f75c33856ef54",
+        "size": 106
+      },
+      {
+        "path": "app.mjs",
+        "sha256": "5b8fdeb8fcb7579423f13a9f637dd189b1614f7e1c4ecb5b286e3891bd40aee3",
+        "size": 4241
+      },
+      {
+        "path": "compose.yaml",
+        "sha256": "5780fc8e716621be947b38e22bda6cd8ce374eacc48e41375513ad4c395a122b",
+        "size": 328
+      },
+      {
+        "path": "health.test.mjs",
+        "sha256": "64cf4d77f94b2c420ceb8ad8d42c642e8655a1a90e221f01a39e42989f7ea943",
+        "size": 589
+      }
+    ],
+    "workflows": [],
+    "working_tree_dirty": false
+  },
+  "proposal_digest": "cfad1bf983128cb0d978b60a8d5b228d3aab184b0e3e7d6bf7a6e16a50d8a3bf",
+  "release_policy": {
+    "approval": "required, binds target repository, source revision, release record digest, and OCI manifest digest",
+    "blocking": [
+      "Critical",
+      "High",
+      "Unknown"
+    ],
+    "build": "one linux/amd64 OCI build from the checked-out revision",
+    "rollback": "clean Compose teardown when no previous approved digest exists",
+    "sbom": "CycloneDX JSON generated from the OCI archive with pinned Syft",
+    "scan": "Grype scans that SBOM with a database no older than 168 hours",
+    "staging": "isolated internal Compose network, no published ports; compare loaded image and running container config digests",
+    "trigger": "push to the reviewed default branch"
+  },
+  "schema_version": "secure-ci-proposal/v1",
+  "supported_choices": [
+    "approve exact proposal digest",
+    "reject",
+    "defer for a missing prerequisite"
+  ],
+  "target": {
+    "base_revision": "c2e878e7332429c4898d31c1b2189a7570217151",
+    "branch": "main",
+    "git_root": "C:/Users/Thiago Micki/AppData/Local/Temp/secure-ci-express-final-2omou0gr",
+    "repository_id": "local:secure-ci-express-final-2omou0gr",
+    "root": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\secure-ci-express-final-2omou0gr"
+  },
+  "templates_sha256": "cf04b46219ff80b25dbce1d6b605b555a6826fe27a83c6c482235b456afa671e"
+}

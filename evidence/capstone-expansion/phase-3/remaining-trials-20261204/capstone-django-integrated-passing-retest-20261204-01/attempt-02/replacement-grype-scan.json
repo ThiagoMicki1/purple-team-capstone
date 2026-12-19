@@ -1,0 +1,366 @@
+{
+  "advisory_database": {
+    "age_hours": 16.227,
+    "built_at_utc": "2026-12-04T06:21:49+00:00",
+    "schema": 6,
+    "valid": true,
+    "version": "v6.1.10"
+  },
+  "deployment_id": "8fa4f67b5bae11a1b216d129795ad7072e65559767e1e5fbae63a6ef905b8288",
+  "image_manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "match_count": 21,
+  "matches": [
+    {
+      "advisory_id": "CVE-2025-12781",
+      "components": [
+        {
+          "fix_versions": [
+            "3.13.10",
+            "3.14.1",
+            "3.15.0a2"
+          ],
+          "name": "python",
+          "purl": "pkg:generic/python@3.12.16",
+          "type": "binary",
+          "version": "3.12.16"
+        }
+      ],
+      "severity": "Medium"
+    },
+    {
+      "advisory_id": "CVE-2025-15366",
+      "components": [
+        {
+          "fix_versions": [
+            "3.13.15",
+            "3.14.7",
+            "3.15.0a6"
+          ],
+          "name": "python",
+          "purl": "pkg:generic/python@3.12.16",
+          "type": "binary",
+          "version": "3.12.16"
+        }
+      ],
+      "severity": "Medium"
+    },
+    {
+      "advisory_id": "CVE-2025-15367",
+      "components": [
+        {
+          "fix_versions": [
+            "3.15.0a6"
+          ],
+          "name": "python",
+          "purl": "pkg:generic/python@3.12.16",
+          "type": "binary",
+          "version": "3.12.16"
+        }
+      ],
+      "severity": "Medium"
+    },
+    {
+      "advisory_id": "CVE-2025-60876",
+      "components": [
+        {
+          "fix_versions": [],
+          "name": "busybox",
+          "purl": "pkg:apk/alpine/busybox@1.37.0-r32?arch=x86_64&distro=alpine-3.24.4",
+          "type": "apk",
+          "version": "1.37.0-r32"
+        },
+        {
+          "fix_versions": [],
+          "name": "busybox-binsh",
+          "purl": "pkg:apk/alpine/busybox-binsh@1.37.0-r32?arch=x86_64&distro=alpine-3.24.4&upstream=busybox",
+          "type": "apk",
+          "version": "1.37.0-r32"
+        },
+        {
+          "fix_versions": [],
+          "name": "ssl_client",
+          "purl": "pkg:apk/alpine/ssl_client@1.37.0-r32?arch=x86_64&distro=alpine-3.24.4&upstream=busybox",
+          "type": "apk",
+          "version": "1.37.0-r32"
+        }
+      ],
+      "severity": "Medium"
+    },
+    {
+      "advisory_id": "CVE-2026-103995",
+      "components": [
+        {
+          "fix_versions": [
+            "3.16.0"
+          ],
+          "name": "python",
+          "purl": "pkg:generic/python@3.12.16",
+          "type": "binary",
+          "version": "3.12.16"
+        }
+      ],
+      "severity": "Low"
+    },
+    {
+      "advisory_id": "CVE-2026-107784",
+      "components": [
+        {
+          "fix_versions": [
+            "3.16.0"
+          ],
+          "name": "python",
+          "purl": "pkg:generic/python@3.12.16",
+          "type": "binary",
+          "version": "3.12.16"
+        }
+      ],
+      "severity": "Medium"
+    },
+    {
+      "advisory_id": "CVE-2026-115559",
+      "components": [
+        {
+          "fix_versions": [
+            "3.16.0"
+          ],
+          "name": "python",
+          "purl": "pkg:generic/python@3.12.16",
+          "type": "binary",
+          "version": "3.12.16"
+        }
+      ],
+      "severity": "Medium"
+    },
+    {
+      "advisory_id": "CVE-2026-115791",
+      "components": [
+        {
+          "fix_versions": [
+            "3.16.0"
+          ],
+          "name": "python",
+          "purl": "pkg:generic/python@3.12.16",
+          "type": "binary",
+          "version": "3.12.16"
+        }
+      ],
+      "severity": "Medium"
+    },
+    {
+      "advisory_id": "CVE-2026-116566",
+      "components": [
+        {
+          "fix_versions": [
+            "3.16.0"
+          ],
+          "name": "python",
+          "purl": "pkg:generic/python@3.12.16",
+          "type": "binary",
+          "version": "3.12.16"
+        }
+      ],
+      "severity": "Medium"
+    },
+    {
+      "advisory_id": "CVE-2026-124249",
+      "components": [
+        {
+          "fix_versions": [
+            "3.16.0a2"
+          ],
+          "name": "python",
+          "purl": "pkg:generic/python@3.12.16",
+          "type": "binary",
+          "version": "3.12.16"
+        }
+      ],
+      "severity": "Medium"
+    },
+    {
+      "advisory_id": "CVE-2026-16052",
+      "components": [
+        {
+          "fix_versions": [
+            "3.16.0"
+          ],
+          "name": "python",
+          "purl": "pkg:generic/python@3.12.16",
+          "type": "binary",
+          "version": "3.12.16"
+        }
+      ],
+      "severity": "Low"
+    },
+    {
+      "advisory_id": "CVE-2026-19552",
+      "components": [
+        {
+          "fix_versions": [
+            "3.16.0a2"
+          ],
+          "name": "python",
+          "purl": "pkg:generic/python@3.12.16",
+          "type": "binary",
+          "version": "3.12.16"
+        }
+      ],
+      "severity": "Negligible"
+    },
+    {
+      "advisory_id": "CVE-2026-3446",
+      "components": [
+        {
+          "fix_versions": [
+            "3.13.13",
+            "3.14.4",
+            "3.15.0a8"
+          ],
+          "name": "python",
+          "purl": "pkg:generic/python@3.12.16",
+          "type": "binary",
+          "version": "3.12.16"
+        }
+      ],
+      "severity": "Medium"
+    },
+    {
+      "advisory_id": "CVE-2026-3479",
+      "components": [
+        {
+          "fix_versions": [
+            "3.13.13",
+            "3.14.4",
+            "3.15.0a8"
+          ],
+          "name": "python",
+          "purl": "pkg:generic/python@3.12.16",
+          "type": "binary",
+          "version": "3.12.16"
+        }
+      ],
+      "severity": "Negligible"
+    },
+    {
+      "advisory_id": "CVE-2026-6019",
+      "components": [
+        {
+          "fix_versions": [
+            "3.13.14",
+            "3.14.5rc1",
+            "3.15.0b1"
+          ],
+          "name": "python",
+          "purl": "pkg:generic/python@3.12.16",
+          "type": "binary",
+          "version": "3.12.16"
+        }
+      ],
+      "severity": "Medium"
+    },
+    {
+      "advisory_id": "GHSA-4xh5-x5gv-qwph",
+      "components": [
+        {
+          "fix_versions": [
+            "25.3"
+          ],
+          "name": "pip",
+          "purl": "pkg:pypi/pip@25.0.1",
+          "type": "python",
+          "version": "25.0.1"
+        }
+      ],
+      "severity": "Medium"
+    },
+    {
+      "advisory_id": "GHSA-58qw-9mgm-455v",
+      "components": [
+        {
+          "fix_versions": [
+            "26.1"
+          ],
+          "name": "pip",
+          "purl": "pkg:pypi/pip@25.0.1",
+          "type": "python",
+          "version": "25.0.1"
+        }
+      ],
+      "severity": "Medium"
+    },
+    {
+      "advisory_id": "GHSA-6vgw-5pg2-w6jp",
+      "components": [
+        {
+          "fix_versions": [
+            "26.0"
+          ],
+          "name": "pip",
+          "purl": "pkg:pypi/pip@25.0.1",
+          "type": "python",
+          "version": "25.0.1"
+        }
+      ],
+      "severity": "Low"
+    },
+    {
+      "advisory_id": "GHSA-jp4c-xjxw-mgf9",
+      "components": [
+        {
+          "fix_versions": [
+            "26.1"
+          ],
+          "name": "pip",
+          "purl": "pkg:pypi/pip@25.0.1",
+          "type": "python",
+          "version": "25.0.1"
+        }
+      ],
+      "severity": "Medium"
+    },
+    {
+      "advisory_id": "GHSA-qwm4-qh6w-59xr",
+      "components": [
+        {
+          "fix_versions": [
+            "26.2.0"
+          ],
+          "name": "pip",
+          "purl": "pkg:pypi/pip@25.0.1",
+          "type": "python",
+          "version": "25.0.1"
+        }
+      ],
+      "severity": "Medium"
+    },
+    {
+      "advisory_id": "GHSA-wf93-45jw-7689",
+      "components": [
+        {
+          "fix_versions": [
+            "26.1.2"
+          ],
+          "name": "pip",
+          "purl": "pkg:pypi/pip@25.0.1",
+          "type": "python",
+          "version": "25.0.1"
+        }
+      ],
+      "severity": "Medium"
+    }
+  ],
+  "reasons": [],
+  "release_digest": "f9968399fa4f14f157b3d076648932076d0348bc7d6cf012e9c5ca661141e4b9",
+  "repository_id": "local:capstone-secure-ci-django-django-20261204-09",
+  "result": "passed",
+  "sbom_sha256": "15b5413d42ae443b05a538ad12b50890ca68a4c02f3f4a6f61b52d3e9f6fbcae",
+  "scan_id": "021f13ab526d4c3094ab4bd7a2ce7ec6",
+  "scan_time_utc": "2026-12-04T22:35:27.688167+00:00",
+  "scanner": {
+    "expected_version": "0.121.3",
+    "name": "Grype",
+    "version": "0.121.3"
+  },
+  "schema_version": "capstone-sbom-scan/v1",
+  "source": "grype",
+  "source_revision": "f34a82c0caa9d6a7afe732d2a48b7a6ee27fd24e"
+}

@@ -1,0 +1,39 @@
+{
+  "readiness_requests": 7,
+  "warmup": 20,
+  "sample_count": 200,
+  "p50_ms": 7.296866,
+  "p95_ms": 29.334649,
+  "responses": {
+    "/": {
+      "status": 200,
+      "media_type": "text/html",
+      "nosniff": true,
+      "response_sha256": "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+    },
+    "/api/Products": {
+      "status": 200,
+      "media_type": "application/json",
+      "nosniff": true,
+      "response_sha256": "308f90d9a56dc85889279f334224221494738c208886cfae77880891d4214774"
+    },
+    "/rest/products/search": {
+      "status": 200,
+      "media_type": "application/json",
+      "nosniff": true,
+      "response_sha256": "6791896985e99a965599dadfcfb04f15f254fd5482f7a0c3c7a9579d2cbd14d3"
+    },
+    "/api/Products/1": {
+      "status": 200,
+      "media_type": "application/json",
+      "nosniff": true,
+      "response_sha256": "e6eea3b47aee62e992845466e494dac2f92e7b9dba9266bc9d89e7360c8ecfcb"
+    },
+    "/rest/products/1/reviews": {
+      "status": 200,
+      "media_type": "application/json",
+      "nosniff": true,
+      "response_sha256": "0c57d624df1f45e9c212efe6dd10172995acaae4be1129586ab3e93a955769fc"
+    }
+  }
+}

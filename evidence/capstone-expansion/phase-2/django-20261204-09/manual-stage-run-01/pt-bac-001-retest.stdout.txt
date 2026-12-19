@@ -1,0 +1,3 @@
+Forbidden: /rest/basket/other
+{"finding_id": "PT-BAC-001", "operation": "basket.read", "passed": true, "results": {"alice_other": 403, "alice_own": 200, "bob_other": 403, "bob_own": 200}, "route": "/rest/basket/:id"}
+Forbidden: /rest/basket/own

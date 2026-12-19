@@ -1,0 +1,34 @@
+{
+  "A_threshold": 0.20708153611682614,
+  "B_threshold": 0.35786529154200997,
+  "C_threshold": 4.7299590371456866,
+  "acceptance": {
+    "max_benign_false_alerts": 1,
+    "min_detections": 114,
+    "minimum_group_recall": 0.8,
+    "minimum_group_size": 20
+  },
+  "artifact_sha256": {
+    "context-vectorizer.joblib": "074858174df654c37f96491a565efbc345ed896d687af0744a7444b3e1f21c73",
+    "model.joblib": "a4b7e8714132d4d1619b16b82def8a36dc1fa114f7477474c62db81e889ca08e",
+    "value-vectorizer.joblib": "3cf21c1fe3c42eb949b6c5725d112a0c6f4465ca2ca5517e6517f67294741c6d"
+  },
+  "candidate": "D_context_value",
+  "candidate_freeze_file": "step3-candidate-freeze.json",
+  "candidate_freeze_sha256": "b26c975cde35bce7db700bb7df8e2f3463b5bc1cc6907f0da33f95c130f4abdd",
+  "contract_sha256": "6482d023127cc06e9cb7573bcba7f98236db83059691bae1e865f0bf11b38b9b",
+  "final_counts_predeclared": {
+    "benign": 100,
+    "sqli": 120
+  },
+  "final_row_manifest_sha256": "2631c31b8f4bdc389365274e6f22d9753534ef1e2eab52f3d1fd20c4f6bc65c9",
+  "model_version": "pt-sqli-context-value-dev-ae4486d4a3c8",
+  "original_capstone_holdouts_opened": false,
+  "pre_final_metrics_opened": false,
+  "private_split_artifacts_opened": false,
+  "raw_values_serialized": false,
+  "source_archive_sha256": "2631c31b8f4bdc389365274e6f22d9753534ef1e2eab52f3d1fd20c4f6bc65c9",
+  "status": "FROZEN_BEFORE_FINAL_VALUES_OPENED",
+  "step2_manifest_sha256": "a10a3ce3dec85983477149c191b1cf30f628f9abbee7c9612e35b9023d00680d",
+  "threshold": 0.21497360907139404
+}

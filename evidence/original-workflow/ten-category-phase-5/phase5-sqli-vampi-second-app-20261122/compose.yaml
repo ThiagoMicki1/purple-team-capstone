@@ -1,0 +1,98 @@
+services:
+  vampi:
+    image: ${P5_VAMPI_IMAGE:?pinned VAmPI image tag required}
+    pull_policy: never
+    entrypoint: ["python"]
+    command:
+      - -c
+      - |
+        import flask
+        import runpy
+        run_server = flask.Flask.run
+        def run_without_debug(self, *args, **kwargs):
+            kwargs["debug"] = False
+            return run_server(self, *args, **kwargs)
+        flask.Flask.run = run_without_debug
+        runpy.run_path("app.py", run_name="__main__")
+    environment:
+      vulnerable: "0"
+      tokentimetolive: "60"
+    read_only: true
+    tmpfs:
+      - /tmp:size=16m
+      - /vampi/database:size=16m
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    expose: ["5000"]
+    logging:
+      driver: none
+    networks: [app_internal]
+
+  detector:
+    image: purple-team/offline-ids-phase5-score-input:244fafd667a43063be9a981ea3bfb7aa1a973a68
+    pull_policy: never
+    environment:
+      PURPLE_TEAM_APP_ID: capstone-vampi
+      PURPLE_TEAM_ENVIRONMENT: isolated-lab
+      PURPLE_TEAM_SOURCE_REVISION: f16052dce83f05847133ec98f01c5193a41de7d8
+      PURPLE_TEAM_APP_EVENT_SECRET: ${P5_EVENT_SECRET:?ephemeral event key required}
+    volumes:
+      - type: bind
+        source: ${P5_STAGE_DIR:?staging directory required}/ids_compare_vampi.py
+        target: /protection/ids.py
+        read_only: true
+      - type: bind
+        source: ${P5_REPO_ROOT:?repository root required}/evidence/original-workflow/ten-category-phase-5/phase5-sqli-ids-staging-20261121/ids_base.py
+        target: /staging/ids_base.py
+        read_only: true
+      - type: bind
+        source: ${P5_REPO_ROOT}/evidence/original-workflow/ten-category-phase-5/phase5-sqli-superviz26-ids-staging-20261121/candidate-package-v1
+        target: /sqli-candidate
+        read_only: true
+    read_only: true
+    tmpfs:
+      - /tmp:size=16m
+      - /state:size=8m
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    expose: ["9000"]
+    logging:
+      driver: none
+    networks: [ids_internal]
+
+  proxy:
+    image: ${P5_VAMPI_IMAGE:?pinned VAmPI image tag required}
+    pull_policy: never
+    entrypoint: ["python"]
+    command: ["-B", "/staging/vampi_proxy.py"]
+    environment:
+      PURPLE_TEAM_APP_EVENT_SECRET: ${P5_EVENT_SECRET:?ephemeral event key required}
+    depends_on: [vampi, detector]
+    volumes:
+      - type: bind
+        source: ${P5_STAGE_DIR}/vampi_proxy.py
+        target: /staging/vampi_proxy.py
+        read_only: true
+      - type: bind
+        source: ${P5_STAGE_DIR}
+        target: /evidence
+      - type: bind
+        source: ${P5_FIXTURE_PATH:?temporary offline fixture required}
+        target: /fixture/positive.json
+        read_only: true
+    read_only: true
+    tmpfs:
+      - /tmp:size=16m
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    logging:
+      driver: none
+    networks: [app_internal, ids_internal, runner_internal]
+
+networks:
+  app_internal:
+    internal: true
+  ids_internal:
+    internal: true
+  runner_internal:
+    internal: true

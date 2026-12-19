@@ -1,0 +1,191 @@
+{
+    "framework":  "express",
+    "verdict":  "PASS",
+    "source_revision":  "258610c1871f80e5a34cd4f559e2954f4734c57c",
+    "app_image":  "purple-onboarding-express:phase2-input-profiles-20261124",
+    "app_image_id":  "sha256:bb0ee15dd7a7318cf0d17770320cca978a8ff14f8d2b7792216e01568e8b80f3",
+    "expected_app_image_id":  "sha256:bb0ee15dd7a7318cf0d17770320cca978a8ff14f8d2b7792216e01568e8b80f3",
+    "detector_image_id":  "sha256:35b69258112f35dfc0afa2d0a4126c74cdf95b96ac0b5a9ba4aaa9f6d6a13472",
+    "install_files_added":  12,
+    "repeat_install_files_added":  0,
+    "ids_off_http_status":  200,
+    "ids_on_http_status":  200,
+    "input_handoff":  {
+                          "benign_alert_cases":  [
+                                                     "ordinary",
+                                                     "apostrophe",
+                                                     "technical",
+                                                     "client_metadata_ignored"
+                                                 ],
+                          "decision_count":  11,
+                          "decisions":  [
+                                            {
+                                                "case":  "ordinary",
+                                                "classification":  [
+                                                                       "sqli"
+                                                                   ],
+                                                "correlation_id":  "39f188db52654f85867e97dfdb49f99c",
+                                                "input_bytes":  23,
+                                                "models_scored":  1,
+                                                "reason":  "model_score"
+                                            },
+                                            {
+                                                "case":  "apostrophe",
+                                                "classification":  [
+                                                                       "sqli"
+                                                                   ],
+                                                "correlation_id":  "09e4979a7cb24334ac877b213c327f3c",
+                                                "input_bytes":  15,
+                                                "models_scored":  1,
+                                                "reason":  "model_score"
+                                            },
+                                            {
+                                                "case":  "unicode",
+                                                "classification":  [
+
+                                                                   ],
+                                                "correlation_id":  "bf9d7561f7964a4c9dde7e98f3899df8",
+                                                "input_bytes":  12,
+                                                "models_scored":  1,
+                                                "reason":  "model_score"
+                                            },
+                                            {
+                                                "case":  "technical",
+                                                "classification":  [
+                                                                       "sqli"
+                                                                   ],
+                                                "correlation_id":  "a67cf0f0ae114c198624ed850014670c",
+                                                "input_bytes":  23,
+                                                "models_scored":  1,
+                                                "reason":  "model_score"
+                                            },
+                                            {
+                                                "case":  "long",
+                                                "classification":  [
+
+                                                                   ],
+                                                "correlation_id":  "52843fc695d347d29862b6e4c93a00e4",
+                                                "input_bytes":  2048,
+                                                "models_scored":  1,
+                                                "reason":  "model_score"
+                                            },
+                                            {
+                                                "case":  "unicode_long",
+                                                "classification":  [
+
+                                                                   ],
+                                                "correlation_id":  "440994f9971847ceb26087127fa3649e",
+                                                "input_bytes":  2048,
+                                                "models_scored":  1,
+                                                "reason":  "model_score"
+                                            },
+                                            {
+                                                "case":  "empty",
+                                                "classification":  [
+
+                                                                   ],
+                                                "correlation_id":  "b87a2aab42bd4857a1b35b5256fdb86c",
+                                                "input_bytes":  0,
+                                                "models_scored":  0,
+                                                "reason":  "empty"
+                                            },
+                                            {
+                                                "case":  "missing",
+                                                "classification":  [
+
+                                                                   ],
+                                                "correlation_id":  "7508c761241d4406a0beb03d96c887a7",
+                                                "input_bytes":  0,
+                                                "models_scored":  0,
+                                                "reason":  "missing"
+                                            },
+                                            {
+                                                "case":  "repeated",
+                                                "classification":  [
+
+                                                                   ],
+                                                "correlation_id":  "2ad17ce2098146aea95797e2183f768b",
+                                                "input_bytes":  0,
+                                                "models_scored":  0,
+                                                "reason":  "repeated"
+                                            },
+                                            {
+                                                "case":  "unsupported_content_type",
+                                                "classification":  [
+
+                                                                   ],
+                                                "correlation_id":  "59456b7a98254b77b41208b97294f4c7",
+                                                "input_bytes":  0,
+                                                "models_scored":  0,
+                                                "reason":  "unsupported"
+                                            },
+                                            {
+                                                "case":  "client_metadata_ignored",
+                                                "classification":  [
+                                                                       "sqli"
+                                                                   ],
+                                                "correlation_id":  "18f42a4e7846489096a1ebfa9f160c92",
+                                                "input_bytes":  25,
+                                                "models_scored":  1,
+                                                "reason":  "model_score"
+                                            }
+                                        ],
+                          "input_type":  "form",
+                          "no_score_cases":  [
+                                                 "empty",
+                                                 "missing",
+                                                 "repeated",
+                                                 "unsupported_content_type"
+                                             ],
+                          "profile_id":  "form_search_sqli",
+                          "raw_values_in_telemetry":  false,
+                          "status":  "PASS"
+                      },
+    "blocking_enabled":  false,
+    "outage":  {
+                   "correlated":  true,
+                   "http_status":  200,
+                   "mode":  "outage",
+                   "raw_values_written":  false,
+                   "request_body_bytes":  27,
+                   "scorer_status":  "0"
+               },
+    "recovery":  {
+                     "correlated":  true,
+                     "http_status":  200,
+                     "mode":  "recovery",
+                     "raw_values_written":  false,
+                     "request_body_bytes":  27,
+                     "scorer_status":  "204"
+                 },
+    "body_limit":  {
+                       "correlated":  false,
+                       "http_status":  413,
+                       "mode":  "body",
+                       "raw_values_written":  false,
+                       "request_body_bytes":  8202,
+                       "scorer_status":  null
+                   },
+    "body_limit_behavior":  "HTTP 413 before app handoff",
+    "active_control":  {
+                           "correlated":  true,
+                           "http_status":  200,
+                           "mode":  "live",
+                           "raw_values_written":  false,
+                           "request_body_bytes":  27,
+                           "scorer_status":  "204"
+                       },
+    "rollback_removed_files":  12,
+    "checkout_clean":  true,
+    "compose_resources_remaining":  {
+                                        "networks":  [
+
+                                                     ],
+                                        "containers":  [
+
+                                                       ],
+                                        "volumes":  [
+
+                                                    ]
+                                    }
+}

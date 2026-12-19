@@ -1,0 +1,108 @@
+diff --git a/lib/purpleTeamEvents.ts b/lib/purpleTeamEvents.ts
+--- a/lib/purpleTeamEvents.ts
++++ b/lib/purpleTeamEvents.ts
+@@ -21,3 +21,35 @@
+ } as const
++
++let eventDeliveryUnavailable = false
++
++function logDeliveryHealth (event: 'monitoring_health_alert' | 'monitoring_health_recovery', reason: string) {
++  console.error(JSON.stringify({
++    event,
++    app_id: process.env.PURPLE_TEAM_APP_ID ?? 'juice-shop',
++    environment: process.env.PURPLE_TEAM_ENVIRONMENT ?? 'isolated-lab',
++    route: '/app-event',
++    source: 'app_event_delivery',
++    source_revision: process.env.PURPLE_TEAM_SOURCE_REVISION ?? 'unverified',
++    model_version: null,
++    categories: [],
++    finding_id: null,
++    rule_version: null,
++    reason,
++    enforcement_outcome: 'app_policy_preserved',
++    timestamp: new Date().toISOString()
++  }))
++}
++
++function markDeliveryUnavailable (reason: string) {
++  if (eventDeliveryUnavailable) return
++  eventDeliveryUnavailable = true
++  logDeliveryHealth('monitoring_health_alert', reason)
++}
++
++function markDeliveryRecovered () {
++  if (!eventDeliveryUnavailable) return
++  eventDeliveryUnavailable = false
++  logDeliveryHealth('monitoring_health_recovery', 'delivery_restored')
++}
+ 
+ export async function reportPolicyDenial (findingId: keyof typeof events) {
+@@ -50,6 +82,12 @@
+-    return response.status === 204
++    if (response.status === 204) {
++      markDeliveryRecovered()
++      return true
++    }
++    markDeliveryUnavailable('unexpected_status')
++    return false
+   } catch {
+     // The app's own policy denial must still complete if telemetry is unavailable.
++    markDeliveryUnavailable('detector_unavailable')
+     return false
+   }
+ }
+diff --git a/test/server/purpleTeamEventsSpec.ts b/test/server/purpleTeamEventsSpec.ts
+new file mode 100644
+--- /dev/null
++++ b/test/server/purpleTeamEventsSpec.ts
+@@ -0,0 +1,50 @@
++import chai from 'chai'
++import { reportPolicyDenial } from '../../lib/purpleTeamEvents'
++
++const expect = chai.expect
++
++describe('purpleTeamEvents', () => {
++  it('logs one redacted delivery alert and a recovery after the detector returns', async () => {
++    const originalFetch = global.fetch
++    const originalError = console.error
++    const originalSecret = process.env.PURPLE_TEAM_EVENT_SECRET
++    const logs: string[] = []
++    process.env.PURPLE_TEAM_EVENT_SECRET = 'a'.repeat(32)
++    console.error = (...values) => { logs.push(values.map(String).join(' ')) }
++
++    try {
++      global.fetch = async () => new Response(null, { status: 204 })
++      await reportPolicyDenial('PT-SSRF-001')
++      logs.length = 0
++
++      global.fetch = async () => { throw new Error('offline') }
++      expect(await reportPolicyDenial('PT-SSRF-001')).to.equal(false)
++      expect(await reportPolicyDenial('PT-SSRF-001')).to.equal(false)
++      expect(logs).to.have.length(1)
++      const alert = JSON.parse(logs[0])
++      expect(alert).to.include({
++        event: 'monitoring_health_alert',
++        source: 'app_event_delivery',
++        source_revision: process.env.PURPLE_TEAM_SOURCE_REVISION ?? 'unverified',
++        reason: 'detector_unavailable',
++        enforcement_outcome: 'app_policy_preserved'
++      })
++      expect(alert).not.to.have.property('password')
++      expect(alert).not.to.have.property('request_body')
++
++      global.fetch = async () => new Response(null, { status: 204 })
++      expect(await reportPolicyDenial('PT-SSRF-001')).to.equal(true)
++      expect(logs).to.have.length(2)
++      expect(JSON.parse(logs[1])).to.include({
++        event: 'monitoring_health_recovery',
++        source: 'app_event_delivery',
++        reason: 'delivery_restored'
++      })
++    } finally {
++      global.fetch = originalFetch
++      console.error = originalError
++      if (originalSecret === undefined) delete process.env.PURPLE_TEAM_EVENT_SECRET
++      else process.env.PURPLE_TEAM_EVENT_SECRET = originalSecret
++    }
++  })
++})

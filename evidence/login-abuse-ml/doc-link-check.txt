@@ -1,0 +1,3 @@
+PT-LOGIN-RATE-001 documentation link check — 2026-12-04
+Checked 390 local Markdown links across 8 extension documents. All targets resolved.
+

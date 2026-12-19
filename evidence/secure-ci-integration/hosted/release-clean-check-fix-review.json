@@ -1,0 +1,18 @@
+{
+  "schema_version": "secure-ci-source-patch-review/v1",
+  "status": "prepared_not_applied",
+  "failure": "Python bytecode makes clean checkout fail",
+  "target_files": [
+    "templates/secure-ci/.github/workflows/security-release.yml",
+    "tests/test_secure_ci_policy.py"
+  ],
+  "patch": "hosted/release-clean-check-fix.patch",
+  "patch_sha256": "54024092ecfc00ebd9b257d21b261459daa030917284b0dce339db28a40997b1",
+  "change": "Use python3 -B for both secure_release.py calls; add workflow regression assertions for both invocations.",
+  "isolated_tests": "python -B -m unittest tests.test_secure_ci_policy",
+  "test_exit_code": 0,
+  "test_output": "hosted/release-clean-check-fix-test.txt",
+  "dirty_tree_reproduction": "hosted/release-clean-check-diagnostic.json",
+  "remote_repository": "ThiagoMicki1/capstone-secure-ci-integration-20261204",
+  "remote_state": "not updated pending exact patch approval"
+}

@@ -1,0 +1,15 @@
+App: juice-shop; tested checkout 1287afee8d3786e0a2713ec6b6322969c4617323
+Command: python -B <installer> inspect --compose compose.yaml --status <owner status> [--defensive-service defensive]
+{
+  "candidates": [
+    "shop"
+  ],
+  "defensive_service": null,
+  "health": "/",
+  "live_status": "live",
+  "next_action": "Review the isolated result before seeking separate routing approval.",
+  "port": 3000,
+  "service": "shop"
+}
+Command (twice): python -B <installer> install --compose compose.yaml --status <owner status> --confirm-lab-inputs [--defensive-service defensive]
+Installed 6 managed files; reinstall added 0 and preserved all hashes and source Compose.

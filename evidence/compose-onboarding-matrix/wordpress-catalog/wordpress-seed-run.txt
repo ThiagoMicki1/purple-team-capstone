@@ -1,0 +1,11 @@
+$ docker compose --env-file .purple-team/lab.env --project-name pt-matrix-wordpress-catalog --file .purple-team/compose.json run --rm --no-deps -T seed
+Success: Rewrite structure set.
+Success: Rewrite rules flushed.
+
+[stderr]
+ Container pt-matrix-wordpress-catalog-seed-run-fb4331c6750f Creating 
+ Container pt-matrix-wordpress-catalog-seed-run-fb4331c6750f Created 
+Warning: Regenerating a .htaccess file requires special configuration. See usage docs.
+Warning: Regenerating a .htaccess file requires special configuration. See usage docs.
+
+[exit_code=0]

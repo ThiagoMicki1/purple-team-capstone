@@ -1,0 +1,206 @@
+{
+  "access_authorization": "owner replied continue to specific Phase 4 release question on 2026-12-03",
+  "bootstrap": {
+    "draws": 2000,
+    "method": "grouped percentile",
+    "minimum_valid_fraction": 0.95,
+    "seed": 1729
+  },
+  "contract_sha256": "557dcd0417ab606f62ed2bc1584f97e62b5ca69ea97a9b072e5f91eea07f8749",
+  "evaluation_set": "fresh extension public test; aggregate only",
+  "evaluator_sha256": "6e7075fe114de919ddcf419729b1f21eda1e6c9c1980c754fe86aee1bca1c013",
+  "families": {
+    "os_command_injection": {
+      "benign_false_positives": 0,
+      "confusion": {
+        "fn": 3,
+        "fp": 3,
+        "tn": 44675,
+        "tp": 239
+      },
+      "cutoff": 0.09768416422695433,
+      "gate_criteria_met_on_public_corpus": true,
+      "intervals_95": {
+        "benign_fpr": {
+          "limits": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 2000
+        },
+        "f1": {
+          "limits": [
+            0.9774142507145773,
+            0.9974032651153474
+          ],
+          "valid_draws": 2000
+        },
+        "precision": {
+          "limits": [
+            0.9714208354822074,
+            1.0
+          ],
+          "valid_draws": 2000
+        },
+        "recall": {
+          "limits": [
+            0.9725078028941644,
+            1.0
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "metrics": {
+        "benign_fpr": 0.0,
+        "f1": 0.987603305785124,
+        "precision": 0.987603305785124,
+        "recall": 0.987603305785124
+      },
+      "other_attack_negative_false_positives": 3,
+      "other_family_only_false_positives": 0,
+      "public_corpus_disposition": "pilot criteria met",
+      "quality_misses": [],
+      "runtime_criteria_met": true,
+      "support": {
+        "benign": {
+          "groups": 2647,
+          "rows": 7006
+        },
+        "negative": {
+          "groups": 11548,
+          "rows": 44678
+        },
+        "other_attack_negative": {
+          "groups": 8834,
+          "rows": 36186
+        },
+        "other_family_only": {
+          "groups": 456,
+          "rows": 1486
+        },
+        "positive": {
+          "groups": 145,
+          "rows": 242
+        }
+      }
+    },
+    "path_traversal": {
+      "benign_false_positives": 0,
+      "confusion": {
+        "fn": 8,
+        "fp": 0,
+        "tn": 43323,
+        "tp": 1589
+      },
+      "cutoff": 0.2867923014352786,
+      "gate_criteria_met_on_public_corpus": true,
+      "intervals_95": {
+        "benign_fpr": {
+          "limits": [
+            0.0,
+            0.0
+          ],
+          "valid_draws": 2000
+        },
+        "f1": {
+          "limits": [
+            0.9955001574923847,
+            0.9990456338148387
+          ],
+          "valid_draws": 2000
+        },
+        "precision": {
+          "limits": [
+            1.0,
+            1.0
+          ],
+          "valid_draws": 2000
+        },
+        "recall": {
+          "limits": [
+            0.9910406307354463,
+            0.9980930875239
+          ],
+          "valid_draws": 2000
+        }
+      },
+      "metrics": {
+        "benign_fpr": 0.0,
+        "f1": 0.997489014438167,
+        "precision": 1.0,
+        "recall": 0.9949906073888541
+      },
+      "other_attack_negative_false_positives": 0,
+      "other_family_only_false_positives": 0,
+      "public_corpus_disposition": "pilot criteria met",
+      "quality_misses": [],
+      "runtime_criteria_met": true,
+      "support": {
+        "benign": {
+          "groups": 2647,
+          "rows": 7006
+        },
+        "negative": {
+          "groups": 11244,
+          "rows": 43323
+        },
+        "other_attack_negative": {
+          "groups": 8828,
+          "rows": 36180
+        },
+        "other_family_only": {
+          "groups": 82,
+          "rows": 137
+        },
+        "positive": {
+          "groups": 525,
+          "rows": 1597
+        }
+      }
+    }
+  },
+  "groups_for_bootstrap": 11686,
+  "manifest_sha256": "6091cd1a76a1f409ddfa728b889180b6dafd7f567f5927de9f9a43d31f6a8ef8",
+  "model_version": "cmdi-lfi-v2-b85d4c2e277d6ec3",
+  "ordinary_app_behavior": "not measured by this offline corpus run",
+  "phase": 4,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "positive_app_metrics": "unmeasured; no eligible positive app evidence",
+  "python": "3.12.4 (tags/v3.12.4:8e8a4ba, Jun  6 2024, 19:30:16) [MSC v.1940 64 bit (AMD64)]",
+  "quality_targets": {
+    "benign_fpr": 0.01,
+    "precision": 0.95,
+    "recall": 0.7
+  },
+  "recorder_gate": "not activated; separate authorization required",
+  "runtime": {
+    "bundle_bytes": 1042575,
+    "bundle_limit_bytes": 52428800,
+    "input_bytes": {
+      "max": 497.0,
+      "min": 9.0,
+      "p50": 102.5,
+      "p95": 220.04999999999995
+    },
+    "p50_ms": 0.49335,
+    "p95_ms": 0.64608,
+    "runtime_criteria_met": true,
+    "runtime_limit_p95_ms": 20.0,
+    "timed": 1000,
+    "warmup": 200
+  },
+  "schema_version": 1,
+  "source": "SR-BH 2020 Harvard Dataverse v1.2; audited strict subset",
+  "test_export_sha256": "78bb3d4cbf43b805fbc3b8a7b76f6afbf070154ba3e1aa18ebafc0fd5311aa4f",
+  "test_group_support": {
+    "benign": 2647,
+    "os_command_injection": 145,
+    "path_traversal": 525
+  },
+  "test_groups": 11686,
+  "test_rows": 44920,
+  "thresholds": {
+    "os_command_injection": 0.09768416422695433,
+    "path_traversal": 0.2867923014352786
+  }
+}

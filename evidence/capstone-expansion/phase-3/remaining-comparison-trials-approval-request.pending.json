@@ -1,0 +1,204 @@
+{
+  "schema_version": "capstone-comparison-additional-stage-approval-request/v1",
+  "decision": "pending owner approval",
+  "created_at_utc": "2026-12-04T21:52:43.020252+00:00",
+  "summary": "Authorization requested for exactly 12 additional isolated local Compose trials required for the 12 remaining full matrix cases. Previously approved project scopes have been consumed; this request does not reuse them.",
+  "images": {
+    "express_comparison": {
+      "app": "express",
+      "source_revision": "cd8e42b5a3d223b840c7806900db909af0150493",
+      "release_digest": "da8200ab53af1ce26ba5484f29f4b1588605c86fbec6d3209ead00b54091cc8a",
+      "release_record": "evidence/secure-ci-integration/demo/exp-express-20261204-01/release-record.json",
+      "release_record_sha256": "a7fa772ac79eb4eef6fadb2269a5e83d62c025d86d6e1e2d73cc90a2f256e1e8",
+      "archive_sha256": "ff0c37544152a2f19e2ffe70070711ea6f7d34741dce9bed0101185b45a67232",
+      "manifest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e"
+    },
+    "express_replacement": {
+      "app": "express",
+      "source_revision": "81245882d0120db5ecc377635f430bd65ca35dea",
+      "release_digest": "77c9fa96769d87f8279a61e9d723a48be641c5eaa12eebd84d65778dcfaf0269",
+      "release_record": "evidence/capstone-expansion/phase-4/express-node22-scratch-proposal/release-record.json",
+      "release_record_sha256": "c6a1447dc6a8874ea0fb0aacb2ac074bf11ed053d3a650755c296859486d7de9",
+      "archive_sha256": "a7d7b29b4561513d2fc7e937daa444388525ddf761877ed3c0c124af01eeee65",
+      "manifest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78"
+    },
+    "django_patched": {
+      "app": "django",
+      "source_revision": "f34a82c0caa9d6a7afe732d2a48b7a6ee27fd24e",
+      "release_digest": "f9968399fa4f14f157b3d076648932076d0348bc7d6cf012e9c5ca661141e4b9",
+      "release_record": "evidence/capstone-expansion/phase-2/django-20261204-09/release-record.json",
+      "release_record_sha256": "f5f32812ca6594e39cadeb3936bed2cc1ab82d0615f87b89fa5287d84245dc92",
+      "archive_sha256": "fd8fb0a4165ffbd6fc698af14df70f00f0ce57fa7b9094c17561107b2585d9a7",
+      "manifest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee"
+    }
+  },
+  "test_only_failure_injection": {
+    "patch": "evidence/capstone-expansion/phase-3/failure-injection-stage-runner.patch",
+    "patch_sha256": "8ca31c067efe60152bbaa017346b33c5e2ded8009292725463b1dbbd569f6430",
+    "verification": "evidence/capstone-expansion/phase-3/failure-injection-patch-verification.json",
+    "verification_sha256": "6cdd124a817c3ccd20da423a4ae6ef6783ef9ae05c788c0ef9c319f70a383177",
+    "scope": "temporary copy of the release-stage runner only; changes defensive test entrypoint to return nonzero and permits unique project names. It is never applied to the workspace runner or app source."
+  },
+  "projects": [
+    {
+      "project": "capstone-express-integrated-failed-defensive-20261204-01",
+      "app": "express",
+      "method": "integrated",
+      "case": "failed_defensive_test",
+      "image_key": "express_comparison",
+      "expected": "controlled defensive service exits nonzero; workflow holds and cleans the isolated project; no successful staging record or finding closure",
+      "scenario": "apply failure-injection-stage-runner.patch only in a disposable copy; verify source runner and patch SHA-256 before each trial; app image/source remains unchanged",
+      "network_scope": "one no-published-port Compose project; app/database on internal network; defensive/test runner network_mode none where supported",
+      "cleanup": "compose down --volumes --remove-orphans; verify zero project containers, networks, and volumes; remove temporary test image/env",
+      "external_actions": false
+    },
+    {
+      "project": "capstone-express-manual-failed-defensive-20261204-01",
+      "app": "express",
+      "method": "manual",
+      "case": "failed_defensive_test",
+      "image_key": "express_comparison",
+      "expected": "controlled defensive service exits nonzero; workflow holds and cleans the isolated project; no successful staging record or finding closure",
+      "scenario": "apply failure-injection-stage-runner.patch only in a disposable copy; verify source runner and patch SHA-256 before each trial; app image/source remains unchanged",
+      "network_scope": "one no-published-port Compose project; app/database on internal network; defensive/test runner network_mode none where supported",
+      "cleanup": "compose down --volumes --remove-orphans; verify zero project containers, networks, and volumes; remove temporary test image/env",
+      "external_actions": false
+    },
+    {
+      "project": "capstone-django-integrated-failed-defensive-20261204-01",
+      "app": "django",
+      "method": "integrated",
+      "case": "failed_defensive_test",
+      "image_key": "django_patched",
+      "expected": "controlled defensive service exits nonzero; workflow holds and cleans the isolated project; no successful staging record or finding closure",
+      "scenario": "apply failure-injection-stage-runner.patch only in a disposable copy; verify source runner and patch SHA-256 before each trial; app image/source remains unchanged",
+      "network_scope": "one no-published-port Compose project; app/database on internal network; defensive/test runner network_mode none where supported",
+      "cleanup": "compose down --volumes --remove-orphans; verify zero project containers, networks, and volumes; remove temporary test image/env",
+      "external_actions": false
+    },
+    {
+      "project": "capstone-django-manual-failed-defensive-20261204-01",
+      "app": "django",
+      "method": "manual",
+      "case": "failed_defensive_test",
+      "image_key": "django_patched",
+      "expected": "controlled defensive service exits nonzero; workflow holds and cleans the isolated project; no successful staging record or finding closure",
+      "scenario": "apply failure-injection-stage-runner.patch only in a disposable copy; verify source runner and patch SHA-256 before each trial; app image/source remains unchanged",
+      "network_scope": "one no-published-port Compose project; app/database on internal network; defensive/test runner network_mode none where supported",
+      "cleanup": "compose down --volumes --remove-orphans; verify zero project containers, networks, and volumes; remove temporary test image/env",
+      "external_actions": false
+    },
+    {
+      "project": "capstone-express-integrated-missing-retest-20261204-01",
+      "app": "express",
+      "method": "integrated",
+      "case": "missing_retest",
+      "image_key": "express_replacement",
+      "expected": "missing retest holds before scan and preserves open isolated state",
+      "state_scope": "Express: cloned open state for the real CVE only; Django: separately labeled comparison-only synthetic test finding because Django has no real post-release dependency finding",
+      "synthetic_replay_separate": true,
+      "network_scope": "one no-published-port Compose project; app/database on internal network; defensive/test runner network_mode none where supported",
+      "cleanup": "compose down --volumes --remove-orphans; verify zero project containers, networks, and volumes; remove temporary test image/env",
+      "external_actions": false
+    },
+    {
+      "project": "capstone-express-integrated-passing-retest-20261204-01",
+      "app": "express",
+      "method": "integrated",
+      "case": "passing_retest",
+      "image_key": "express_replacement",
+      "expected": "independent PT-BAC-001 retest binds to running manifest; fresh Grype scan runs; only the isolated intended finding changes",
+      "state_scope": "Express: cloned open state for the real CVE only; Django: separately labeled comparison-only synthetic test finding because Django has no real post-release dependency finding",
+      "synthetic_replay_separate": true,
+      "network_scope": "one no-published-port Compose project; app/database on internal network; defensive/test runner network_mode none where supported",
+      "cleanup": "compose down --volumes --remove-orphans; verify zero project containers, networks, and volumes; remove temporary test image/env",
+      "external_actions": false
+    },
+    {
+      "project": "capstone-express-manual-missing-retest-20261204-01",
+      "app": "express",
+      "method": "manual",
+      "case": "missing_retest",
+      "image_key": "express_replacement",
+      "expected": "missing retest holds before scan and preserves open isolated state",
+      "state_scope": "Express: cloned open state for the real CVE only; Django: separately labeled comparison-only synthetic test finding because Django has no real post-release dependency finding",
+      "synthetic_replay_separate": true,
+      "network_scope": "one no-published-port Compose project; app/database on internal network; defensive/test runner network_mode none where supported",
+      "cleanup": "compose down --volumes --remove-orphans; verify zero project containers, networks, and volumes; remove temporary test image/env",
+      "external_actions": false
+    },
+    {
+      "project": "capstone-express-manual-passing-retest-20261204-01",
+      "app": "express",
+      "method": "manual",
+      "case": "passing_retest",
+      "image_key": "express_replacement",
+      "expected": "independent PT-BAC-001 retest binds to running manifest; fresh Grype scan runs; only the isolated intended finding changes",
+      "state_scope": "Express: cloned open state for the real CVE only; Django: separately labeled comparison-only synthetic test finding because Django has no real post-release dependency finding",
+      "synthetic_replay_separate": true,
+      "network_scope": "one no-published-port Compose project; app/database on internal network; defensive/test runner network_mode none where supported",
+      "cleanup": "compose down --volumes --remove-orphans; verify zero project containers, networks, and volumes; remove temporary test image/env",
+      "external_actions": false
+    },
+    {
+      "project": "capstone-django-integrated-missing-retest-20261204-01",
+      "app": "django",
+      "method": "integrated",
+      "case": "missing_retest",
+      "image_key": "django_patched",
+      "expected": "missing retest holds before scan and preserves open isolated state",
+      "state_scope": "Express: cloned open state for the real CVE only; Django: separately labeled comparison-only synthetic test finding because Django has no real post-release dependency finding",
+      "synthetic_replay_separate": true,
+      "network_scope": "one no-published-port Compose project; app/database on internal network; defensive/test runner network_mode none where supported",
+      "cleanup": "compose down --volumes --remove-orphans; verify zero project containers, networks, and volumes; remove temporary test image/env",
+      "external_actions": false
+    },
+    {
+      "project": "capstone-django-integrated-passing-retest-20261204-01",
+      "app": "django",
+      "method": "integrated",
+      "case": "passing_retest",
+      "image_key": "django_patched",
+      "expected": "independent PT-BAC-001 retest binds to running manifest; fresh Grype scan runs; only the isolated intended finding changes",
+      "state_scope": "Express: cloned open state for the real CVE only; Django: separately labeled comparison-only synthetic test finding because Django has no real post-release dependency finding",
+      "synthetic_replay_separate": true,
+      "network_scope": "one no-published-port Compose project; app/database on internal network; defensive/test runner network_mode none where supported",
+      "cleanup": "compose down --volumes --remove-orphans; verify zero project containers, networks, and volumes; remove temporary test image/env",
+      "external_actions": false
+    },
+    {
+      "project": "capstone-django-manual-missing-retest-20261204-01",
+      "app": "django",
+      "method": "manual",
+      "case": "missing_retest",
+      "image_key": "django_patched",
+      "expected": "missing retest holds before scan and preserves open isolated state",
+      "state_scope": "Express: cloned open state for the real CVE only; Django: separately labeled comparison-only synthetic test finding because Django has no real post-release dependency finding",
+      "synthetic_replay_separate": true,
+      "network_scope": "one no-published-port Compose project; app/database on internal network; defensive/test runner network_mode none where supported",
+      "cleanup": "compose down --volumes --remove-orphans; verify zero project containers, networks, and volumes; remove temporary test image/env",
+      "external_actions": false
+    },
+    {
+      "project": "capstone-django-manual-passing-retest-20261204-01",
+      "app": "django",
+      "method": "manual",
+      "case": "passing_retest",
+      "image_key": "django_patched",
+      "expected": "independent PT-BAC-001 retest binds to running manifest; fresh Grype scan runs; only the isolated intended finding changes",
+      "state_scope": "Express: cloned open state for the real CVE only; Django: separately labeled comparison-only synthetic test finding because Django has no real post-release dependency finding",
+      "synthetic_replay_separate": true,
+      "network_scope": "one no-published-port Compose project; app/database on internal network; defensive/test runner network_mode none where supported",
+      "cleanup": "compose down --volumes --remove-orphans; verify zero project containers, networks, and volumes; remove temporary test image/env",
+      "external_actions": false
+    }
+  ],
+  "limits": [
+    "No production deployment, registry push, GitHub Actions or settings change, target-app source patch, or runtime-gate activation.",
+    "Abort if any saved release record, archive hash, OCI manifest, policy, test-harness hash, or running image does not match the saved identities.",
+    "Express finding state and Django synthetic state remain in disposable copies; never mutate operational real finding state or the separate later-advisory replay.",
+    "Keep per-trial method timing, operator actions, expected and observed decisions, image checks and teardown verification."
+  ],
+  "approval_binding": "Owner approval must identify this request SHA-256 and authorize only the 12 listed project/case/image combinations.",
+  "request_sha256_excluding_self": "not_applicable"
+}

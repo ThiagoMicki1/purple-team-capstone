@@ -1,0 +1,15 @@
+{
+  "status": "not_run",
+  "reason": "The frozen final evaluation failed the no_train_or_validation_source_overlap gate; monitor_followup_eligible is false.",
+  "failed_gate": "no_train_or_validation_source_overlap",
+  "observed_source_id_overlap": 2746,
+  "final_results_path": "evidence/port-scan-flow/dorothea-v1/final-results.json",
+  "scoring_status": "scored_once",
+  "test_reopened": false,
+  "model_or_cutoff_changed": false,
+  "ids_monitor_started": false,
+  "alert_or_dedup_demo_run": false,
+  "traffic_generation_or_packet_replay": false,
+  "gate_or_enforcement_tested": false,
+  "coverage_count_changed": false
+}

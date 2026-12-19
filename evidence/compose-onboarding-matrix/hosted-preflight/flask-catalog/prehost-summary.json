@@ -1,0 +1,86 @@
+{
+  "app": "flask-catalog",
+  "branch": "purple-team/local-onboarding",
+  "defensive_image_id": null,
+  "image": "purple-team/onboarded-app:5d24779b2e9eb730a06dbc60e7cec2a09a9c2536",
+  "image_id": "sha256:022ed9b2ea6b17132c58e14aa77f84838d5be546fd27605a918897978fc4af98",
+  "inspect": {
+    "candidates": [
+      "web"
+    ],
+    "catalog_contains": [
+      "Sample Catalog",
+      "Notebook",
+      "Desk Lamp",
+      "Water Bottle"
+    ],
+    "catalog_route": "/",
+    "defensive_service": null,
+    "health": "/health",
+    "ids": null,
+    "live_status": "prelaunch",
+    "next_action": "Review the isolated result. Confirm launch before any live action.",
+    "port": 5000,
+    "service": "web"
+  },
+  "install_files_added": 6,
+  "installer_check": {
+    "blocking_enabled": false,
+    "blocking_readiness": "not_assessed",
+    "catalog_response": {
+      "expected_contains": [
+        "Sample Catalog",
+        "Notebook",
+        "Desk Lamp",
+        "Water Bottle"
+      ],
+      "http_status": 200,
+      "matched_contains": [
+        "Sample Catalog",
+        "Notebook",
+        "Desk Lamp",
+        "Water Bottle"
+      ],
+      "passed": true,
+      "response_sha256": "a897912b67ab3dca48dfb0c0e30b86479661936518678667c900826ee9f33c39",
+      "route": "/"
+    },
+    "ci": "workflow_installed",
+    "ci_checkout_verified": false,
+    "cleanup": {
+      "containers_remaining": [],
+      "expected_volumes": [],
+      "networks_remaining": [],
+      "passed": true,
+      "project": "purple-7facebbf08be",
+      "volumes_before_teardown": [],
+      "volumes_remaining": []
+    },
+    "compose_sha256": "c9ba1a23a6c271d966fb07f4b6c2193e4cb4307f5bd3455b4594a1d598d75418",
+    "defensive_checks": "not_provided",
+    "defensive_image": null,
+    "expected_image_id": "sha256:022ed9b2ea6b17132c58e14aa77f84838d5be546fd27605a918897978fc4af98",
+    "health": "/health",
+    "http_status": 200,
+    "image_id_verified": true,
+    "isolated_bridges": [
+      "origin",
+      "edge"
+    ],
+    "isolated_startup": true,
+    "live_status": "prelaunch",
+    "monitoring_mode": "not_enabled",
+    "monitoring_readiness": "not_assessed",
+    "passed": true,
+    "port": 5000,
+    "proxy_access": true,
+    "revision": "5d24779b2e9eb730a06dbc60e7cec2a09a9c2536",
+    "running_image_id": "sha256:022ed9b2ea6b17132c58e14aa77f84838d5be546fd27605a918897978fc4af98",
+    "service": "web",
+    "teardown": true
+  },
+  "local_passed": true,
+  "normal_compose_unchanged": true,
+  "reinstall_files_added": 0,
+  "revision": "5d24779b2e9eb730a06dbc60e7cec2a09a9c2536"
+}

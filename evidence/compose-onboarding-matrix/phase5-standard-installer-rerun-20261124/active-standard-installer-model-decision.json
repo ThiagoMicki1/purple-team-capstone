@@ -1,0 +1,4 @@
+ Container purple-phase5-standard-20261125-phase5-checks-run-5c17f04e3a28 Creating 
+ Container purple-phase5-standard-20261125-phase5-checks-run-5c17f04e3a28 Created 
+{"fixture_bytes": 26, "fixture_value_sha256": "824a362b55d17e550c2f0b2c7e503861b45c9296fa805d97d1ab9a0ae546988d", "http_status": 200, "model_branch": "B", "profile": "juice_shop_query", "raw_value_written": false, "recorder_calls": 1, "recorder_total_after": 1, "recorder_total_before": 0, "request_id": "08ada97525baf328df02405e0481dabf", "route": "/purple-fixtures/inventory", "status": "FAIL"}
+

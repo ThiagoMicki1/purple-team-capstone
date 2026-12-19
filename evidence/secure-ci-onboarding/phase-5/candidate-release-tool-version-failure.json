@@ -1,0 +1,10 @@
+{
+  "check": "release tool version gate",
+  "command": "python -B ci/secure_release.py run --output phase-5/candidate-release-fixed --revision edeaac2a4f124785b325ca8f30e48883d2763ed0",
+  "expected": "Syft 1.57.2 and Grype 0.121.3 are used",
+  "observed": "release exited before scanning: PATH Syft was 1.45.1, not the pinned 1.57.2",
+  "diagnosis": "an unrelated older Syft installation shadowed the verified project-pinned binary",
+  "next_action": "verified the pinned binaries, set explicit SYFT_BIN and GRYPE_BIN paths, and reran in a fresh output directory",
+  "resolution_evidence": "candidate-release-fixed-2/release-record.json",
+  "result": "resolved"
+}

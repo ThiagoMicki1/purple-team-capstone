@@ -1,0 +1,56 @@
+{
+  "advisory_database": {
+    "age_hours": 3.539,
+    "built_at_utc": "2026-12-04T06:21:49+00:00",
+    "schema": 6,
+    "valid": true,
+    "version": "v6.1.10"
+  },
+  "deployment_id": "ccee330de63409fb403e189fed760dace0007b9a552ac0109920871da8f8af88",
+  "image_manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+  "match_count": 1,
+  "matches": [
+    {
+      "advisory_id": "CVE-2025-60876",
+      "components": [
+        {
+          "fix_versions": [],
+          "name": "busybox",
+          "purl": "pkg:apk/alpine/busybox@1.37.0-r32?arch=x86_64&distro=alpine-3.24.4",
+          "type": "apk",
+          "version": "1.37.0-r32"
+        },
+        {
+          "fix_versions": [],
+          "name": "busybox-binsh",
+          "purl": "pkg:apk/alpine/busybox-binsh@1.37.0-r32?arch=x86_64&distro=alpine-3.24.4&upstream=busybox",
+          "type": "apk",
+          "version": "1.37.0-r32"
+        },
+        {
+          "fix_versions": [],
+          "name": "ssl_client",
+          "purl": "pkg:apk/alpine/ssl_client@1.37.0-r32?arch=x86_64&distro=alpine-3.24.4&upstream=busybox",
+          "type": "apk",
+          "version": "1.37.0-r32"
+        }
+      ],
+      "severity": "Medium"
+    }
+  ],
+  "reasons": [],
+  "release_digest": "18ce41dd382bd3f22bcae3407bb898eb32abf8faf0653f8edc229b4671fc14fb",
+  "repository_id": "local:capstone-secure-ci-demo-20261204-06",
+  "result": "passed",
+  "sbom_sha256": "bb96a6dce6ee4ff067bd707d4d3d7f43edecdd523e32821bb87f167d26c9d06e",
+  "scan_id": "f80df7ad9f384959a7f7abb2573d3301",
+  "scan_time_utc": "2026-12-04T09:54:07.738349+00:00",
+  "scanner": {
+    "expected_version": "0.121.3",
+    "name": "Grype",
+    "version": "0.121.3"
+  },
+  "schema_version": "capstone-sbom-scan/v1",
+  "source": "grype",
+  "source_revision": "cda5defb4b6bc6efe2da92c156fff2b526c788de"
+}

@@ -1,0 +1,8 @@
+case_sent=plain
+case_sent=apostrophe
+case_sent=unicode
+case_sent=technical
+case_sent=empty
+case_sent=missing
+case_sent=at_target_limit
+case_sent=over_target_limit

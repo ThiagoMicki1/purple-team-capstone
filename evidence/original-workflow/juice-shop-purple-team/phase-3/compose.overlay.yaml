@@ -1,0 +1,73 @@
+services:
+  shop:
+    image: juice-shop-purple-team:phase2-9df9ee38
+  purple-proxy:
+    depends_on:
+      purple-ids:
+        condition: service_healthy
+    volumes:
+      - type: bind
+        source: "C:/Users/Thiago Micki/School/Capstone/evidence/original-workflow/juice-shop-purple-team/phase-3/nginx.conf"
+        target: /etc/nginx/conf.d/default.conf
+        read_only: true
+  purple-ids:
+    image: juice-shop-purple-ids:phase3
+    platform: linux/amd64
+    entrypoint: ["python", "-B", "/protection/ids.py"]
+    command: ["serve-gate-lab"]
+    environment:
+      PYTHONPATH: /runtime
+      PURPLE_GATE_STATE: /gate-state
+      PURPLE_GATE_PHASE2: /phase3/phase2
+      PURPLE_GATE_RELEASE: /phase3/release.json
+    dns: [127.0.0.1]
+    volumes:
+      - type: bind
+        source: "C:/Users/Thiago Micki/School/Capstone/lab/protection/ids.py"
+        target: /protection/ids.py
+        read_only: true
+      - type: bind
+        source: "C:/Users/Thiago Micki/School/Capstone/lab/protection/runtime.py"
+        target: /protection/runtime.py
+        read_only: true
+      - type: bind
+        source: "C:/Users/Thiago Micki/School/Capstone/evidence/original-workflow/juice-shop-purple-team/phase-3/gate.py"
+        target: /protection/gate.py
+        read_only: true
+      - type: bind
+        source: "C:/Users/Thiago Micki/School/Capstone/scripts/offline_detector.py"
+        target: /runtime/offline_detector.py
+        read_only: true
+      - type: bind
+        source: "C:/Users/Thiago Micki/School/Capstone/evidence/phase-3/default/shared"
+        target: /bundle
+        read_only: true
+      - type: bind
+        source: "C:/Users/Thiago Micki/School/Capstone/evidence/phase-3/frozen.json"
+        target: /frozen.json
+        read_only: true
+      - type: bind
+        source: "C:/Users/Thiago Micki/School/Capstone/evidence/original-workflow/juice-shop-purple-team/phase-3"
+        target: /phase3
+        read_only: true
+      - gate-state:/gate-state
+      - ids-state:/state
+    networks: [edge]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:9000/ready', timeout=1).close()"]
+      interval: 2s
+      timeout: 2s
+      retries: 10
+  purple-probe:
+    profiles: [probe]
+    entrypoint: ["python", "-B", "/phase3/probe.py"]
+    command: ["root"]
+    volumes:
+      - type: bind
+        source: "C:/Users/Thiago Micki/School/Capstone/evidence/original-workflow/juice-shop-purple-team/phase-3"
+        target: /phase3
+        read_only: true
+    networks: [edge]
+volumes:
+  gate-state:
+  ids-state:

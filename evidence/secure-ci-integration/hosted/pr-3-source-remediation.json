@@ -1,0 +1,22 @@
+{
+  "schema_version": "secure-ci-hosted-source-pr/v1",
+  "repository": "ThiagoMicki1/capstone-secure-ci-integration-20261204",
+  "base_revision": "a20d961d03ff0d7e44d688a8aadaa7b9bd564853",
+  "branch": "codex/express-fixture-remediation",
+  "head_revision": "165bf33ca9f391f522e432b873a1d130f1ba4de8",
+  "pull_request": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/pull/3",
+  "files": [
+    "Dockerfile",
+    "package-lock.json",
+    "package.json"
+  ],
+  "diff": "hosted/pr-3-source-remediation.diff",
+  "diff_sha256": "b549401e1da28ba9f474393088a79ec06b748c783c91aeba8ec764013c648a8c",
+  "file_sha256": {
+    "package.json": "ce05f01206862f986487457b9bfd80b08b97813f4893dc921b9f800e0743ba18",
+    "package-lock.json": "9663d07b5b52ffbc0f3e5482de88fc86e834639355fe7b63a45e02fdd239bcc6",
+    "Dockerfile": "45310377dbe50b35da01cfa59e574877f279e84887e59cd2d341714dcbc442fe"
+  },
+  "local_routes_unchanged": true,
+  "status": "open_for_approved_merge_sequence"
+}

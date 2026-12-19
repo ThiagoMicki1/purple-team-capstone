@@ -1,0 +1,14 @@
+{
+  "compose_sha256": "963989c61931ccd037dfa8abb4d0e2f95ce288267925d0732d4b6cfa51dd57d2",
+  "defensive_test": "passed",
+  "expected_image_manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+  "health_check": "passed",
+  "image_manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+  "project": "secure-staging",
+  "release_digest": "18ce41dd382bd3f22bcae3407bb898eb32abf8faf0653f8edc229b4671fc14fb",
+  "repository_id": "local:capstone-secure-ci-demo-20261204-06",
+  "running_image_manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+  "schema_version": "secure-ci-staging/v1",
+  "source_revision": "cda5defb4b6bc6efe2da92c156fff2b526c788de",
+  "state": "running"
+}

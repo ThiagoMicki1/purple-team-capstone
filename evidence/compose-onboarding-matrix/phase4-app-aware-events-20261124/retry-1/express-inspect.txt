@@ -1,0 +1,1 @@
+web: replace production credentials with disposable purple-lab-* values

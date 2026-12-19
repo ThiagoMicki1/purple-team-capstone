@@ -1,0 +1,14 @@
+git : warning: in the working copy of 'Dockerfile', LF will be replaced by CRLF the next time Git touches it
+At C:\Users\Thiago Micki\School\Capstone\evidence\compose-onboarding-matrix\phase2-discovery-verified-20261125\run_phas
+e2_discovery_verified.ps1:64 char:108
++ ... puts are committed to the temporary checkout' { git add --all } | Out ...
++                                                     ~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (warning: in the... Git touches it:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+warning: in the working copy of 'Dockerfile.phase2', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'compose.yaml', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'discovery-routes.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'health.test.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'input-profiles.json', LF will be replaced by CRLF the next time Git touches it

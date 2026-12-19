@@ -1,0 +1,23 @@
+# Reuse compatible existing workflow: .github/workflows/security-ci.yml
+--- a/ci/secure_release.py
++++ b/ci/secure_release.py
+@@ -452,7 +452,7 @@
+     ps = command(["docker", "compose", "-p", project, "-f", str(compose_file), "ps", "-q"], timeout=60)
+     if ps.returncode or ps.stdout.strip():
+         raise RuntimeError("isolated staging project is already in use")
+-    up = command(["docker", "compose", "-p", project, "-f", str(compose_file), "up", "-d", "--wait"], timeout=300)
++    up = command(["docker", "compose", "-p", project, "-f", str(compose_file), "up", "-d", "--wait", "app"], timeout=300)
+     if up.returncode:
+         command(["docker", "compose", "-p", project, "-f", str(compose_file), "down", "--volumes", "--remove-orphans"], timeout=120)
+         raise RuntimeError("isolated staging service did not become healthy; Compose project was rolled back")
+--- a/ci/security-policy.json
++++ b/ci/security-policy.json
+@@ -64,7 +64,7 @@
+       }
+     }
+   },
+-  "repository_id": "local:secure-ci-approved-express-2cv2_o04",
++  "repository_id": "C:\\Users\\THIAGO~1\\AppData\\Local\\Temp\\secure-ci-approved-express-candidate3-76602b3b3dcd400ca179b19b135cba5c",
+   "schema_version": "secure-ci-policy/v1",
+   "semgrep_config": "ci/semgrep.yml",
+   "test_file": "health.test.mjs",

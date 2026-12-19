@@ -1,0 +1,3237 @@
+{
+  "development_selected_router": {
+    "juice_shop_query": "B",
+    "vampi_username_path": "B",
+    "wordpress_json_title": "A"
+  },
+  "latency_local_single_thread": {
+    "juice_shop_query": {
+      "A": {
+        "p50_ms": 1.5444499999999999,
+        "p95_ms": 2.3241899999999998,
+        "sample_rows": 500
+      },
+      "B": {
+        "p50_ms": 1.21155,
+        "p95_ms": 2.4215899999999992,
+        "sample_rows": 500
+      }
+    },
+    "vampi_username_path": {
+      "A": {
+        "p50_ms": 1.3832,
+        "p95_ms": 2.09117,
+        "sample_rows": 500
+      },
+      "B": {
+        "p50_ms": 1.1433,
+        "p95_ms": 2.199939999999998,
+        "sample_rows": 500
+      }
+    },
+    "wordpress_json_title": {
+      "A": {
+        "p50_ms": 1.6469,
+        "p95_ms": 2.305929999999999,
+        "sample_rows": 500
+      },
+      "B": {
+        "p50_ms": 1.1086,
+        "p95_ms": 2.1708049999999997,
+        "sample_rows": 500
+      }
+    }
+  },
+  "prior_failed_final_values_reused": false,
+  "profiles": {
+    "juice_shop_query": {
+      "A": {
+        "calibration": {
+          "all_values_nonempty": true,
+          "by_pattern_family": {
+            "apostrophe": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "benign": {
+              "fn": 0,
+              "fp": 2497,
+              "fpr": 0.6719590958019376,
+              "no_score": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tn": 1219,
+              "tp": 0
+            },
+            "boolean": {
+              "fn": 14,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9851222104144527,
+              "tn": 0,
+              "tp": 927
+            },
+            "comment": {
+              "fn": 14,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9832935560859188,
+              "tn": 0,
+              "tp": 824
+            },
+            "error": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tn": 0,
+              "tp": 245
+            },
+            "long": {
+              "fn": 0,
+              "fp": 20,
+              "fpr": 1.0,
+              "no_score": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tn": 0,
+              "tp": 0
+            },
+            "other": {
+              "fn": 299,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.6527293844367015,
+              "tn": 0,
+              "tp": 562
+            },
+            "product_search": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "stacked": {
+              "fn": 195,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.5903361344537815,
+              "tn": 0,
+              "tp": 281
+            },
+            "technical": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "time": {
+              "fn": 6,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9891891891891892,
+              "tn": 0,
+              "tp": 549
+            },
+            "unicode": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "union": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tn": 0,
+              "tp": 727
+            }
+          },
+          "by_source": {
+            "mendeley_normal_malicious_sqli_v1": {
+              "fn": 528,
+              "fp": 2497,
+              "fpr": 0.6719590958019376,
+              "no_score": 0,
+              "precision": 0.6223532970356926,
+              "recall": 0.8862804221408572,
+              "tn": 1219,
+              "tp": 4115
+            },
+            "synthetic_juice_shop_controls_v1": {
+              "fn": 0,
+              "fp": 20,
+              "fpr": 0.2,
+              "no_score": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tn": 80,
+              "tp": 0
+            }
+          },
+          "no_score": 0,
+          "overall": {
+            "fn": 528,
+            "fp": 2517,
+            "fpr": 0.6595911949685535,
+            "no_score": 0,
+            "precision": 0.6204764776839565,
+            "recall": 0.8862804221408572,
+            "tn": 1299,
+            "tp": 4115
+          }
+        },
+        "development": {
+          "all_values_nonempty": true,
+          "by_pattern_family": {
+            "apostrophe": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "benign": {
+              "fn": 0,
+              "fp": 9763,
+              "fpr": 0.6280880082346886,
+              "no_score": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tn": 5781,
+              "tp": 0
+            },
+            "boolean": {
+              "fn": 41,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9880466472303207,
+              "tn": 0,
+              "tp": 3389
+            },
+            "comment": {
+              "fn": 65,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9818638392857143,
+              "tn": 0,
+              "tp": 3519
+            },
+            "error": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tn": 0,
+              "tp": 976
+            },
+            "long": {
+              "fn": 0,
+              "fp": 40,
+              "fpr": 1.0,
+              "no_score": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tn": 0,
+              "tp": 0
+            },
+            "other": {
+              "fn": 1191,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.6535776614310645,
+              "tn": 0,
+              "tp": 2247
+            },
+            "product_search": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "stacked": {
+              "fn": 769,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.6145363408521304,
+              "tn": 0,
+              "tp": 1226
+            },
+            "technical": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "time": {
+              "fn": 12,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9948739854762921,
+              "tn": 0,
+              "tp": 2329
+            },
+            "unicode": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "union": {
+              "fn": 3,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9989350372736954,
+              "tn": 0,
+              "tp": 2814
+            }
+          },
+          "by_source": {
+            "mendeley_normal_malicious_sqli_v1": {
+              "fn": 2081,
+              "fp": 9763,
+              "fpr": 0.6280880082346886,
+              "no_score": 0,
+              "precision": 0.6282602901420249,
+              "recall": 0.8880038749259996,
+              "tn": 5781,
+              "tp": 16500
+            },
+            "synthetic_juice_shop_controls_v1": {
+              "fn": 0,
+              "fp": 40,
+              "fpr": 0.2,
+              "no_score": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tn": 160,
+              "tp": 0
+            }
+          },
+          "no_score": 0,
+          "overall": {
+            "fn": 2081,
+            "fp": 9803,
+            "fpr": 0.6226498983739838,
+            "no_score": 0,
+            "precision": 0.6273048701669011,
+            "recall": 0.8880038749259996,
+            "tn": 5941,
+            "tp": 16500
+          }
+        }
+      },
+      "B": {
+        "calibration": {
+          "all_values_nonempty": true,
+          "by_pattern_family": {
+            "apostrophe": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "benign": {
+              "fn": 0,
+              "fp": 2479,
+              "fpr": 0.6671151776103337,
+              "no_score": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tn": 1237,
+              "tp": 0
+            },
+            "boolean": {
+              "fn": 24,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9744952178533475,
+              "tn": 0,
+              "tp": 917
+            },
+            "comment": {
+              "fn": 42,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9498806682577565,
+              "tn": 0,
+              "tp": 796
+            },
+            "error": {
+              "fn": 2,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9918367346938776,
+              "tn": 0,
+              "tp": 243
+            },
+            "long": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "other": {
+              "fn": 454,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.4727061556329849,
+              "tn": 0,
+              "tp": 407
+            },
+            "product_search": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "stacked": {
+              "fn": 4,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9915966386554622,
+              "tn": 0,
+              "tp": 472
+            },
+            "technical": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "time": {
+              "fn": 1,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9981981981981982,
+              "tn": 0,
+              "tp": 554
+            },
+            "unicode": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "union": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tn": 0,
+              "tp": 727
+            }
+          },
+          "by_source": {
+            "mendeley_normal_malicious_sqli_v1": {
+              "fn": 527,
+              "fp": 2479,
+              "fpr": 0.6671151776103337,
+              "no_score": 0,
+              "precision": 0.6241091736163761,
+              "recall": 0.8864958001292268,
+              "tn": 1237,
+              "tp": 4116
+            },
+            "synthetic_juice_shop_controls_v1": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 100,
+              "tp": 0
+            }
+          },
+          "no_score": 0,
+          "overall": {
+            "fn": 527,
+            "fp": 2479,
+            "fpr": 0.6496331236897275,
+            "no_score": 0,
+            "precision": 0.6241091736163761,
+            "recall": 0.8864958001292268,
+            "tn": 1337,
+            "tp": 4116
+          }
+        },
+        "development": {
+          "all_values_nonempty": true,
+          "by_pattern_family": {
+            "apostrophe": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "benign": {
+              "fn": 0,
+              "fp": 9752,
+              "fpr": 0.6273803396809058,
+              "no_score": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tn": 5792,
+              "tp": 0
+            },
+            "boolean": {
+              "fn": 81,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9763848396501458,
+              "tn": 0,
+              "tp": 3349
+            },
+            "comment": {
+              "fn": 169,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9528459821428571,
+              "tn": 0,
+              "tp": 3415
+            },
+            "error": {
+              "fn": 4,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9959016393442623,
+              "tn": 0,
+              "tp": 972
+            },
+            "long": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "other": {
+              "fn": 1782,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.4816753926701571,
+              "tn": 0,
+              "tp": 1656
+            },
+            "product_search": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "stacked": {
+              "fn": 18,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9909774436090225,
+              "tn": 0,
+              "tp": 1977
+            },
+            "technical": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "time": {
+              "fn": 8,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9965826569841948,
+              "tn": 0,
+              "tp": 2333
+            },
+            "unicode": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "union": {
+              "fn": 3,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9989350372736954,
+              "tn": 0,
+              "tp": 2814
+            }
+          },
+          "by_source": {
+            "mendeley_normal_malicious_sqli_v1": {
+              "fn": 2065,
+              "fp": 9752,
+              "fpr": 0.6273803396809058,
+              "no_score": 0,
+              "precision": 0.6287498096543322,
+              "recall": 0.8888649695925945,
+              "tn": 5792,
+              "tp": 16516
+            },
+            "synthetic_juice_shop_controls_v1": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 200,
+              "tp": 0
+            }
+          },
+          "no_score": 0,
+          "overall": {
+            "fn": 2065,
+            "fp": 9752,
+            "fpr": 0.619410569105691,
+            "no_score": 0,
+            "precision": 0.6287498096543322,
+            "recall": 0.8888649695925945,
+            "tn": 5992,
+            "tp": 16516
+          }
+        }
+      },
+      "overlap": {
+        "calibration": {
+          "benign": {
+            "A_only": 81,
+            "B_only": 43,
+            "both": 2436,
+            "neither": 1256
+          },
+          "positive": {
+            "A_only": 232,
+            "B_only": 233,
+            "both": 3883,
+            "neither": 295
+          }
+        },
+        "development": {
+          "benign": {
+            "A_only": 267,
+            "B_only": 216,
+            "both": 9536,
+            "neither": 5725
+          },
+          "positive": {
+            "A_only": 883,
+            "B_only": 899,
+            "both": 15617,
+            "neither": 1182
+          }
+        }
+      },
+      "router": {
+        "calibration": {
+          "by_pattern_family": {
+            "apostrophe": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "benign": {
+              "fn": 0,
+              "fp": 2479,
+              "fpr": 0.6671151776103337,
+              "no_score": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tn": 1237,
+              "tp": 0
+            },
+            "boolean": {
+              "fn": 24,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9744952178533475,
+              "tn": 0,
+              "tp": 917
+            },
+            "comment": {
+              "fn": 42,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9498806682577565,
+              "tn": 0,
+              "tp": 796
+            },
+            "error": {
+              "fn": 2,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9918367346938776,
+              "tn": 0,
+              "tp": 243
+            },
+            "long": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "other": {
+              "fn": 454,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.4727061556329849,
+              "tn": 0,
+              "tp": 407
+            },
+            "product_search": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "stacked": {
+              "fn": 4,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9915966386554622,
+              "tn": 0,
+              "tp": 472
+            },
+            "technical": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "time": {
+              "fn": 1,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9981981981981982,
+              "tn": 0,
+              "tp": 554
+            },
+            "unicode": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "union": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tn": 0,
+              "tp": 727
+            }
+          },
+          "by_source": {
+            "mendeley_normal_malicious_sqli_v1": {
+              "fn": 527,
+              "fp": 2479,
+              "fpr": 0.6671151776103337,
+              "no_score": 0,
+              "precision": 0.6241091736163761,
+              "recall": 0.8864958001292268,
+              "tn": 1237,
+              "tp": 4116
+            },
+            "synthetic_juice_shop_controls_v1": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 100,
+              "tp": 0
+            }
+          },
+          "metrics": {
+            "fn": 527,
+            "fp": 2479,
+            "fpr": 0.6496331236897275,
+            "no_score": 0,
+            "precision": 0.6241091736163761,
+            "recall": 0.8864958001292268,
+            "tn": 1337,
+            "tp": 4116
+          },
+          "no_score": 0,
+          "selected_model": "B"
+        },
+        "development": {
+          "by_pattern_family": {
+            "apostrophe": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "benign": {
+              "fn": 0,
+              "fp": 9752,
+              "fpr": 0.6273803396809058,
+              "no_score": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tn": 5792,
+              "tp": 0
+            },
+            "boolean": {
+              "fn": 81,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9763848396501458,
+              "tn": 0,
+              "tp": 3349
+            },
+            "comment": {
+              "fn": 169,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9528459821428571,
+              "tn": 0,
+              "tp": 3415
+            },
+            "error": {
+              "fn": 4,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9959016393442623,
+              "tn": 0,
+              "tp": 972
+            },
+            "long": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "other": {
+              "fn": 1782,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.4816753926701571,
+              "tn": 0,
+              "tp": 1656
+            },
+            "product_search": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "stacked": {
+              "fn": 18,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9909774436090225,
+              "tn": 0,
+              "tp": 1977
+            },
+            "technical": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "time": {
+              "fn": 8,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9965826569841948,
+              "tn": 0,
+              "tp": 2333
+            },
+            "unicode": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "union": {
+              "fn": 3,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9989350372736954,
+              "tn": 0,
+              "tp": 2814
+            }
+          },
+          "by_source": {
+            "mendeley_normal_malicious_sqli_v1": {
+              "fn": 2065,
+              "fp": 9752,
+              "fpr": 0.6273803396809058,
+              "no_score": 0,
+              "precision": 0.6287498096543322,
+              "recall": 0.8888649695925945,
+              "tn": 5792,
+              "tp": 16516
+            },
+            "synthetic_juice_shop_controls_v1": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 200,
+              "tp": 0
+            }
+          },
+          "metrics": {
+            "fn": 2065,
+            "fp": 9752,
+            "fpr": 0.619410569105691,
+            "no_score": 0,
+            "precision": 0.6287498096543322,
+            "recall": 0.8888649695925945,
+            "tn": 5992,
+            "tp": 16516
+          },
+          "no_score": 0,
+          "selected_model": "B"
+        }
+      },
+      "router_selection_basis": {
+        "development_fpr": 0.619410569105691,
+        "development_recall": 0.8888649695925945,
+        "selected_latency_p95_ms": 2.4215899999999992,
+        "selection_key": "minimize development FPR, maximize development recall, minimize p95, A before B"
+      }
+    },
+    "vampi_username_path": {
+      "A": {
+        "calibration": {
+          "all_values_nonempty": true,
+          "by_pattern_family": {
+            "apostrophe": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "benign": {
+              "fn": 0,
+              "fp": 2494,
+              "fpr": 0.6711517761033369,
+              "no_score": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tn": 1222,
+              "tp": 0
+            },
+            "boolean": {
+              "fn": 13,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9861849096705633,
+              "tn": 0,
+              "tp": 928
+            },
+            "comment": {
+              "fn": 14,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9832935560859188,
+              "tn": 0,
+              "tp": 824
+            },
+            "error": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tn": 0,
+              "tp": 245
+            },
+            "long": {
+              "fn": 0,
+              "fp": 20,
+              "fpr": 1.0,
+              "no_score": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tn": 0,
+              "tp": 0
+            },
+            "other": {
+              "fn": 295,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.6573751451800233,
+              "tn": 0,
+              "tp": 566
+            },
+            "product_search": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "stacked": {
+              "fn": 147,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.6911764705882353,
+              "tn": 0,
+              "tp": 329
+            },
+            "technical": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "time": {
+              "fn": 5,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.990990990990991,
+              "tn": 0,
+              "tp": 550
+            },
+            "unicode": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "union": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tn": 0,
+              "tp": 727
+            }
+          },
+          "by_source": {
+            "mendeley_normal_malicious_sqli_v1": {
+              "fn": 474,
+              "fp": 2494,
+              "fpr": 0.6711517761033369,
+              "no_score": 0,
+              "precision": 0.6256941317724749,
+              "recall": 0.897910833512815,
+              "tn": 1222,
+              "tp": 4169
+            },
+            "synthetic_juice_shop_controls_v1": {
+              "fn": 0,
+              "fp": 20,
+              "fpr": 0.2,
+              "no_score": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tn": 80,
+              "tp": 0
+            }
+          },
+          "no_score": 0,
+          "overall": {
+            "fn": 474,
+            "fp": 2514,
+            "fpr": 0.6588050314465409,
+            "no_score": 0,
+            "precision": 0.623821636989376,
+            "recall": 0.897910833512815,
+            "tn": 1302,
+            "tp": 4169
+          }
+        },
+        "development": {
+          "all_values_nonempty": true,
+          "by_pattern_family": {
+            "apostrophe": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "benign": {
+              "fn": 0,
+              "fp": 9775,
+              "fpr": 0.6288600102933608,
+              "no_score": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tn": 5769,
+              "tp": 0
+            },
+            "boolean": {
+              "fn": 37,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9892128279883382,
+              "tn": 0,
+              "tp": 3393
+            },
+            "comment": {
+              "fn": 56,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.984375,
+              "tn": 0,
+              "tp": 3528
+            },
+            "error": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tn": 0,
+              "tp": 976
+            },
+            "long": {
+              "fn": 0,
+              "fp": 40,
+              "fpr": 1.0,
+              "no_score": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tn": 0,
+              "tp": 0
+            },
+            "other": {
+              "fn": 1165,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.6611401977894125,
+              "tn": 0,
+              "tp": 2273
+            },
+            "product_search": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "stacked": {
+              "fn": 578,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.7102756892230576,
+              "tn": 0,
+              "tp": 1417
+            },
+            "technical": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "time": {
+              "fn": 10,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9957283212302435,
+              "tn": 0,
+              "tp": 2331
+            },
+            "unicode": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "union": {
+              "fn": 3,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9989350372736954,
+              "tn": 0,
+              "tp": 2814
+            }
+          },
+          "by_source": {
+            "mendeley_normal_malicious_sqli_v1": {
+              "fn": 1849,
+              "fp": 9775,
+              "fpr": 0.6288600102933608,
+              "no_score": 0,
+              "precision": 0.6312294865507224,
+              "recall": 0.9004897475916258,
+              "tn": 5769,
+              "tp": 16732
+            },
+            "synthetic_juice_shop_controls_v1": {
+              "fn": 0,
+              "fp": 40,
+              "fpr": 0.2,
+              "no_score": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tn": 160,
+              "tp": 0
+            }
+          },
+          "no_score": 0,
+          "overall": {
+            "fn": 1849,
+            "fp": 9815,
+            "fpr": 0.623412093495935,
+            "no_score": 0,
+            "precision": 0.6302783742042415,
+            "recall": 0.9004897475916258,
+            "tn": 5929,
+            "tp": 16732
+          }
+        }
+      },
+      "B": {
+        "calibration": {
+          "all_values_nonempty": true,
+          "by_pattern_family": {
+            "apostrophe": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "benign": {
+              "fn": 0,
+              "fp": 2479,
+              "fpr": 0.6671151776103337,
+              "no_score": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tn": 1237,
+              "tp": 0
+            },
+            "boolean": {
+              "fn": 24,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9744952178533475,
+              "tn": 0,
+              "tp": 917
+            },
+            "comment": {
+              "fn": 42,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9498806682577565,
+              "tn": 0,
+              "tp": 796
+            },
+            "error": {
+              "fn": 2,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9918367346938776,
+              "tn": 0,
+              "tp": 243
+            },
+            "long": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "other": {
+              "fn": 454,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.4727061556329849,
+              "tn": 0,
+              "tp": 407
+            },
+            "product_search": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "stacked": {
+              "fn": 4,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9915966386554622,
+              "tn": 0,
+              "tp": 472
+            },
+            "technical": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "time": {
+              "fn": 1,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9981981981981982,
+              "tn": 0,
+              "tp": 554
+            },
+            "unicode": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "union": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tn": 0,
+              "tp": 727
+            }
+          },
+          "by_source": {
+            "mendeley_normal_malicious_sqli_v1": {
+              "fn": 527,
+              "fp": 2479,
+              "fpr": 0.6671151776103337,
+              "no_score": 0,
+              "precision": 0.6241091736163761,
+              "recall": 0.8864958001292268,
+              "tn": 1237,
+              "tp": 4116
+            },
+            "synthetic_juice_shop_controls_v1": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 100,
+              "tp": 0
+            }
+          },
+          "no_score": 0,
+          "overall": {
+            "fn": 527,
+            "fp": 2479,
+            "fpr": 0.6496331236897275,
+            "no_score": 0,
+            "precision": 0.6241091736163761,
+            "recall": 0.8864958001292268,
+            "tn": 1337,
+            "tp": 4116
+          }
+        },
+        "development": {
+          "all_values_nonempty": true,
+          "by_pattern_family": {
+            "apostrophe": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "benign": {
+              "fn": 0,
+              "fp": 9752,
+              "fpr": 0.6273803396809058,
+              "no_score": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tn": 5792,
+              "tp": 0
+            },
+            "boolean": {
+              "fn": 81,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9763848396501458,
+              "tn": 0,
+              "tp": 3349
+            },
+            "comment": {
+              "fn": 169,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9528459821428571,
+              "tn": 0,
+              "tp": 3415
+            },
+            "error": {
+              "fn": 4,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9959016393442623,
+              "tn": 0,
+              "tp": 972
+            },
+            "long": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "other": {
+              "fn": 1782,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.4816753926701571,
+              "tn": 0,
+              "tp": 1656
+            },
+            "product_search": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "stacked": {
+              "fn": 18,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9909774436090225,
+              "tn": 0,
+              "tp": 1977
+            },
+            "technical": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "time": {
+              "fn": 8,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9965826569841948,
+              "tn": 0,
+              "tp": 2333
+            },
+            "unicode": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "union": {
+              "fn": 3,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9989350372736954,
+              "tn": 0,
+              "tp": 2814
+            }
+          },
+          "by_source": {
+            "mendeley_normal_malicious_sqli_v1": {
+              "fn": 2065,
+              "fp": 9752,
+              "fpr": 0.6273803396809058,
+              "no_score": 0,
+              "precision": 0.6287498096543322,
+              "recall": 0.8888649695925945,
+              "tn": 5792,
+              "tp": 16516
+            },
+            "synthetic_juice_shop_controls_v1": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 200,
+              "tp": 0
+            }
+          },
+          "no_score": 0,
+          "overall": {
+            "fn": 2065,
+            "fp": 9752,
+            "fpr": 0.619410569105691,
+            "no_score": 0,
+            "precision": 0.6287498096543322,
+            "recall": 0.8888649695925945,
+            "tn": 5992,
+            "tp": 16516
+          }
+        }
+      },
+      "overlap": {
+        "calibration": {
+          "benign": {
+            "A_only": 86,
+            "B_only": 51,
+            "both": 2428,
+            "neither": 1251
+          },
+          "positive": {
+            "A_only": 237,
+            "B_only": 184,
+            "both": 3932,
+            "neither": 290
+          }
+        },
+        "development": {
+          "benign": {
+            "A_only": 304,
+            "B_only": 241,
+            "both": 9511,
+            "neither": 5688
+          },
+          "positive": {
+            "A_only": 909,
+            "B_only": 693,
+            "both": 15823,
+            "neither": 1156
+          }
+        }
+      },
+      "router": {
+        "calibration": {
+          "by_pattern_family": {
+            "apostrophe": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "benign": {
+              "fn": 0,
+              "fp": 2479,
+              "fpr": 0.6671151776103337,
+              "no_score": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tn": 1237,
+              "tp": 0
+            },
+            "boolean": {
+              "fn": 24,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9744952178533475,
+              "tn": 0,
+              "tp": 917
+            },
+            "comment": {
+              "fn": 42,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9498806682577565,
+              "tn": 0,
+              "tp": 796
+            },
+            "error": {
+              "fn": 2,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9918367346938776,
+              "tn": 0,
+              "tp": 243
+            },
+            "long": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "other": {
+              "fn": 454,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.4727061556329849,
+              "tn": 0,
+              "tp": 407
+            },
+            "product_search": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "stacked": {
+              "fn": 4,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9915966386554622,
+              "tn": 0,
+              "tp": 472
+            },
+            "technical": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "time": {
+              "fn": 1,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9981981981981982,
+              "tn": 0,
+              "tp": 554
+            },
+            "unicode": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "union": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tn": 0,
+              "tp": 727
+            }
+          },
+          "by_source": {
+            "mendeley_normal_malicious_sqli_v1": {
+              "fn": 527,
+              "fp": 2479,
+              "fpr": 0.6671151776103337,
+              "no_score": 0,
+              "precision": 0.6241091736163761,
+              "recall": 0.8864958001292268,
+              "tn": 1237,
+              "tp": 4116
+            },
+            "synthetic_juice_shop_controls_v1": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 100,
+              "tp": 0
+            }
+          },
+          "metrics": {
+            "fn": 527,
+            "fp": 2479,
+            "fpr": 0.6496331236897275,
+            "no_score": 0,
+            "precision": 0.6241091736163761,
+            "recall": 0.8864958001292268,
+            "tn": 1337,
+            "tp": 4116
+          },
+          "no_score": 0,
+          "selected_model": "B"
+        },
+        "development": {
+          "by_pattern_family": {
+            "apostrophe": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "benign": {
+              "fn": 0,
+              "fp": 9752,
+              "fpr": 0.6273803396809058,
+              "no_score": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tn": 5792,
+              "tp": 0
+            },
+            "boolean": {
+              "fn": 81,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9763848396501458,
+              "tn": 0,
+              "tp": 3349
+            },
+            "comment": {
+              "fn": 169,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9528459821428571,
+              "tn": 0,
+              "tp": 3415
+            },
+            "error": {
+              "fn": 4,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9959016393442623,
+              "tn": 0,
+              "tp": 972
+            },
+            "long": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "other": {
+              "fn": 1782,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.4816753926701571,
+              "tn": 0,
+              "tp": 1656
+            },
+            "product_search": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "stacked": {
+              "fn": 18,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9909774436090225,
+              "tn": 0,
+              "tp": 1977
+            },
+            "technical": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "time": {
+              "fn": 8,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9965826569841948,
+              "tn": 0,
+              "tp": 2333
+            },
+            "unicode": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "union": {
+              "fn": 3,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9989350372736954,
+              "tn": 0,
+              "tp": 2814
+            }
+          },
+          "by_source": {
+            "mendeley_normal_malicious_sqli_v1": {
+              "fn": 2065,
+              "fp": 9752,
+              "fpr": 0.6273803396809058,
+              "no_score": 0,
+              "precision": 0.6287498096543322,
+              "recall": 0.8888649695925945,
+              "tn": 5792,
+              "tp": 16516
+            },
+            "synthetic_juice_shop_controls_v1": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 200,
+              "tp": 0
+            }
+          },
+          "metrics": {
+            "fn": 2065,
+            "fp": 9752,
+            "fpr": 0.619410569105691,
+            "no_score": 0,
+            "precision": 0.6287498096543322,
+            "recall": 0.8888649695925945,
+            "tn": 5992,
+            "tp": 16516
+          },
+          "no_score": 0,
+          "selected_model": "B"
+        }
+      },
+      "router_selection_basis": {
+        "development_fpr": 0.619410569105691,
+        "development_recall": 0.8888649695925945,
+        "selected_latency_p95_ms": 2.199939999999998,
+        "selection_key": "minimize development FPR, maximize development recall, minimize p95, A before B"
+      }
+    },
+    "wordpress_json_title": {
+      "A": {
+        "calibration": {
+          "all_values_nonempty": true,
+          "by_pattern_family": {
+            "apostrophe": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "benign": {
+              "fn": 0,
+              "fp": 1288,
+              "fpr": 0.34660925726587727,
+              "no_score": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tn": 2428,
+              "tp": 0
+            },
+            "boolean": {
+              "fn": 466,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.5047821466524973,
+              "tn": 0,
+              "tp": 475
+            },
+            "comment": {
+              "fn": 406,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.5155131264916468,
+              "tn": 0,
+              "tp": 432
+            },
+            "error": {
+              "fn": 118,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.5183673469387755,
+              "tn": 0,
+              "tp": 127
+            },
+            "long": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "other": {
+              "fn": 549,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.3623693379790941,
+              "tn": 0,
+              "tp": 312
+            },
+            "product_search": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "stacked": {
+              "fn": 356,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.25210084033613445,
+              "tn": 0,
+              "tp": 120
+            },
+            "technical": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "time": {
+              "fn": 279,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.4972972972972973,
+              "tn": 0,
+              "tp": 276
+            },
+            "unicode": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "union": {
+              "fn": 183,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.7482806052269602,
+              "tn": 0,
+              "tp": 544
+            }
+          },
+          "by_source": {
+            "mendeley_normal_malicious_sqli_v1": {
+              "fn": 2357,
+              "fp": 1288,
+              "fpr": 0.34660925726587727,
+              "no_score": 0,
+              "precision": 0.6396194739787353,
+              "recall": 0.4923540814128796,
+              "tn": 2428,
+              "tp": 2286
+            },
+            "synthetic_juice_shop_controls_v1": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 100,
+              "tp": 0
+            }
+          },
+          "no_score": 0,
+          "overall": {
+            "fn": 2357,
+            "fp": 1288,
+            "fpr": 0.33752620545073375,
+            "no_score": 0,
+            "precision": 0.6396194739787353,
+            "recall": 0.4923540814128796,
+            "tn": 2528,
+            "tp": 2286
+          }
+        },
+        "development": {
+          "all_values_nonempty": true,
+          "by_pattern_family": {
+            "apostrophe": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "benign": {
+              "fn": 0,
+              "fp": 5213,
+              "fpr": 0.33537056098816265,
+              "no_score": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tn": 10331,
+              "tp": 0
+            },
+            "boolean": {
+              "fn": 1596,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.5346938775510204,
+              "tn": 0,
+              "tp": 1834
+            },
+            "comment": {
+              "fn": 1704,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.5245535714285714,
+              "tn": 0,
+              "tp": 1880
+            },
+            "error": {
+              "fn": 405,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.5850409836065574,
+              "tn": 0,
+              "tp": 571
+            },
+            "long": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "other": {
+              "fn": 2153,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.3737638161721931,
+              "tn": 0,
+              "tp": 1285
+            },
+            "product_search": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "stacked": {
+              "fn": 1414,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.2912280701754386,
+              "tn": 0,
+              "tp": 581
+            },
+            "technical": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "time": {
+              "fn": 1136,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.51473729175566,
+              "tn": 0,
+              "tp": 1205
+            },
+            "unicode": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "union": {
+              "fn": 741,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.7369542066027689,
+              "tn": 0,
+              "tp": 2076
+            }
+          },
+          "by_source": {
+            "mendeley_normal_malicious_sqli_v1": {
+              "fn": 9149,
+              "fp": 5213,
+              "fpr": 0.33537056098816265,
+              "no_score": 0,
+              "precision": 0.6440423352680096,
+              "recall": 0.5076153059576988,
+              "tn": 10331,
+              "tp": 9432
+            },
+            "synthetic_juice_shop_controls_v1": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 200,
+              "tp": 0
+            }
+          },
+          "no_score": 0,
+          "overall": {
+            "fn": 9149,
+            "fp": 5213,
+            "fpr": 0.3311102642276423,
+            "no_score": 0,
+            "precision": 0.6440423352680096,
+            "recall": 0.5076153059576988,
+            "tn": 10531,
+            "tp": 9432
+          }
+        }
+      },
+      "B": {
+        "calibration": {
+          "all_values_nonempty": true,
+          "by_pattern_family": {
+            "apostrophe": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "benign": {
+              "fn": 0,
+              "fp": 2479,
+              "fpr": 0.6671151776103337,
+              "no_score": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tn": 1237,
+              "tp": 0
+            },
+            "boolean": {
+              "fn": 24,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9744952178533475,
+              "tn": 0,
+              "tp": 917
+            },
+            "comment": {
+              "fn": 42,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9498806682577565,
+              "tn": 0,
+              "tp": 796
+            },
+            "error": {
+              "fn": 2,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9918367346938776,
+              "tn": 0,
+              "tp": 243
+            },
+            "long": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "other": {
+              "fn": 454,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.4727061556329849,
+              "tn": 0,
+              "tp": 407
+            },
+            "product_search": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "stacked": {
+              "fn": 4,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9915966386554622,
+              "tn": 0,
+              "tp": 472
+            },
+            "technical": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "time": {
+              "fn": 1,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9981981981981982,
+              "tn": 0,
+              "tp": 554
+            },
+            "unicode": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "union": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "tn": 0,
+              "tp": 727
+            }
+          },
+          "by_source": {
+            "mendeley_normal_malicious_sqli_v1": {
+              "fn": 527,
+              "fp": 2479,
+              "fpr": 0.6671151776103337,
+              "no_score": 0,
+              "precision": 0.6241091736163761,
+              "recall": 0.8864958001292268,
+              "tn": 1237,
+              "tp": 4116
+            },
+            "synthetic_juice_shop_controls_v1": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 100,
+              "tp": 0
+            }
+          },
+          "no_score": 0,
+          "overall": {
+            "fn": 527,
+            "fp": 2479,
+            "fpr": 0.6496331236897275,
+            "no_score": 0,
+            "precision": 0.6241091736163761,
+            "recall": 0.8864958001292268,
+            "tn": 1337,
+            "tp": 4116
+          }
+        },
+        "development": {
+          "all_values_nonempty": true,
+          "by_pattern_family": {
+            "apostrophe": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "benign": {
+              "fn": 0,
+              "fp": 9752,
+              "fpr": 0.6273803396809058,
+              "no_score": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tn": 5792,
+              "tp": 0
+            },
+            "boolean": {
+              "fn": 81,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9763848396501458,
+              "tn": 0,
+              "tp": 3349
+            },
+            "comment": {
+              "fn": 169,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9528459821428571,
+              "tn": 0,
+              "tp": 3415
+            },
+            "error": {
+              "fn": 4,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9959016393442623,
+              "tn": 0,
+              "tp": 972
+            },
+            "long": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "other": {
+              "fn": 1782,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.4816753926701571,
+              "tn": 0,
+              "tp": 1656
+            },
+            "product_search": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "stacked": {
+              "fn": 18,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9909774436090225,
+              "tn": 0,
+              "tp": 1977
+            },
+            "technical": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "time": {
+              "fn": 8,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9965826569841948,
+              "tn": 0,
+              "tp": 2333
+            },
+            "unicode": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "union": {
+              "fn": 3,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.9989350372736954,
+              "tn": 0,
+              "tp": 2814
+            }
+          },
+          "by_source": {
+            "mendeley_normal_malicious_sqli_v1": {
+              "fn": 2065,
+              "fp": 9752,
+              "fpr": 0.6273803396809058,
+              "no_score": 0,
+              "precision": 0.6287498096543322,
+              "recall": 0.8888649695925945,
+              "tn": 5792,
+              "tp": 16516
+            },
+            "synthetic_juice_shop_controls_v1": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 200,
+              "tp": 0
+            }
+          },
+          "no_score": 0,
+          "overall": {
+            "fn": 2065,
+            "fp": 9752,
+            "fpr": 0.619410569105691,
+            "no_score": 0,
+            "precision": 0.6287498096543322,
+            "recall": 0.8888649695925945,
+            "tn": 5992,
+            "tp": 16516
+          }
+        }
+      },
+      "overlap": {
+        "calibration": {
+          "benign": {
+            "A_only": 0,
+            "B_only": 1191,
+            "both": 1288,
+            "neither": 1337
+          },
+          "positive": {
+            "A_only": 1,
+            "B_only": 1831,
+            "both": 2285,
+            "neither": 526
+          }
+        },
+        "development": {
+          "benign": {
+            "A_only": 0,
+            "B_only": 4539,
+            "both": 5213,
+            "neither": 5992
+          },
+          "positive": {
+            "A_only": 2,
+            "B_only": 7086,
+            "both": 9430,
+            "neither": 2063
+          }
+        }
+      },
+      "router": {
+        "calibration": {
+          "by_pattern_family": {
+            "apostrophe": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "benign": {
+              "fn": 0,
+              "fp": 1288,
+              "fpr": 0.34660925726587727,
+              "no_score": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tn": 2428,
+              "tp": 0
+            },
+            "boolean": {
+              "fn": 466,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.5047821466524973,
+              "tn": 0,
+              "tp": 475
+            },
+            "comment": {
+              "fn": 406,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.5155131264916468,
+              "tn": 0,
+              "tp": 432
+            },
+            "error": {
+              "fn": 118,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.5183673469387755,
+              "tn": 0,
+              "tp": 127
+            },
+            "long": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "other": {
+              "fn": 549,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.3623693379790941,
+              "tn": 0,
+              "tp": 312
+            },
+            "product_search": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "stacked": {
+              "fn": 356,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.25210084033613445,
+              "tn": 0,
+              "tp": 120
+            },
+            "technical": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "time": {
+              "fn": 279,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.4972972972972973,
+              "tn": 0,
+              "tp": 276
+            },
+            "unicode": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 20,
+              "tp": 0
+            },
+            "union": {
+              "fn": 183,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.7482806052269602,
+              "tn": 0,
+              "tp": 544
+            }
+          },
+          "by_source": {
+            "mendeley_normal_malicious_sqli_v1": {
+              "fn": 2357,
+              "fp": 1288,
+              "fpr": 0.34660925726587727,
+              "no_score": 0,
+              "precision": 0.6396194739787353,
+              "recall": 0.4923540814128796,
+              "tn": 2428,
+              "tp": 2286
+            },
+            "synthetic_juice_shop_controls_v1": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 100,
+              "tp": 0
+            }
+          },
+          "metrics": {
+            "fn": 2357,
+            "fp": 1288,
+            "fpr": 0.33752620545073375,
+            "no_score": 0,
+            "precision": 0.6396194739787353,
+            "recall": 0.4923540814128796,
+            "tn": 2528,
+            "tp": 2286
+          },
+          "no_score": 0,
+          "selected_model": "A"
+        },
+        "development": {
+          "by_pattern_family": {
+            "apostrophe": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "benign": {
+              "fn": 0,
+              "fp": 5213,
+              "fpr": 0.33537056098816265,
+              "no_score": 0,
+              "precision": 0.0,
+              "recall": null,
+              "tn": 10331,
+              "tp": 0
+            },
+            "boolean": {
+              "fn": 1596,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.5346938775510204,
+              "tn": 0,
+              "tp": 1834
+            },
+            "comment": {
+              "fn": 1704,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.5245535714285714,
+              "tn": 0,
+              "tp": 1880
+            },
+            "error": {
+              "fn": 405,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.5850409836065574,
+              "tn": 0,
+              "tp": 571
+            },
+            "long": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "other": {
+              "fn": 2153,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.3737638161721931,
+              "tn": 0,
+              "tp": 1285
+            },
+            "product_search": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "stacked": {
+              "fn": 1414,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.2912280701754386,
+              "tn": 0,
+              "tp": 581
+            },
+            "technical": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "time": {
+              "fn": 1136,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.51473729175566,
+              "tn": 0,
+              "tp": 1205
+            },
+            "unicode": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 40,
+              "tp": 0
+            },
+            "union": {
+              "fn": 741,
+              "fp": 0,
+              "fpr": null,
+              "no_score": 0,
+              "precision": 1.0,
+              "recall": 0.7369542066027689,
+              "tn": 0,
+              "tp": 2076
+            }
+          },
+          "by_source": {
+            "mendeley_normal_malicious_sqli_v1": {
+              "fn": 9149,
+              "fp": 5213,
+              "fpr": 0.33537056098816265,
+              "no_score": 0,
+              "precision": 0.6440423352680096,
+              "recall": 0.5076153059576988,
+              "tn": 10331,
+              "tp": 9432
+            },
+            "synthetic_juice_shop_controls_v1": {
+              "fn": 0,
+              "fp": 0,
+              "fpr": 0.0,
+              "no_score": 0,
+              "precision": null,
+              "recall": null,
+              "tn": 200,
+              "tp": 0
+            }
+          },
+          "metrics": {
+            "fn": 9149,
+            "fp": 5213,
+            "fpr": 0.3311102642276423,
+            "no_score": 0,
+            "precision": 0.6440423352680096,
+            "recall": 0.5076153059576988,
+            "tn": 10531,
+            "tp": 9432
+          },
+          "no_score": 0,
+          "selected_model": "A"
+        }
+      },
+      "router_selection_basis": {
+        "development_fpr": 0.3311102642276423,
+        "development_recall": 0.5076153059576988,
+        "selected_latency_p95_ms": 2.305929999999999,
+        "selection_key": "minimize development FPR, maximize development recall, minimize p95, A before B"
+      }
+    }
+  },
+  "raw_values_serialized": false,
+  "router_rule": "For each nonempty-value request, select exactly the development-chosen A or B model for that verified profile; fixed original model threshold. If selected model lacks its required input, record no-score. No OR or second-model fallback.",
+  "selected_data_only": "existing_grouped_development_and_calibration",
+  "source_manifest_sha256": "ef58dd2400541a8a1251e1d349b0b47aae0684daa1cde9a9d377d077400e697b",
+  "staging_benign_reference": {
+    "juice_shop_query": {
+      "A_alerts": 0,
+      "B_alerts": 0,
+      "B_no_score_cases": 2,
+      "cases": 9,
+      "source": "existing signed test adapter; native mirror route-only"
+    },
+    "vampi_username_path": {
+      "A_alerts": 0,
+      "A_no_score_cases": 1,
+      "B_alerts": 3,
+      "B_no_score_cases": 2,
+      "cases": 8,
+      "source": "existing signed test proxy"
+    },
+    "wordpress_json_title": {
+      "A_alerts": 0,
+      "B_alerts": 0,
+      "B_no_score_cases": 1,
+      "cases": 2,
+      "source": "existing test-only hook/adapter"
+    }
+  },
+  "status": "PROFILE_COMPARISON_COMPLETE",
+  "thresholds": {
+    "A": 0.20708153611682614,
+    "B": 0.35786529154200997
+  }
+}

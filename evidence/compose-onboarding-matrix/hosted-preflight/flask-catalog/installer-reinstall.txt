@@ -1,0 +1,23 @@
+$ python -B "C:\Users\Thiago Micki\School\Capstone\scripts\onboard_compose.py" install --compose lab/compose.purple-team.yaml --status prelaunch --service web --port 5000 --health /health --catalog-route / --catalog-contains "Sample Catalog" --catalog-contains Notebook --catalog-contains "Desk Lamp" --catalog-contains "Water Bottle" --confirm-lab-inputs
+{
+  "candidates": [
+    "web"
+  ],
+  "catalog_contains": [
+    "Sample Catalog",
+    "Notebook",
+    "Desk Lamp",
+    "Water Bottle"
+  ],
+  "catalog_route": "/",
+  "defensive_service": null,
+  "files_added": 0,
+  "health": "/health",
+  "ids": null,
+  "live_status": "prelaunch",
+  "next_action": "Review the isolated result. Confirm launch before any live action.",
+  "port": 5000,
+  "service": "web"
+}
+
+[exit_code=0]

@@ -1,0 +1,22 @@
+{
+  "recorded_utc": "2026-11-25T06:04:39.590843+00:00",
+  "inner_all_containers": 0,
+  "inner_all_volumes": 0,
+  "default_networks_only": true,
+  "gate_projects": [
+    {
+      "project": "purple-gate3-sqli-20261125",
+      "containers": [],
+      "volumes": [],
+      "networks": []
+    },
+    {
+      "project": "purple-gate3-xss-20261125",
+      "containers": [],
+      "volumes": [],
+      "networks": []
+    }
+  ],
+  "installer_checkout_clean": true,
+  "passed": true
+}

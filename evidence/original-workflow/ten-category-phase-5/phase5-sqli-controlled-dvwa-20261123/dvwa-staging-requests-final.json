@@ -1,0 +1,90 @@
+{
+  "app_source_revision": "502ac150ce37c20ca6e04cab7c5ca959f315f2d0",
+  "checks": {
+    "all_cases_included": true,
+    "ordinary_app_requests_returned_200": true,
+    "request_ids_present": true
+  },
+  "event_count_observed": 0,
+  "input_contract": "NGINX trusted $arg_id; UTF-8 form decode; 2048-byte router cap; A fallback for missing/empty values with route context",
+  "labeled_sql_injection_records_sent": false,
+  "profile": "dvwa_sqli_query_id",
+  "raw_values_logged": false,
+  "requests": [
+    {
+      "app_page_loaded": true,
+      "case": "missing_id",
+      "expected_input_bytes": 0,
+      "expected_selected_model": "A",
+      "request_id": "da3aeb2d408147db86e81613167b60b4",
+      "request_id_present": true,
+      "status": 200
+    },
+    {
+      "case": "numeric_id",
+      "client_routing_headers_supplied": false,
+      "expected_input_bytes": 1,
+      "expected_selected_model": "B",
+      "request_id": "68a1d22468d3446381b45bd1fcd2a1d6",
+      "request_id_present": true,
+      "status": 200
+    },
+    {
+      "case": "percent_encoded_numeric",
+      "client_routing_headers_supplied": false,
+      "expected_input_bytes": 1,
+      "expected_selected_model": "B",
+      "request_id": "8581864def23441f8e2cb9776cca3185",
+      "request_id_present": true,
+      "status": 200
+    },
+    {
+      "case": "unicode_id",
+      "client_routing_headers_supplied": false,
+      "expected_input_bytes": 2,
+      "expected_selected_model": "B",
+      "request_id": "b5f6e83a8e3546d3887729ccda04b521",
+      "request_id_present": true,
+      "status": 200
+    },
+    {
+      "case": "plus_encoded_id",
+      "client_routing_headers_supplied": false,
+      "expected_input_bytes": 3,
+      "expected_selected_model": "B",
+      "request_id": "5b4768e7f58d43698409156b76ec18a1",
+      "request_id_present": true,
+      "status": 200
+    },
+    {
+      "case": "empty_id",
+      "client_routing_headers_supplied": false,
+      "expected_input_bytes": 0,
+      "expected_selected_model": "A",
+      "request_id": "f639860792134118adfc7f47b679396a",
+      "request_id_present": true,
+      "status": 200
+    },
+    {
+      "case": "long_numeric_id",
+      "client_routing_headers_supplied": false,
+      "expected_input_bytes": 2048,
+      "expected_selected_model": "B",
+      "request_id": "50f4f2e4b05546b3955b84cd8ca0bede",
+      "request_id_present": true,
+      "status": 200
+    },
+    {
+      "case": "client_profile_spoof",
+      "client_routing_headers_supplied": true,
+      "expected_input_bytes": 1,
+      "expected_selected_model": "B",
+      "request_id": "1deeb37b345140ae9847d7ec5424bc28",
+      "request_id_present": true,
+      "status": 200
+    }
+  ],
+  "source_revision_verified_from_checkout": "502ac150ce37c20ca6e04cab7c5ca959f315f2d0",
+  "staging_mode": "isolated; monitor-only; lab gate disabled",
+  "status": "REQUESTS_COMPLETE_PENDING_EVENT_CORRELATION"
+}

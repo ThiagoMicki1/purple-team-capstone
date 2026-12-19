@@ -1,0 +1,4 @@
+/capstone-p5-sqli-router-gate-20261123-app-1|docker.io/bkimminich/juice-shop@sha256:547bd3fef4a6d7e25e131da68f454e6dc4a59d281f8793df6853e6796c9bbf58|sha256:547bd3fef4a6d7e25e131da68f454e6dc4a59d281f8793df6853e6796c9bbf58|running
+/capstone-p5-sqli-router-gate-20261123-proxy-1|docker.io/library/nginx@sha256:0dcc88822d45581e65ae329f8be769762bf628d3b2bb7d2a077d4aa5c98b30e3|sha256:0dcc88822d45581e65ae329f8be769762bf628d3b2bb7d2a077d4aa5c98b30e3|running
+/capstone-p5-sqli-router-gate-20261123-detector-1|purple-team/offline-ids:phase5-sqli-router-gate-20261123|sha256:55e47c57f2caa3b722db25e3abef15aead7948a7202816046b3c0c4e382363d1|running
+/capstone-p5-sqli-router-gate-20261123-fixture-release-1|docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177|sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177|running

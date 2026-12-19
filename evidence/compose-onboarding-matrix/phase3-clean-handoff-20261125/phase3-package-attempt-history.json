@@ -1,0 +1,62 @@
+{
+  "attempts": [
+    {
+      "base_preexisting_before_pull": false,
+      "bundle": "purple-team-phase3-input-discovery-20261125",
+      "fixture_sha256": "121f22f1fcc3a900b13f3ef18927f04362856094729901eafc7429fd3aebfdfc",
+      "images_tar_bytes": 1409837568,
+      "images_tar_sha256": "c2a852e31f3e90f2f6ad9e88172fca3d1f78431691c8d5c5b78320656602eaa0",
+      "runner_image_id": "sha256:454836a8e3994d7a7928eda1f5ff5e09b23f5525b0c38890e3bdb7613a9235f3",
+      "source_zip_sha256": "41fb490227ea2ff566bcc082586e9fec5a6d2990063f781f821de681169ce2ae"
+    },
+    {
+      "base_preexisting_before_pull": false,
+      "bundle": "purple-team-phase3-input-discovery-20261125-r1",
+      "fixture_sha256": "121f22f1fcc3a900b13f3ef18927f04362856094729901eafc7429fd3aebfdfc",
+      "images_tar_bytes": 1409837568,
+      "images_tar_sha256": "c45cf3fafece7c680030490e249d91b27f99cdf2c0b24f1fd79b7d084244e75f",
+      "runner_image_id": "sha256:625864aff9be5bcac207c8230ee2f576b5359c2b440c12735e0a4cd0fe2af82d",
+      "source_zip_sha256": "7aacfcaf62696b2b307ec15adc11669e1a82e7f1aced32a6f5577e76050d8b67"
+    },
+    {
+      "base_preexisting_before_pull": false,
+      "bundle": "purple-team-phase3-input-discovery-20261125-r2",
+      "fixture_sha256": "121f22f1fcc3a900b13f3ef18927f04362856094729901eafc7429fd3aebfdfc",
+      "images_tar_bytes": 1409837568,
+      "images_tar_sha256": "6a9516f246c3b78572e5047776697e5a655b9108833b3d0aa4a38b73e5f23f6d",
+      "runner_image_id": "sha256:ac84bbde1a8bc1b77f976bb28b6a661fb25fa6db9cb7ef8abdc93a8aa4de3d86",
+      "source_zip_sha256": "2d6e0415d7ee5d51eff9065956da0160dd06e5571087763a99a31ce1d43660d0"
+    },
+    {
+      "base_preexisting_before_pull": false,
+      "bundle": "purple-team-phase3-input-discovery-20261125-r3",
+      "fixture_sha256": "121f22f1fcc3a900b13f3ef18927f04362856094729901eafc7429fd3aebfdfc",
+      "images_tar_bytes": 1409837568,
+      "images_tar_sha256": "714afba4ed38dae9dbe4683b3880a8355e864cadaa7d80ba7d52ec5aef8ae449",
+      "runner_image_id": "sha256:be85defd7b714b871557ea3932f7c1c969797a72b1c3739cf7b23be4c50caaf7",
+      "source_zip_sha256": "650cf9945aa19626955c8c413fae2e1b4455c148ed2c1c4b43715dc19f9ac8e1"
+    }
+  ],
+  "final_bundle": "purple-team-phase3-input-discovery-20261125-r3",
+  "previous_gate3_bundle_sha256": "6f65e747302f730c67d11bec25c96e2771e18b4b345c8804420ddc84b95ad5d5",
+  "superseded_candidates": [
+    {
+      "bundle": "purple-team-phase3-input-discovery-20261125",
+      "images_tar_sha256": "c2a852e31f3e90f2f6ad9e88172fca3d1f78431691c8d5c5b78320656602eaa0",
+      "directory_bytes": 1543614391,
+      "status": "retained; recursive deletion was blocked by automatic approval review"
+    },
+    {
+      "bundle": "purple-team-phase3-input-discovery-20261125-r1",
+      "images_tar_sha256": "c45cf3fafece7c680030490e249d91b27f99cdf2c0b24f1fd79b7d084244e75f",
+      "directory_bytes": 1543614445,
+      "status": "retained; recursive deletion was blocked by automatic approval review"
+    },
+    {
+      "bundle": "purple-team-phase3-input-discovery-20261125-r2",
+      "images_tar_sha256": "6a9516f246c3b78572e5047776697e5a655b9108833b3d0aa4a38b73e5f23f6d",
+      "directory_bytes": 1543614491,
+      "status": "retained; recursive deletion was blocked by automatic approval review"
+    }
+  ]
+}

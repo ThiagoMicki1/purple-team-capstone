@@ -1,0 +1,81 @@
+{
+  "schema_version": "secure-ci-hosted-diagnostic-patch/v1",
+  "repository": "ThiagoMicki1/capstone-secure-ci-integration-20261204",
+  "pull_request": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/pull/5",
+  "number": 5,
+  "state": "MERGED",
+  "base_revision": "90e822d690ad82c8b08590652ef9dd1f9457f524",
+  "head_revision": "b29bc1b7520adff0148927a4feb11740aedef542",
+  "merge_commit": "cd61626b35f8e2cc76b132954da53496f9746a06",
+  "merged_at": "2026-12-04T09:21:31Z",
+  "files": [
+    "ci/secure_release.py"
+  ],
+  "diff": "hosted/pr-5-release-diagnostics.diff",
+  "diff_sha256": "4a10b9e55d54ad1be3b616d15c1e2b77c089fe8b5ce300538475e6cd301e04cb",
+  "local_regression": "hosted/release-diagnostics-policy-tests.txt",
+  "policy_tests": {
+    "passed": 12,
+    "command": "python -B -m unittest tests.test_secure_ci_policy"
+  },
+  "pr_runs": [
+    {
+      "id": 47305597124,
+      "event": "push",
+      "conclusion": "success",
+      "head": true,
+      "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47305597124",
+      "jobs": [
+        {
+          "name": "unit",
+          "conclusion": "success"
+        },
+        {
+          "name": "semgrep",
+          "conclusion": "success"
+        },
+        {
+          "name": "secrets",
+          "conclusion": "success"
+        },
+        {
+          "name": "compose",
+          "conclusion": "success"
+        },
+        {
+          "name": "required",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "id": 47305605268,
+      "event": "pull_request",
+      "conclusion": "success",
+      "head": true,
+      "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47305605268",
+      "jobs": [
+        {
+          "name": "unit",
+          "conclusion": "success"
+        },
+        {
+          "name": "semgrep",
+          "conclusion": "success"
+        },
+        {
+          "name": "secrets",
+          "conclusion": "success"
+        },
+        {
+          "name": "compose",
+          "conclusion": "success"
+        },
+        {
+          "name": "required",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ]
+}

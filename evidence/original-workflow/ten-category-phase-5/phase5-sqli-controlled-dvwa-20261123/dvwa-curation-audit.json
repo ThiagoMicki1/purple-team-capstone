@@ -1,0 +1,23 @@
+{
+  "benign_count": 100,
+  "development_overlap_exclusions": {
+    "mendeley_or_synthetic_dev_near": 273
+  },
+  "manifest_sha256": "8bbd1716eb6d8571c2edb062b8f29950fe047cb839e268befcaf2e9ed3b275e8",
+  "positive_count": 120,
+  "positive_groups": {
+    "boolean_blind": 30,
+    "error_based": 30,
+    "inline_query": 30,
+    "union_query": 30
+  },
+  "raw_fixture_sha256": "d77d2b3508d872b875171fee22bea0a06ed7f298bafcaf7fb446a878c072fda1",
+  "raw_values_serialized": false,
+  "remaining_exact_or_near_value_overlap": 0,
+  "scoring_performed": false,
+  "selected_source_status_counts": {
+    "302": 120
+  },
+  "source_lineage_overlap_unresolved": true,
+  "status": "PASS"
+}

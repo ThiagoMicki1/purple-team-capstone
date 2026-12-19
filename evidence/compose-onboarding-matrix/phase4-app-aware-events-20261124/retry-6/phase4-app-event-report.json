@@ -1,0 +1,1335 @@
+{
+  "commands": [
+    {
+      "argv": [
+        "git",
+        "init",
+        "-q"
+      ],
+      "exit_code": 0,
+      "name": "express-git-init"
+    },
+    {
+      "argv": [
+        "git",
+        "add",
+        "--all"
+      ],
+      "exit_code": 0,
+      "name": "express-git-add"
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "core.autocrlf=false",
+        "-c",
+        "user.name=Purple Team Test",
+        "-c",
+        "user.email=purple-team-local@example.invalid",
+        "commit",
+        "-q",
+        "-m",
+        "isolated express app-event fixture"
+      ],
+      "exit_code": 0,
+      "name": "express-git-commit"
+    },
+    {
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit_code": 0,
+      "name": "express-revision"
+    },
+    {
+      "argv": [
+        "docker",
+        "build",
+        "--pull=false",
+        "--file",
+        "Dockerfile.phase2",
+        "--tag",
+        "purple-team/phase4-express:e45abe2b21d5",
+        "."
+      ],
+      "exit_code": 0,
+      "name": "express-build-app"
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "inspect",
+        "--format",
+        "{{.Id}}",
+        "purple-team/phase4-express:e45abe2b21d5"
+      ],
+      "exit_code": 0,
+      "name": "express-image-id"
+    },
+    {
+      "argv": [
+        "docker",
+        "run",
+        "--rm",
+        "--entrypoint",
+        "node",
+        "purple-team/phase4-express:e45abe2b21d5",
+        "--test",
+        "health.test.mjs"
+      ],
+      "exit_code": 0,
+      "name": "express-app-regression"
+    },
+    {
+      "argv": [
+        "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\scripts\\onboard_compose.py",
+        "inspect",
+        "--compose",
+        "compose.yaml",
+        "--status",
+        "prelaunch",
+        "--service",
+        "web",
+        "--port",
+        "3000",
+        "--health",
+        "/health",
+        "--ids-input-profiles",
+        "input-profiles.json"
+      ],
+      "exit_code": 0,
+      "name": "express-inspect"
+    },
+    {
+      "argv": [
+        "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\scripts\\onboard_compose.py",
+        "install",
+        "--compose",
+        "compose.yaml",
+        "--status",
+        "prelaunch",
+        "--service",
+        "web",
+        "--port",
+        "3000",
+        "--health",
+        "/health",
+        "--ids-input-profiles",
+        "input-profiles.json",
+        "--confirm-lab-inputs"
+      ],
+      "exit_code": 0,
+      "name": "express-install"
+    },
+    {
+      "argv": [
+        "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\scripts\\onboard_compose.py",
+        "install",
+        "--compose",
+        "compose.yaml",
+        "--status",
+        "prelaunch",
+        "--service",
+        "web",
+        "--port",
+        "3000",
+        "--health",
+        "/health",
+        "--ids-input-profiles",
+        "input-profiles.json",
+        "--confirm-lab-inputs"
+      ],
+      "exit_code": 0,
+      "name": "express-install-repeat"
+    },
+    {
+      "argv": [
+        "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        ".purple-team/onboard.py",
+        "check",
+        "--ids"
+      ],
+      "exit_code": 0,
+      "name": "express-standard-check"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "--env-file",
+        ".purple-team/lab.env",
+        "-p",
+        "pt-p4-express-e45abe2b",
+        "-f",
+        ".purple-team/compose.json",
+        "-f",
+        ".purple-team/compose.ids.json",
+        "up",
+        "-d",
+        "--wait",
+        "purple-proxy",
+        "detector"
+      ],
+      "exit_code": 0,
+      "name": "express-isolated-stack-up"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "--env-file",
+        ".purple-team/lab.env",
+        "-p",
+        "pt-p4-express-e45abe2b",
+        "-f",
+        ".purple-team/compose.json",
+        "-f",
+        ".purple-team/compose.ids.json",
+        "exec",
+        "-T",
+        "web",
+        "node",
+        "--input-type=module",
+        "-"
+      ],
+      "exit_code": 0,
+      "name": "express-owner-and-invalid-event-probe"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "--env-file",
+        ".purple-team/lab.env",
+        "-p",
+        "pt-p4-express-e45abe2b",
+        "-f",
+        ".purple-team/compose.json",
+        "-f",
+        ".purple-team/compose.ids.json",
+        "exec",
+        "-T",
+        "detector",
+        "python",
+        "-B",
+        "/protection/ids.py",
+        "list"
+      ],
+      "exit_code": 0,
+      "name": "express-incidents-before-outage"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "--env-file",
+        ".purple-team/lab.env",
+        "-p",
+        "pt-p4-express-e45abe2b",
+        "-f",
+        ".purple-team/compose.json",
+        "-f",
+        ".purple-team/compose.ids.json",
+        "stop",
+        "detector"
+      ],
+      "exit_code": 0,
+      "name": "express-detector-stop"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "--env-file",
+        ".purple-team/lab.env",
+        "-p",
+        "pt-p4-express-e45abe2b",
+        "-f",
+        ".purple-team/compose.json",
+        "-f",
+        ".purple-team/compose.ids.json",
+        "exec",
+        "-T",
+        "web",
+        "node",
+        "--input-type=module",
+        "-"
+      ],
+      "exit_code": 0,
+      "name": "express-denial-during-outage"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "--env-file",
+        ".purple-team/lab.env",
+        "-p",
+        "pt-p4-express-e45abe2b",
+        "-f",
+        ".purple-team/compose.json",
+        "-f",
+        ".purple-team/compose.ids.json",
+        "up",
+        "-d",
+        "--wait",
+        "detector"
+      ],
+      "exit_code": 0,
+      "name": "express-detector-recovery"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "--env-file",
+        ".purple-team/lab.env",
+        "-p",
+        "pt-p4-express-e45abe2b",
+        "-f",
+        ".purple-team/compose.json",
+        "-f",
+        ".purple-team/compose.ids.json",
+        "exec",
+        "-T",
+        "web",
+        "node",
+        "--input-type=module",
+        "-"
+      ],
+      "exit_code": 0,
+      "name": "express-denial-after-recovery"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "--env-file",
+        ".purple-team/lab.env",
+        "-p",
+        "pt-p4-express-e45abe2b",
+        "-f",
+        ".purple-team/compose.json",
+        "-f",
+        ".purple-team/compose.ids.json",
+        "exec",
+        "-T",
+        "detector",
+        "python",
+        "-B",
+        "/protection/ids.py",
+        "list"
+      ],
+      "exit_code": 0,
+      "name": "express-incidents-after-recovery"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "--env-file",
+        ".purple-team/lab.env",
+        "-p",
+        "pt-p4-express-e45abe2b",
+        "-f",
+        ".purple-team/compose.json",
+        "-f",
+        ".purple-team/compose.ids.json",
+        "down",
+        "--volumes",
+        "--remove-orphans"
+      ],
+      "exit_code": 0,
+      "name": "express-compose-cleanup"
+    },
+    {
+      "argv": [
+        "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        ".purple-team/onboard.py",
+        "rollback"
+      ],
+      "exit_code": 0,
+      "name": "express-rollback"
+    },
+    {
+      "argv": [
+        "git",
+        "status",
+        "--porcelain"
+      ],
+      "exit_code": 0,
+      "name": "express-checkout-status"
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "rm",
+        "purple-team/phase4-express:e45abe2b21d5"
+      ],
+      "exit_code": 0,
+      "name": "express-remove-app-image"
+    },
+    {
+      "argv": [
+        "git",
+        "init",
+        "-q"
+      ],
+      "exit_code": 0,
+      "name": "django-git-init"
+    },
+    {
+      "argv": [
+        "git",
+        "add",
+        "--all"
+      ],
+      "exit_code": 0,
+      "name": "django-git-add"
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "core.autocrlf=false",
+        "-c",
+        "user.name=Purple Team Test",
+        "-c",
+        "user.email=purple-team-local@example.invalid",
+        "commit",
+        "-q",
+        "-m",
+        "isolated django app-event fixture"
+      ],
+      "exit_code": 0,
+      "name": "django-git-commit"
+    },
+    {
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit_code": 0,
+      "name": "django-revision"
+    },
+    {
+      "argv": [
+        "docker",
+        "build",
+        "--pull=false",
+        "--file",
+        "Dockerfile.phase2",
+        "--tag",
+        "purple-team/phase4-django:e45abe2b21d5",
+        "."
+      ],
+      "exit_code": 0,
+      "name": "django-build-app"
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "inspect",
+        "--format",
+        "{{.Id}}",
+        "purple-team/phase4-django:e45abe2b21d5"
+      ],
+      "exit_code": 0,
+      "name": "django-image-id"
+    },
+    {
+      "argv": [
+        "docker",
+        "run",
+        "--rm",
+        "--entrypoint",
+        "python",
+        "purple-team/phase4-django:e45abe2b21d5",
+        "-m",
+        "py_compile",
+        "/app/app.py"
+      ],
+      "exit_code": 0,
+      "name": "django-app-compile"
+    },
+    {
+      "argv": [
+        "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\scripts\\onboard_compose.py",
+        "inspect",
+        "--compose",
+        "compose.yaml",
+        "--status",
+        "prelaunch",
+        "--service",
+        "web",
+        "--port",
+        "8000",
+        "--health",
+        "/healthz",
+        "--ids-input-profiles",
+        "input-profiles.json"
+      ],
+      "exit_code": 0,
+      "name": "django-inspect"
+    },
+    {
+      "argv": [
+        "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\scripts\\onboard_compose.py",
+        "install",
+        "--compose",
+        "compose.yaml",
+        "--status",
+        "prelaunch",
+        "--service",
+        "web",
+        "--port",
+        "8000",
+        "--health",
+        "/healthz",
+        "--ids-input-profiles",
+        "input-profiles.json",
+        "--confirm-lab-inputs"
+      ],
+      "exit_code": 0,
+      "name": "django-install"
+    },
+    {
+      "argv": [
+        "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\scripts\\onboard_compose.py",
+        "install",
+        "--compose",
+        "compose.yaml",
+        "--status",
+        "prelaunch",
+        "--service",
+        "web",
+        "--port",
+        "8000",
+        "--health",
+        "/healthz",
+        "--ids-input-profiles",
+        "input-profiles.json",
+        "--confirm-lab-inputs"
+      ],
+      "exit_code": 0,
+      "name": "django-install-repeat"
+    },
+    {
+      "argv": [
+        "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        ".purple-team/onboard.py",
+        "check",
+        "--ids"
+      ],
+      "exit_code": 0,
+      "name": "django-standard-check"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "--env-file",
+        ".purple-team/lab.env",
+        "-p",
+        "pt-p4-django-e45abe2b",
+        "-f",
+        ".purple-team/compose.json",
+        "-f",
+        ".purple-team/compose.ids.json",
+        "up",
+        "-d",
+        "--wait",
+        "purple-proxy",
+        "detector"
+      ],
+      "exit_code": 0,
+      "name": "django-isolated-stack-up"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "--env-file",
+        ".purple-team/lab.env",
+        "-p",
+        "pt-p4-django-e45abe2b",
+        "-f",
+        ".purple-team/compose.json",
+        "-f",
+        ".purple-team/compose.ids.json",
+        "exec",
+        "-T",
+        "web",
+        "python",
+        "-"
+      ],
+      "exit_code": 0,
+      "name": "django-owner-and-invalid-event-probe"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "--env-file",
+        ".purple-team/lab.env",
+        "-p",
+        "pt-p4-django-e45abe2b",
+        "-f",
+        ".purple-team/compose.json",
+        "-f",
+        ".purple-team/compose.ids.json",
+        "exec",
+        "-T",
+        "detector",
+        "python",
+        "-B",
+        "/protection/ids.py",
+        "list"
+      ],
+      "exit_code": 0,
+      "name": "django-incidents-before-outage"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "--env-file",
+        ".purple-team/lab.env",
+        "-p",
+        "pt-p4-django-e45abe2b",
+        "-f",
+        ".purple-team/compose.json",
+        "-f",
+        ".purple-team/compose.ids.json",
+        "stop",
+        "detector"
+      ],
+      "exit_code": 0,
+      "name": "django-detector-stop"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "--env-file",
+        ".purple-team/lab.env",
+        "-p",
+        "pt-p4-django-e45abe2b",
+        "-f",
+        ".purple-team/compose.json",
+        "-f",
+        ".purple-team/compose.ids.json",
+        "exec",
+        "-T",
+        "web",
+        "python",
+        "-"
+      ],
+      "exit_code": 0,
+      "name": "django-denial-during-outage"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "--env-file",
+        ".purple-team/lab.env",
+        "-p",
+        "pt-p4-django-e45abe2b",
+        "-f",
+        ".purple-team/compose.json",
+        "-f",
+        ".purple-team/compose.ids.json",
+        "up",
+        "-d",
+        "--wait",
+        "detector"
+      ],
+      "exit_code": 0,
+      "name": "django-detector-recovery"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "--env-file",
+        ".purple-team/lab.env",
+        "-p",
+        "pt-p4-django-e45abe2b",
+        "-f",
+        ".purple-team/compose.json",
+        "-f",
+        ".purple-team/compose.ids.json",
+        "exec",
+        "-T",
+        "web",
+        "python",
+        "-"
+      ],
+      "exit_code": 0,
+      "name": "django-denial-after-recovery"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "--env-file",
+        ".purple-team/lab.env",
+        "-p",
+        "pt-p4-django-e45abe2b",
+        "-f",
+        ".purple-team/compose.json",
+        "-f",
+        ".purple-team/compose.ids.json",
+        "exec",
+        "-T",
+        "detector",
+        "python",
+        "-B",
+        "/protection/ids.py",
+        "list"
+      ],
+      "exit_code": 0,
+      "name": "django-incidents-after-recovery"
+    },
+    {
+      "argv": [
+        "docker",
+        "compose",
+        "--env-file",
+        ".purple-team/lab.env",
+        "-p",
+        "pt-p4-django-e45abe2b",
+        "-f",
+        ".purple-team/compose.json",
+        "-f",
+        ".purple-team/compose.ids.json",
+        "down",
+        "--volumes",
+        "--remove-orphans"
+      ],
+      "exit_code": 0,
+      "name": "django-compose-cleanup"
+    },
+    {
+      "argv": [
+        "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        ".purple-team/onboard.py",
+        "rollback"
+      ],
+      "exit_code": 0,
+      "name": "django-rollback"
+    },
+    {
+      "argv": [
+        "git",
+        "status",
+        "--porcelain"
+      ],
+      "exit_code": 0,
+      "name": "django-checkout-status"
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "rm",
+        "purple-team/phase4-django:e45abe2b21d5"
+      ],
+      "exit_code": 0,
+      "name": "django-remove-app-image"
+    }
+  ],
+  "detector_image_id": "sha256:35b69258112f35dfc0afa2d0a4126c74cdf95b96ac0b5a9ba4aaa9f6d6a13472",
+  "frameworks": {
+    "django": {
+      "app_event_probe": {
+        "bad_signature_status": 403,
+        "denied_status": 403,
+        "event_delivery_status": "204",
+        "owner_status": 200,
+        "wrong_scope_status": 400
+      },
+      "app_id": "web-bd6d144e0294318c",
+      "app_image_id": "sha256:a0742411c789bbc582261ad291422cf77d4b5e56b6d82c81001a62b6caaa60c6",
+      "blocking_enabled": false,
+      "checkout_clean": true,
+      "cleanup": {
+        "app_image_removed": true,
+        "checkout_removed": false,
+        "compose_down": true
+      },
+      "detector_image_id": "sha256:35b69258112f35dfc0afa2d0a4126c74cdf95b96ac0b5a9ba4aaa9f6d6a13472",
+      "first_install_files_added": 12,
+      "framework": "django",
+      "incident": {
+        "evidence": {
+          "app_id": "web-bd6d144e0294318c",
+          "categories": [
+            "broken_access_control"
+          ],
+          "enforcement_outcome": "app_denied",
+          "environment": "isolated-lab",
+          "event": "detector_alert",
+          "finding_id": "PT-BAC-001",
+          "gate_mode": "ids",
+          "model_version": null,
+          "operation": "basket.read",
+          "reason": "application_policy_denied",
+          "route": "/rest/basket/:id",
+          "rule_version": "juice-shop-policy-v1",
+          "source": "trusted_app_event",
+          "source_revision": "e450a48fa5d207dee0b31573c52fdebaab375198",
+          "timestamp": "2026-11-25T02:24:54.319972+00:00"
+        },
+        "history": [],
+        "id": "aebb27970b3a444fab5ec5c803143628",
+        "last_seen": "2026-11-25T02:24:54.319972+00:00",
+        "occurrences": 2,
+        "status": "open"
+      },
+      "incident_occurrences_after_recovery": 2,
+      "invalid_events_rejected": {
+        "bad_signature_http": 403,
+        "incident_count_unchanged": true,
+        "wrong_app_scope_http": 400
+      },
+      "nginx_image_id": "sha256:0dcc88822d45581e65ae329f8be769762bf628d3b2bb7d2a077d4aa5c98b30e3",
+      "outage_probe": {
+        "denied_status": 403,
+        "event_delivery_status": "0",
+        "ordinary_status": 200
+      },
+      "probe_image_id": "sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177",
+      "repeat_install_files_added": 0,
+      "rollback_removed_files": 12,
+      "source_revision": "e450a48fa5d207dee0b31573c52fdebaab375198",
+      "standard_check": {
+        "blocking_enabled": false,
+        "cleanup": {
+          "containers_remaining": [],
+          "expected_volumes": [
+            "purple-fa71155339bf_ids-state",
+            "purple-fa71155339bf_pgdata"
+          ],
+          "networks_remaining": [],
+          "passed": true,
+          "project": "purple-fa71155339bf",
+          "volumes_before_teardown": [
+            "purple-fa71155339bf_ids-state",
+            "purple-fa71155339bf_pgdata"
+          ],
+          "volumes_remaining": []
+        },
+        "configured_input_probe": {
+          "cases": [
+            {
+              "case": "ordinary",
+              "correlation_id": "9fd02b4b75894a84a284596076970a21",
+              "http_status": 200,
+              "scorer_status": "204"
+            },
+            {
+              "case": "apostrophe",
+              "correlation_id": "12638a98969b4e36928131473639dc10",
+              "http_status": 200,
+              "scorer_status": "204"
+            },
+            {
+              "case": "unicode",
+              "correlation_id": "83041cfd9b2c4482bc2b090202f7c34c",
+              "http_status": 200,
+              "scorer_status": "204"
+            },
+            {
+              "case": "technical",
+              "correlation_id": "527f03ca4b0845438263c335a02b9783",
+              "http_status": 200,
+              "scorer_status": "204"
+            },
+            {
+              "case": "long",
+              "correlation_id": "7d7a344fab2b48079c6863119a0adc4e",
+              "http_status": 200,
+              "scorer_status": "204"
+            },
+            {
+              "case": "empty",
+              "correlation_id": "f659ab76e491434899035434e9561e3d",
+              "http_status": 200,
+              "scorer_status": "204"
+            },
+            {
+              "case": "missing",
+              "correlation_id": "f86c718e01874a1a822028c0ffab6d03",
+              "http_status": 200,
+              "scorer_status": "204"
+            },
+            {
+              "case": "repeated",
+              "correlation_id": "35b743c34f824568949c894c4450e83e",
+              "http_status": 200,
+              "scorer_status": "204"
+            },
+            {
+              "case": "unsupported_content_type",
+              "correlation_id": "7e47b37252e641499cb61b9b7b09d385",
+              "http_status": 200,
+              "scorer_status": "204"
+            },
+            {
+              "case": "client_metadata_ignored",
+              "correlation_id": "727f862d72f64a179b3263f58df040c6",
+              "http_status": 200,
+              "scorer_status": "204"
+            },
+            {
+              "case": "out_of_scope_health",
+              "correlation_id": null,
+              "http_status": 200,
+              "scorer_status": null
+            }
+          ],
+          "profile_id": "form_search_sqli",
+          "raw_values_written": false,
+          "status": "PASS"
+        },
+        "detector_startup_identity": {
+          "config_sha256": "2d419fc706ba95933daadd3378e7be08d0c8a321328a2a04889c8466024dd28c",
+          "event": "configured_input_profiles_ready",
+          "model_version": "v1-17914f353edfc958",
+          "profiles": [
+            {
+              "detector": "sqli",
+              "field": "q",
+              "id": "form_search_sqli",
+              "input_type": "form",
+              "max_bytes": 2048,
+              "method": "POST",
+              "route": "/lookup"
+            }
+          ],
+          "raw_values_logged": false
+        },
+        "http_status": 200,
+        "input_handoff": {
+          "benign_alert_cases": [
+            "ordinary",
+            "apostrophe",
+            "technical",
+            "client_metadata_ignored"
+          ],
+          "decision_count": 10,
+          "decisions": [
+            {
+              "case": "ordinary",
+              "classification": [
+                "sqli"
+              ],
+              "correlation_id": "9fd02b4b75894a84a284596076970a21",
+              "input_bytes": 23,
+              "models_scored": 1,
+              "reason": "model_score"
+            },
+            {
+              "case": "apostrophe",
+              "classification": [
+                "sqli"
+              ],
+              "correlation_id": "12638a98969b4e36928131473639dc10",
+              "input_bytes": 15,
+              "models_scored": 1,
+              "reason": "model_score"
+            },
+            {
+              "case": "unicode",
+              "classification": [],
+              "correlation_id": "83041cfd9b2c4482bc2b090202f7c34c",
+              "input_bytes": 12,
+              "models_scored": 1,
+              "reason": "model_score"
+            },
+            {
+              "case": "technical",
+              "classification": [
+                "sqli"
+              ],
+              "correlation_id": "527f03ca4b0845438263c335a02b9783",
+              "input_bytes": 23,
+              "models_scored": 1,
+              "reason": "model_score"
+            },
+            {
+              "case": "long",
+              "classification": [],
+              "correlation_id": "7d7a344fab2b48079c6863119a0adc4e",
+              "input_bytes": 2048,
+              "models_scored": 1,
+              "reason": "model_score"
+            },
+            {
+              "case": "empty",
+              "classification": [],
+              "correlation_id": "f659ab76e491434899035434e9561e3d",
+              "input_bytes": 0,
+              "models_scored": 0,
+              "reason": "empty"
+            },
+            {
+              "case": "missing",
+              "classification": [],
+              "correlation_id": "f86c718e01874a1a822028c0ffab6d03",
+              "input_bytes": 0,
+              "models_scored": 0,
+              "reason": "missing"
+            },
+            {
+              "case": "repeated",
+              "classification": [],
+              "correlation_id": "35b743c34f824568949c894c4450e83e",
+              "input_bytes": 0,
+              "models_scored": 0,
+              "reason": "repeated"
+            },
+            {
+              "case": "unsupported_content_type",
+              "classification": [],
+              "correlation_id": "7e47b37252e641499cb61b9b7b09d385",
+              "input_bytes": 0,
+              "models_scored": 0,
+              "reason": "unsupported"
+            },
+            {
+              "case": "client_metadata_ignored",
+              "classification": [
+                "sqli"
+              ],
+              "correlation_id": "727f862d72f64a179b3263f58df040c6",
+              "input_bytes": 25,
+              "models_scored": 1,
+              "reason": "model_score"
+            }
+          ],
+          "input_type": "form",
+          "no_score_cases": [
+            "empty",
+            "missing",
+            "repeated",
+            "unsupported_content_type"
+          ],
+          "profile_id": "form_search_sqli",
+          "raw_values_in_telemetry": false,
+          "status": "PASS"
+        },
+        "passed": true
+      },
+      "verdict": "PASS"
+    },
+    "express": {
+      "app_event_probe": {
+        "bad_signature_status": 403,
+        "denied_status": 403,
+        "event_delivery_status": "204",
+        "owner_status": 200,
+        "wrong_scope_status": 400
+      },
+      "app_id": "web-d07d9607be10f389",
+      "app_image_id": "sha256:7278a4e8c0dece9214a2917148be6768b8e04996e7abb1affb44bc9f475e67f1",
+      "blocking_enabled": false,
+      "checkout_clean": true,
+      "cleanup": {
+        "app_image_removed": true,
+        "checkout_removed": false,
+        "compose_down": true
+      },
+      "detector_image_id": "sha256:35b69258112f35dfc0afa2d0a4126c74cdf95b96ac0b5a9ba4aaa9f6d6a13472",
+      "first_install_files_added": 12,
+      "framework": "express",
+      "incident": {
+        "evidence": {
+          "app_id": "web-d07d9607be10f389",
+          "categories": [
+            "broken_access_control"
+          ],
+          "enforcement_outcome": "app_denied",
+          "environment": "isolated-lab",
+          "event": "detector_alert",
+          "finding_id": "PT-BAC-001",
+          "gate_mode": "ids",
+          "model_version": null,
+          "operation": "basket.read",
+          "reason": "application_policy_denied",
+          "route": "/rest/basket/:id",
+          "rule_version": "juice-shop-policy-v1",
+          "source": "trusted_app_event",
+          "source_revision": "f1f7ba12df29430a0ead5e864f82faad517a53bf",
+          "timestamp": "2026-11-25T02:24:20.012Z"
+        },
+        "history": [],
+        "id": "b6d28cfbc135479289b75a36ad6c5bfb",
+        "last_seen": "2026-11-25T02:24:20.012Z",
+        "occurrences": 2,
+        "status": "open"
+      },
+      "incident_occurrences_after_recovery": 2,
+      "invalid_events_rejected": {
+        "bad_signature_http": 403,
+        "incident_count_unchanged": true,
+        "wrong_app_scope_http": 400
+      },
+      "nginx_image_id": "sha256:0dcc88822d45581e65ae329f8be769762bf628d3b2bb7d2a077d4aa5c98b30e3",
+      "outage_probe": {
+        "denied_status": 403,
+        "event_delivery_status": "0",
+        "ordinary_status": 200
+      },
+      "probe_image_id": "sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177",
+      "repeat_install_files_added": 0,
+      "rollback_removed_files": 12,
+      "source_revision": "f1f7ba12df29430a0ead5e864f82faad517a53bf",
+      "standard_check": {
+        "blocking_enabled": false,
+        "cleanup": {
+          "containers_remaining": [],
+          "expected_volumes": [
+            "purple-a224008af8a0_ids-state"
+          ],
+          "networks_remaining": [],
+          "passed": true,
+          "project": "purple-a224008af8a0",
+          "volumes_before_teardown": [
+            "purple-a224008af8a0_ids-state"
+          ],
+          "volumes_remaining": []
+        },
+        "configured_input_probe": {
+          "cases": [
+            {
+              "case": "ordinary",
+              "correlation_id": "27822e4033c94a908562580a02aa9303",
+              "http_status": 200,
+              "scorer_status": "204"
+            },
+            {
+              "case": "apostrophe",
+              "correlation_id": "407e1df36f76405297fb842275cea12d",
+              "http_status": 200,
+              "scorer_status": "204"
+            },
+            {
+              "case": "unicode",
+              "correlation_id": "19a642f49df8419282c5744cb5e89c6f",
+              "http_status": 200,
+              "scorer_status": "204"
+            },
+            {
+              "case": "technical",
+              "correlation_id": "5c74c38c0da34b05aa7ec28105945922",
+              "http_status": 200,
+              "scorer_status": "204"
+            },
+            {
+              "case": "long",
+              "correlation_id": "1ffdfc77f4a8431e970bc34aeb2cede1",
+              "http_status": 200,
+              "scorer_status": "204"
+            },
+            {
+              "case": "empty",
+              "correlation_id": "ff72e49e36444d1ea760b044d817a96d",
+              "http_status": 200,
+              "scorer_status": "204"
+            },
+            {
+              "case": "missing",
+              "correlation_id": "9658c310551f4961bade06aa9e3c4c7f",
+              "http_status": 200,
+              "scorer_status": "204"
+            },
+            {
+              "case": "repeated",
+              "correlation_id": "5e6a2d55ae0442a0957bf5a14b93941e",
+              "http_status": 200,
+              "scorer_status": "204"
+            },
+            {
+              "case": "unsupported_content_type",
+              "correlation_id": "39669399cdd44597aca22de1339365cd",
+              "http_status": 200,
+              "scorer_status": "204"
+            },
+            {
+              "case": "client_metadata_ignored",
+              "correlation_id": "88239736be364edbbacb504112c84b3b",
+              "http_status": 200,
+              "scorer_status": "204"
+            },
+            {
+              "case": "out_of_scope_health",
+              "correlation_id": null,
+              "http_status": 200,
+              "scorer_status": null
+            }
+          ],
+          "profile_id": "form_search_sqli",
+          "raw_values_written": false,
+          "status": "PASS"
+        },
+        "detector_startup_identity": {
+          "config_sha256": "2d419fc706ba95933daadd3378e7be08d0c8a321328a2a04889c8466024dd28c",
+          "event": "configured_input_profiles_ready",
+          "model_version": "v1-17914f353edfc958",
+          "profiles": [
+            {
+              "detector": "sqli",
+              "field": "q",
+              "id": "form_search_sqli",
+              "input_type": "form",
+              "max_bytes": 2048,
+              "method": "POST",
+              "route": "/lookup"
+            }
+          ],
+          "raw_values_logged": false
+        },
+        "http_status": 200,
+        "input_handoff": {
+          "benign_alert_cases": [
+            "ordinary",
+            "apostrophe",
+            "technical",
+            "client_metadata_ignored"
+          ],
+          "decision_count": 10,
+          "decisions": [
+            {
+              "case": "ordinary",
+              "classification": [
+                "sqli"
+              ],
+              "correlation_id": "27822e4033c94a908562580a02aa9303",
+              "input_bytes": 23,
+              "models_scored": 1,
+              "reason": "model_score"
+            },
+            {
+              "case": "apostrophe",
+              "classification": [
+                "sqli"
+              ],
+              "correlation_id": "407e1df36f76405297fb842275cea12d",
+              "input_bytes": 15,
+              "models_scored": 1,
+              "reason": "model_score"
+            },
+            {
+              "case": "unicode",
+              "classification": [],
+              "correlation_id": "19a642f49df8419282c5744cb5e89c6f",
+              "input_bytes": 12,
+              "models_scored": 1,
+              "reason": "model_score"
+            },
+            {
+              "case": "technical",
+              "classification": [
+                "sqli"
+              ],
+              "correlation_id": "5c74c38c0da34b05aa7ec28105945922",
+              "input_bytes": 23,
+              "models_scored": 1,
+              "reason": "model_score"
+            },
+            {
+              "case": "long",
+              "classification": [],
+              "correlation_id": "1ffdfc77f4a8431e970bc34aeb2cede1",
+              "input_bytes": 2048,
+              "models_scored": 1,
+              "reason": "model_score"
+            },
+            {
+              "case": "empty",
+              "classification": [],
+              "correlation_id": "ff72e49e36444d1ea760b044d817a96d",
+              "input_bytes": 0,
+              "models_scored": 0,
+              "reason": "empty"
+            },
+            {
+              "case": "missing",
+              "classification": [],
+              "correlation_id": "9658c310551f4961bade06aa9e3c4c7f",
+              "input_bytes": 0,
+              "models_scored": 0,
+              "reason": "missing"
+            },
+            {
+              "case": "repeated",
+              "classification": [],
+              "correlation_id": "5e6a2d55ae0442a0957bf5a14b93941e",
+              "input_bytes": 0,
+              "models_scored": 0,
+              "reason": "repeated"
+            },
+            {
+              "case": "unsupported_content_type",
+              "classification": [],
+              "correlation_id": "39669399cdd44597aca22de1339365cd",
+              "input_bytes": 0,
+              "models_scored": 0,
+              "reason": "unsupported"
+            },
+            {
+              "case": "client_metadata_ignored",
+              "classification": [
+                "sqli"
+              ],
+              "correlation_id": "88239736be364edbbacb504112c84b3b",
+              "input_bytes": 25,
+              "models_scored": 1,
+              "reason": "model_score"
+            }
+          ],
+          "input_type": "form",
+          "no_score_cases": [
+            "empty",
+            "missing",
+            "repeated",
+            "unsupported_content_type"
+          ],
+          "profile_id": "form_search_sqli",
+          "raw_values_in_telemetry": false,
+          "status": "PASS"
+        },
+        "passed": true
+      },
+      "verdict": "PASS"
+    }
+  },
+  "run_id": "e45abe2b21d54a0783f879b3e28755f1",
+  "status": "PASS"
+}

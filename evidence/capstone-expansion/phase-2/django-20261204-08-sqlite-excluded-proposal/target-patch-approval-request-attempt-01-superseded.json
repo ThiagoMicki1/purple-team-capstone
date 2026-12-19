@@ -1,0 +1,44 @@
+{
+  "schema_version": "capstone-django-target-patch-approval-request/v1",
+  "status": "pending_owner_approval",
+  "action": "apply_reviewed_Dockerfile_patch_to_checked_in_fixture",
+  "target_path": "tests/compose-onboarding/django/Dockerfile",
+  "current_target_sha256": "9b2c8c456486ac3e08cfcb660f747d2f5d77ed2be0601ee70b1f9251e4004525",
+  "proposed_sha256": "7a4186f9856c70dc64d519d1493263d94d3e4a268af6caa3fe46997dfc139be5",
+  "patch_path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-2\\django-20261204-08-sqlite-excluded-proposal\\target-dockerfile-proposal.patch",
+  "patch_sha256": "434de99bb1e5903e735dbe28ee007b65f4ecd368e405b94129d74876c228d115",
+  "patch_check": {
+    "command": "git apply --check",
+    "checkout": "C:\\Users\\THIAGO~1\\AppData\\Local\\Temp\\capstone-django-dockerfile-patch-check-20261204-01",
+    "source_sha256_before": "9b2c8c456486ac3e08cfcb660f747d2f5d77ed2be0601ee70b1f9251e4004525",
+    "source_sha256_after": "9b2c8c456486ac3e08cfcb660f747d2f5d77ed2be0601ee70b1f9251e4004525",
+    "exit_code": 0,
+    "target_fixture_modified": false
+  },
+  "supporting_candidate": {
+    "revision": "5a19beb3ce11e61eefb21c5fc72d52842238a9de",
+    "release_digest": "b0eff5d63a4b21f99328f33b1f01d6fcd78cdfbcad0c2fe3b2b68307604d5b59",
+    "image_manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+    "decision": "eligible",
+    "checks": {
+      "build": "passed",
+      "compose": "passed",
+      "image_test": "passed",
+      "secrets": "passed",
+      "semgrep": "passed"
+    },
+    "grype_severity_counts": {
+      "Critical": 0,
+      "High": 0,
+      "Low": 3,
+      "Medium": 18,
+      "Negligible": 2,
+      "Unknown": 0
+    },
+    "runtime_probe": "DB-backed health and PT-BAC-001 passed in no-port internal disposable Compose; teardown zero containers, networks, volumes",
+    "source_app_unchanged": true
+  },
+  "requested_scope": "apply only this exact Dockerfile patch, then build and reverify in a disposable checkout. This request does not approve image staging.",
+  "target_fixture_modified": false,
+  "staging_performed": false
+}

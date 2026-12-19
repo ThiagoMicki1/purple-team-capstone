@@ -1,0 +1,58 @@
+{
+  "schema_version": "capstone-express-clean-release-cells/v1",
+  "status": "passed",
+  "decision": "two clean-release cells completed in separate disposable local Compose projects",
+  "approval_record": "approval.json",
+  "approval_request": "express-stage-approval-request.json",
+  "approval_request_sha256": "dc2ceb4b233bfc11c3296f0589c6f908adb8420619d4966890cc6556b7c009a0",
+  "repository_id": "local:capstone-secure-ci-express-exp-express-20261204-01",
+  "source_revision": "cd8e42b5a3d223b840c7806900db909af0150493",
+  "release_digest": "da8200ab53af1ce26ba5484f29f4b1588605c86fbec6d3209ead00b54091cc8a",
+  "release_record_sha256": "a7fa772ac79eb4eef6fadb2269a5e83d62c025d86d6e1e2d73cc90a2f256e1e8",
+  "archive_sha256": "ff0c37544152a2f19e2ffe70070711ea6f7d34741dce9bed0101185b45a67232",
+  "image_manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+  "image_config_digest": "sha256:8d26e5befd83b8ee15dd15fc7ddb2d25e82e8f7b63e8b337628a50aa37b39d96",
+  "integrated": {
+    "project": "secure-staging",
+    "status": "passed",
+    "stage": "integrated/staging-record.json",
+    "retest": "integrated/pt-bac-001-retest.json",
+    "timing": "integrated/timing.json",
+    "teardown": "integrated/teardown-record.json",
+    "time_to_verified_staging_seconds": 9.413,
+    "stage_process_wall_seconds": 9.411,
+    "pt_bac_001": {
+      "alice_own": 200,
+      "alice_other": 403,
+      "bob_own": 200,
+      "bob_other": 403
+    },
+    "teardown_passed": true
+  },
+  "manual": {
+    "project": "capstone-express-manual-20261204-01",
+    "status": "passed",
+    "review": "manual/manual-review.json",
+    "stage": "manual/staging-record.json",
+    "retest": "manual/pt-bac-001-retest.json",
+    "timing": "manual/timing.json",
+    "teardown": "manual/teardown-record.json",
+    "time_to_verified_staging_seconds": 47.091,
+    "stage_process_wall_seconds": 4.504,
+    "pt_bac_001": {
+      "alice_own": 200,
+      "alice_other": 403,
+      "bob_own": 200,
+      "bob_other": 403
+    },
+    "teardown_passed": true
+  },
+  "both_methods_same_image": true,
+  "separate_compose_projects": true,
+  "remaining_containers": 0,
+  "remaining_networks": 0,
+  "registry_push": false,
+  "target_app_patch": false,
+  "runtime_gate_activation": false,
+  "comparison_boundary": "Elapsed-to-stage starts differ: integrated starts at the generated stage command after shared approval/preflight; manual includes evidence review. Do not interpret the values as a controlled speed ratio."
+}

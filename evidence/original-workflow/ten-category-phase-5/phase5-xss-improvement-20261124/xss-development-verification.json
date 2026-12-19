@@ -1,0 +1,72 @@
+{
+  "aggregate_labels": {
+    "benign": 220,
+    "xss": 1351
+  },
+  "fit_calibration_exact_and_template_overlap": 0,
+  "previous_failed_final_exact_and_template_overlap": 0,
+  "protocol": "xss-dev-calibration/v1",
+  "raw_values_emitted": false,
+  "sealed_holdouts_opened": false,
+  "splits": {
+    "calibration": {
+      "all_targets_within_2048_bytes": true,
+      "exact_values_unique": true,
+      "groups": {
+        "mendeley_q_benign": 4,
+        "mendeley_q_xss": 214,
+        "patt_angular": 20,
+        "patt_filter_bypass": 30,
+        "synthetic_apostrophe": 20,
+        "synthetic_long": 20,
+        "synthetic_product": 20,
+        "synthetic_technical": 20,
+        "synthetic_unicode": 20
+      },
+      "labels": {
+        "benign": 104,
+        "xss": 264
+      },
+      "rows": 368,
+      "runtime_query_extraction_matches": true,
+      "sha256": "9e954f7b6241b0540c927f6ec6ba84997f484ede35f4b317229a6ce62eaf6ade",
+      "synthetic_rows_by_group": {
+        "synthetic_apostrophe": 20,
+        "synthetic_long": 20,
+        "synthetic_product": 20,
+        "synthetic_technical": 20,
+        "synthetic_unicode": 20
+      }
+    },
+    "fit": {
+      "all_targets_within_2048_bytes": true,
+      "exact_values_unique": false,
+      "groups": {
+        "mendeley_q_benign": 16,
+        "mendeley_q_xss": 1016,
+        "patt_angular": 23,
+        "patt_filter_bypass": 48,
+        "synthetic_apostrophe": 20,
+        "synthetic_long": 20,
+        "synthetic_product": 20,
+        "synthetic_technical": 20,
+        "synthetic_unicode": 20
+      },
+      "labels": {
+        "benign": 116,
+        "xss": 1087
+      },
+      "rows": 1203,
+      "runtime_query_extraction_matches": true,
+      "sha256": "a77fdcb09060e03d2a52cfe4ddeab728a2056f2d5e7c737883522fa8d373eea8",
+      "synthetic_rows_by_group": {
+        "synthetic_apostrophe": 20,
+        "synthetic_long": 20,
+        "synthetic_product": 20,
+        "synthetic_technical": 20,
+        "synthetic_unicode": 20
+      }
+    }
+  },
+  "status": "PASS_GROUPED_DEV_CAL_VERIFIED"
+}

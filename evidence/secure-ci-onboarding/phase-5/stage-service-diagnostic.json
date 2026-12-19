@@ -1,0 +1,27 @@
+{
+  "check": "service-state reproduction for approved image",
+  "release_digest": "d5585cbe83b3463e6b7c9ddce1d7d23cc3f7ab600e7f69b23b5ded7502e775d7",
+  "image_manifest_digest": "sha256:1b4588eae5c69b277561340922a8771ef44a2fbb28c463ffc421498912271d3f",
+  "compose_up_exit_code": 0,
+  "compose_ps_exit_code": 0,
+  "services": [
+    {
+      "service": "app",
+      "state": "running",
+      "health": "starting",
+      "exit_code": 0
+    },
+    {
+      "service": "defensive",
+      "state": "running",
+      "health": "",
+      "exit_code": 0
+    }
+  ],
+  "app_health": "passed",
+  "defensive_exit_code": 0,
+  "observed": "recorded service states without container logs",
+  "cleanup": "clean",
+  "down_exit_code": 0,
+  "remaining_container_count": 0
+}

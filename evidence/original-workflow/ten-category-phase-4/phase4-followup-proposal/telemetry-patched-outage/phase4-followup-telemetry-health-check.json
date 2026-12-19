@@ -1,0 +1,10 @@
+{
+    "source_revision":  "1f98d2496e17271a0b99e20f107ede94cb012397",
+    "image_id":  "sha256:fbe3e2ed0d73e97cf9dcc62e5ffd6bbb5f4ffa6979f8db318a132a1860652045",
+    "gate_enabled":  false,
+    "outage_denial_passed":  true,
+    "distinct_health_alert_observed":  true,
+    "recovery_trusted_event_observed":  true,
+    "recovery_health_log_observed":  true,
+    "verdict":  "pass"
+}

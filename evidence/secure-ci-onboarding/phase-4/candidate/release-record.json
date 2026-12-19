@@ -1,0 +1,64 @@
+{
+  "advisory_database": {
+    "built_at_utc": "2026-12-03T06:27:31+00:00",
+    "max_age_hours": 168,
+    "schema": null,
+    "version": null
+  },
+  "checks": {
+    "build": "passed",
+    "compose": "passed",
+    "image_test": "failed",
+    "secrets": "passed",
+    "semgrep": "passed"
+  },
+  "created_at_utc": "2026-12-03T22:30:50.646946+00:00",
+  "decision": "held",
+  "evidence": {
+    "database_status": {
+      "path": "grype-db-status.json",
+      "sha256": "3b2128adf4379762c74a6177b9c446b73494abdebc2e3afb161e2d1cd4492e9e"
+    },
+    "grype_scan": {
+      "path": "grype.json",
+      "sha256": "72286cdb9f3ce58f8915e862597d49a3e60cd3df1748a958e874bdf66334904d"
+    },
+    "sbom": {
+      "format": "CycloneDX JSON",
+      "path": "candidate.cdx.json",
+      "sha256": "bfad721da994929c21125405e7a8f0d9624d4a8b06b9f10c9293a8fffaaa6cca"
+    }
+  },
+  "hold_reasons": [
+    "scanned artifact identity does not match the release artifact",
+    "the image test failed",
+    "blocking Critical or High advisory found",
+    "advisory severity is unknown"
+  ],
+  "image": {
+    "archive_sha256": "de778d1603fc78dad5afe30ecead7e81c7183c5e767a4ae3c9b8bb3d9709cd37",
+    "config_digest": "sha256:d84661f3808fe7788547bca4ef1e288a1f7f276822ac46f7e217fe5942d245df",
+    "manifest_digest": "sha256:8842a523ecd857dd87776689794a604ec09f5637380ff8a7aedc3bd72aa22f5d",
+    "media_type": "application/vnd.oci.image.manifest.v1+json",
+    "platform": "linux/amd64",
+    "reference": "purple-onboarding-express:release-6542c90abef7"
+  },
+  "policy_sha256": "05416334e12f3f394cbee814b1ddd691c351411dd28b4ea63ecf1358ccd2d373",
+  "policy_version": "secure-ci/v1",
+  "release_digest": "8d3dff5263190429dc14ddfe06012834d2c92b1728ab5caf5115c5c6c92d25b8",
+  "repository_id": "local:secure-ci-express-final-2omou0gr",
+  "schema_version": "secure-ci-release/v1",
+  "severity_counts": {
+    "Critical": 3,
+    "High": 88,
+    "Low": 26,
+    "Medium": 150,
+    "Negligible": 105,
+    "Unknown": 1
+  },
+  "source_revision": "6542c90abef733dfb1c28f2019d727249e523dee",
+  "tools": {
+    "grype": "0.121.3",
+    "syft": "1.57.2"
+  }
+}

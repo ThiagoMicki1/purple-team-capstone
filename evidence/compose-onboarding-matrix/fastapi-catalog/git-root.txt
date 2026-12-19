@@ -1,0 +1,4 @@
+$ git rev-parse --show-toplevel
+C:/Users/Thiago Micki/School/Purple Team Test Apps/fastapi-catalog
+
+[exit_code=0]

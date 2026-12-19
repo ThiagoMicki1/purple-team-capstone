@@ -1,0 +1,81 @@
+{
+  "reports": {
+    "django": {
+      "advisory_data": {
+        "grype": {
+          "built": "2026-08-24T06:22:13Z",
+          "schemaVersion": "v6.1.9",
+          "valid": false
+        }
+      },
+      "assessment_image_id": "sha256:a8e301084d17447a43ff8ec66aeffc4b42faf6caa9ec79f6edadc1d4193684f8",
+      "assessment_image_removed": true,
+      "assessment_tool_sha256": "c5369059a1943a1c1f218c23edf340dc0ea6d24170f32a5f67876cf806a36c81",
+      "build_context_removed": true,
+      "installed_image_id": "sha256:8108906fd06f1a57bd1a3f03aa854a2a717b0aca1ddcb8f264773757a89f8ee3",
+      "repository_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+      "result_counts": {
+        "confirmed_finding": 0,
+        "not_run": 4,
+        "scanner_candidate": 3,
+        "successful_check": 7
+      },
+      "rules_sha256": "16d0f60db0e07e8a03ddb1d0912034085b01143f8d2f6437bd2e3c83b868d32f",
+      "sha256": "c8fd1ce70aa26efda6467625be72638e052837a8a8d299186c92a7d75fef47f5",
+      "source_snapshot_sha256": "1dfdf4c2176cf7bc81a0487cd5bc754477555c496ef5fdc7aaa1b7d85ecbedcd",
+      "tool_availability": {
+        "detect-secrets": true,
+        "grype": true,
+        "pip-audit": false,
+        "semgrep": true,
+        "trivy": false
+      },
+      "tool_versions": {
+        "detect_secrets": "1.5.49",
+        "grype": "0.114.0",
+        "semgrep": "1.173.0"
+      }
+    },
+    "express": {
+      "advisory_data": {
+        "grype": {
+          "built": "2026-08-24T06:22:13Z",
+          "schemaVersion": "v6.1.9",
+          "valid": false
+        }
+      },
+      "assessment_image_id": "sha256:29d8f9d7e18929c4961f3d68ff9f0e7bf7e2e47b2c495692e7de5d93b9f25e59",
+      "assessment_image_removed": true,
+      "assessment_tool_sha256": "c5369059a1943a1c1f218c23edf340dc0ea6d24170f32a5f67876cf806a36c81",
+      "build_context_removed": true,
+      "installed_image_id": "sha256:bb0ee15dd7a7318cf0d17770320cca978a8ff14f8d2b7792216e01568e8b80f3",
+      "repository_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+      "result_counts": {
+        "confirmed_finding": 0,
+        "not_run": 4,
+        "scanner_candidate": 1,
+        "successful_check": 9
+      },
+      "rules_sha256": "16d0f60db0e07e8a03ddb1d0912034085b01143f8d2f6437bd2e3c83b868d32f",
+      "sha256": "126ebc2432bc936d7e249455e2152683633015de1267abc024a6c1b1d1c9e94b",
+      "source_snapshot_sha256": "894788dd1c9a8f09936af4bf54f4313e04251943834bd1ee4da3ed4ca3354339",
+      "tool_availability": {
+        "detect-secrets": true,
+        "grype": true,
+        "pip-audit": false,
+        "semgrep": true,
+        "trivy": false
+      },
+      "tool_versions": {
+        "detect_secrets": "1.5.49",
+        "grype": "0.114.0",
+        "semgrep": "1.173.0"
+      }
+    }
+  },
+  "result": "PASS",
+  "root_key_sets_match": true,
+  "schema_version": "purple-team-assessment/v2",
+  "temporary_assessment_resources_absent": true,
+  "validator_sha256": "15937b39a589bfa0ce3eeb647eec0c3cfdacc13cf71a8d8efd1f742daf295a52"
+}

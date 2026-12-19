@@ -1,0 +1,3 @@
+ Container purple-gate3-xss-20261125-phase5-checks-run-3870ba8fcdc4 Creating 
+ Container purple-gate3-xss-20261125-phase5-checks-run-3870ba8fcdc4 Created 
+{"backend": "disposable-recorder", "fixture_bytes": 92, "fixture_label": "harmless escaped-script technical-text control (known false alert)", "fixture_value_sha256": "53306dd13d129d9ec5f5a9bde9b53eceffa37ca2161d33c55fdd24c837cb0099", "http_status": 200, "mode": "monitor", "model_fingerprint": "86664e7f60734b0d4e4bb1084ad9b7c8242bacc68c995f684febb399c3bedff5", "model_version": "p5-xss-decoded-q-char-v1-20261124", "raw_value_written": false, "recorder_calls": 1, "recorder_total_after": 15, "recorder_total_before": 14, "request_id": "7e8a9fdab32536aab89dd408478b142c", "status": "PASS", "threshold": 0.7574261506846934}

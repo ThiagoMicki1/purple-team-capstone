@@ -1,0 +1,5 @@
+iptables v1.8.13 (nf_tables)
+time="2026-11-25T05:40:56.991728274Z" level=info msg="Starting up"
+time="2026-11-25T05:40:56.996695653Z" level=warning msg="Binding to IP address without --tlsverify is insecure and gives root access on this machine to everyone who has access to your network." host="tcp://0.0.0.0:2375"
+time="2026-11-25T05:40:56.996873837Z" level=warning msg="Binding to an IP address, even on localhost, can also give access to scripts run in a browser. Be safe out there!" host="tcp://0.0.0.0:2375"
+time="2026-11-25T05:40:56.996884298Z" level=warning msg="[DEPRECATION NOTICE] In future versions this will be a hard failure preventing the daemon from starting! Learn more at: https://docs.docker.com/go/api-security/" host="tcp://0.0.0.0:2375"

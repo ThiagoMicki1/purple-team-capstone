@@ -1,0 +1,17 @@
+{
+  "schema_version": "secure-ci-promotion-approval/v1",
+  "decision": "approve",
+  "simulation": false,
+  "approved_by": "synthetic negative-control input; not an owner approval",
+  "approved_at_utc": "2026-12-04T21:30:00Z",
+  "approval_request": "exact-image-staging-approval-request.pending.json",
+  "approval_request_sha256": "eeaa900693125008db90a60da9ea853a948279dad2ba16d5c4dfacefc7a4f010",
+  "repository_id": "local:capstone-secure-ci-django-django-20261204-09",
+  "source_revision": "f34a82c0caa9d6a7afe732d2a48b7a6ee27fd24e",
+  "release_digest": "0e1024dd96c39fba5f63f4470335f75b2789dfa5b609f879c07ed558f8123c97",
+  "image_manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "image_config_digest": "sha256:146e98b43f35446b2f55ae71fe1030ae3d14e51448c6e592cfd80638adefbf59",
+  "archive_sha256": "fd8fb0a4165ffbd6fc698af14df70f00f0ce57fa7b9094c17561107b2585d9a7",
+  "approved_scope": "One disposable local Compose project. No published host ports; app and database are on an internal network. Django test runner uses network_mode none. Verify exact running image manifest, DB-backed health and independent PT-BAC-001, then tear down and verify zero containers, networks and volumes. No registry push, GitHub action, gate activation, or additional project.",
+  "registry_push": false
+}

@@ -1,0 +1,12 @@
+Positive control: pinned Python HTTP server on separate bridge, with ordinary GET from another container on that bridge.
+Outside peer returned HTTP 200.
+Start: docker compose --env-file .purple-team/lab.env -p purple-compose-canary-30844 -f .purple-team/compose.json up -d --wait purple-proxy
+Probe: docker run --rm -i --network container:<service-id> <pinned-python> python - <outside-canary-IP>
+web:
+No IPv4 default route; outside canary unreachable (OSError, errno 101).
+db:
+No IPv4 default route; outside canary unreachable (OSError, errno 101).
+purple-proxy:
+No IPv4 default route; outside canary unreachable (OSError, errno 101).
+PostgreSQL volume is local and labeled for only this project.
+PostgreSQL test volume removed.

@@ -1,0 +1,32 @@
+{
+    "evidence":  {
+                     "classification":  [
+                                            "sqli"
+                                        ],
+                     "disposition":  "monitor_only",
+                     "event":  "detector_alert",
+                     "model_version":  "v1-17914f353edfc958",
+                     "route":  "/rest/products/search",
+                     "source":  "inert_test"
+                 },
+    "history":  [
+                    {
+                        "action":  "acknowledge",
+                        "note":  "Operator accepted the alert."
+                    },
+                    {
+                        "action":  "investigate",
+                        "note":  "Reviewed the redacted incident evidence."
+                    },
+                    {
+                        "action":  "document",
+                        "note":  "Recorded the investigation in the lab."
+                    },
+                    {
+                        "action":  "close",
+                        "note":  "Closed the lab incident."
+                    }
+                ],
+    "id":  "6ac4176561194b838170a2b276376bb1",
+    "status":  "closed"
+}

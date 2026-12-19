@@ -4,3 +4,6 @@ requirements-detector.txt text eol=lf
 scripts/offline_detector.py text eol=lf
 scripts/train_detectors.py text eol=lf
 research-data/phase2-staging-post-evaluation/** -text
+
+evidence/** -text whitespace=cr-at-eol
+research-data/follow-up-archive/** -text whitespace=cr-at-eol

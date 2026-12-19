@@ -1,0 +1,10 @@
+Command: python -B tests/test_onboard_compose.py -v
+test_ambiguity_requires_confirmation (__main__.OnboardingTest.test_ambiguity_requires_confirmation) ... ok
+test_discover_existing_local_health_command (__main__.OnboardingTest.test_discover_existing_local_health_command) ... ok
+test_reject_unsafe_inputs_before_writes_or_startup (__main__.OnboardingTest.test_reject_unsafe_inputs_before_writes_or_startup) ... ok
+test_tampered_resolved_input_is_rejected (__main__.OnboardingTest.test_tampered_resolved_input_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.668s
+
+OK

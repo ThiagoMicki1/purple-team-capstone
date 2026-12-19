@@ -1,0 +1,53 @@
+{
+  "audit_counters": {
+    "code_lines": 322,
+    "exact_development_overlap_removed": 12,
+    "exact_duplicates_removed": 55,
+    "explicit_xss_marker_lines": 86,
+    "other_documented_xss_code_lines": 236,
+    "privacy_flagged_lines": 1,
+    "target_over_limit_removed": 1,
+    "template_development_overlap_removed": 4
+  },
+  "candidate_counts_after_known_dev_overlap": {
+    "XSS Injection/1 - XSS Filter Bypass.md": 140,
+    "XSS Injection/2 - XSS Polyglot.md": 22,
+    "XSS Injection/5 - XSS in Angular.md": 87
+  },
+  "development_export_sha256": {
+    "train-inputs.jsonl": "34ecdde8fc9153419e1414377bce6408f0c124b7433feba8d317c5c14acdc88b",
+    "validation-inputs.jsonl": "94b734e18cf9dd608cf9defbc117f5180e369bbcb57ba5e097383c68fc565bfc"
+  },
+  "development_unique_normalized_values": 21418,
+  "frozen_benchmark": {
+    "benign_count": 100,
+    "manifest_sha256": "a50853e971f08ac2e700e21d93655e97317bcb9770a4adc4678de8c5e0d572cb",
+    "positive_counts_by_source_group": {
+      "XSS Injection/1 - XSS Filter Bypass.md": 60,
+      "XSS Injection/2 - XSS Polyglot.md": 20,
+      "XSS Injection/5 - XSS in Angular.md": 40
+    },
+    "raw_fixture_sha256": "6cfc9b17482bb1759a1944aad41c98b4e1087dce0a433227862e2cfa7c9625a4"
+  },
+  "input_profile": "projected to verified Juice Shop xss_search GET /search?q=<encodeURIComponent(value)>; empty body",
+  "license_sha256": "a1c631e8d42f463b2275167321bb8c9ea1d40ee5f6f797c9f2e3cd5768263247",
+  "pattern_family_counts": {
+    "angular_expression": 17,
+    "documented_xss_code_example": 99,
+    "event_handler": 14,
+    "javascript_action": 65,
+    "javascript_uri": 4,
+    "markup_or_script": 28,
+    "polyglot": 22
+  },
+  "positive_candidate_count": 249,
+  "positive_template_group_count": 243,
+  "raw_values_emitted": false,
+  "source_file_sha256": {
+    "XSS Injection/1 - XSS Filter Bypass.md": "5f06aa3d6c2523f068dd92e3e85682f34ea340fd5fae9c068faecbe0e5a6cd2d",
+    "XSS Injection/2 - XSS Polyglot.md": "6ee839d1e836f93bd1e4299fbd2d7f45abc822ecaaca06221a84cc46af79e39c",
+    "XSS Injection/5 - XSS in Angular.md": "5180d014766ae0e69264e0daaac792a7e62e2b365a2f58274378779af975a7dd"
+  },
+  "source_label_semantics": "Code-fenced examples from XSS Injection filter-bypass, polyglot, and Angular sections indicate XSS-testing intent; no app execution outcome is asserted.",
+  "source_revision": "08ea40e77db3f42ef8f20c65196f3936a19b6c86"
+}

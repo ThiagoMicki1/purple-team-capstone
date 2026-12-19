@@ -1,0 +1,32 @@
+{
+  "created": "2026-11-18T18:02:43-05:00",
+  "checkout_sha": "a44b0f6c244ef9140fbff81e966610d9af07384a",
+  "blocking_enabled": false,
+  "shared_installer_tests": {
+    "command": "python -B tests/test_onboard_compose.py -v",
+    "exit_code": 0,
+    "passed": 6,
+    "failed": 0
+  },
+  "JS-LOGIN-SQLI-001": {
+    "command": "npx mocha -r ts-node/register -r source-map-support/register test/server/loginQuerySpec.ts",
+    "exit_code": 0,
+    "passed": 1,
+    "failed": 0
+  },
+  "JS-SEARCH-XSS-001": {
+    "command": "npx --yes --package node@22.12.0 -- node ./node_modules/@angular/cli/bin/ng.js test --watch=false --source-map=false --browsers=ChromeHeadless --include=src/app/search-result/search-result.component.spec.ts",
+    "exit_code": 0,
+    "passed": 25,
+    "failed": 0
+  },
+  "workflow_final_gate": {
+    "all_statuses_success_exit_code": 0,
+    "forced_login_failure_exit_code": 1
+  },
+  "ci_permissions": {
+    "contents": "read",
+    "checkout_persist_credentials": false,
+    "production_secrets_referenced": false
+  }
+}

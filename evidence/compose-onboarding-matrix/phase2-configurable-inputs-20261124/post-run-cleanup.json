@@ -1,0 +1,14 @@
+{
+  "recorded_at": "2026-11-24",
+  "checked_projects": [
+    "purple-8b3539bde9fa",
+    "purple-fd469abb7beb",
+    "purple-3ea91cd887bd",
+    "purple-f88a29a9b232",
+    "purple-1d586f1ee960"
+  ],
+  "purple_team_containers_remaining": [],
+  "purple_team_networks_remaining": [],
+  "purple_team_volumes_remaining": [],
+  "passed": true
+}

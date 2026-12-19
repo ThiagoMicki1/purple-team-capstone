@@ -1,0 +1,2 @@
+4 packages from EOL distro " " - vulnerability data may be incomplete or outdated; consider upgrading to a supported version
+1 packages from EOL distro "debian " - vulnerability data may be incomplete or outdated; consider upgrading to a supported version

@@ -1,0 +1,35 @@
+{
+  "contract_sha256": "7f46c1b0e7ac08902f7db8df0a35009b972761279ec92f54bb0e5b83175abb39",
+  "counts": {
+    "benign": 100,
+    "xss": 120
+  },
+  "exact_template_overlap": 0,
+  "final_scoring_performed": false,
+  "fixture_sha256": "0d6ff7d8573cb28cbf35de432d3c7a3d7f316c467f426379112d2024c68eb1b2",
+  "group_counts": {
+    "benign": {
+      "apostrophe_text": 20,
+      "near_limit_prose": 20,
+      "ordinary_text": 20,
+      "technical_text": 20,
+      "unicode_text": 20
+    },
+    "positive": {
+      "encoded_or_obfuscated": 24,
+      "event_handler": 24,
+      "javascript_uri": 24,
+      "markup_or_script": 24,
+      "other_malicious": 24
+    }
+  },
+  "input_handoff_rows_verified": 220,
+  "manifest_sha256": "1412fda61781aa9cb8d7d33390f5f3a4a0ddefcf71a4d72fa7e5c62a63dcd0a0",
+  "model_sha256": "05a49b0bf0c70fa289b976010aa61b1c9ddf0902eb485c852f37dd229f5c2828",
+  "model_version": "p5-xss-baseline-calibrated-20261124-v1",
+  "original_capstone_holdouts_opened": false,
+  "raw_values_emitted": false,
+  "status": "PASS_FROZEN_XSS_FINAL_INPUTS_VERIFIED",
+  "threshold": 0.12230724995156012,
+  "vectorizer_sha256": "bd9ec5824b779b263e4b6ac17891ef64e9b43a86063abc1c04a8fffe145180cd"
+}

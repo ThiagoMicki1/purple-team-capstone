@@ -1,0 +1,18 @@
+﻿{
+  "evidence": {
+    "detector_source": "simulated",
+    "fixture_revision": "fd6fe9a28129bfe255944d0c5eb7099def6050c1e9ecd02e0fd8def1acbf09cb",
+    "reason": "monitoring",
+    "test": "ids_default_after_retest"
+  },
+  "family": "sqli",
+  "finding_id": "PT-SQLI-001",
+  "history": [
+    {
+      "action": "acknowledge",
+      "note": "Operator accepted the simulated alert."
+    }
+  ],
+  "id": "PT-INC-001",
+  "status": "acknowledged"
+}

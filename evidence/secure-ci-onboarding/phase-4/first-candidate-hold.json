@@ -1,0 +1,39 @@
+{
+  "check": "release candidate policy and artifact identity",
+  "expected": "the candidate is held for blocking findings; all artifact, test, and source checks must also bind to the scanned OCI image",
+  "result": "held",
+  "source_revision": "6542c90abef733dfb1c28f2019d727249e523dee",
+  "release_digest": "8d3dff5263190429dc14ddfe06012834d2c92b1728ab5caf5115c5c6c92d25b8",
+  "manifest_digest": "sha256:8842a523ecd857dd87776689794a604ec09f5637380ff8a7aedc3bd72aa22f5d",
+  "source_checks": {
+    "build": "passed",
+    "compose": "passed",
+    "image_test": "failed",
+    "secrets": "passed",
+    "semgrep": "passed"
+  },
+  "severity_counts": {
+    "Critical": 3,
+    "High": 88,
+    "Low": 26,
+    "Medium": 150,
+    "Negligible": 105,
+    "Unknown": 1
+  },
+  "database_built_at_utc": "2026-12-03T06:27:31+00:00",
+  "hold_reasons": [
+    "scanned artifact identity does not match the release artifact",
+    "the image test failed",
+    "blocking Critical or High advisory found",
+    "advisory severity is unknown"
+  ],
+  "diagnosis": "The policy correctly held 3 Critical, 88 High, and 1 Unknown advisory. A separate identity check compared Docker image inspect output with the OCI config digest; this Docker Engine reports the loaded OCI manifest digest as the image ID, so the check failed and the image test was not run.",
+  "next_action": "Keep this immutable release as the held example. Change identity checks to compare the loaded and running image ID with the scanned manifest digest, then create a new source revision and one new candidate build.",
+  "promotion_attempted": false,
+  "runner_issue_resolution": {
+    "result": "fixed_and_verified",
+    "implementation": "compare loaded and running Docker image IDs with the scanned OCI manifest digest",
+    "evidence": "phase-4/eligible/candidate-release-verification-3.json",
+    "final_image_test": "passed"
+  }
+}

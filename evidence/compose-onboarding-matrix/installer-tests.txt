@@ -1,0 +1,14 @@
+test_ambiguity_requires_confirmation (test_onboard_compose.OnboardingTest.test_ambiguity_requires_confirmation) ... ok
+test_app_provided_defensive_service_runs_after_proxy_check (test_onboard_compose.OnboardingTest.test_app_provided_defensive_service_runs_after_proxy_check) ... ok
+test_discover_existing_local_health_command (test_onboard_compose.OnboardingTest.test_discover_existing_local_health_command) ... ok
+test_generated_workflow_builds_checked_out_app_before_the_lab_check (test_onboard_compose.OnboardingTest.test_generated_workflow_builds_checked_out_app_before_the_lab_check) ... ok
+test_ids_overlay_is_opt_in_and_reinstall_is_unchanged (test_onboard_compose.OnboardingTest.test_ids_overlay_is_opt_in_and_reinstall_is_unchanged) ... ok
+test_ids_routes_are_fixed_and_alert_route_is_allowlisted (test_onboard_compose.OnboardingTest.test_ids_routes_are_fixed_and_alert_route_is_allowlisted) ... ok
+test_reject_unsafe_inputs_before_writes_or_startup (test_onboard_compose.OnboardingTest.test_reject_unsafe_inputs_before_writes_or_startup) ... ok
+test_tampered_resolved_input_is_rejected (test_onboard_compose.OnboardingTest.test_tampered_resolved_input_is_rejected) ... ok
+test_wrong_running_image_fails_after_http_200_and_tears_down (test_onboard_compose.OnboardingTest.test_wrong_running_image_fails_after_http_200_and_tears_down) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.964s
+
+OK

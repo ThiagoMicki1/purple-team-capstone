@@ -1,0 +1,7 @@
+{
+  "source_revision": "788970d8531f0f12e4b03c65b42804a20226a4ca",
+  "target": "C:\\Users\\THIAGO~1\\AppData\\Local\\Temp\\secure-ci-vuln-control-c020d4f548e44f62b57aa724a84dc33f",
+  "clean_clone": "C:\\Users\\THIAGO~1\\AppData\\Local\\Temp\\secure-ci-vuln-control-clean-c24ab817479d4efa9109325c1bde88f8",
+  "worktree_clean": true,
+  "control": "synthetic direct dependency cross-spawn@7.0.6 is intentionally included only in this disposable candidate"
+}

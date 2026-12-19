@@ -1,0 +1,156 @@
+{
+  "schema_version": "capstone-sbom-monitor-package-verification/v2",
+  "status": "passed",
+  "preserved_failed_attempt": "phase-4/monitor-package-verification.json",
+  "failed_attempt_diagnosis": "The first generated join left corrected_timing_seconds null even though the separately saved UTC-aware timing correction exists; this record validates and uses timing-correction.json.",
+  "real_original_deployment": {
+    "deployment_id": "ccee330de63409fb403e189fed760dace0007b9a552ac0109920871da8f8af88",
+    "release_digest": "18ce41dd382bd3f22bcae3407bb898eb32abf8faf0653f8edc229b4671fc14fb",
+    "image_manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+    "sbom_sha256": "bb96a6dce6ee4ff067bd707d4d3d7f43edecdd523e32821bb87f167d26c9d06e",
+    "grype_version": "0.121.3",
+    "scan_ids": [
+      "5ca3fe44268241908c1e791de2d920f7",
+      "f80df7ad9f384959a7f7abb2573d3301",
+      "fbdbd657fd7b4d0f98b2bbdc6c14af46"
+    ],
+    "scan_count": 3,
+    "same_advisory": "CVE-2025-60876",
+    "deduplicated_finding_id": "DEP-c06e147b6f64f7b72639",
+    "observations": 3,
+    "real_state_status": "closed"
+  },
+  "replacement": {
+    "release_digest": "77c9fa96769d87f8279a61e9d723a48be641c5eaa12eebd84d65778dcfaf0269",
+    "manifest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+    "grype_scan": "passed",
+    "match_count": 0,
+    "database": {
+      "age_hours": 13.754,
+      "built_at_utc": "2026-12-04T06:21:49+00:00",
+      "schema": 6,
+      "valid": true,
+      "version": "v6.1.10"
+    },
+    "pt_bac_001_passed": true,
+    "retest_sha256": "4eb8f60ae143980a16fecfa9ddea7a23f54921e54acd8f2045aaea1e1bb2f930",
+    "closure": "passed",
+    "idempotent_reverification": "passed; real state unchanged",
+    "teardown": {
+      "evidence": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-4\\express-node22-scratch-proposal\\staging-20261204-02\\teardown-verification.json",
+      "result": "passed",
+      "containers": 0,
+      "networks": 0,
+      "volumes": 0,
+      "elapsed_seconds": 4.194
+    }
+  },
+  "negative_closure_control": {
+    "passed": true,
+    "missing_retest_held_before_scan": true,
+    "state_unchanged": true,
+    "finding_status": "open"
+  },
+  "positive_closure_control": {
+    "passed": true,
+    "isolated_copy": true,
+    "fresh_grype_matches": 0,
+    "exact_retest_sha256": "4eb8f60ae143980a16fecfa9ddea7a23f54921e54acd8f2045aaea1e1bb2f930"
+  },
+  "synthetic_later_advisory": {
+    "classification": "synthetic redacted replay; not a real advisory or Grype detection",
+    "finding_id": "DEP-79fec4961aa72f2bf9aa",
+    "status": "open",
+    "observations": 2,
+    "separate_state": true,
+    "corrected_advisory_to_alert_seconds": 0.14,
+    "timing_correction_path": "evidence/capstone-expansion/phase-4/later-advisory-replay-20261204-01/timing-correction.json",
+    "legacy_negative_timing_preserved": true
+  },
+  "assertions_passed": [
+    "three unique real Grype scans matched the same advisory on the same registered image and SBOM",
+    "stable real finding observed three times and deduplicated",
+    "approved replacement has exact manifest identity, valid fresh Grype DB and zero matches",
+    "independent PT-BAC-001 retest binds to the approved replacement stage",
+    "real finding closure and idempotent re-verification passed",
+    "missing-retest control held before scan and preserved open state",
+    "positive closure control changed only cloned test state",
+    "synthetic replay stayed open and separate; UTC-aware corrected timing equals 0.14 s"
+  ],
+  "verified_files": [
+    {
+      "path": "evidence/capstone-expansion/phase-4/express-20261204-01/scan-01.json",
+      "sha256": "dd3478e50aeb16865dd785c303202014c32994f24e27766c065506659acb6723"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-4/express-20261204-01/scan-02.json",
+      "sha256": "4076b7f984df66a2b1987bfd3317141dd970cac8107801eaf7bb3bce0bb4c45f"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-4/express-20261204-01/scan-03.json",
+      "sha256": "7acc5081f29d7bd0bb31b945038abbbe7559f917619d2e4690e8b7e72ded68e0"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-4/express-node22-scratch-proposal/replacement-fresh-real-grype-scan.json",
+      "sha256": "1e2cef0d2d8d3a3d6631a3e3deefdd242cb3e80befe0590966a1b44e2b29a5d4"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-4/express-20261204-01/real-grype-state-rebuilt-20261204.json",
+      "sha256": "cdf1d8de497e5f674f3467495eb2d52a205141c4623eca3d45e265d598c49f2e"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-4/express-node22-scratch-proposal/staging-20261204-02/post-stage-retest.json",
+      "sha256": "4eb8f60ae143980a16fecfa9ddea7a23f54921e54acd8f2045aaea1e1bb2f930"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-4/express-node22-scratch-proposal/replacement-finding-closure.json",
+      "sha256": "670922ca4d74f49c79fcb29b825da8d9a9942b9d4bcc71a427d5d8d2442edbdd"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-4/express-node22-scratch-proposal/replacement-lifecycle-summary.json",
+      "sha256": "7b27b06d518d898dd6be404e7d3f22c5baf9c06eb6a3a7940373a469e444a280"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-4/express-node22-scratch-proposal/staging-20261204-02/teardown-verification.json",
+      "sha256": "e8d14ac59e63403f92ea30718ad31f821c297f91bdc8c7d78037667871e67fd4"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/missing-retest-control-after-fix-20261204-01/verification.json",
+      "sha256": "53d02ce70a82e62149ac2fa7fa4bcf798f7268c3f99cc1ad298f9687090c9e1c"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/closure-retest-control-20261204-01/verification.json",
+      "sha256": "c511557f8b1be26428875b9e7fc4891d5b94938e82f9edfde1a17da6d1ce4bf7"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-4/replacement-closure-reverification-20261204-01/verification.json",
+      "sha256": "bd273a24f8f018e6cc8fbda0367751fb11a76f3918620a92845a7ba811f476e7"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-4/later-advisory-replay-20261204-01/result-retry.json",
+      "sha256": "0d00025ec627a87aa86accfdda9495daa22d058828a6a0ecfbd779e64f6d630c"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-4/later-advisory-replay-20261204-01/state.json",
+      "sha256": "4c5dfd742f2186c7c38ba40152296fac4941997102beb645d2f4fac7d48be900"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-4/later-advisory-replay-20261204-01/timing-correction.json",
+      "sha256": "2889c653bd485840d2cbe0f11e612c55e77247de8e33a290f72cf7f7963ce140"
+    },
+    {
+      "path": "scripts/sbom_monitor.py",
+      "sha256": "896d4582449f1c266307fb273dd3c24d9770cd88898e63093d4d64fc59f77a66"
+    },
+    {
+      "path": "tests/test_sbom_monitor.py",
+      "sha256": "ab540cd57ed3ba1793d208fad671853644843b48ddd503870e5b9369c99882c7"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-4/monitor-package-verification.json",
+      "sha256": "1d1a0840345922c291cc5371ab20e6440403e6a93baef40fb740a2338757cc4d"
+    }
+  ],
+  "generated_at_utc": "2026-12-04T21:48:41.975502+00:00",
+  "passed": true
+}

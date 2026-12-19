@@ -1,0 +1,2 @@
+NAME                                          IMAGE                                                           COMMAND                  SERVICE    CREATED         STATUS                   PORTS
+purple-phase5-startup-diagnostic-detector-1   purple-team/offline-ids:juice-shop-sqli-xss-v1-20261124-gate2   "python -B /protecti…"   detector   5 seconds ago   Up 4 seconds (healthy)   

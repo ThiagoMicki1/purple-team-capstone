@@ -1,0 +1,41 @@
+{
+  "check": "secrets",
+  "expected": "block only unreviewed candidate secrets and pass when none remain",
+  "observed": {
+    "result": "failed",
+    "redacted_candidate_count": 7,
+    "candidate_types": {
+      "Secret Keyword": 1,
+      "Hex High Entropy String": 6
+    },
+    "paths": [
+      ".github/workflows/security-ci.yml",
+      "ci/security-policy.json"
+    ]
+  },
+  "diagnosis": "Six public Syft/Grype archive checksums and a required-job diagnostic line containing the SECRETS_RESULT output variable were false positives. Raw values and scanner hashes remain redacted.",
+  "next_action": "Remove the unnecessary diagnostic print and suppress only public checksums matched to release_tools policy pins; verify synthetic unreviewed candidates still block.",
+  "implementation_retry": {
+    "check": "local unit suite",
+    "expected": "reviewed checksum line is recognized with or without a JSON trailing comma",
+    "observed": "failed: the final JSON checksum property has no trailing comma",
+    "diagnosis": "The first exception matcher accepted only checksum properties followed by a comma.",
+    "next_action": "Accept both valid JSON line endings, then rerun the suite and scanner."
+  },
+  "scanner_retry": {
+    "check": "secrets on clean retry fixture",
+    "expected": "no unreviewed candidates",
+    "observed": "failed with one candidate on the required-job printf line",
+    "diagnosis": "The scan reports the aggregate debug print that includes the SECRETS_RESULT environment variable; the needs.secrets.result mapping itself was not the candidate.",
+    "next_action": "Remove the debug print, reapprove the exact revised proposal on a fresh disposable fixture, and rerun all checks."
+  },
+  "open_until": "resolved by phase-3/final/verification.json; the initial failure and retries remain preserved here",
+  "resolution": {
+    "check": "secrets",
+    "result": "resolved_on_clean_final_retry",
+    "revision": "6542c90abef733dfb1c28f2019d727249e523dee",
+    "observed": "passed with only public release-tool checksum candidates reviewed; the unnecessary aggregate debug print was removed",
+    "synthetic_negative_control": "blocked; scanner report retained candidate path/type/line only",
+    "hosted_actions_run": false
+  }
+}

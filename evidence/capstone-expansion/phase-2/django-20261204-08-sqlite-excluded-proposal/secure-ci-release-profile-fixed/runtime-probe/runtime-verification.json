@@ -1,0 +1,27 @@
+{
+  "project": "capstone-django-profile-fixed-probe-20261204-01",
+  "candidate_revision": "36f2bccd9e00406f08f5cd95b7a5bf76906a615f",
+  "release_digest": "0e1024dd96c39fba5f63f4470335f75b2789dfa5b609f879c07ed558f8123c97",
+  "manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "image_reference": "purple-onboarding-django:release-36f2bccd9e00",
+  "host_port_bindings": 0,
+  "network_internal": true,
+  "start_utc": "2026-12-04T19:23:07.0660671+00:00",
+  "container_id": "ecf0197c5da1233479c6693fdbf0f004722711356e9e5e10f3597e5bc3bbf30c",
+  "observed_image_id": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "observed_image_matches_manifest": true,
+  "health_status": "healthy",
+  "remaining_containers": 0,
+  "remaining_networks": 0,
+  "remaining_volumes": 0,
+  "test_runner_image_removed": false,
+  "completed_utc": "2026-12-04T19:23:21.0140571+00:00",
+  "exit_codes": {
+    "defensive": 0,
+    "down": 0,
+    "health": 0,
+    "config": 0,
+    "up": 0
+  },
+  "result": "FAIL"
+}

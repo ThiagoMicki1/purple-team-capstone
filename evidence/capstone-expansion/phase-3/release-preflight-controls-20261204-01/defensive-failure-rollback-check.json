@@ -1,0 +1,23 @@
+{
+  "schema_version": "capstone-stage-negative-control/v1",
+  "case": "failed_defensive_test",
+  "result": "PASS hold and teardown",
+  "stage_error": "staging verification failed",
+  "defensive_command_exit_code": 1,
+  "cleanup_down_called": true,
+  "remaining_project_containers": 0,
+  "staging_record_written": false,
+  "fixture": "temporary fake OCI and mocked Docker commands; no container started",
+  "commands": [
+    "docker load",
+    "image inspect",
+    "compose config",
+    "compose ps",
+    "compose up",
+    "container inspect",
+    "health exec",
+    "defensive run (exit 1)",
+    "compose down",
+    "compose ps (empty)"
+  ]
+}

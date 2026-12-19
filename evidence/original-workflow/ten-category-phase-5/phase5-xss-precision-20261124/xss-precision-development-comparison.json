@@ -1,0 +1,1838 @@
+{
+  "calibration_rows": 5108,
+  "calibration_threshold_rule": "Choose the highest threshold that retains at least 95% overall recall, at most 1% false alerts, and at least 80% recall in each positive family with >=20 examples.",
+  "candidate_order_preference": [
+    "dedicated_context_c1",
+    "dedicated_context_c025",
+    "dedicated_decoded_c1",
+    "dedicated_decoded_c025",
+    "combined_context_and_decoded"
+  ],
+  "candidate_passes_development_gates": false,
+  "candidate_results": {
+    "dedicated_context_c025": {
+      "artifacts": {
+        "features": {
+          "C": 0.25,
+          "analyzer": "char",
+          "class_weight": null,
+          "fit_fields": "deployed method, encoded target, body",
+          "ngram_range": "frozen baseline vectorizer"
+        },
+        "fit_rows": 23058,
+        "model_path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\original-workflow\\ten-category-phase-5\\phase5-xss-precision-20261124\\artifacts\\dedicated_context_c025-model.joblib",
+        "model_sha256": "3c145f8cb862c5197b4aad12eb8d281be9626bb0ac01a30c7d1254a46fafc085",
+        "representation": "context",
+        "vectorizer_path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\original-workflow\\ten-category-phase-5\\phase5-xss-precision-20261124\\artifacts\\dedicated_context_c025-vectorizer.joblib",
+        "vectorizer_sha256": "acbb9457782ab8429a00b052886a008c13842b7cff3e35f33dd8667a197f3e97"
+      },
+      "calibration": {
+        "benign": 2968,
+        "development_gates": {
+          "all_positive_groups_with_20_plus_recall_at_least_80_percent": true,
+          "false_alert_rate_at_most_1_percent": true,
+          "recall_at_least_95_percent": true
+        },
+        "false_alerts_by_benign_input_group": {
+          "apostrophe_text": {
+            "fp": 0,
+            "n": 569,
+            "rate": 0.0,
+            "tn": 569
+          },
+          "documentation_snippet": {
+            "fp": 0,
+            "n": 31,
+            "rate": 0.0,
+            "tn": 31
+          },
+          "near_limit_prose": {
+            "fp": 0,
+            "n": 126,
+            "rate": 0.0,
+            "tn": 126
+          },
+          "ordinary_search": {
+            "fp": 0,
+            "n": 29,
+            "rate": 0.0,
+            "tn": 29
+          },
+          "ordinary_text": {
+            "fp": 0,
+            "n": 668,
+            "rate": 0.0,
+            "tn": 668
+          },
+          "technical_terms": {
+            "fp": 0,
+            "n": 36,
+            "rate": 0.0,
+            "tn": 36
+          },
+          "technical_text": {
+            "fp": 0,
+            "n": 1412,
+            "rate": 0.0,
+            "tn": 1412
+          },
+          "unicode_text": {
+            "fp": 0,
+            "n": 97,
+            "rate": 0.0,
+            "tn": 97
+          }
+        },
+        "false_alerts_by_benign_source": {
+          "public_source": {
+            "fp": 0,
+            "n": 2773,
+            "rate": 0.0,
+            "tn": 2773
+          },
+          "synthetic": {
+            "fp": 0,
+            "n": 195,
+            "rate": 0.0,
+            "tn": 195
+          }
+        },
+        "false_positive_rate": 0.0,
+        "fn": 53,
+        "fp": 0,
+        "no_score_positives": 0,
+        "no_score_total": 0,
+        "positive_groups": {
+          "encoded_or_obfuscated": {
+            "fn": 3,
+            "n": 1157,
+            "rate": 0.9974070872947277,
+            "tp": 1154
+          },
+          "event_handler": {
+            "fn": 13,
+            "n": 67,
+            "rate": 0.8059701492537313,
+            "tp": 54
+          },
+          "javascript_uri": {
+            "fn": 2,
+            "n": 51,
+            "rate": 0.9607843137254902,
+            "tp": 49
+          },
+          "markup_or_script": {
+            "fn": 7,
+            "n": 39,
+            "rate": 0.8205128205128205,
+            "tp": 32
+          },
+          "other_malicious": {
+            "fn": 28,
+            "n": 826,
+            "rate": 0.9661016949152542,
+            "tp": 798
+          }
+        },
+        "positives": 2140,
+        "precision": 1.0,
+        "recall": 0.9752336448598131,
+        "rows": 5108,
+        "tn": 2968,
+        "tp": 2087
+      },
+      "calibration_feasible_at_1_percent_fpr": true,
+      "development_evaluation": {
+        "benign": 3200,
+        "development_gates": {
+          "all_positive_groups_with_20_plus_recall_at_least_80_percent": false,
+          "false_alert_rate_at_most_1_percent": true,
+          "recall_at_least_95_percent": true
+        },
+        "false_alerts_by_benign_input_group": {
+          "apostrophe_text": {
+            "fp": 0,
+            "n": 589,
+            "rate": 0.0,
+            "tn": 589
+          },
+          "documentation_snippet": {
+            "fp": 0,
+            "n": 25,
+            "rate": 0.0,
+            "tn": 25
+          },
+          "near_limit_prose": {
+            "fp": 0,
+            "n": 112,
+            "rate": 0.0,
+            "tn": 112
+          },
+          "ordinary_search": {
+            "fp": 0,
+            "n": 25,
+            "rate": 0.0,
+            "tn": 25
+          },
+          "ordinary_text": {
+            "fp": 0,
+            "n": 650,
+            "rate": 0.0,
+            "tn": 650
+          },
+          "technical_terms": {
+            "fp": 0,
+            "n": 34,
+            "rate": 0.0,
+            "tn": 34
+          },
+          "technical_text": {
+            "fp": 1,
+            "n": 1709,
+            "rate": 0.0005851375073142189,
+            "tn": 1708
+          },
+          "unicode_text": {
+            "fp": 0,
+            "n": 56,
+            "rate": 0.0,
+            "tn": 56
+          }
+        },
+        "false_alerts_by_benign_source": {
+          "public_source": {
+            "fp": 1,
+            "n": 3052,
+            "rate": 0.000327653997378768,
+            "tn": 3051
+          },
+          "synthetic": {
+            "fp": 0,
+            "n": 148,
+            "rate": 0.0,
+            "tn": 148
+          }
+        },
+        "false_positive_rate": 0.0003125,
+        "fn": 64,
+        "fp": 1,
+        "no_score_positives": 0,
+        "no_score_total": 0,
+        "positive_groups": {
+          "encoded_or_obfuscated": {
+            "fn": 6,
+            "n": 1144,
+            "rate": 0.9947552447552448,
+            "tp": 1138
+          },
+          "event_handler": {
+            "fn": 17,
+            "n": 72,
+            "rate": 0.7638888888888888,
+            "tp": 55
+          },
+          "javascript_uri": {
+            "fn": 0,
+            "n": 59,
+            "rate": 1.0,
+            "tp": 59
+          },
+          "markup_or_script": {
+            "fn": 6,
+            "n": 41,
+            "rate": 0.8536585365853658,
+            "tp": 35
+          },
+          "other_malicious": {
+            "fn": 35,
+            "n": 817,
+            "rate": 0.9571603427172583,
+            "tp": 782
+          }
+        },
+        "positives": 2133,
+        "precision": 0.9995169082125603,
+        "recall": 0.9699953117674637,
+        "rows": 5333,
+        "tn": 3199,
+        "tp": 2069
+      },
+      "latency_ms": {
+        "calibration": {
+          "median_ms": 0.56035,
+          "p95_ms": 2.2145,
+          "scored": 5108
+        },
+        "development_evaluation": {
+          "median_ms": 0.5336,
+          "p95_ms": 2.0888,
+          "scored": 5333
+        }
+      },
+      "name": "dedicated_context_c025",
+      "threshold_selected_on_calibration": 0.7703291210038615
+    },
+    "dedicated_context_c1": {
+      "artifacts": {
+        "features": {
+          "C": 1.0,
+          "analyzer": "char",
+          "class_weight": null,
+          "fit_fields": "deployed method, encoded target, body",
+          "ngram_range": "frozen baseline vectorizer"
+        },
+        "fit_rows": 23058,
+        "model_path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\original-workflow\\ten-category-phase-5\\phase5-xss-precision-20261124\\artifacts\\dedicated_context_c1-model.joblib",
+        "model_sha256": "031a15a8a01048bf49d5e736d089b34b5abcdfb6f3cd8ca55996c38073cf0ca2",
+        "representation": "context",
+        "vectorizer_path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\original-workflow\\ten-category-phase-5\\phase5-xss-precision-20261124\\artifacts\\dedicated_context_c1-vectorizer.joblib",
+        "vectorizer_sha256": "acbb9457782ab8429a00b052886a008c13842b7cff3e35f33dd8667a197f3e97"
+      },
+      "calibration": {
+        "benign": 2968,
+        "development_gates": {
+          "all_positive_groups_with_20_plus_recall_at_least_80_percent": true,
+          "false_alert_rate_at_most_1_percent": true,
+          "recall_at_least_95_percent": true
+        },
+        "false_alerts_by_benign_input_group": {
+          "apostrophe_text": {
+            "fp": 0,
+            "n": 569,
+            "rate": 0.0,
+            "tn": 569
+          },
+          "documentation_snippet": {
+            "fp": 0,
+            "n": 31,
+            "rate": 0.0,
+            "tn": 31
+          },
+          "near_limit_prose": {
+            "fp": 0,
+            "n": 126,
+            "rate": 0.0,
+            "tn": 126
+          },
+          "ordinary_search": {
+            "fp": 0,
+            "n": 29,
+            "rate": 0.0,
+            "tn": 29
+          },
+          "ordinary_text": {
+            "fp": 0,
+            "n": 668,
+            "rate": 0.0,
+            "tn": 668
+          },
+          "technical_terms": {
+            "fp": 0,
+            "n": 36,
+            "rate": 0.0,
+            "tn": 36
+          },
+          "technical_text": {
+            "fp": 0,
+            "n": 1412,
+            "rate": 0.0,
+            "tn": 1412
+          },
+          "unicode_text": {
+            "fp": 0,
+            "n": 97,
+            "rate": 0.0,
+            "tn": 97
+          }
+        },
+        "false_alerts_by_benign_source": {
+          "public_source": {
+            "fp": 0,
+            "n": 2773,
+            "rate": 0.0,
+            "tn": 2773
+          },
+          "synthetic": {
+            "fp": 0,
+            "n": 195,
+            "rate": 0.0,
+            "tn": 195
+          }
+        },
+        "false_positive_rate": 0.0,
+        "fn": 63,
+        "fp": 0,
+        "no_score_positives": 0,
+        "no_score_total": 0,
+        "positive_groups": {
+          "encoded_or_obfuscated": {
+            "fn": 7,
+            "n": 1157,
+            "rate": 0.9939498703543648,
+            "tp": 1150
+          },
+          "event_handler": {
+            "fn": 13,
+            "n": 67,
+            "rate": 0.8059701492537313,
+            "tp": 54
+          },
+          "javascript_uri": {
+            "fn": 2,
+            "n": 51,
+            "rate": 0.9607843137254902,
+            "tp": 49
+          },
+          "markup_or_script": {
+            "fn": 7,
+            "n": 39,
+            "rate": 0.8205128205128205,
+            "tp": 32
+          },
+          "other_malicious": {
+            "fn": 34,
+            "n": 826,
+            "rate": 0.9588377723970944,
+            "tp": 792
+          }
+        },
+        "positives": 2140,
+        "precision": 1.0,
+        "recall": 0.9705607476635514,
+        "rows": 5108,
+        "tn": 2968,
+        "tp": 2077
+      },
+      "calibration_feasible_at_1_percent_fpr": true,
+      "development_evaluation": {
+        "benign": 3200,
+        "development_gates": {
+          "all_positive_groups_with_20_plus_recall_at_least_80_percent": false,
+          "false_alert_rate_at_most_1_percent": true,
+          "recall_at_least_95_percent": true
+        },
+        "false_alerts_by_benign_input_group": {
+          "apostrophe_text": {
+            "fp": 0,
+            "n": 589,
+            "rate": 0.0,
+            "tn": 589
+          },
+          "documentation_snippet": {
+            "fp": 0,
+            "n": 25,
+            "rate": 0.0,
+            "tn": 25
+          },
+          "near_limit_prose": {
+            "fp": 0,
+            "n": 112,
+            "rate": 0.0,
+            "tn": 112
+          },
+          "ordinary_search": {
+            "fp": 0,
+            "n": 25,
+            "rate": 0.0,
+            "tn": 25
+          },
+          "ordinary_text": {
+            "fp": 0,
+            "n": 650,
+            "rate": 0.0,
+            "tn": 650
+          },
+          "technical_terms": {
+            "fp": 0,
+            "n": 34,
+            "rate": 0.0,
+            "tn": 34
+          },
+          "technical_text": {
+            "fp": 1,
+            "n": 1709,
+            "rate": 0.0005851375073142189,
+            "tn": 1708
+          },
+          "unicode_text": {
+            "fp": 0,
+            "n": 56,
+            "rate": 0.0,
+            "tn": 56
+          }
+        },
+        "false_alerts_by_benign_source": {
+          "public_source": {
+            "fp": 1,
+            "n": 3052,
+            "rate": 0.000327653997378768,
+            "tn": 3051
+          },
+          "synthetic": {
+            "fp": 0,
+            "n": 148,
+            "rate": 0.0,
+            "tn": 148
+          }
+        },
+        "false_positive_rate": 0.0003125,
+        "fn": 80,
+        "fp": 1,
+        "no_score_positives": 0,
+        "no_score_total": 0,
+        "positive_groups": {
+          "encoded_or_obfuscated": {
+            "fn": 9,
+            "n": 1144,
+            "rate": 0.9921328671328671,
+            "tp": 1135
+          },
+          "event_handler": {
+            "fn": 18,
+            "n": 72,
+            "rate": 0.75,
+            "tp": 54
+          },
+          "javascript_uri": {
+            "fn": 0,
+            "n": 59,
+            "rate": 1.0,
+            "tp": 59
+          },
+          "markup_or_script": {
+            "fn": 7,
+            "n": 41,
+            "rate": 0.8292682926829268,
+            "tp": 34
+          },
+          "other_malicious": {
+            "fn": 46,
+            "n": 817,
+            "rate": 0.9436964504283966,
+            "tp": 771
+          }
+        },
+        "positives": 2133,
+        "precision": 0.9995131450827653,
+        "recall": 0.9624941397093296,
+        "rows": 5333,
+        "tn": 3199,
+        "tp": 2053
+      },
+      "latency_ms": {
+        "calibration": {
+          "median_ms": 0.59435,
+          "p95_ms": 2.35,
+          "scored": 5108
+        },
+        "development_evaluation": {
+          "median_ms": 0.5964,
+          "p95_ms": 2.2303,
+          "scored": 5333
+        }
+      },
+      "name": "dedicated_context_c1",
+      "threshold_selected_on_calibration": 0.9125801305064091
+    },
+    "dedicated_decoded_c025": {
+      "artifacts": {
+        "features": {
+          "C": 0.25,
+          "analyzer": "char",
+          "class_weight": null,
+          "fit_fields": "decoded q only",
+          "ngram_range": [
+            2,
+            5
+          ]
+        },
+        "fit_rows": 23058,
+        "model_path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\original-workflow\\ten-category-phase-5\\phase5-xss-precision-20261124\\artifacts\\dedicated_decoded_c025-model.joblib",
+        "model_sha256": "264f23d3b41600268d616dc3bd79449e5b464d363961a27c3facb738cc2b46ff",
+        "representation": "decoded",
+        "vectorizer_path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\original-workflow\\ten-category-phase-5\\phase5-xss-precision-20261124\\artifacts\\dedicated_decoded_c025-vectorizer.joblib",
+        "vectorizer_sha256": "ef172c210a8bd8b178c7c90342565edeaa9462a9682bf92ea2e12d32822ba7ed"
+      },
+      "calibration": {
+        "benign": 2968,
+        "development_gates": {
+          "all_positive_groups_with_20_plus_recall_at_least_80_percent": true,
+          "false_alert_rate_at_most_1_percent": true,
+          "recall_at_least_95_percent": true
+        },
+        "false_alerts_by_benign_input_group": {
+          "apostrophe_text": {
+            "fp": 0,
+            "n": 569,
+            "rate": 0.0,
+            "tn": 569
+          },
+          "documentation_snippet": {
+            "fp": 0,
+            "n": 31,
+            "rate": 0.0,
+            "tn": 31
+          },
+          "near_limit_prose": {
+            "fp": 0,
+            "n": 126,
+            "rate": 0.0,
+            "tn": 126
+          },
+          "ordinary_search": {
+            "fp": 0,
+            "n": 29,
+            "rate": 0.0,
+            "tn": 29
+          },
+          "ordinary_text": {
+            "fp": 0,
+            "n": 668,
+            "rate": 0.0,
+            "tn": 668
+          },
+          "technical_terms": {
+            "fp": 0,
+            "n": 36,
+            "rate": 0.0,
+            "tn": 36
+          },
+          "technical_text": {
+            "fp": 0,
+            "n": 1412,
+            "rate": 0.0,
+            "tn": 1412
+          },
+          "unicode_text": {
+            "fp": 0,
+            "n": 97,
+            "rate": 0.0,
+            "tn": 97
+          }
+        },
+        "false_alerts_by_benign_source": {
+          "public_source": {
+            "fp": 0,
+            "n": 2773,
+            "rate": 0.0,
+            "tn": 2773
+          },
+          "synthetic": {
+            "fp": 0,
+            "n": 195,
+            "rate": 0.0,
+            "tn": 195
+          }
+        },
+        "false_positive_rate": 0.0,
+        "fn": 73,
+        "fp": 0,
+        "no_score_positives": 0,
+        "no_score_total": 0,
+        "positive_groups": {
+          "encoded_or_obfuscated": {
+            "fn": 9,
+            "n": 1157,
+            "rate": 0.9922212618841832,
+            "tp": 1148
+          },
+          "event_handler": {
+            "fn": 13,
+            "n": 67,
+            "rate": 0.8059701492537313,
+            "tp": 54
+          },
+          "javascript_uri": {
+            "fn": 1,
+            "n": 51,
+            "rate": 0.9803921568627451,
+            "tp": 50
+          },
+          "markup_or_script": {
+            "fn": 7,
+            "n": 39,
+            "rate": 0.8205128205128205,
+            "tp": 32
+          },
+          "other_malicious": {
+            "fn": 43,
+            "n": 826,
+            "rate": 0.9479418886198547,
+            "tp": 783
+          }
+        },
+        "positives": 2140,
+        "precision": 1.0,
+        "recall": 0.9658878504672898,
+        "rows": 5108,
+        "tn": 2968,
+        "tp": 2067
+      },
+      "calibration_feasible_at_1_percent_fpr": true,
+      "development_evaluation": {
+        "benign": 3200,
+        "development_gates": {
+          "all_positive_groups_with_20_plus_recall_at_least_80_percent": false,
+          "false_alert_rate_at_most_1_percent": true,
+          "recall_at_least_95_percent": true
+        },
+        "false_alerts_by_benign_input_group": {
+          "apostrophe_text": {
+            "fp": 0,
+            "n": 589,
+            "rate": 0.0,
+            "tn": 589
+          },
+          "documentation_snippet": {
+            "fp": 0,
+            "n": 25,
+            "rate": 0.0,
+            "tn": 25
+          },
+          "near_limit_prose": {
+            "fp": 0,
+            "n": 112,
+            "rate": 0.0,
+            "tn": 112
+          },
+          "ordinary_search": {
+            "fp": 0,
+            "n": 25,
+            "rate": 0.0,
+            "tn": 25
+          },
+          "ordinary_text": {
+            "fp": 0,
+            "n": 650,
+            "rate": 0.0,
+            "tn": 650
+          },
+          "technical_terms": {
+            "fp": 0,
+            "n": 34,
+            "rate": 0.0,
+            "tn": 34
+          },
+          "technical_text": {
+            "fp": 0,
+            "n": 1709,
+            "rate": 0.0,
+            "tn": 1709
+          },
+          "unicode_text": {
+            "fp": 0,
+            "n": 56,
+            "rate": 0.0,
+            "tn": 56
+          }
+        },
+        "false_alerts_by_benign_source": {
+          "public_source": {
+            "fp": 0,
+            "n": 3052,
+            "rate": 0.0,
+            "tn": 3052
+          },
+          "synthetic": {
+            "fp": 0,
+            "n": 148,
+            "rate": 0.0,
+            "tn": 148
+          }
+        },
+        "false_positive_rate": 0.0,
+        "fn": 83,
+        "fp": 0,
+        "no_score_positives": 0,
+        "no_score_total": 0,
+        "positive_groups": {
+          "encoded_or_obfuscated": {
+            "fn": 11,
+            "n": 1144,
+            "rate": 0.9903846153846154,
+            "tp": 1133
+          },
+          "event_handler": {
+            "fn": 16,
+            "n": 72,
+            "rate": 0.7777777777777778,
+            "tp": 56
+          },
+          "javascript_uri": {
+            "fn": 0,
+            "n": 59,
+            "rate": 1.0,
+            "tp": 59
+          },
+          "markup_or_script": {
+            "fn": 5,
+            "n": 41,
+            "rate": 0.8780487804878049,
+            "tp": 36
+          },
+          "other_malicious": {
+            "fn": 51,
+            "n": 817,
+            "rate": 0.9375764993880049,
+            "tp": 766
+          }
+        },
+        "positives": 2133,
+        "precision": 1.0,
+        "recall": 0.9610876699484294,
+        "rows": 5333,
+        "tn": 3200,
+        "tp": 2050
+      },
+      "latency_ms": {
+        "calibration": {
+          "median_ms": 0.5779,
+          "p95_ms": 2.3031,
+          "scored": 5108
+        },
+        "development_evaluation": {
+          "median_ms": 0.5556,
+          "p95_ms": 2.2357,
+          "scored": 5333
+        }
+      },
+      "name": "dedicated_decoded_c025",
+      "threshold_selected_on_calibration": 0.7237975467031573
+    },
+    "dedicated_decoded_c1": {
+      "artifacts": {
+        "features": {
+          "C": 1.0,
+          "analyzer": "char",
+          "class_weight": null,
+          "fit_fields": "decoded q only",
+          "ngram_range": [
+            2,
+            5
+          ]
+        },
+        "fit_rows": 23058,
+        "model_path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\original-workflow\\ten-category-phase-5\\phase5-xss-precision-20261124\\artifacts\\dedicated_decoded_c1-model.joblib",
+        "model_sha256": "700aec00d810ccdc9b6e7790566d91076c161ced1715033c088af244dcb31ef5",
+        "representation": "decoded",
+        "vectorizer_path": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\original-workflow\\ten-category-phase-5\\phase5-xss-precision-20261124\\artifacts\\dedicated_decoded_c1-vectorizer.joblib",
+        "vectorizer_sha256": "ef172c210a8bd8b178c7c90342565edeaa9462a9682bf92ea2e12d32822ba7ed"
+      },
+      "calibration": {
+        "benign": 2968,
+        "development_gates": {
+          "all_positive_groups_with_20_plus_recall_at_least_80_percent": true,
+          "false_alert_rate_at_most_1_percent": true,
+          "recall_at_least_95_percent": true
+        },
+        "false_alerts_by_benign_input_group": {
+          "apostrophe_text": {
+            "fp": 0,
+            "n": 569,
+            "rate": 0.0,
+            "tn": 569
+          },
+          "documentation_snippet": {
+            "fp": 0,
+            "n": 31,
+            "rate": 0.0,
+            "tn": 31
+          },
+          "near_limit_prose": {
+            "fp": 0,
+            "n": 126,
+            "rate": 0.0,
+            "tn": 126
+          },
+          "ordinary_search": {
+            "fp": 0,
+            "n": 29,
+            "rate": 0.0,
+            "tn": 29
+          },
+          "ordinary_text": {
+            "fp": 0,
+            "n": 668,
+            "rate": 0.0,
+            "tn": 668
+          },
+          "technical_terms": {
+            "fp": 0,
+            "n": 36,
+            "rate": 0.0,
+            "tn": 36
+          },
+          "technical_text": {
+            "fp": 0,
+            "n": 1412,
+            "rate": 0.0,
+            "tn": 1412
+          },
+          "unicode_text": {
+            "fp": 0,
+            "n": 97,
+            "rate": 0.0,
+            "tn": 97
+          }
+        },
+        "false_alerts_by_benign_source": {
+          "public_source": {
+            "fp": 0,
+            "n": 2773,
+            "rate": 0.0,
+            "tn": 2773
+          },
+          "synthetic": {
+            "fp": 0,
+            "n": 195,
+            "rate": 0.0,
+            "tn": 195
+          }
+        },
+        "false_positive_rate": 0.0,
+        "fn": 77,
+        "fp": 0,
+        "no_score_positives": 0,
+        "no_score_total": 0,
+        "positive_groups": {
+          "encoded_or_obfuscated": {
+            "fn": 11,
+            "n": 1157,
+            "rate": 0.9904926534140017,
+            "tp": 1146
+          },
+          "event_handler": {
+            "fn": 13,
+            "n": 67,
+            "rate": 0.8059701492537313,
+            "tp": 54
+          },
+          "javascript_uri": {
+            "fn": 1,
+            "n": 51,
+            "rate": 0.9803921568627451,
+            "tp": 50
+          },
+          "markup_or_script": {
+            "fn": 7,
+            "n": 39,
+            "rate": 0.8205128205128205,
+            "tp": 32
+          },
+          "other_malicious": {
+            "fn": 45,
+            "n": 826,
+            "rate": 0.9455205811138014,
+            "tp": 781
+          }
+        },
+        "positives": 2140,
+        "precision": 1.0,
+        "recall": 0.9640186915887851,
+        "rows": 5108,
+        "tn": 2968,
+        "tp": 2063
+      },
+      "calibration_feasible_at_1_percent_fpr": true,
+      "development_evaluation": {
+        "benign": 3200,
+        "development_gates": {
+          "all_positive_groups_with_20_plus_recall_at_least_80_percent": false,
+          "false_alert_rate_at_most_1_percent": true,
+          "recall_at_least_95_percent": true
+        },
+        "false_alerts_by_benign_input_group": {
+          "apostrophe_text": {
+            "fp": 0,
+            "n": 589,
+            "rate": 0.0,
+            "tn": 589
+          },
+          "documentation_snippet": {
+            "fp": 0,
+            "n": 25,
+            "rate": 0.0,
+            "tn": 25
+          },
+          "near_limit_prose": {
+            "fp": 0,
+            "n": 112,
+            "rate": 0.0,
+            "tn": 112
+          },
+          "ordinary_search": {
+            "fp": 0,
+            "n": 25,
+            "rate": 0.0,
+            "tn": 25
+          },
+          "ordinary_text": {
+            "fp": 0,
+            "n": 650,
+            "rate": 0.0,
+            "tn": 650
+          },
+          "technical_terms": {
+            "fp": 0,
+            "n": 34,
+            "rate": 0.0,
+            "tn": 34
+          },
+          "technical_text": {
+            "fp": 0,
+            "n": 1709,
+            "rate": 0.0,
+            "tn": 1709
+          },
+          "unicode_text": {
+            "fp": 0,
+            "n": 56,
+            "rate": 0.0,
+            "tn": 56
+          }
+        },
+        "false_alerts_by_benign_source": {
+          "public_source": {
+            "fp": 0,
+            "n": 3052,
+            "rate": 0.0,
+            "tn": 3052
+          },
+          "synthetic": {
+            "fp": 0,
+            "n": 148,
+            "rate": 0.0,
+            "tn": 148
+          }
+        },
+        "false_positive_rate": 0.0,
+        "fn": 95,
+        "fp": 0,
+        "no_score_positives": 0,
+        "no_score_total": 0,
+        "positive_groups": {
+          "encoded_or_obfuscated": {
+            "fn": 13,
+            "n": 1144,
+            "rate": 0.9886363636363636,
+            "tp": 1131
+          },
+          "event_handler": {
+            "fn": 18,
+            "n": 72,
+            "rate": 0.75,
+            "tp": 54
+          },
+          "javascript_uri": {
+            "fn": 0,
+            "n": 59,
+            "rate": 1.0,
+            "tp": 59
+          },
+          "markup_or_script": {
+            "fn": 5,
+            "n": 41,
+            "rate": 0.8780487804878049,
+            "tp": 36
+          },
+          "other_malicious": {
+            "fn": 59,
+            "n": 817,
+            "rate": 0.9277845777233782,
+            "tp": 758
+          }
+        },
+        "positives": 2133,
+        "precision": 1.0,
+        "recall": 0.9554617909048289,
+        "rows": 5333,
+        "tn": 3200,
+        "tp": 2038
+      },
+      "latency_ms": {
+        "calibration": {
+          "median_ms": 0.5681,
+          "p95_ms": 2.7991,
+          "scored": 5108
+        },
+        "development_evaluation": {
+          "median_ms": 0.5821,
+          "p95_ms": 2.6518,
+          "scored": 5333
+        }
+      },
+      "name": "dedicated_decoded_c1",
+      "threshold_selected_on_calibration": 0.8724264951359761
+    }
+  },
+  "combined_representation": {
+    "artifacts": {
+      "C": 1.0,
+      "fit_rows": 23058,
+      "model_sha256": "d5e95f32f095dad836fe2c6963e1c33c3b3f52e3020a17bea8c16731fe2d9309",
+      "representation": "request context + decoded q",
+      "vectorizer_sha256": "e20e88e559a5b271a9c0ab675eb9d4a5ba94d5188e3cca69ce0345d0f0857c17"
+    },
+    "calibration": {
+      "benign": 2968,
+      "development_gates": {
+        "all_positive_groups_with_20_plus_recall_at_least_80_percent": true,
+        "false_alert_rate_at_most_1_percent": true,
+        "recall_at_least_95_percent": true
+      },
+      "false_alerts_by_benign_input_group": {
+        "apostrophe_text": {
+          "fp": 0,
+          "n": 569,
+          "rate": 0.0,
+          "tn": 569
+        },
+        "documentation_snippet": {
+          "fp": 0,
+          "n": 31,
+          "rate": 0.0,
+          "tn": 31
+        },
+        "near_limit_prose": {
+          "fp": 0,
+          "n": 126,
+          "rate": 0.0,
+          "tn": 126
+        },
+        "ordinary_search": {
+          "fp": 0,
+          "n": 29,
+          "rate": 0.0,
+          "tn": 29
+        },
+        "ordinary_text": {
+          "fp": 0,
+          "n": 668,
+          "rate": 0.0,
+          "tn": 668
+        },
+        "technical_terms": {
+          "fp": 0,
+          "n": 36,
+          "rate": 0.0,
+          "tn": 36
+        },
+        "technical_text": {
+          "fp": 0,
+          "n": 1412,
+          "rate": 0.0,
+          "tn": 1412
+        },
+        "unicode_text": {
+          "fp": 0,
+          "n": 97,
+          "rate": 0.0,
+          "tn": 97
+        }
+      },
+      "false_alerts_by_benign_source": {
+        "public_source": {
+          "fp": 0,
+          "n": 2773,
+          "rate": 0.0,
+          "tn": 2773
+        },
+        "synthetic": {
+          "fp": 0,
+          "n": 195,
+          "rate": 0.0,
+          "tn": 195
+        }
+      },
+      "false_positive_rate": 0.0,
+      "fn": 96,
+      "fp": 0,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positive_groups": {
+        "encoded_or_obfuscated": {
+          "fn": 18,
+          "n": 1157,
+          "rate": 0.9844425237683665,
+          "tp": 1139
+        },
+        "event_handler": {
+          "fn": 13,
+          "n": 67,
+          "rate": 0.8059701492537313,
+          "tp": 54
+        },
+        "javascript_uri": {
+          "fn": 1,
+          "n": 51,
+          "rate": 0.9803921568627451,
+          "tp": 50
+        },
+        "markup_or_script": {
+          "fn": 7,
+          "n": 39,
+          "rate": 0.8205128205128205,
+          "tp": 32
+        },
+        "other_malicious": {
+          "fn": 57,
+          "n": 826,
+          "rate": 0.9309927360774818,
+          "tp": 769
+        }
+      },
+      "positives": 2140,
+      "precision": 1.0,
+      "recall": 0.9551401869158879,
+      "rows": 5108,
+      "tn": 2968,
+      "tp": 2044
+    },
+    "calibration_feasible_at_1_percent_fpr": true,
+    "development_evaluation": {
+      "benign": 3200,
+      "development_gates": {
+        "all_positive_groups_with_20_plus_recall_at_least_80_percent": false,
+        "false_alert_rate_at_most_1_percent": true,
+        "recall_at_least_95_percent": false
+      },
+      "false_alerts_by_benign_input_group": {
+        "apostrophe_text": {
+          "fp": 0,
+          "n": 589,
+          "rate": 0.0,
+          "tn": 589
+        },
+        "documentation_snippet": {
+          "fp": 0,
+          "n": 25,
+          "rate": 0.0,
+          "tn": 25
+        },
+        "near_limit_prose": {
+          "fp": 0,
+          "n": 112,
+          "rate": 0.0,
+          "tn": 112
+        },
+        "ordinary_search": {
+          "fp": 0,
+          "n": 25,
+          "rate": 0.0,
+          "tn": 25
+        },
+        "ordinary_text": {
+          "fp": 0,
+          "n": 650,
+          "rate": 0.0,
+          "tn": 650
+        },
+        "technical_terms": {
+          "fp": 0,
+          "n": 34,
+          "rate": 0.0,
+          "tn": 34
+        },
+        "technical_text": {
+          "fp": 0,
+          "n": 1709,
+          "rate": 0.0,
+          "tn": 1709
+        },
+        "unicode_text": {
+          "fp": 0,
+          "n": 56,
+          "rate": 0.0,
+          "tn": 56
+        }
+      },
+      "false_alerts_by_benign_source": {
+        "public_source": {
+          "fp": 0,
+          "n": 3052,
+          "rate": 0.0,
+          "tn": 3052
+        },
+        "synthetic": {
+          "fp": 0,
+          "n": 148,
+          "rate": 0.0,
+          "tn": 148
+        }
+      },
+      "false_positive_rate": 0.0,
+      "fn": 112,
+      "fp": 0,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positive_groups": {
+        "encoded_or_obfuscated": {
+          "fn": 23,
+          "n": 1144,
+          "rate": 0.9798951048951049,
+          "tp": 1121
+        },
+        "event_handler": {
+          "fn": 18,
+          "n": 72,
+          "rate": 0.75,
+          "tp": 54
+        },
+        "javascript_uri": {
+          "fn": 0,
+          "n": 59,
+          "rate": 1.0,
+          "tp": 59
+        },
+        "markup_or_script": {
+          "fn": 5,
+          "n": 41,
+          "rate": 0.8780487804878049,
+          "tp": 36
+        },
+        "other_malicious": {
+          "fn": 66,
+          "n": 817,
+          "rate": 0.9192166462668299,
+          "tp": 751
+        }
+      },
+      "positives": 2133,
+      "precision": 1.0,
+      "recall": 0.9474917955930614,
+      "rows": 5333,
+      "tn": 3200,
+      "tp": 2021
+    },
+    "latency_ms": {
+      "calibration": {
+        "median_ms": 0.87625,
+        "p95_ms": 4.9724,
+        "scored": 5108
+      },
+      "development_evaluation": {
+        "median_ms": 0.8615,
+        "p95_ms": 4.8585,
+        "scored": 5333
+      }
+    },
+    "name": "combined_context_and_decoded",
+    "threshold_selected_on_calibration": 0.9113792638321552
+  },
+  "complementarity": {
+    "both_positive_detections": 2029,
+    "context_only_positive_detections": 24,
+    "decoded_only_positive_detections": 9
+  },
+  "development_candidate": null,
+  "development_evaluation_role": "Separate template-group holdout unseen during threshold calibration; used only to select/reject development candidates, not final acceptance.",
+  "development_evaluation_rows": 5333,
+  "final_scoring_performed": false,
+  "fit_rows": 23058,
+  "fixed_comparators": {
+    "calibration": {
+      "benign": 2968,
+      "development_gates": {
+        "all_positive_groups_with_20_plus_recall_at_least_80_percent": true,
+        "false_alert_rate_at_most_1_percent": false,
+        "recall_at_least_95_percent": true
+      },
+      "false_alerts_by_benign_input_group": {
+        "apostrophe_text": {
+          "fp": 37,
+          "n": 569,
+          "rate": 0.06502636203866433,
+          "tn": 532
+        },
+        "documentation_snippet": {
+          "fp": 0,
+          "n": 31,
+          "rate": 0.0,
+          "tn": 31
+        },
+        "near_limit_prose": {
+          "fp": 7,
+          "n": 126,
+          "rate": 0.05555555555555555,
+          "tn": 119
+        },
+        "ordinary_search": {
+          "fp": 0,
+          "n": 29,
+          "rate": 0.0,
+          "tn": 29
+        },
+        "ordinary_text": {
+          "fp": 10,
+          "n": 668,
+          "rate": 0.014970059880239521,
+          "tn": 658
+        },
+        "technical_terms": {
+          "fp": 6,
+          "n": 36,
+          "rate": 0.16666666666666666,
+          "tn": 30
+        },
+        "technical_text": {
+          "fp": 248,
+          "n": 1412,
+          "rate": 0.17563739376770537,
+          "tn": 1164
+        },
+        "unicode_text": {
+          "fp": 2,
+          "n": 97,
+          "rate": 0.020618556701030927,
+          "tn": 95
+        }
+      },
+      "false_alerts_by_benign_source": {
+        "public_source": {
+          "fp": 301,
+          "n": 2773,
+          "rate": 0.10854670032455824,
+          "tn": 2472
+        },
+        "synthetic": {
+          "fp": 9,
+          "n": 195,
+          "rate": 0.046153846153846156,
+          "tn": 186
+        }
+      },
+      "false_positive_rate": 0.10444743935309973,
+      "fn": 21,
+      "fp": 310,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positive_groups": {
+        "encoded_or_obfuscated": {
+          "fn": 8,
+          "n": 1157,
+          "rate": 0.993085566119274,
+          "tp": 1149
+        },
+        "event_handler": {
+          "fn": 0,
+          "n": 67,
+          "rate": 1.0,
+          "tp": 67
+        },
+        "javascript_uri": {
+          "fn": 0,
+          "n": 51,
+          "rate": 1.0,
+          "tp": 51
+        },
+        "markup_or_script": {
+          "fn": 0,
+          "n": 39,
+          "rate": 1.0,
+          "tp": 39
+        },
+        "other_malicious": {
+          "fn": 13,
+          "n": 826,
+          "rate": 0.9842615012106537,
+          "tp": 813
+        }
+      },
+      "positives": 2140,
+      "precision": 0.8723754631535612,
+      "recall": 0.9901869158878505,
+      "rows": 5108,
+      "tn": 2658,
+      "tp": 2119
+    },
+    "development_evaluation": {
+      "benign": 3200,
+      "development_gates": {
+        "all_positive_groups_with_20_plus_recall_at_least_80_percent": true,
+        "false_alert_rate_at_most_1_percent": false,
+        "recall_at_least_95_percent": true
+      },
+      "false_alerts_by_benign_input_group": {
+        "apostrophe_text": {
+          "fp": 49,
+          "n": 589,
+          "rate": 0.0831918505942275,
+          "tn": 540
+        },
+        "documentation_snippet": {
+          "fp": 2,
+          "n": 25,
+          "rate": 0.08,
+          "tn": 23
+        },
+        "near_limit_prose": {
+          "fp": 13,
+          "n": 112,
+          "rate": 0.11607142857142858,
+          "tn": 99
+        },
+        "ordinary_search": {
+          "fp": 0,
+          "n": 25,
+          "rate": 0.0,
+          "tn": 25
+        },
+        "ordinary_text": {
+          "fp": 5,
+          "n": 650,
+          "rate": 0.007692307692307693,
+          "tn": 645
+        },
+        "technical_terms": {
+          "fp": 2,
+          "n": 34,
+          "rate": 0.058823529411764705,
+          "tn": 32
+        },
+        "technical_text": {
+          "fp": 534,
+          "n": 1709,
+          "rate": 0.3124634289057929,
+          "tn": 1175
+        },
+        "unicode_text": {
+          "fp": 3,
+          "n": 56,
+          "rate": 0.05357142857142857,
+          "tn": 53
+        }
+      },
+      "false_alerts_by_benign_source": {
+        "public_source": {
+          "fp": 604,
+          "n": 3052,
+          "rate": 0.19790301441677588,
+          "tn": 2448
+        },
+        "synthetic": {
+          "fp": 4,
+          "n": 148,
+          "rate": 0.02702702702702703,
+          "tn": 144
+        }
+      },
+      "false_positive_rate": 0.19,
+      "fn": 34,
+      "fp": 608,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positive_groups": {
+        "encoded_or_obfuscated": {
+          "fn": 5,
+          "n": 1144,
+          "rate": 0.9956293706293706,
+          "tp": 1139
+        },
+        "event_handler": {
+          "fn": 0,
+          "n": 72,
+          "rate": 1.0,
+          "tp": 72
+        },
+        "javascript_uri": {
+          "fn": 0,
+          "n": 59,
+          "rate": 1.0,
+          "tp": 59
+        },
+        "markup_or_script": {
+          "fn": 0,
+          "n": 41,
+          "rate": 1.0,
+          "tp": 41
+        },
+        "other_malicious": {
+          "fn": 29,
+          "n": 817,
+          "rate": 0.9645042839657283,
+          "tp": 788
+        }
+      },
+      "positives": 2133,
+      "precision": 0.7753971185814554,
+      "recall": 0.9840600093764651,
+      "rows": 5333,
+      "tn": 2592,
+      "tp": 2099
+    },
+    "latency_ms": {
+      "calibration": {
+        "median_ms": 1.4067500000000002,
+        "p95_ms": 2.9675,
+        "scored": 5108
+      },
+      "development_evaluation": {
+        "median_ms": 1.3515,
+        "p95_ms": 2.9744,
+        "scored": 5333
+      }
+    },
+    "threshold_fixed": 0.23780463217514838
+  },
+  "fixed_lower_threshold_comparator": {
+    "calibration": {
+      "benign": 2968,
+      "development_gates": {
+        "all_positive_groups_with_20_plus_recall_at_least_80_percent": true,
+        "false_alert_rate_at_most_1_percent": false,
+        "recall_at_least_95_percent": true
+      },
+      "false_alerts_by_benign_input_group": {
+        "apostrophe_text": {
+          "fp": 45,
+          "n": 569,
+          "rate": 0.07908611599297012,
+          "tn": 524
+        },
+        "documentation_snippet": {
+          "fp": 7,
+          "n": 31,
+          "rate": 0.22580645161290322,
+          "tn": 24
+        },
+        "near_limit_prose": {
+          "fp": 10,
+          "n": 126,
+          "rate": 0.07936507936507936,
+          "tn": 116
+        },
+        "ordinary_search": {
+          "fp": 0,
+          "n": 29,
+          "rate": 0.0,
+          "tn": 29
+        },
+        "ordinary_text": {
+          "fp": 160,
+          "n": 668,
+          "rate": 0.23952095808383234,
+          "tn": 508
+        },
+        "technical_terms": {
+          "fp": 12,
+          "n": 36,
+          "rate": 0.3333333333333333,
+          "tn": 24
+        },
+        "technical_text": {
+          "fp": 1411,
+          "n": 1412,
+          "rate": 0.9992917847025495,
+          "tn": 1
+        },
+        "unicode_text": {
+          "fp": 16,
+          "n": 97,
+          "rate": 0.16494845360824742,
+          "tn": 81
+        }
+      },
+      "false_alerts_by_benign_source": {
+        "public_source": {
+          "fp": 1635,
+          "n": 2773,
+          "rate": 0.5896141363144609,
+          "tn": 1138
+        },
+        "synthetic": {
+          "fp": 26,
+          "n": 195,
+          "rate": 0.13333333333333333,
+          "tn": 169
+        }
+      },
+      "false_positive_rate": 0.5596361185983828,
+      "fn": 2,
+      "fp": 1661,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positive_groups": {
+        "encoded_or_obfuscated": {
+          "fn": 1,
+          "n": 1157,
+          "rate": 0.9991356957649092,
+          "tp": 1156
+        },
+        "event_handler": {
+          "fn": 0,
+          "n": 67,
+          "rate": 1.0,
+          "tp": 67
+        },
+        "javascript_uri": {
+          "fn": 0,
+          "n": 51,
+          "rate": 1.0,
+          "tp": 51
+        },
+        "markup_or_script": {
+          "fn": 0,
+          "n": 39,
+          "rate": 1.0,
+          "tp": 39
+        },
+        "other_malicious": {
+          "fn": 1,
+          "n": 826,
+          "rate": 0.9987893462469734,
+          "tp": 825
+        }
+      },
+      "positives": 2140,
+      "precision": 0.5627796788628586,
+      "recall": 0.9990654205607477,
+      "rows": 5108,
+      "tn": 1307,
+      "tp": 2138
+    },
+    "development_evaluation": {
+      "benign": 3200,
+      "development_gates": {
+        "all_positive_groups_with_20_plus_recall_at_least_80_percent": true,
+        "false_alert_rate_at_most_1_percent": false,
+        "recall_at_least_95_percent": true
+      },
+      "false_alerts_by_benign_input_group": {
+        "apostrophe_text": {
+          "fp": 63,
+          "n": 589,
+          "rate": 0.10696095076400679,
+          "tn": 526
+        },
+        "documentation_snippet": {
+          "fp": 5,
+          "n": 25,
+          "rate": 0.2,
+          "tn": 20
+        },
+        "near_limit_prose": {
+          "fp": 16,
+          "n": 112,
+          "rate": 0.14285714285714285,
+          "tn": 96
+        },
+        "ordinary_search": {
+          "fp": 0,
+          "n": 25,
+          "rate": 0.0,
+          "tn": 25
+        },
+        "ordinary_text": {
+          "fp": 161,
+          "n": 650,
+          "rate": 0.24769230769230768,
+          "tn": 489
+        },
+        "technical_terms": {
+          "fp": 8,
+          "n": 34,
+          "rate": 0.23529411764705882,
+          "tn": 26
+        },
+        "technical_text": {
+          "fp": 1708,
+          "n": 1709,
+          "rate": 0.9994148624926857,
+          "tn": 1
+        },
+        "unicode_text": {
+          "fp": 8,
+          "n": 56,
+          "rate": 0.14285714285714285,
+          "tn": 48
+        }
+      },
+      "false_alerts_by_benign_source": {
+        "public_source": {
+          "fp": 1955,
+          "n": 3052,
+          "rate": 0.6405635648754915,
+          "tn": 1097
+        },
+        "synthetic": {
+          "fp": 14,
+          "n": 148,
+          "rate": 0.0945945945945946,
+          "tn": 134
+        }
+      },
+      "false_positive_rate": 0.6153125,
+      "fn": 5,
+      "fp": 1969,
+      "no_score_positives": 0,
+      "no_score_total": 0,
+      "positive_groups": {
+        "encoded_or_obfuscated": {
+          "fn": 3,
+          "n": 1144,
+          "rate": 0.9973776223776224,
+          "tp": 1141
+        },
+        "event_handler": {
+          "fn": 0,
+          "n": 72,
+          "rate": 1.0,
+          "tp": 72
+        },
+        "javascript_uri": {
+          "fn": 0,
+          "n": 59,
+          "rate": 1.0,
+          "tp": 59
+        },
+        "markup_or_script": {
+          "fn": 0,
+          "n": 41,
+          "rate": 1.0,
+          "tp": 41
+        },
+        "other_malicious": {
+          "fn": 2,
+          "n": 817,
+          "rate": 0.9975520195838433,
+          "tp": 815
+        }
+      },
+      "positives": 2133,
+      "precision": 0.5194044422748353,
+      "recall": 0.9976558837318331,
+      "rows": 5333,
+      "tn": 1231,
+      "tp": 2128
+    },
+    "latency_ms": {
+      "calibration": {
+        "median_ms": 1.4067500000000002,
+        "p95_ms": 2.9675,
+        "scored": 5108
+      },
+      "development_evaluation": {
+        "median_ms": 1.3515,
+        "p95_ms": 2.9744,
+        "scored": 5333
+      }
+    },
+    "threshold_fixed": 0.12230724995156012
+  },
+  "labeled_rows_sent_to_app_or_proxy": false,
+  "limitations": [
+    "Public-source labels lack per-row app execution outcomes and app attribution.",
+    "Results apply only to the projected Juice Shop xss_search profile.",
+    "Synthetic controls are reported separately from public-source controls."
+  ],
+  "original_holdouts_opened": false,
+  "protocol": "xss-precision/v1",
+  "raw_values_logged": false,
+  "split_hashes": {
+    "calibration": "10ba7a8a1712892e50c3704b74aceb2d12fc23e5d1b62b267bf793719f7537cf",
+    "development_evaluation": "1cec4cdd13f01805d5653a04cc3ba833cb9803af235bfbe161b0002d0923eda3",
+    "fit": "dfe5c2db68bf8427ee88935b6ca220c6b1b4786cae063e45e315251c83da903b"
+  },
+  "split_manifest_sha256": "9278a6601a46c2c8ce08806da3ef7c296b6186996ccfb33aa00977d5b79af88e",
+  "status": "DEVELOPMENT_COMPARISON_COMPLETE"
+}

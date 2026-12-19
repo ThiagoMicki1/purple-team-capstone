@@ -1,0 +1,708 @@
+{
+  "schema_version": "capstone-expansion-package-verification/v5",
+  "generated_at_utc": "2026-12-05T02:29:08Z",
+  "status": "passed",
+  "passed": true,
+  "overall_expansion_status": "incomplete: Phase 5 remains held and unmeasured because no candidate passed all cohort-eligibility gates",
+  "all_relative_links_exist": true,
+  "relative_links_checked": 236,
+  "missing_links": [],
+  "markdown_documents": [
+    "docs/capstone-expansion-agent-prompt.md",
+    "docs/capstone-expansion-plan.md",
+    "docs/capstone-expansion-protocol.md",
+    "docs/capstone-expansion-runbook.md",
+    "docs/capstone-expansion-submission-summary.md",
+    "evidence/capstone-expansion/README.md",
+    "evidence/capstone-expansion/results-table.md",
+    "evidence/capstone-expansion/phase-5-data-readiness.md",
+    "evidence/capstone-expansion/phase-5-data-readiness-before-20261204-review.md",
+    "evidence/capstone-expansion/demo.md",
+    "evidence/capstone-expansion/phase-3/express-clean-release-20261204-01/README.md"
+  ],
+  "phase3_counts": {
+    "planned": 24,
+    "complete": 24,
+    "partial": 0,
+    "unrun": 0
+  },
+  "phase3_trial_verification": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/matrix-verification.json",
+  "phase3_trial_count": 12,
+  "phase3_expected_observed_rows": 24,
+  "phase3_runner_corrections": 4,
+  "phase4": {
+    "real_finding": "DEP-c06e147b6f64f7b72639 / CVE-2025-60876 closed; repeat closure verification idempotent and state unchanged",
+    "synthetic_replay": "explicit synthetic replay remains open and separate",
+    "monitor_package_verification": "evidence/capstone-expansion/phase-4/monitor-package-verification-final-20261204.json"
+  },
+  "phase5": {
+    "status": "unmeasured/held",
+    "source_qualified": false,
+    "prior_source_audit_qualified": true,
+    "fresh_unexposed_cohort_qualified": false,
+    "rules_baseline_scored": false,
+    "candidate_archives_downloaded_or_rows_parsed": false,
+    "exact_cohort_release_requested": false,
+    "holdout_access_this_continuation": false,
+    "sources_checked": [
+      {
+        "source": "Multi-Class Web Attack Dataset with Iterative LLM-Generated Adversarial Payloads, Mendeley v1",
+        "decision": "ineligible; rights pass, remaining gates are unverified or fail"
+      },
+      {
+        "source": "WAMM DS-Base and augmented releases",
+        "decision": "excluded; source is not fresh/unexposed"
+      },
+      {
+        "source": "SR-BH 2020 Harvard Dataverse v1.2",
+        "decision": "not eligible for a new paired evaluation"
+      },
+      {
+        "source": "HttpParamsDataset",
+        "decision": "not eligible for the full request-level claim; narrower parameter-only study only"
+      },
+      {
+        "source": "ECML/PKDD 2007 Web Analyzing Traffic Challenge",
+        "decision": "not rights-cleared"
+      },
+      {
+        "source": "Multi-Class Web Attack Dataset with Iterative LLM-Generated Adversarial Payloads, Mendeley v2",
+        "decision": "excluded"
+      }
+    ],
+    "evidence": "evidence/capstone-expansion/phase-5-data-readiness.json",
+    "support_minimums": {
+      "positive_groups_per_family": 20,
+      "benign_groups_each_validation_and_test": 100
+    },
+    "metrics_to_report_if_reopened": [
+      "per-family precision and recall",
+      "benign false alerts with denominators",
+      "paired disagreements",
+      "latency",
+      "grouped uncertainty where support permits"
+    ]
+  },
+  "hosted_express": {
+    "run_id": 47405576696,
+    "status": "success",
+    "source_revision": "90d6df55638552bf9d3cae1285c9ffe36149aaf6",
+    "payload_hash_rows": 9,
+    "api_zip_digest": "sha256:d329adb639a1382c2b62a751f36f639e72c61c6f56e6c59b4fe28b8e721fab34",
+    "zip_rehashed_locally": false,
+    "extracted_payload_hash_manifest": "evidence/capstone-expansion/phase-6/hosted-express-release-47405576696/artifact-files.sha256"
+  },
+  "regression": {
+    "status": "passed",
+    "test_count": 44,
+    "summary": "evidence/capstone-expansion/phase-6/regression-tests-final-20261204-03.txt",
+    "sha256": "514f769b678155bbdfb99f4779360db35d6b59ad8b57a4ba6260060ab57bd383"
+  },
+  "preserved_prior_package_verification": "evidence/capstone-expansion/phase-6-package-verification-pre-refresh-20261204.json",
+  "preserved_prior_package_verification_sha256": "ed16f74ffc4ee4a87bc1e423388abd8fb196a0779fb58538c6a58dc088c9148d",
+  "prior_hash_checks": {
+    "count": 49,
+    "unchanged_local_files": 44,
+    "intentional_document_summary_update": [
+      {
+        "path": "evidence/capstone-expansion/demo-evidence.json",
+        "prior_sha256": "d52bb3a6cf622d2977df909d1bb9638aa0c94c242e2223d17f13bd58c3c1e0e1",
+        "current_sha256": "3a54d80eea0e48b29ca9c5b374eddd0af0a1d189a2b155e9d5144b2fa01ebe09"
+      }
+    ],
+    "external_artifact_hashes_reused": [
+      {
+        "label": "Original Express OCI archive",
+        "path": "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\express-exp-express-20261204-01\\candidate.oci.tar",
+        "sha256": "ff0c37544152a2f19e2ffe70070711ea6f7d34741dce9bed0101185b45a67232",
+        "source": "preserved prior verified hash"
+      },
+      {
+        "label": "Django disposable checkout Dockerfile",
+        "path": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-secure-ci-django-django-20261204-09\\Dockerfile",
+        "sha256": "7a4186f9856c70dc64d519d1493263d94d3e4a268af6caa3fe46997dfc139be5",
+        "source": "preserved prior verified hash"
+      },
+      {
+        "label": "Django candidate OCI archive",
+        "path": "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\django-django-20261204-09\\candidate.oci.tar",
+        "sha256": "fd8fb0a4165ffbd6fc698af14df70f00f0ce57fa7b9094c17561107b2585d9a7",
+        "source": "preserved prior verified hash"
+      },
+      {
+        "label": "Express replacement OCI archive",
+        "path": "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\express-node22-scratch-20261204-01\\candidate.oci.tar",
+        "sha256": "a7d7b29b4561513d2fc7e937daa444388525ddf761877ed3c0c124af01eeee65",
+        "source": "preserved prior verified hash"
+      }
+    ]
+  },
+  "verified_file_sha256": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "992e4a54514e9770d1685ce6194ee5f8471365cca4334e12058438a00a214c99"
+    },
+    {
+      "path": "docs/capstone-expansion-agent-prompt.md",
+      "sha256": "b573d3582a1ed7c798124e031f4c4f3752e8f273120c04688d70f7182cd350df"
+    },
+    {
+      "path": "docs/capstone-expansion-plan.md",
+      "sha256": "b82f5bfea6f07a4ea555d96a32e381bbe1a6eec4da41cfdb7f2162f1a3c92bcb"
+    },
+    {
+      "path": "docs/capstone-expansion-protocol.md",
+      "sha256": "3c9b0b30c3346d61a281778d8096efbc2680db1c5da3b03159cfc49a962b2e11"
+    },
+    {
+      "path": "docs/capstone-expansion-runbook.md",
+      "sha256": "1e1994890b21c16b1366ed418be4c6a0c2162a651099209801bbd44c69bfb7cd"
+    },
+    {
+      "path": "docs/capstone-expansion-submission-summary.md",
+      "sha256": "2bdbcaedad2a28654bfc58f0bbb42018b0b2b62bb4ec270044381c3e38dcef20"
+    },
+    {
+      "path": "docs/cmdi-lfi-extension-protocol.md",
+      "sha256": "267e37d93ebff930dbe744e91d691e89018122b7344064dbbf6b46128f00a5b9"
+    },
+    {
+      "path": "evidence/capstone-expansion/README.md",
+      "sha256": "033413af1e2b89b6fce6958d5b811396389563a28f7297aeb8c85f6f47346d3b"
+    },
+    {
+      "path": "evidence/capstone-expansion/demo-evidence.json",
+      "sha256": "14d69feef351790ba57634e0f31cff740436792571e02fbf20b27b91cb2ad9ba"
+    },
+    {
+      "path": "evidence/capstone-expansion/demo.md",
+      "sha256": "7857c008b6e0da758e6e06b2fecd8101034a37fc9626682cc599f2646e7e0384"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-2/django-20261204-09/release-record.json",
+      "sha256": "f5f32812ca6594e39cadeb3936bed2cc1ab82d0615f87b89fa5287d84245dc92"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/express-clean-release-20261204-01/README.md",
+      "sha256": "0c7d3c25c250d2b73fcc47cfe3e06e4478f70b8aafe18a5f38ed9e4457c23b0d"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-comparison-trials-approval-request.pending.json",
+      "sha256": "a417ddff4a31118b5791c9948519bee1d574f69f92484dd7111a1e58234bfb09"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-django-integrated-failed-defensive-20261204-01/attempt-01/pt-bac-001-retest.json",
+      "sha256": "92e26bcb6999575206136063682db463f2ebf3870bd0dfaab2dbdb11b2a66844"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-django-integrated-failed-defensive-20261204-01/attempt-01/staging.compose.yaml",
+      "sha256": "fa16463ea9beca60c1e6391ef294e31357d37bda1d28d8e13b6b900673e9c86e"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-django-integrated-failed-defensive-20261204-01/attempt-01/teardown-verification.json",
+      "sha256": "a0bdbd74c8202b9d62409ae9d22e34ab1ffd7c35cc758458ac85f37a30eef546"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-django-integrated-failed-defensive-20261204-01/attempt-01/trial-result.json",
+      "sha256": "08fb2b2245c758383d4abf7f422a57e10d5cfc4db327bc0f88242f4a7ab256be"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-django-integrated-missing-retest-20261204-01/attempt-02/missing-retest-result.json",
+      "sha256": "31b5b445a476e589b9984a476b9ea017a6cce544106a2c9c7c337eec8fab1e27"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-django-integrated-missing-retest-20261204-01/attempt-02/pt-bac-001-retest.json",
+      "sha256": "77a479fca6fcdce5a2c2613f3fb1dcb7485d62593ce838dbee76ae6d7daa59a1"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-django-integrated-missing-retest-20261204-01/attempt-02/staging.compose.yaml",
+      "sha256": "c81086fab7bbc58bfa10305ff4879dd7244b19c73d095f4414f359ffaf08afbf"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-django-integrated-missing-retest-20261204-01/attempt-02/teardown-verification.json",
+      "sha256": "341f6d778725c7b83ced86c841d5b263f284b2f5f7e9cf9b46e5642e1987f3ba"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-django-integrated-missing-retest-20261204-01/attempt-02/trial-result.json",
+      "sha256": "005264130461571218ca017990974b7b7ec55e752942ba926dc1f62b76447dfb"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-django-integrated-passing-retest-20261204-01/attempt-02/closure.json",
+      "sha256": "79e50bbc2926b0f10f406fd02c0b8a9b413d104517e509f2eb66f4563ed8c1a1"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-django-integrated-passing-retest-20261204-01/attempt-02/pt-bac-001-retest.json",
+      "sha256": "3cc80f08de126e7f742756774c4f95ab35ce39879682c6ec05f5ee4138a7141f"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-django-integrated-passing-retest-20261204-01/attempt-02/replacement-grype-scan.json",
+      "sha256": "91475da3ec2e26368b2110f61ba93fa9d02938f41b3cef0bd1a9b4ba91f1818b"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-django-integrated-passing-retest-20261204-01/attempt-02/staging.compose.yaml",
+      "sha256": "7af54cc5376b3c1855f611c3b6563725af2a203a27445c6ca6d7dbea69c030bc"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-django-integrated-passing-retest-20261204-01/attempt-02/teardown-verification.json",
+      "sha256": "cb4e71ab50914621349fb6f29007eaa5cd70dfbd2e02cb7f12ee9ded3305ffc8"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-django-integrated-passing-retest-20261204-01/attempt-02/trial-result.json",
+      "sha256": "e3299b764e33f9d532efbee347d23ad4d9bfa5ee0c82d8f8ca0d0bb069245ed1"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-django-manual-failed-defensive-20261204-01/attempt-01/pt-bac-001-retest.json",
+      "sha256": "09325bdacddd5d4342d089de6f67d5bd26160c7ab7a2b1e899ea4f550b9281bf"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-django-manual-failed-defensive-20261204-01/attempt-01/staging.compose.yaml",
+      "sha256": "e1ff176815ada30ea8496033e3e99cfa4a3e9bc7afbe5110b8141f612d49a501"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-django-manual-failed-defensive-20261204-01/attempt-01/teardown-verification.json",
+      "sha256": "821df7b6d05ea829534eb5db404cfa350da62b95a3752b0dbaa4091dc95a3b39"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-django-manual-failed-defensive-20261204-01/attempt-01/trial-result.json",
+      "sha256": "788d90f830ec6aaa17035955f501690dd140c71a7dde756e30581071786d0608"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-django-manual-missing-retest-20261204-01/attempt-01/missing-retest-result.json",
+      "sha256": "1a8f457e347b2e73fe33d4be9455932432a3213b63a4e848961a850fdda833aa"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-django-manual-missing-retest-20261204-01/attempt-01/pt-bac-001-retest.json",
+      "sha256": "59154be44670950fddef76878b8dc67e3ddb08df61380c7c2581ae37ce4737ed"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-django-manual-missing-retest-20261204-01/attempt-01/staging.compose.yaml",
+      "sha256": "6a1b3ff7352ce7003a2c82d9e762d52c33b79fdc63899ac6598de2bb4dff9243"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-django-manual-missing-retest-20261204-01/attempt-01/teardown-verification.json",
+      "sha256": "1c278c1aa48d50196d113ef346881cb44e3817050653765cddbe38799efab248"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-django-manual-missing-retest-20261204-01/attempt-01/trial-result.json",
+      "sha256": "0651b1458b7f0d0133ba76c1a3d0d7ae1ee3ffe5f15f94b57d0ebcb15fac1473"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-django-manual-passing-retest-20261204-01/attempt-01/closure.json",
+      "sha256": "0b358bbb03a8f61afd129b301f0418bd4de1257efccb4f40dde1cc6b04588878"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-django-manual-passing-retest-20261204-01/attempt-01/pt-bac-001-retest.json",
+      "sha256": "263e318bd22fadddd5b09ae6dc37d54a1254b785eb327b532eaa595025b07448"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-django-manual-passing-retest-20261204-01/attempt-01/replacement-grype-scan.json",
+      "sha256": "3914121938cd18dbba8714c77a3496c77fbb55cf23e603703c7d7126c391fc50"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-django-manual-passing-retest-20261204-01/attempt-01/staging.compose.yaml",
+      "sha256": "66974d7a049ddb834d823e83079eff188a632d0616cec4b0e58e14d10a55d602"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-django-manual-passing-retest-20261204-01/attempt-01/teardown-verification.json",
+      "sha256": "482111e175c3411ac29bb909ad4861b6c1f884accaab8831b842c7b36ed3b7bb"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-django-manual-passing-retest-20261204-01/attempt-01/trial-result.json",
+      "sha256": "068b146aafd79712d6a68164103974534d84ba18d823efb4a378f65e7d511d95"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-express-integrated-failed-defensive-20261204-01/attempt-01/pt-bac-001-retest.json",
+      "sha256": "19c47bfbf84c251f0f718e40f1ac3d66dec205f1f6f6a7177d2e180a15707c7a"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-express-integrated-failed-defensive-20261204-01/attempt-01/staging.compose.yaml",
+      "sha256": "7c9d7361bde04fc2f996f6ddd7a12731f64eee9151cde938c2bfb2022653af9a"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-express-integrated-failed-defensive-20261204-01/attempt-01/teardown-verification.json",
+      "sha256": "0be02d20ef2be1afcb8cee61ef0cfe1ffb345ef47c6e602dbff73cc518c25b36"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-express-integrated-failed-defensive-20261204-01/attempt-01/trial-result.json",
+      "sha256": "0352d2a01c7fa06036e3ef15cf4ca16476157c423b182b66b886fa53e317ec5a"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-express-integrated-missing-retest-20261204-01/attempt-02/missing-retest-result.json",
+      "sha256": "029fb0684fee4fbc7de850f59adb7f8b8bdc6e893a580be03e3655d7c93a6088"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-express-integrated-missing-retest-20261204-01/attempt-02/pt-bac-001-retest.json",
+      "sha256": "8b6e7a89dfa601498c280e3b120585b39cb05ef5ac209774829cf21468975fe6"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-express-integrated-missing-retest-20261204-01/attempt-02/staging.compose.yaml",
+      "sha256": "042aee8202bf1dfc58c2d1bb2a27b417ca9109805abf4d07c8b2ac61ed49ef9a"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-express-integrated-missing-retest-20261204-01/attempt-02/teardown-verification.json",
+      "sha256": "fb4dec8aec20a2fd73e2fb75516512065fa3ac60387721f64af10b12f9edde49"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-express-integrated-missing-retest-20261204-01/attempt-02/trial-result.json",
+      "sha256": "74be45c37b67c4a80eee52e8db73788f791322e953f7df06c8bdff9aa4dece4b"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-express-integrated-passing-retest-20261204-01/attempt-02/closure.json",
+      "sha256": "28ba658460694945b06e6a2043a1feec2188aefa5f100e9737ce9dddb27d73d6"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-express-integrated-passing-retest-20261204-01/attempt-02/pt-bac-001-retest.json",
+      "sha256": "2425c1ba43ca9cdb879e1a515d7a3d5fe46c6c60f0357a2ddaa8679b951a33ed"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-express-integrated-passing-retest-20261204-01/attempt-02/replacement-grype-scan.json",
+      "sha256": "d58027330f8fc254e575c7d154db77758d971a86d3d0f53bc5b1543894cea814"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-express-integrated-passing-retest-20261204-01/attempt-02/staging.compose.yaml",
+      "sha256": "042aee8202bf1dfc58c2d1bb2a27b417ca9109805abf4d07c8b2ac61ed49ef9a"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-express-integrated-passing-retest-20261204-01/attempt-02/teardown-verification.json",
+      "sha256": "f414e163c2d458255a25394eabc84348c484475c82cee19226c13973dfcecae6"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-express-integrated-passing-retest-20261204-01/attempt-02/trial-result.json",
+      "sha256": "9101ebdf0ab3a60f2381810a1eb1a1f70c73f2a617deda6c83869ad15e3181fb"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-express-manual-failed-defensive-20261204-01/attempt-01/pt-bac-001-retest.json",
+      "sha256": "ca23deced3d86bf9b58090b0efca7a5c9122202f2a72099ded6ff5c48f90b7d5"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-express-manual-failed-defensive-20261204-01/attempt-01/staging.compose.yaml",
+      "sha256": "7c9d7361bde04fc2f996f6ddd7a12731f64eee9151cde938c2bfb2022653af9a"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-express-manual-failed-defensive-20261204-01/attempt-01/teardown-verification.json",
+      "sha256": "87448c1aa8737a6b6852c05ff408a3642b634717e8b45d0157b49493e1369b69"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-express-manual-failed-defensive-20261204-01/attempt-01/trial-result.json",
+      "sha256": "03168fac0c1ab0e0c99abd3c05b7ecac3e71e28a11c5315a46183a023640438e"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-express-manual-missing-retest-20261204-01/attempt-01/missing-retest-result.json",
+      "sha256": "6a760e7d2f520f438d8a287a2ea6b480472a1ef984cba6911b769734bffa88b6"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-express-manual-missing-retest-20261204-01/attempt-01/pt-bac-001-retest.json",
+      "sha256": "6a576e750bc576e8d6139d4a64a057b854d481579d02308992b74e9228e80a56"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-express-manual-missing-retest-20261204-01/attempt-01/staging.compose.yaml",
+      "sha256": "042aee8202bf1dfc58c2d1bb2a27b417ca9109805abf4d07c8b2ac61ed49ef9a"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-express-manual-missing-retest-20261204-01/attempt-01/teardown-verification.json",
+      "sha256": "27dcb08e7ec18150cde141264ac2f1bb8414c8cf47f3963ea18dc1a7c544bc10"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-express-manual-missing-retest-20261204-01/attempt-01/trial-result.json",
+      "sha256": "259170e391e4d2dbf139b0a49ef15f8808fb6b647adba46b31eda214d5cba0f2"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-express-manual-passing-retest-20261204-01/attempt-01/closure.json",
+      "sha256": "a31e7a8b93bf978f247e5b051c2e6519720fbff51dbb8501648d542833a65c8c"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-express-manual-passing-retest-20261204-01/attempt-01/pt-bac-001-retest.json",
+      "sha256": "322f389d49542ab89574839a1a26121c341dc781546af671a9a627ed1a31fbc8"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-express-manual-passing-retest-20261204-01/attempt-01/replacement-grype-scan.json",
+      "sha256": "55659f672581fd8f7cb2ab779b4a7f566337f81698d21e98b1979705b4a315ab"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-express-manual-passing-retest-20261204-01/attempt-01/staging.compose.yaml",
+      "sha256": "042aee8202bf1dfc58c2d1bb2a27b417ca9109805abf4d07c8b2ac61ed49ef9a"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-express-manual-passing-retest-20261204-01/attempt-01/teardown-verification.json",
+      "sha256": "589cd3feb2d6b46618f3946ede38c64ca7138b9c82ed03c0608a178858bb6b1f"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/capstone-express-manual-passing-retest-20261204-01/attempt-01/trial-result.json",
+      "sha256": "c7412b951d1fddc02b9bcd7d5d92af13a5e4d3e8dea3fce374fb4833d4f46a5f"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/docker-load-verification.json",
+      "sha256": "4993682dc249da1cee207dd51b73a28dd788ee5242ce407ea28acdb4615338b0"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/matrix-results.json",
+      "sha256": "5b1a165c18c97bc661d14f56175de1e1352a5dd72f83d41a30d1893964966033"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/matrix-verification.json",
+      "sha256": "591dbbf30a1cdb4d5b76d96cce46a96277f5dac919ffba3102a5f24bed155bb6"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/owner-approval-binding.json",
+      "sha256": "a50c87818f7fc3ad5bfa57262bee64d02bea0f75561357bf4d0b4689df0eef9c"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/pinned-tools.json",
+      "sha256": "a30ab626eeadb895fe21e5e3da457dcbb7b5dd717bb622c5e8ec13f63117b62e"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/release-preflight.json",
+      "sha256": "cefa3c97b78c8d3bfc8d4c63fd0d5b2c438b2e52eafce33a3ee29a28a0ce0bef"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/run_trials.py",
+      "sha256": "276fad7012e3bd8286bdeda0510abf1c475e4ddcf45c83b67f81fd21fd0195b9"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/trial-runner-correction.json",
+      "sha256": "1808b3798e6995522ca089edf58ebc3336d265852b1aed7f156e3cf4ba5d0e20"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-4/express-20261204-01/real-grype-state-rebuilt-20261204.json",
+      "sha256": "cdf1d8de497e5f674f3467495eb2d52a205141c4623eca3d45e265d598c49f2e"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-4/express-node22-scratch-proposal/release-record.json",
+      "sha256": "c6a1447dc6a8874ea0fb0aacb2ac074bf11ed053d3a650755c296859486d7de9"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-4/later-advisory-replay-20261204-01/result-retry.json",
+      "sha256": "0d00025ec627a87aa86accfdda9495daa22d058828a6a0ecfbd779e64f6d630c"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-4/monitor-package-verification-final-20261204.json",
+      "sha256": "98e5a6ec89d1a98f9519561e0084d57b3dd1baaf09961f51ca503dea8b46d5b0"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-4/replacement-closure-reverification-20261204-01/verification.json",
+      "sha256": "bd273a24f8f018e6cc8fbda0367751fb11a76f3918620a92845a7ba811f476e7"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-5-data-readiness-before-20261204-review.json",
+      "sha256": "9030c750e950c7eac8fac090bdd27f16f4a3313f97b66f35f4223377e68b3873"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-5-data-readiness-before-20261204-review.md",
+      "sha256": "94cf4e81bfc07d3b60c389b6562192ec2f3fa6b185596c3b395f13aff3d5bed1"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-5-data-readiness.json",
+      "sha256": "65e0e70bf106c361d716f853f04778795c2034a307462480a5b7850cdd9b2af1"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-5-data-readiness.md",
+      "sha256": "7a4e1fffba28abe2bfdacaab14615cc2e7a60d08f0891c3c4dfbc6dedb1147ad"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-6-package-verification-before-20261204-data-review.json",
+      "sha256": "c14668e2b60811e2352a77b7cef66eb0e772bbeb4b547e901830febb0678beaa"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-6/hosted-express-release-47405576696/artifact-files.sha256",
+      "sha256": "c087e5ecb6c2289f61e4cca85a26fe455143da74eaefa7c9cf572553a09157c4"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-6/hosted-express-release-47405576696/verification.json",
+      "sha256": "049c64a17a6b12b7012937b20605924525d004c926f54713350358d925bc12ff"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-6/regression-tests-final-20261204-03.json",
+      "sha256": "48d18bc47edc39e6d0afc0672bb0b5a04b94488c8d785fc03a086e02bf28d69b"
+    },
+    {
+      "path": "evidence/capstone-expansion/phase-6/regression-tests-final-20261204-03.txt",
+      "sha256": "514f769b678155bbdfb99f4779360db35d6b59ad8b57a4ba6260060ab57bd383"
+    },
+    {
+      "path": "evidence/capstone-expansion/results-table.md",
+      "sha256": "2b42423b322d2b444b8d8fc0bb13ae74222beedb876d5eb9f008d51362ee74e0"
+    },
+    {
+      "path": "evidence/cmdi-lfi-extension/phase-2-audit.md",
+      "sha256": "b5cc46cbea74c138a84d611b337705189a1c5c1265ac127bd3e13c06824fa795"
+    },
+    {
+      "path": "evidence/cmdi-lfi-extension/phase-3-model-freeze.md",
+      "sha256": "bfbf6f198c59ba4c7b2be03c4bff36f43f7ce9a14cd3d66902122b0b44acd029"
+    },
+    {
+      "path": "evidence/cmdi-lfi-extension/phase-4-final-evaluation.md",
+      "sha256": "477de2747076a05c697c8185e3319fa132e00cd4308fd546dc11094fca6ef5b3"
+    },
+    {
+      "path": "evidence/secure-ci-integration/demo/exp-express-20261204-01/release-record.json",
+      "sha256": "a7fa772ac79eb4eef6fadb2269a5e83d62c025d86d6e1e2d73cc90a2f256e1e8"
+    },
+    {
+      "path": "progress.md",
+      "sha256": "40183a0b2937dd6adc17f53695317da7a4533648da06f4e8a9b7dea1c81064f8"
+    },
+    {
+      "path": "scripts/sbom_monitor.py",
+      "sha256": "896d4582449f1c266307fb273dd3c24d9770cd88898e63093d4d64fc59f77a66"
+    },
+    {
+      "path": "scripts/secure_ci_onboard.py",
+      "sha256": "8c9ef698af1f9e8b80166bab606371fa9ac510c033814e1c588f601ef91a156d"
+    },
+    {
+      "path": "templates/secure-ci/ci/django_defensive_test.py",
+      "sha256": "38e6ac64fba63a2a72fc44a5a814c4f10c8c9dd4f1c9e3e8df317fad679bc6c8"
+    },
+    {
+      "path": "templates/secure-ci/ci/secure_release.py",
+      "sha256": "719d46af9959a8aa8aed452570055b3db8af134a9b7099fb9ce52ab70bbd3102"
+    },
+    {
+      "path": "templates/secure-ci/ci/security_ci.py",
+      "sha256": "542f66f39fefe977bfc55946df3ef26c412288d405c1268f5768dce4179efdb3"
+    },
+    {
+      "path": "tests/test_sbom_monitor.py",
+      "sha256": "ab540cd57ed3ba1793d208fad671853644843b48ddd503870e5b9369c99882c7"
+    }
+  ],
+  "evidence_checks": [
+    {
+      "name": "all_local_markdown_links_resolve",
+      "passed": true,
+      "documents": 11,
+      "links_checked": 236
+    },
+    {
+      "name": "24_case_table_and_full_trial_evidence",
+      "passed": true,
+      "rows": 24,
+      "complete": 24,
+      "new_project_trials": 12
+    },
+    {
+      "name": "approved_image_identity_and_compose_safety",
+      "passed": true,
+      "exact_project_count": 12,
+      "no_published_ports_and_internal_networks": true
+    },
+    {
+      "name": "teardown",
+      "passed": true
+    },
+    {
+      "name": "real_and_synthetic_sbom_lifecycle_separated",
+      "passed": true
+    },
+    {
+      "name": "hosted_run_and_payload_hash_manifest_reconciled",
+      "passed": true
+    },
+    {
+      "name": "focused_regressions",
+      "passed": true,
+      "tests": 44
+    },
+    {
+      "name": "ml_data_readiness_and_holdout_boundary",
+      "passed": true,
+      "fresh_eligible_cohort": false,
+      "candidate_sources_reviewed": 6,
+      "candidate_archives_or_rows_accessed": false,
+      "holdout_or_private_data_accessed": false,
+      "scoring_performed": false,
+      "status": "correctly held/unmeasured",
+      "support_minimums": {
+        "positive_groups_per_family": 20,
+        "benign_groups_each_validation_and_test": 100
+      }
+    },
+    {
+      "name": "phase5_candidate_review_and_freeze_integrity",
+      "passed": true,
+      "candidate_sources_reviewed": 6,
+      "existing_frozen_model_unchanged": true,
+      "exact_cohort_release_requested": false,
+      "scoring_performed": false
+    },
+    {
+      "name": "prior_verified_artifacts_reconciled",
+      "passed": true,
+      "prior_checks": 100,
+      "unchanged": 90,
+      "external_artifact_hashes_reused": [
+        {
+          "label": "Original Express OCI archive",
+          "path": "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\express-exp-express-20261204-01\\candidate.oci.tar",
+          "sha256": "ff0c37544152a2f19e2ffe70070711ea6f7d34741dce9bed0101185b45a67232",
+          "source": "preserved prior verified hash"
+        },
+        {
+          "label": "Django disposable checkout Dockerfile",
+          "path": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-secure-ci-django-django-20261204-09\\Dockerfile",
+          "sha256": "7a4186f9856c70dc64d519d1493263d94d3e4a268af6caa3fe46997dfc139be5",
+          "source": "preserved prior verified hash"
+        },
+        {
+          "label": "Django candidate OCI archive",
+          "path": "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\django-django-20261204-09\\candidate.oci.tar",
+          "sha256": "fd8fb0a4165ffbd6fc698af14df70f00f0ce57fa7b9094c17561107b2585d9a7",
+          "source": "preserved prior verified hash"
+        },
+        {
+          "label": "Express replacement OCI archive",
+          "path": "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\express-node22-scratch-20261204-01\\candidate.oci.tar",
+          "sha256": "a7d7b29b4561513d2fc7e937daa444388525ddf761877ed3c0c124af01eeee65",
+          "source": "preserved prior verified hash"
+        }
+      ],
+      "unexpected_changes": 0,
+      "intentionally_updated_prior_files": [
+        "docs/capstone-expansion-plan.md",
+        "docs/capstone-expansion-runbook.md",
+        "docs/capstone-expansion-submission-summary.md",
+        "evidence/capstone-expansion/README.md",
+        "evidence/capstone-expansion/demo-evidence.json",
+        "evidence/capstone-expansion/demo.md",
+        "evidence/capstone-expansion/phase-5-data-readiness.json",
+        "evidence/capstone-expansion/phase-5-data-readiness.md",
+        "evidence/capstone-expansion/results-table.md",
+        "progress.md"
+      ],
+      "intentionally_updated_prior_file_count": 10
+    }
+  ],
+  "phase5_review_reconciliation": {
+    "prior_package_verification": "evidence/capstone-expansion/phase-6-package-verification-before-20261204-data-review.json",
+    "prior_package_verification_sha256": "c14668e2b60811e2352a77b7cef66eb0e772bbeb4b547e901830febb0678beaa",
+    "prior_selected_files_rechecked": 100,
+    "unchanged_prior_selected_files": 90,
+    "intentionally_updated_prior_selected_files": [
+      "docs/capstone-expansion-plan.md",
+      "docs/capstone-expansion-runbook.md",
+      "docs/capstone-expansion-submission-summary.md",
+      "evidence/capstone-expansion/README.md",
+      "evidence/capstone-expansion/demo-evidence.json",
+      "evidence/capstone-expansion/demo.md",
+      "evidence/capstone-expansion/phase-5-data-readiness.json",
+      "evidence/capstone-expansion/phase-5-data-readiness.md",
+      "evidence/capstone-expansion/results-table.md",
+      "progress.md"
+    ],
+    "unexpected_prior_selected_file_changes": [],
+    "newly_hash_verified_files": [
+      "docs/cmdi-lfi-extension-protocol.md",
+      "evidence/capstone-expansion/phase-5-data-readiness-before-20261204-review.json",
+      "evidence/capstone-expansion/phase-5-data-readiness-before-20261204-review.md",
+      "evidence/capstone-expansion/phase-6-package-verification-before-20261204-data-review.json",
+      "evidence/cmdi-lfi-extension/phase-2-audit.md",
+      "evidence/cmdi-lfi-extension/phase-3-model-freeze.md",
+      "evidence/cmdi-lfi-extension/phase-4-final-evaluation.md"
+    ],
+    "all_local_links_resolved": true,
+    "local_links_checked": 236
+  },
+  "preserved_phase5_readiness": "evidence/capstone-expansion/phase-5-data-readiness-before-20261204-review.md",
+  "preserved_pre_review_package_verification": "evidence/capstone-expansion/phase-6-package-verification-before-20261204-data-review.json"
+}

@@ -1,0 +1,240 @@
+{
+  "app_id": "shop-6f48204867209c48",
+  "app_image": "purple-team/juice-shop-phase5-sqli-parameterized-search:ab63d9bf0122",
+  "app_image_expected_id": "sha256:bc25927bf367e5163c87efc8c2f90b8c952f0f1d9b1dfe42c58f7809539bb70c",
+  "app_path_controls": {
+    "cases": [
+      {
+        "case": "plain",
+        "http_status": 200
+      },
+      {
+        "case": "apostrophe",
+        "http_status": 200
+      },
+      {
+        "case": "unicode",
+        "http_status": 200
+      },
+      {
+        "case": "empty",
+        "http_status": 200
+      },
+      {
+        "case": "missing",
+        "http_status": 200
+      }
+    ],
+    "monitoring_enabled": false,
+    "status": "PASS"
+  },
+  "app_profile": "juice-shop",
+  "app_source_revision": "57ffbd0982e2f8d7583bccbbe690446b1d2c911c",
+  "app_url": null,
+  "blocking_enabled": false,
+  "blocking_readiness": "not_assessed",
+  "catalog_response": null,
+  "ci": "workflow_installed",
+  "ci_checkout_verified": false,
+  "cleanup": {
+    "containers_remaining": [],
+    "expected_volumes": [],
+    "networks_remaining": [],
+    "passed": true,
+    "project": "purple-7162cfb46ce2",
+    "volumes_before_teardown": [],
+    "volumes_remaining": []
+  },
+  "compose_sha256": "6f48204867209c4802b9eab150c96701e235857b8d2159c2828cd79c4b8a1615",
+  "coverage": {
+    "app_hook": {
+      "enabled_only_with_ids_overlay": true,
+      "event": "Socket.IO verifyLocalXssChallenge",
+      "image": "purple-team/juice-shop-phase5-sqli-parameterized-search:ab63d9bf0122",
+      "required": true,
+      "source_revision": "57ffbd0982e2f8d7583bccbbe690446b1d2c911c"
+    },
+    "categories": {
+      "broken_access_control": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "credential_stuffing": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "csrf": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "os_command_injection": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "path_traversal": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "sqli": {
+        "check": "check --ids verifies decoded app input, selected model, and redaction",
+        "enforcement": "monitor_only",
+        "missing_prerequisites": [],
+        "routes": [
+          "/rest/products/search"
+        ],
+        "signal": "GET /rest/products/search?q; frozen router decodes once, applies the existing 200 UTF-16-unit and 2,048-byte caps",
+        "status": "configured"
+      },
+      "ssrf": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "unsafe_deserialization": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "unsafe_file_uploads": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "xss": {
+        "check": null,
+        "enforcement": "monitor_only",
+        "missing_prerequisites": [],
+        "routes": [
+          "/rest/products/search"
+        ],
+        "signal": "Signed Juice Shop Socket.IO search input; app hook sends decoded q to /score-input (2,048-byte target cap)",
+        "status": "configured"
+      }
+    },
+    "detectors": {
+      "sqli_router": "profile-router-sqli-v2; Juice Shop query selects B, VAmPI username path selects A, WordPress JSON title selects B; no-value requests fall back to A when request context exists",
+      "xss": "p5-xss-decoded-q-char-v1-20261124; signed app-side decoded-q hook"
+    },
+    "per_route": [
+      {
+        "alert_basis": "decoded query value",
+        "can_alert": [
+          "sqli"
+        ],
+        "input": "query field q",
+        "inspectable": [
+          "method",
+          "route",
+          "query:q"
+        ],
+        "method": "GET",
+        "mode": "monitor_only",
+        "needs_app_integration": [],
+        "route": "/rest/products/search"
+      },
+      {
+        "alert_basis": "decoded socket value",
+        "can_alert": [
+          "xss"
+        ],
+        "input": "decoded search value q",
+        "inspectable": [
+          "socket event",
+          "decoded q"
+        ],
+        "method": "Socket.IO",
+        "mode": "monitor_only",
+        "needs_app_integration": [
+          "signed Juice Shop search hook"
+        ],
+        "route": "/search"
+      }
+    ],
+    "telemetry_redaction": "No raw values, query strings, bodies, credentials, cookies, or client addresses are logged or retained."
+  },
+  "defensive_checks": "not_provided",
+  "defensive_image": null,
+  "environment": "isolated-lab",
+  "expected_image_id": "sha256:bc25927bf367e5163c87efc8c2f90b8c952f0f1d9b1dfe42c58f7809539bb70c",
+  "health": "/",
+  "http_status": 200,
+  "image_id_verified": true,
+  "isolated_bridges": [
+    "edge",
+    "origin"
+  ],
+  "isolated_startup": true,
+  "live_status": "prelaunch",
+  "monitoring_mode": "not_enabled",
+  "monitoring_readiness": "not_assessed",
+  "passed": true,
+  "port": 3000,
+  "proxy_access": true,
+  "revision": "2e02b5f03149c720084db44acbcefd1491bfe719",
+  "running_image_id": "sha256:bc25927bf367e5163c87efc8c2f90b8c952f0f1d9b1dfe42c58f7809539bb70c",
+  "runtime_images": {
+    "probe": {
+      "image_id": "sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177",
+      "reference": "purple-team/local/python-pinned:05a994d2344e"
+    },
+    "proxy": {
+      "image_id": "sha256:0dcc88822d45581e65ae329f8be769762bf628d3b2bb7d2a077d4aa5c98b30e3",
+      "reference": "purple-team/local/nginx-pinned:0dcc88822d45"
+    }
+  },
+  "service": "shop",
+  "teardown": true
+}

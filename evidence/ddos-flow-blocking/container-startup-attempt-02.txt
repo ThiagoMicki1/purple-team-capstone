@@ -1,0 +1,20 @@
+ Container capstone-ddos-flow-lab-monitor-1 Recreate 
+ Container capstone-ddos-flow-lab-monitor-1 Recreated 
+ Container capstone-ddos-flow-lab-monitor-1 Starting 
+ Container capstone-ddos-flow-lab-monitor-1 Started 
+status=running health=healthy
+IDS ready endpoint: PASS
+ Volume capstone-ddos-flow-lab_ids-state Creating 
+ Volume capstone-ddos-flow-lab_ids-state Creating 
+ Network capstone-ddos-flow-lab_internal Creating 
+ Network capstone-ddos-flow-lab_internal Creating 
+ Volume capstone-ddos-flow-lab_ids-state Created 
+ Volume capstone-ddos-flow-lab_ids-state Created 
+ Network capstone-ddos-flow-lab_internal Created 
+ Network capstone-ddos-flow-lab_internal Created 
+ Container capstone-ddos-flow-lab-monitor-1 Creating 
+ Container capstone-ddos-flow-lab-monitor-1 Created 
+ Container capstone-ddos-flow-lab-monitor-1 Starting 
+ Container capstone-ddos-flow-lab-monitor-1 Started 
+status=running health=healthy
+attempt-02 frozen bundle IDS readiness: PASS

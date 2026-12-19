@@ -1,0 +1,6 @@
+{
+  "check": "post-failure cleanup",
+  "exit_code": 0,
+  "remaining_container_count": 0,
+  "result": "passed"
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": "capstone-manual-handoff-review/v1",
+  "method": "manual",
+  "review_started_at_utc": "2026-12-04T18:25:22.4191065Z",
+  "review_finished_at_utc": "2026-12-04T18:25:22.4880327Z",
+  "reviewed_evidence": [
+    "proposal.json",
+    "install-record.json",
+    "verification.json",
+    "release-record.json",
+    "express-stage-approval-request.json",
+    "approval.json",
+    "candidate.oci.tar"
+  ],
+  "proposal_digest": "8e196e6e37db46a5b80d084fcc0206966a14d7d5749dbe373911704ee0ccb5dc",
+  "proposed_paths": [
+    ".github/workflows/security-ci.yml",
+    ".github/workflows/security-release.yml",
+    "ci/compose.ci.yaml",
+    "ci/secure_release.py",
+    "ci/security_ci.py",
+    "ci/security-policy.json",
+    "ci/semgrep.yml"
+  ],
+  "approved_paths": [
+    ".github/workflows/security-ci.yml",
+    ".github/workflows/security-release.yml",
+    "ci/compose.ci.yaml",
+    "ci/secure_release.py",
+    "ci/security_ci.py",
+    "ci/security-policy.json",
+    "ci/semgrep.yml"
+  ],
+  "disposable_fixture_install": true,
+  "installed_files": 7,
+  "idempotent_reapply_files": 0,
+  "source_revision": "cd8e42b5a3d223b840c7806900db909af0150493",
+  "release_digest": "da8200ab53af1ce26ba5484f29f4b1588605c86fbec6d3209ead00b54091cc8a",
+  "release_record_sha256": "a7fa772ac79eb4eef6fadb2269a5e83d62c025d86d6e1e2d73cc90a2f256e1e8",
+  "checks": {
+    "unit": "passed",
+    "semgrep": "passed",
+    "secrets": "passed",
+    "compose": "passed",
+    "required": "passed"
+  },
+  "release_decision": "eligible",
+  "grype_severity_counts": {
+    "Critical": 0,
+    "High": 0,
+    "Low": 0,
+    "Medium": 3,
+    "Negligible": 0,
+    "Unknown": 0
+  },
+  "archive_sha256": "ff0c37544152a2f19e2ffe70070711ea6f7d34741dce9bed0101185b45a67232",
+  "image_manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+  "image_config_digest": "sha256:8d26e5befd83b8ee15dd15fc7ddb2d25e82e8f7b63e8b337628a50aa37b39d96",
+  "exact_approval_sha256": "833752e903b2c5615321fec73813aab866ad5c60c8bdb5307a1b64e97c08682d",
+  "staging_compose_sha256": "5b60eef4abce12119ce56faada3182c6b43736c1a2f253ad2f867f2b5110f855",
+  "compose_project": "capstone-express-manual-20261204-01",
+  "decision": "eligible_for_exact_local_stage",
+  "operator_action": "One manual evidence review; no rebuild and no target-app patch."
+}

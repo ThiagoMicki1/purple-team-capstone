@@ -1,0 +1,1 @@
+{"error": "juice-shop-git-add failed with exit 128; see saved output", "status": "FAIL"}

@@ -1,0 +1,13 @@
+{
+  "schema_version": "secure-ci-promotion-approval/v1",
+  "decision": "approve",
+  "approved_by": "Project owner via Codex chat",
+  "approved_at_utc": "2026-12-04T02:02:46.074102+00:00",
+  "repository_id": "local:secure-ci-approved-express-2cv2_o04",
+  "source_revision": "e99b258c2b12f0198fadd0397fb07e6faaf2cdfd",
+  "release_digest": "d5585cbe83b3463e6b7c9ddce1d7d23cc3f7ab600e7f69b23b5ded7502e775d7",
+  "image_manifest_digest": "sha256:1b4588eae5c69b277561340922a8771ef44a2fbb28c463ffc421498912271d3f",
+  "simulation": false,
+  "approval_response": "continue",
+  "approval_context": "User replied \u201ccontinue\u201d to the exact digest-specific local staging request."
+}

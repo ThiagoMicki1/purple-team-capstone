@@ -1,0 +1,66 @@
+{
+  "acceptance_gates": {
+    "all_groups_with_20_or_more_recall_at_least_80_percent": false,
+    "detections_at_least_114_of_120": false,
+    "false_alerts_at_most_1_of_100": true
+  },
+  "checks": {
+    "all_220_fixture_rows_scored_once": true,
+    "class_counts_match": true,
+    "fixture_hash_matches_freeze": true,
+    "freeze_hash_matches_result": true,
+    "frozen_model_matches": true,
+    "frozen_vectorizer_matches": true,
+    "labeled_rows_not_sent_to_app_or_proxy": true,
+    "labels_and_groups_match_frozen_fixture": true,
+    "manifest_hash_matches_freeze": true,
+    "model_version_matches": true,
+    "no_score_positives_counted_as_misses": true,
+    "raw_values_not_emitted": true,
+    "reported_acceptance_gates_match": true,
+    "reported_confusion_counts_match": true,
+    "reported_group_recall_matches": true,
+    "threshold_matches_freeze": true
+  },
+  "confusion": {
+    "false_positive_rate": 0.0,
+    "fn": 37,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 0.6916666666666667,
+    "tn": 100,
+    "tp": 83
+  },
+  "freeze_sha256": "2072b937d0ddd38b08720a36aa32c1d2e95a95abbabc6f57b66edbf5c0975c68",
+  "groups": {
+    "XSS Injection/1 - XSS Filter Bypass.md": {
+      "detections": 35,
+      "misses": 25,
+      "positives": 60,
+      "qualifies_for_recall_gate": true,
+      "recall": 0.5833333333333334
+    },
+    "XSS Injection/2 - XSS Polyglot.md": {
+      "detections": 20,
+      "misses": 0,
+      "positives": 20,
+      "qualifies_for_recall_gate": true,
+      "recall": 1.0
+    },
+    "XSS Injection/5 - XSS in Angular.md": {
+      "detections": 28,
+      "misses": 12,
+      "positives": 40,
+      "qualifies_for_recall_gate": true,
+      "recall": 0.7
+    }
+  },
+  "manifest_sha256": "a50853e971f08ac2e700e21d93655e97317bcb9770a4adc4678de8c5e0d572cb",
+  "model_sha256": "05a49b0bf0c70fa289b976010aa61b1c9ddf0902eb485c852f37dd229f5c2828",
+  "model_version": "v1-17914f353edfc958",
+  "raw_fixture_sha256": "6cfc9b17482bb1759a1944aad41c98b4e1087dce0a433227862e2cfa7c9625a4",
+  "raw_values_emitted": false,
+  "threshold": 0.23780463217514838,
+  "vectorizer_sha256": "bd9ec5824b779b263e4b6ac17891ef64e9b43a86063abc1c04a8fffe145180cd",
+  "verdict": "PASS_VERIFICATION"
+}

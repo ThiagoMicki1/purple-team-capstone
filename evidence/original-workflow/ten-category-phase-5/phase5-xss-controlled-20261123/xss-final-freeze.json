@@ -1,0 +1,32 @@
+{
+  "acceptance": {
+    "benign": 100,
+    "maximum_false_alerts": 1,
+    "minimum_detections": 114,
+    "minimum_group_recall": 0.8,
+    "no_score_positives_count_as_misses": true,
+    "positives": 120,
+    "qualifying_group_minimum": 20
+  },
+  "app_image_id": "sha256:f34f94e810c61d6b96330832101795174c038093123617c49aae81be3a208daf",
+  "app_revision": "57ffbd0982e2f8d7583bccbbe690446b1d2c911c",
+  "candidate": "existing frozen shared XSS detector; no new model fit or threshold selection",
+  "contract_sha256": "a739015d32e2e500f523de4e9118e6c6527fc459d1445a7e47222d34c9117246",
+  "curation_script_sha256": "005f406766d9cbb6573df3d23ce747e5e2d87e26c2d441a4601473e4eb6a82ee",
+  "detector_image_id": "sha256:e0537cf92a25197c96456f4c6ffee0579889ed3ac67de670fd10dd544dffce83",
+  "frozen_before_final_scoring": true,
+  "holdouts_or_private_split_rows_opened": false,
+  "input_preprocessing": "existing Detector.request_text(method,target,body), BOUNDS method=32,target=2048,body=8192 UTF-8 bytes; target from encoded socket string, body empty",
+  "input_profile_report_sha256": "c8a68005abf5770a091a9fc252eda42596a7dcd4835430308a226544455bfed6",
+  "manifest_sha256": "a50853e971f08ac2e700e21d93655e97317bcb9770a4adc4678de8c5e0d572cb",
+  "model_sha256": "05a49b0bf0c70fa289b976010aa61b1c9ddf0902eb485c852f37dd229f5c2828",
+  "model_version": "v1-17914f353edfc958",
+  "protocol_version": "controlled-xss-final/v1",
+  "raw_fixture_sha256": "6cfc9b17482bb1759a1944aad41c98b4e1087dce0a433227862e2cfa7c9625a4",
+  "request_text_preprocessor_sha256": "683e282c5f34b2419279eafaa61aea193ea79865b9d30c383317cf5fb3e4bf68",
+  "scoring_performed": false,
+  "scoring_script_sha256": "99a783131ff62a198d8bad3b877a4a3a52b6126c49c46724ff7b46f8f23459af",
+  "status": "FROZEN_BEFORE_SCORING",
+  "threshold": 0.23780463217514838,
+  "vectorizer_sha256": "bd9ec5824b779b263e4b6ac17891ef64e9b43a86063abc1c04a8fffe145180cd"
+}

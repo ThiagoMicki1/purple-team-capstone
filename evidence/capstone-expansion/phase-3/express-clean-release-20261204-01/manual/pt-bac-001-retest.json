@@ -1,0 +1,27 @@
+{
+  "schema_version": "secure-ci-finding-retest/v1",
+  "finding_id": "PT-BAC-001",
+  "app_id": "capstone-express-fixture",
+  "environment": "isolated-local-manual-staging",
+  "category": "broken_access_control",
+  "route": "/rest/basket/:id",
+  "operation": "basket.read",
+  "test_identity": "synthetic principals alice and bob",
+  "results": {
+    "alice_own": 200,
+    "alice_other": 403,
+    "bob_own": 200,
+    "bob_other": 403
+  },
+  "passed": true,
+  "running_image_manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+  "retest_container_image_id": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+  "retest_container_network_mode": "none",
+  "test_script": "evidence/secure-ci-integration/demo/demo-20261204-06/pt-bac-001-retest.mjs",
+  "test_script_sha256": "a2f8e9c7bbadcec443e141ba0fae72242367a71edf9daca52b0de6b9feb95abe",
+  "started_at_utc": "2026-12-04T18:26:35.5486111Z",
+  "finished_at_utc": "2026-12-04T18:26:36.2023408Z",
+  "process_wall_seconds": 0.652,
+  "test_container_removed": true,
+  "operator_action": "One human-started manual PT-BAC-001 defensive retest command; container identity and cleanup were follow-up checks."
+}

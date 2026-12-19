@@ -1,0 +1,4 @@
+{
+  "error": "Command failed (1): docker compose -p purple-juice-e2e-26656-1795062242 --env-file lab/onboarding.env -f lab/compose.yaml -f lab/compose.checks.yaml -f lab/compose.isolated.yaml -f lab/compose.ids.yaml -f lab/compose.gate.yaml -f evidence/original-workflow/juice-shop-e2e/compose.juice-e2e.yaml exec -T detector python -B /score-inert-fixtures.py\nTraceback (most recent call last):\n  File \"/score-inert-fixtures.py\", line 5, in <module>\n    from runtime import load_detector\nImportError: cannot import name 'load_detector' from 'runtime' (unknown location)\n\n",
+  "stage": "score inert fixtures and exercise real model decision path"
+}

@@ -1,0 +1,63 @@
+{
+    "cases":  [
+                  {
+                      "case":  "plain",
+                      "http_status":  200,
+                      "json_response":  true,
+                      "response_bytes":  30,
+                      "value_forwarded_by_app":  true
+                  },
+                  {
+                      "case":  "apostrophe",
+                      "http_status":  200,
+                      "json_response":  true,
+                      "response_bytes":  30,
+                      "value_forwarded_by_app":  true
+                  },
+                  {
+                      "case":  "escaped_apostrophe",
+                      "http_status":  200,
+                      "json_response":  true,
+                      "response_bytes":  30,
+                      "value_forwarded_by_app":  true
+                  },
+                  {
+                      "case":  "unicode",
+                      "http_status":  200,
+                      "json_response":  true,
+                      "response_bytes":  30,
+                      "value_forwarded_by_app":  true
+                  },
+                  {
+                      "case":  "cpp_technical",
+                      "http_status":  200,
+                      "json_response":  true,
+                      "response_bytes":  30,
+                      "value_forwarded_by_app":  true
+                  },
+                  {
+                      "case":  "http_technical",
+                      "http_status":  200,
+                      "json_response":  true,
+                      "response_bytes":  30,
+                      "value_forwarded_by_app":  true
+                  },
+                  {
+                      "case":  "empty_q",
+                      "http_status":  200,
+                      "json_response":  true,
+                      "response_bytes":  13644,
+                      "value_forwarded_by_app":  false
+                  },
+                  {
+                      "case":  "missing_q",
+                      "http_status":  200,
+                      "json_response":  true,
+                      "response_bytes":  13644,
+                      "value_forwarded_by_app":  false
+                  }
+              ],
+    "image_id":  "sha256:c13f1bf1466770179670ddbf59bca887439d09046815792033500c6ecf3c0160",
+    "source_revision":  "57ffbd0982e2f8d7583bccbbe690446b1d2c911c",
+    "status":  "PASS"
+}

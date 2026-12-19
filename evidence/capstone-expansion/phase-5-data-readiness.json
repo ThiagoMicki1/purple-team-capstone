@@ -1,0 +1,174 @@
+{
+  "schema_version": "capstone-expansion-data-readiness/v2",
+  "review_date": "2026-12-04",
+  "status": "unmeasured; no qualifying fresh cohort",
+  "qualifying_fresh_source_exists": false,
+  "qualifying_unexposed_evaluation_cohort_exists": false,
+  "reason": "No candidate met all eligibility gates for a paired CMDi/path-traversal evaluation. Mendeley v1 has a reuse license but lacks documented independent family labels, path-traversal-only labels, group support, compatible field semantics, and defensible separation from the project-used Mendeley v2 source. WAMM derives from the already-used SR-BH source. Other fallbacks fail rights, field, or support requirements.",
+  "sources_checked": [
+    {
+      "source": "Multi-Class Web Attack Dataset with Iterative LLM-Generated Adversarial Payloads, Mendeley v1",
+      "doi": "10.17632/zhzd5j9ffy.1",
+      "url": "https://data.mendeley.com/datasets/zhzd5j9ffy/1",
+      "publisher_metadata": {
+        "published": "2026-11-04",
+        "license": "CC BY 4.0",
+        "baseline_rows": 25736,
+        "fields": [
+          "HTTP method",
+          "URL",
+          "payload",
+          "class label"
+        ],
+        "classes": [
+          "Normal",
+          "XSS",
+          "SQLi",
+          "CMDi",
+          "LFI",
+          "SSRF"
+        ]
+      },
+      "eligibility": {
+        "rights_cleared": true,
+        "independent_cmdi_and_path_labels_verified": false,
+        "path_traversal_only_label_verified": false,
+        "input_projection_compatible": "partial; method aligns, but URL-to-relative-target and payload-to-body semantics are undocumented",
+        "positive_and_benign_group_support_verified": false,
+        "fresh_separation_from_project_data_verified": false,
+        "separation_note": "This is v1 of the same Mendeley dataset record whose v2 was used for the original capstone. No sample-level provenance or overlap evidence was established; no exact overlap is asserted.",
+        "downloaded_or_parsed": false,
+        "verdict": "ineligible; rights pass, remaining gates are unverified or fail"
+      }
+    },
+    {
+      "source": "WAMM DS-Base and augmented releases",
+      "url": "https://github.com/CyShield-Security-R-D/WAMM-Dataset-Repository",
+      "eligibility": {
+        "rights_cleared": true,
+        "license": "CC BY 4.0",
+        "full_http_request_fields_documented": true,
+        "labels_and_group_support": "class row counts and expert review described; independent group counts not documented",
+        "fresh_separation_from_project_data_verified": false,
+        "separation_note": "The repository states all WAMM datasets derive from SR-BH 2020; the SR-BH public test split was already used for model-only final evaluation.",
+        "downloaded_or_parsed": false,
+        "verdict": "excluded; source is not fresh/unexposed"
+      }
+    },
+    {
+      "source": "SR-BH 2020 Harvard Dataverse v1.2",
+      "url": "https://doi.org/10.7910/DVN/OGOIXX",
+      "eligibility": {
+        "rights_cleared": true,
+        "prior_source_audit": "CC0; independently labeled CAPEC-88 and CAPEC-126; request fields, grouping and support passed in the separate extension audit",
+        "fresh_separation_from_project_data_verified": false,
+        "separation_note": "The sealed public test split has already been used for model-only final evaluation.",
+        "paired_cohort": "not fresh/unexposed",
+        "verdict": "not eligible for a new paired evaluation"
+      }
+    },
+    {
+      "source": "HttpParamsDataset",
+      "url": "https://github.com/Morzeux/HttpParamsDataset",
+      "eligibility": {
+        "rights_cleared": true,
+        "license": "MIT",
+        "published_counts": {
+          "benign_parameter_values": 19304,
+          "cmdi_values": 89,
+          "path_traversal_values": 290
+        },
+        "full_http_request_fields": false,
+        "positive_and_benign_group_support_verified": false,
+        "independent_label_adjudication_verified": false,
+        "verdict": "not eligible for the full request-level claim; narrower parameter-only study only"
+      }
+    },
+    {
+      "source": "ECML/PKDD 2007 Web Analyzing Traffic Challenge",
+      "url": "https://www.lirmm.fr/pkdd2007-challenge/",
+      "eligibility": {
+        "http_context_documented": true,
+        "reuse_license_located": false,
+        "verdict": "not rights-cleared"
+      }
+    },
+    {
+      "source": "Multi-Class Web Attack Dataset with Iterative LLM-Generated Adversarial Payloads, Mendeley v2",
+      "doi": "10.17632/zhzd5j9ffy.2",
+      "url": "https://data.mendeley.com/datasets/zhzd5j9ffy/2",
+      "eligibility": {
+        "prior_project_record": "the project protocol records this source as supplying the original capstone data",
+        "fresh_separation_from_project_data_verified": false,
+        "raw_data_accessed": false,
+        "verdict": "excluded"
+      }
+    }
+  ],
+  "frozen_model": {
+    "version": "cmdi-lfi-v2-b85d4c2e277d6ec3",
+    "contract_sha256": "557dcd0417ab606f62ed2bc1584f97e62b5ca69ea97a9b072e5f91eea07f8749",
+    "manifest_sha256": "6091cd1a76a1f409ddfa728b889180b6dafd7f567f5927de9f9a43d31f6a8ef8",
+    "cmdi_cutoff": 0.09768416422695433,
+    "path_traversal_cutoff": 0.2867923014352786,
+    "changed_for_this_review": false,
+    "evidence": "evidence/cmdi-lfi-extension/phase-3-model-freeze.md"
+  },
+  "evaluation": {
+    "cohort_frozen": false,
+    "input_projection_frozen_for_new_cohort": false,
+    "independent_label_criteria_frozen_for_new_cohort": false,
+    "rules_baseline_frozen": false,
+    "paired_same_rows_scored": false,
+    "scoring_performed": false,
+    "release_authorization_requested": false,
+    "metrics": {
+      "cmdi_precision_recall_benign_false_alerts_denominator": null,
+      "path_traversal_precision_recall_benign_false_alerts_denominator": null,
+      "paired_disagreements": null,
+      "latency": null,
+      "grouped_uncertainty": null
+    },
+    "reason_unrun": "Eligibility failed before cohort freeze; no release request or scoring was appropriate.",
+    "metrics_to_report": [
+      "per-family precision and recall",
+      "benign false alerts with the eligible-benign denominator",
+      "paired model/rules disagreements on the same examples",
+      "latency for both methods",
+      "grouped uncertainty when independent-group support permits"
+    ]
+  },
+  "data_access": {
+    "public_source_metadata_read": true,
+    "candidate_archives_downloaded": false,
+    "candidate_rows_parsed": false,
+    "development_exports_read": false,
+    "original_or_extension_holdout_read": false,
+    "raw_source_read": false,
+    "private_audit_or_split_artifacts_read": false,
+    "CapstonePhase2Staging_enumerated": false
+  },
+  "preserved_prior_readiness": [
+    "evidence/capstone-expansion/phase-5-data-readiness-before-20261204-review.md",
+    "evidence/capstone-expansion/phase-5-data-readiness-before-20261204-review.json"
+  ],
+  "evidence": [
+    "docs/capstone-expansion-plan.md",
+    "docs/cmdi-lfi-extension-protocol.md",
+    "evidence/cmdi-lfi-extension/phase-2-audit.md",
+    "evidence/cmdi-lfi-extension/phase-3-model-freeze.md",
+    "evidence/cmdi-lfi-extension/phase-4-final-evaluation.md",
+    "evidence/capstone-expansion/phase-5-data-readiness-before-20261204-review.json"
+  ],
+  "support_minimums": {
+    "positive_independent_groups_per_family": 20,
+    "benign_groups_in_validation": 100,
+    "benign_groups_in_public_test": 100
+  },
+  "required_to_resume": [
+    "document independent CMDi and path-traversal-only labels and their assignment method",
+    "verify method/relative-target/body field mapping and the group-support minima",
+    "establish rights and sample-level provenance separation from project-used data without opening protected artifacts",
+    "freeze the exact cohort digest, projection, labels, rules baseline, model hashes/cutoffs, and metrics before requesting exact-cohort release authorization"
+  ]
+}

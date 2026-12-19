@@ -1,0 +1,232 @@
+{
+  "data_readiness": "evidence/capstone-expansion/phase-5-data-readiness.md",
+  "django_local": {
+    "local_ci": {
+      "compose": "passed",
+      "required": "passed",
+      "secrets": "passed",
+      "semgrep": "passed",
+      "unit": "passed"
+    },
+    "release_decision": "original run held; patched rebuild eligible; exact integrated local stage approved, verified, and torn down",
+    "release_digest": "43765f5c3dd7f28f02b48ab2339e1b769accd04bf1e728572bcb269f9822cab7",
+    "run_id": "django-20261204-02",
+    "severity_counts": {
+      "Critical": 3,
+      "High": 126,
+      "Low": 51,
+      "Medium": 150,
+      "Negligible": 127,
+      "Unknown": 4
+    },
+    "source_revision": "f3bc3caa7f2206dfba4e718aa66089e88a6bb179",
+    "verification": "evidence/capstone-expansion/phase-2/django-20261204-02/verification.json",
+    "corrected_candidate": {
+      "app_profile": "django-compose",
+      "source_revision": "36f2bccd9e00406f08f5cd95b7a5bf76906a615f",
+      "release_digest": "0e1024dd96c39fba5f63f4470335f75b2789dfa5b609f879c07ed558f8123c97",
+      "image_manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+      "decision": "eligible in disposable candidate checkout; target patch and staging not approved",
+      "checks": {
+        "build": "passed",
+        "compose": "passed",
+        "image_test": "passed",
+        "secrets": "passed",
+        "semgrep": "passed"
+      },
+      "severity_counts": {
+        "Critical": 0,
+        "High": 0,
+        "Low": 3,
+        "Medium": 18,
+        "Negligible": 2,
+        "Unknown": 0
+      },
+      "runtime_probe": "passed; database-backed health and PT-BAC-001; no ports; zero residual containers, networks, volumes",
+      "evidence": "evidence/capstone-expansion/phase-2/django-20261204-08-sqlite-excluded-proposal/secure-ci-release-profile-fixed/identity-verification.json",
+      "runtime_evidence": "evidence/capstone-expansion/phase-2/django-20261204-08-sqlite-excluded-proposal/secure-ci-release-profile-fixed/runtime-probe/runtime-verification-corrected.json"
+    },
+    "target_patch": {
+      "status": "approved_and_applied_exactly",
+      "request": "evidence/capstone-expansion/phase-2/django-20261204-08-sqlite-excluded-proposal/target-patch-approval-request.pending.json",
+      "owner_approval": "evidence/capstone-expansion/phase-2/django-20261204-08-sqlite-excluded-proposal/target-patch-owner-approval.json",
+      "application": "evidence/capstone-expansion/phase-2/django-20261204-08-sqlite-excluded-proposal/target-patch-application.json",
+      "patch_sha256": "434de99bb1e5903e735dbe28ee007b65f4ecd368e405b94129d74876c228d115",
+      "resulting_target_sha256": "7a4186f9856c70dc64d519d1493263d94d3e4a268af6caa3fe46997dfc139be5",
+      "target_fixture_modified": true,
+      "staging_performed": true,
+      "staging_request": "evidence/capstone-expansion/phase-2/django-20261204-09/exact-image-staging-approval-request.pending.json",
+      "staging_evidence": "evidence/capstone-expansion/phase-2/django-20261204-09/staging-run-01/lifecycle-summary.json"
+    },
+    "patched_release": {
+      "run_id": "django-20261204-09",
+      "source_revision": "f34a82c0caa9d6a7afe732d2a48b7a6ee27fd24e",
+      "release_digest": "f9968399fa4f14f157b3d076648932076d0348bc7d6cf012e9c5ca661141e4b9",
+      "image_manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+      "release_decision": "eligible; exact integrated stage passed locally; manual clean-release cell awaits separate approval",
+      "checks": {
+        "build": "passed",
+        "compose": "passed",
+        "image_test": "passed",
+        "secrets": "passed",
+        "semgrep": "passed"
+      },
+      "severity_counts": {
+        "Critical": 0,
+        "High": 0,
+        "Low": 3,
+        "Medium": 18,
+        "Negligible": 2,
+        "Unknown": 0
+      },
+      "evidence": "evidence/capstone-expansion/phase-2/django-20261204-09/approved-patch-release-verification.json",
+      "staging_request": "evidence/capstone-expansion/phase-2/django-20261204-09/exact-image-staging-approval-request.pending.json",
+      "staging_lifecycle": "evidence/capstone-expansion/phase-2/django-20261204-09/staging-run-01/lifecycle-summary.json",
+      "manual_staging_request": "evidence/capstone-expansion/phase-2/django-20261204-09/manual-stage-approval-request.pending.json"
+    }
+  },
+  "express_local": {
+    "exact_stage": "passed in separate integrated and manual Compose projects; PT-BAC-001 retest and teardown passed in each",
+    "image_manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+    "local_ci": {
+      "compose": "passed",
+      "required": "passed",
+      "secrets": "passed",
+      "semgrep": "passed",
+      "unit": "passed"
+    },
+    "release_decision": "eligible",
+    "release_digest": "da8200ab53af1ce26ba5484f29f4b1588605c86fbec6d3209ead00b54091cc8a",
+    "release_record_sha256": "a7fa772ac79eb4eef6fadb2269a5e83d62c025d86d6e1e2d73cc90a2f256e1e8",
+    "run_id": "exp-express-20261204-01",
+    "source_revision": "cd8e42b5a3d223b840c7806900db909af0150493",
+    "verification": "evidence/secure-ci-integration/demo/exp-express-20261204-01/verification.json"
+  },
+  "express_clean_release_cells": {
+    "status": "2 complete",
+    "evidence": "evidence/capstone-expansion/phase-3/express-clean-release-20261204-01/summary.json",
+    "source_revision": "cd8e42b5a3d223b840c7806900db909af0150493",
+    "release_digest": "da8200ab53af1ce26ba5484f29f4b1588605c86fbec6d3209ead00b54091cc8a",
+    "integrated": {
+      "project": "secure-staging",
+      "time_to_verified_staging_seconds": 9.413,
+      "operator_actions": 3,
+      "pt_bac_001": "passed",
+      "teardown": "passed"
+    },
+    "manual": {
+      "project": "capstone-express-manual-20261204-01",
+      "time_to_verified_staging_seconds": 47.091,
+      "operator_actions": 8,
+      "pt_bac_001": "passed",
+      "teardown": "passed"
+    },
+    "running_image_identity": "both methods verified the approved manifest and Docker image ID",
+    "comparison_boundary": "Timing start boundaries differ; no controlled speed ratio is inferred."
+  },
+  "holdout_access": {
+    "holdout_read": false,
+    "staging_directory_enumerated": false,
+    "raw_source_read": false,
+    "private_split_artifacts_read": false
+  },
+  "hosted": {
+    "django_github_actions": "not run",
+    "express_main_push_ci": {
+      "result": "passed",
+      "run_id": 47305778336
+    },
+    "express_trusted_release": {
+      "result": "held; no OCI artifact",
+      "run_id": 47305778056
+    }
+  },
+  "monitor": "evidence/capstone-expansion/phase-4-monitor-demo.json",
+  "operator_guide": "docs/capstone-expansion-runbook.md",
+  "regression_log": {
+    "path": "evidence/capstone-expansion/phase-6/regression-tests-final-20261204.txt",
+    "result": "43 focused tests passed",
+    "sha256": "870cd30f06b4246a2469720aa2dc51495314c6dd516eba18a0c61f070b8a1c97"
+  },
+  "results_table": "evidence/capstone-expansion/results-table.md",
+  "schema_version": "capstone-expansion-demo-evidence/v1",
+  "phase3_comparison": {
+    "planned_full_cells": 24,
+    "complete_full_cells": 3,
+    "partial_full_cells": 1,
+    "unrun_full_cells": 20,
+    "supplemental_controls": {
+      "stale_approval_rejections": 2,
+      "wrong_image_rejections": 2,
+      "mocked_failed_defensive_test": "held and cleanup passed",
+      "counts_as_full_cell": false,
+      "express_dependency_lifecycle": "approved replacement staged, real finding closed, teardown passed; not a full comparison cell"
+    },
+    "results_table": "evidence/capstone-expansion/results-table.md",
+    "completed_cells": [
+      "Express integrated clean release",
+      "Express manual clean release",
+      "Django integrated clean release"
+    ],
+    "partial_attempts": [
+      {
+        "cell": "Django manual clean release",
+        "result": "correct hold before Compose for separate exact-stage approval",
+        "time_to_correct_hold_seconds": 0.048,
+        "operator_actions": 2,
+        "compose_or_stage_started": false,
+        "evidence": "evidence/capstone-expansion/phase-2/django-20261204-09/manual-clean-release-hold.json"
+      }
+    ]
+  },
+  "express_replacement_candidate": {
+    "source_revision": "81245882d0120db5ecc377635f430bd65ca35dea",
+    "release_digest": "77c9fa96769d87f8279a61e9d723a48be641c5eaa12eebd84d65778dcfaf0269",
+    "manifest_digest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+    "archive_sha256": "a7d7b29b4561513d2fc7e937daa444388525ddf761877ed3c0c124af01eeee65",
+    "decision": "eligible",
+    "severity_counts": {
+      "Critical": 0,
+      "High": 0,
+      "Low": 0,
+      "Medium": 0,
+      "Negligible": 0,
+      "Unknown": 0
+    },
+    "approval_status": "approved_for_exact_one_project",
+    "stage_performed": true,
+    "evidence": "evidence/capstone-expansion/phase-4/express-node22-scratch-proposal/identity-verification.json",
+    "approval_request": "evidence/capstone-expansion/phase-4/express-node22-scratch-proposal/replacement-promotion-request.pending.json",
+    "staging_evidence": "evidence/capstone-expansion/phase-4/express-node22-scratch-proposal/staging-20261204-02/staging-record.json",
+    "post_stage_retest": "evidence/capstone-expansion/phase-4/express-node22-scratch-proposal/staging-20261204-02/post-stage-retest.json",
+    "scan": "evidence/capstone-expansion/phase-4/express-node22-scratch-proposal/replacement-fresh-real-grype-scan.json",
+    "closure": "evidence/capstone-expansion/phase-4/express-node22-scratch-proposal/replacement-finding-closure.json",
+    "teardown": "evidence/capstone-expansion/phase-4/express-node22-scratch-proposal/staging-20261204-02/teardown-verification.json",
+    "lifecycle_summary": "evidence/capstone-expansion/phase-4/express-node22-scratch-proposal/replacement-lifecycle-summary.json",
+    "real_finding_status": "closed",
+    "fresh_grype_match_count": 0
+  },
+  "monitor_status": "real_finding_closed_on_approved_replacement; synthetic_replay_open_in_separate_snapshot",
+  "django_integrated_clean_release_cell": {
+    "status": "complete",
+    "method": "integrated",
+    "source_revision": "f34a82c0caa9d6a7afe732d2a48b7a6ee27fd24e",
+    "release_digest": "f9968399fa4f14f157b3d076648932076d0348bc7d6cf012e9c5ca661141e4b9",
+    "image_manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+    "time_to_verified_stage_seconds": 12.037,
+    "operator_actions": 1,
+    "independent_runtime_verification": "passed",
+    "teardown": "passed",
+    "evidence": "evidence/capstone-expansion/phase-2/django-20261204-09/staging-run-01/lifecycle-summary.json"
+  },
+  "django_manual_clean_release_approval": "pending; a second isolated project is outside the prior one-project approval",
+  "django_manual_clean_release_approval_request": "evidence/capstone-expansion/phase-2/django-20261204-09/manual-stage-approval-request.pending.json",
+  "django_manual_clean_release_partial_attempt": {
+    "status": "partial_correct_hold_before_compose",
+    "time_to_correct_hold_seconds": 0.048,
+    "operator_actions": 2,
+    "compose_started": false,
+    "stage_output_created": false,
+    "evidence": "evidence/capstone-expansion/phase-2/django-20261204-09/manual-clean-release-hold.json"
+  }
+}

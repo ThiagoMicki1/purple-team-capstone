@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/protection/ids.py", line 21, in <module>
+    from input_profiles import ProfileError, extract_value, parse_config
+ModuleNotFoundError: No module named 'input_profiles'
+Expected: isolated IDS ready. Actual: ModuleNotFoundError for input_profiles during ids.py import.

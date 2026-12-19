@@ -1,0 +1,5 @@
+docs\compose-onboarding.md: PASS
+docs\ten-category-coverage-matrix.md: PASS
+docs\original-workflow-progress.md: PASS
+evidence\compose-onboarding-matrix\phase5-portable-gate3-20261125\phase5-portable-report.md: PASS
+evidence\compose-onboarding-matrix\phase5-portable-gate3-20261125\phase5-portable-commands.md: PASS

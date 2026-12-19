@@ -1,0 +1,40 @@
+{
+  "error": "The exact hosted image content is not running\n",
+  "expected_image_id": "sha256:669c171a88c7954c364ff2e697f44479856762be25690b686a0f33cc2ab9ea44",
+  "gate_after": {
+    "JS-LOGIN-SQLI-001": "gate",
+    "JS-SEARCH-XSS-001": "gate"
+  },
+  "gate_before": {
+    "JS-LOGIN-SQLI-001": "gate",
+    "JS-SEARCH-XSS-001": "gate"
+  },
+  "http": {
+    "actual": {
+      "catalog": {
+        "media_type": "application/json",
+        "response_sha256": "f70fb3694d335437dd876988335645e5628f96fc32a7f126d13116e70a78bd44",
+        "status": 200
+      },
+      "search": {
+        "media_type": "application/json",
+        "response_sha256": "c5ef3786e7c6d2ff3f66624c95f1fdd864233baf877058641e48c782595acb72",
+        "status": 200
+      },
+      "storefront": {
+        "media_type": "text/html",
+        "response_sha256": "4e0acd50a58d0c1c80db4bc659acaac2b5a6b181b28e396d8939f2d762aa0e96",
+        "status": 200
+      }
+    },
+    "expected_statuses": [
+      200,
+      200,
+      200
+    ],
+    "stage": "wrong-image"
+  },
+  "retirement_rejected": true,
+  "revision_label": "b27525b911b8bbf9f7b83131149197e2461d2964",
+  "running_image_id": "sha256:a25f1f4ece7c7ef149157c4ad91b6540b969b3badd7e9db8377fed7305f27bab"
+}

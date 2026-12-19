@@ -1,0 +1,288 @@
+diff --git a/lab/protection/ids.py b/lab/protection/ids.py
+index aa9cdb1..eda0ae1 100644
+--- a/lab/protection/ids.py
++++ b/lab/protection/ids.py
+@@ -13,6 +13,7 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
+ from importlib import import_module
+ from pathlib import Path
+ from uuid import uuid4
++from urllib.parse import parse_qsl, urlsplit
+ 
+ from threadpoolctl import threadpool_limits
+ 
+@@ -42,6 +43,11 @@ APP_EVENT_POLICY = {
+ }
+ APP_EVENT_FIELDS = {"app_id", "environment", "category", "route", "operation", "finding_id",
+                     "source_revision", "decision", "rule_version", "timestamp"}
++SCORE_INPUT_FIELDS = {"app_id", "environment", "input_profile", "correlation_id", "target", "source_revision", "timestamp"}
++SCORE_INPUT_PROFILES = {
++    "sqli_search": ("sqli", "/rest/products/search", "PT-SQLI-001", "/rest/products/search"),
++    "xss_search": ("xss", "/#/search", "PT-XSS-001", "/search"),
++}
+ 
+ 
+ def configured_routes():
+@@ -95,6 +101,39 @@ def validate_app_event(body, signature, secret):
+     return event
+ 
+ 
++def validate_score_input(body, signature, secret):
++    if not secret or len(secret) < 32:
++        raise ValueError("Score-input signing is not configured")
++    expected = hmac.new(secret.encode(), body, hashlib.sha256).hexdigest()
++    if not signature or not hmac.compare_digest(signature, expected):
++        raise PermissionError("Invalid score-input signature")
++    event = json.loads(body)
++    if not isinstance(event, dict) or set(event) != SCORE_INPUT_FIELDS:
++        raise ValueError("Invalid score-input schema")
++    profile = SCORE_INPUT_PROFILES.get(event.get("input_profile"))
++    target = event.get("target")
++    if profile is None or not isinstance(target, str) or not target or len(target.encode("utf-8")) > 2048:
++        raise ValueError("Invalid score-input profile or target")
++    parsed = urlsplit(target)
++    parameters = parse_qsl(parsed.query, keep_blank_values=True, strict_parsing=True, max_num_fields=1)
++    if (parsed.scheme or parsed.netloc or parsed.fragment or parsed.path != profile[3]
++            or len(parameters) != 1 or parameters[0][0] != "q"):
++        raise ValueError("Score-input target does not match its profile")
++    source_revision = event.get("source_revision")
++    correlation_id = event.get("correlation_id")
++    expected_revision = os.environ.get("PURPLE_TEAM_SOURCE_REVISION")
++    if (event.get("app_id") != APP_ID or event.get("environment") != ENVIRONMENT
++            or not isinstance(source_revision, str) or not re.fullmatch(r"[0-9a-f]{40}", source_revision)
++            or not isinstance(correlation_id, str) or not re.fullmatch(r"[0-9a-f]{32}", correlation_id)
++            or (expected_revision and source_revision != expected_revision)
++            or not isinstance(event.get("timestamp"), str)):
++        raise ValueError("Score-input scope mismatch")
++    timestamp = datetime.fromisoformat(event["timestamp"].replace("Z", "+00:00"))
++    if timestamp.tzinfo is None or abs((datetime.now(timezone.utc) - timestamp).total_seconds()) > 120:
++        raise ValueError("Stale score input")
++    return event
++
++
+ def record_app_incident(event):
+     with incident_store() as incidents:
+         active = next((row for row in incidents.values() if row["status"] != "closed"
+@@ -111,6 +150,22 @@ def record_app_incident(event):
+         save_json(STATE, incidents)
+ 
+ 
++def record_scored_incident(event):
++    with incident_store() as incidents:
++        active = next((row for row in incidents.values() if row["status"] != "closed"
++                       and row["evidence"].get("source") == "signed_app_input"
++                       and row["evidence"].get("signal_profile") == event["signal_profile"]), None)
++        if active:
++            active["occurrences"] = active.get("occurrences", 1) + 1
++            active["last_seen"] = event["timestamp"]
++            active["evidence"] = event
++        else:
++            ident = uuid4().hex
++            incidents[ident] = {"id": ident, "status": "open", "history": [],
++                                "evidence": event, "occurrences": 1, "last_seen": event["timestamp"]}
++        save_json(STATE, incidents)
++
++
+ def event_record(route, result, model_version):
+     return {"event": "detector_alert" if result["classification"] else "decision",
+             "app_id": APP_ID, "environment": ENVIRONMENT, "route": route,
+@@ -131,17 +186,36 @@ class ScoringHandler(BaseHTTPRequestHandler):
+         pass
+ 
+     def do_POST(self):
+-        if self.path != "/app-event":
++        if self.path not in ("/app-event", "/score-input"):
+             self.send_response_only(404)
+             self.end_headers()
+             return
+         try:
+             length = int(self.headers.get("Content-Length", "0"))
+-            if not 0 < length <= 2048:
+-                raise ValueError("Invalid app-event size")
+-            event = validate_app_event(self.rfile.read(length),
+-                                       self.headers.get("X-Purple-Signature"),
+-                                       self.server.app_event_secret)
++            limit = 4096 if self.path == "/score-input" else 2048
++            if not 0 < length <= limit:
++                raise ValueError("Invalid event size")
++            body = self.rfile.read(length)
++            signature = self.headers.get("X-Purple-Signature")
++            if self.path == "/score-input":
++                event = validate_score_input(body, signature, self.server.app_event_secret)
++                category, route, finding_id, _target_path = SCORE_INPUT_PROFILES[event["input_profile"]]
++                scored = self.server.detector.score({"method": "GET", "target": event["target"], "body": ""})
++                classification = [category] if scored["flags"].get(category) else []
++                result = {"classification": classification, "scores": scored["scores"],
++                          "finding_id": finding_id, "rule_version": None,
++                          "disposition": "monitor_only", "source": "signed_app_input", "reason": "model_score"}
++                record = event_record(route, result, self.server.detector.contract["model_version"])
++                record.update({"signal_profile": event["input_profile"], "signal_category": category,
++                               "source_revision": event["source_revision"], "timestamp": event["timestamp"],
++                               "correlation_id": event["correlation_id"]})
++                if classification:
++                    record_scored_incident(record)
++                emit(record)
++                self.send_response_only(204)
++                self.end_headers()
++                return
++            event = validate_app_event(body, signature, self.server.app_event_secret)
+         except PermissionError:
+             self.send_response_only(403)
+             self.end_headers()
+diff --git a/tests/test_phase5_scored_inputs.py b/tests/test_phase5_scored_inputs.py
+new file mode 100644
+index 0000000..e6b2e30
+--- /dev/null
++++ b/tests/test_phase5_scored_inputs.py
+@@ -0,0 +1,152 @@
++"""Verify the signed SQLi/XSS scoring-input path stores only redacted decisions."""
++
++import hashlib
++import hmac
++import http.client
++import json
++import os
++from datetime import datetime, timedelta, timezone
++from pathlib import Path
++import sys
++import tempfile
++import threading
++import unittest
++from unittest.mock import patch
++
++ROOT = Path(__file__).resolve().parents[1]
++sys.path.insert(0, str(ROOT / "lab" / "protection"))
++try:
++    import fcntl
++except ModuleNotFoundError:
++    import types
++    sys.modules["fcntl"] = types.SimpleNamespace(LOCK_EX=0, flock=lambda *_args: None)
++
++import ids
++
++SECRET = "phase-five-isolated-scoring-input-secret-32-bytes"
++REVISION = "a" * 40
++
++
++def signed_input(profile="sqli_search", target="/rest/products/search?q=ordinary", **changes):
++    event = {
++        "app_id": "test-app", "environment": "isolated-test",
++        "input_profile": profile, "correlation_id": "c" * 32, "target": target, "source_revision": REVISION,
++        "timestamp": datetime.now(timezone.utc).isoformat(),
++    }
++    event.update(changes)
++    body = json.dumps(event, separators=(",", ":")).encode()
++    signature = hmac.new(SECRET.encode(), body, hashlib.sha256).hexdigest()
++    return body, signature
++
++
++class FakeDetector:
++    contract = {"model_version": "test-model-v1"}
++
++    def __init__(self, flags=None):
++        self.flags = flags or {"sqli": False, "xss": False}
++        self.requests = []
++
++    def score(self, request):
++        self.requests.append(request)
++        return {"scores": {}, "flags": self.flags}
++
++
++class Phase5ScoredInputTest(unittest.TestCase):
++    def run_input(self, profile, target, flags=None, signature=None, path="/score-input", event_changes=None):
++        with tempfile.TemporaryDirectory() as directory:
++            state = Path(directory) / "ids" / "incidents.json"
++            state.parent.mkdir()
++            emitted = []
++            detector = FakeDetector(flags)
++            with (patch.object(ids, "STATE", state), patch.object(ids, "APP_ID", "test-app"),
++                  patch.object(ids, "ENVIRONMENT", "isolated-test"),
++                  patch.object(ids, "emit", side_effect=emitted.append),
++                  patch.dict(os.environ, {"PURPLE_TEAM_SOURCE_REVISION": REVISION})):
++                server = ids.ScoringServer(("127.0.0.1", 0), ids.ScoringHandler)
++                server.app_event_secret = SECRET
++                server.detector = detector
++                thread = threading.Thread(target=server.serve_forever, daemon=True)
++                thread.start()
++                try:
++                    body, signed = signed_input(profile, target, **(event_changes or {}))
++                    connection = http.client.HTTPConnection(*server.server_address, timeout=3)
++                    try:
++                        connection.request("POST", path, body, {
++                            "Content-Type": "application/json",
++                            "X-Purple-Signature": signed if signature is None else signature,
++                        })
++                        response = connection.getresponse()
++                        status = response.status
++                        response.read()
++                    finally:
++                        connection.close()
++                    incidents = json.loads(state.read_text()) if state.exists() else {}
++                    return status, detector.requests, emitted, incidents
++                finally:
++                    server.shutdown()
++                    server.server_close()
++                    thread.join(timeout=3)
++
++    def test_signed_sql_input_scores_the_detector_contract_without_retaining_target(self):
++        marker = "private-query-marker"
++        target = "/rest/products/search?q=" + marker
++        status, requests, emitted, incidents = self.run_input("sqli_search", target,
++                                                                {"sqli": True, "xss": False})
++        self.assertEqual(status, 204)
++        self.assertEqual(requests, [{"method": "GET", "target": target, "body": ""}])
++        self.assertEqual(emitted[0]["source"], "signed_app_input")
++        self.assertEqual(emitted[0]["route"], "/rest/products/search")
++        self.assertEqual(emitted[0]["signal_profile"], "sqli_search")
++        self.assertEqual(emitted[0]["finding_id"], "PT-SQLI-001")
++        self.assertEqual(emitted[0]["reason"], "model_score")
++        self.assertEqual(emitted[0]["scores"], {})
++        self.assertEqual(emitted[0]["correlation_id"], "c" * 32)
++        self.assertEqual(len(incidents), 1)
++        self.assertNotIn(marker, json.dumps(emitted) + json.dumps(incidents))
++
++    def test_signed_xss_input_uses_the_browser_signal_profile_and_monitor_only(self):
++        status, requests, emitted, incidents = self.run_input("xss_search", "/search?q=plain%20text")
++        self.assertEqual(status, 204)
++        self.assertEqual(requests[0]["target"], "/search?q=plain%20text")
++        self.assertEqual(emitted[0]["route"], "/#/search")
++        self.assertEqual(emitted[0]["signal_category"], "xss")
++        self.assertEqual(emitted[0]["enforcement_outcome"], "monitor_only")
++        self.assertEqual(incidents, {})
++
++    def test_xss_flag_creates_a_scoped_redacted_incident(self):
++        marker = "private-browser-query-marker"
++        status, requests, emitted, incidents = self.run_input("xss_search", "/search?q=" + marker,
++                                                                {"sqli": True, "xss": True})
++        self.assertEqual(status, 204)
++        self.assertEqual(emitted[0]["categories"], ["xss"])
++        self.assertEqual(emitted[0]["finding_id"], "PT-XSS-001")
++        self.assertEqual(emitted[0]["signal_profile"], "xss_search")
++        self.assertEqual(len(incidents), 1)
++        self.assertNotIn(marker, json.dumps(emitted) + json.dumps(incidents))
++
++    def test_unsigned_wrong_route_duplicate_or_oversized_input_is_rejected(self):
++        marker = "private-query-marker"
++        invalid_signature = "0" * 64
++        status, requests, emitted, _ = self.run_input("sqli_search", "/rest/products/search?q=ordinary",
++                                                        signature=invalid_signature)
++        self.assertEqual(status, 403)
++        self.assertEqual(requests, [])
++        self.assertEqual(emitted, [])
++        for profile, target in (("sqli_search", "/elsewhere?q=x"),
++                                ("sqli_search", "/rest/products/search?q=x&q=y"),
++                                ("xss_search", "/search?q=" + marker + "x" * 2048)):
++            status, requests, emitted, _ = self.run_input(profile, target)
++            self.assertEqual(status, 400)
++            self.assertEqual(requests, [])
++            self.assertEqual(emitted, [])
++        for changes in ({"app_id": "wrong-app"}, {"source_revision": "b" * 40},
++                        {"timestamp": (datetime.now(timezone.utc) - timedelta(minutes=5)).isoformat()}):
++            status, requests, emitted, _ = self.run_input("sqli_search", "/rest/products/search?q=x",
++                                                            event_changes=changes)
++            self.assertEqual(status, 400)
++            self.assertEqual(requests, [])
++            self.assertEqual(emitted, [])
++
++
++if __name__ == "__main__":
++    unittest.main()

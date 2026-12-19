@@ -1,0 +1,39 @@
+{
+  "base_revision": "0879a2b2f00fa4e15ee70b4eef5f82f4ec4b06c6",
+  "created": [],
+  "proposal_digest": "812beb410b193d7d9e2b2150ab338526f1781b1fa2d96a30f70158e3f25c5e90",
+  "repository_id": "local:secure-ci-approved-express-2cv2_o04",
+  "reused": [
+    {
+      "path": ".github/workflows/security-ci.yml",
+      "sha256": "703654d32d20382eb978ca3fe964dec5cdf5887dfe5bcdb2c6323ae424f3444d"
+    },
+    {
+      "path": ".github/workflows/security-release.yml",
+      "sha256": "5f93ca62e2f8c5c34daa71954aba4a0db4400c070b940f1a213aaec2d91ca79c"
+    },
+    {
+      "path": "ci/compose.ci.yaml",
+      "sha256": "ee427812a7ff1bb9ac885b7a2ec6f07ac2e247767b190274543dbb77819878b1"
+    },
+    {
+      "path": "ci/secure_release.py",
+      "sha256": "deca42a8141d97714638f53645225c9b9116a0d71414c24167d96c8cb2ab6bce"
+    },
+    {
+      "path": "ci/security-policy.json",
+      "sha256": "9152ccff8fdb242a37607d9a61279ffcf6ac7d8a6f511c0f5cc47939be66bd73"
+    },
+    {
+      "path": "ci/security_ci.py",
+      "sha256": "7cbfe5bdf3ce54f05e42f0d0588f2a6524b285a7b9a9b54f57856ecf3e57b038"
+    },
+    {
+      "path": "ci/semgrep.yml",
+      "sha256": "44127d89e9f9bd3592738db3be4d04d32dc738f4e0a17eb412656bf4813662be"
+    }
+  ],
+  "schema_version": "secure-ci-install/v1",
+  "simulation": true,
+  "target_root": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\secure-ci-approved-express-2cv2_o04"
+}

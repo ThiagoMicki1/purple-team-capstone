@@ -1,0 +1,101 @@
+{
+  "app": "wordpress-catalog",
+  "branch": "purple-team/local-onboarding",
+  "defensive_image_id": "sha256:b1af92432bf5c5a306996ea27a9b22d35879e12690f976a3e69331249a18bd15",
+  "image": "purple-team/onboarded-app:a0c519be4159b9f0e2e29b2b7826ea8ae3d9273d",
+  "image_id": "sha256:04b49043a5cc733ef08e785f8f20eeaf5dac568e04371cd4336b0710986f280b",
+  "inspect": {
+    "candidates": [
+      "web"
+    ],
+    "catalog_contains": [
+      "purple-team-sample",
+      "Purple Team Sample Catalog",
+      "Notebook",
+      "Desk Lamp",
+      "Water Bottle"
+    ],
+    "catalog_route": "/wp-json/wp/v2/posts?slug=purple-team-sample",
+    "defensive_service": "seed",
+    "health": "/wp-json/catalog/v1/health",
+    "ids": null,
+    "live_status": "prelaunch",
+    "next_action": "Review the isolated result. Confirm launch before any live action.",
+    "port": 80,
+    "service": "web"
+  },
+  "install_files_added": 6,
+  "installer_check": {
+    "blocking_enabled": false,
+    "blocking_readiness": "not_assessed",
+    "catalog_response": {
+      "expected_contains": [
+        "purple-team-sample",
+        "Purple Team Sample Catalog",
+        "Notebook",
+        "Desk Lamp",
+        "Water Bottle"
+      ],
+      "http_status": 200,
+      "matched_contains": [
+        "purple-team-sample",
+        "Purple Team Sample Catalog",
+        "Notebook",
+        "Desk Lamp",
+        "Water Bottle"
+      ],
+      "passed": true,
+      "response_sha256": "cbe8fc23c790dd0e650ad65f0c77cf56b393efb072d3e4e16d08e61c0c701ee7",
+      "route": "/wp-json/wp/v2/posts?slug=purple-team-sample"
+    },
+    "ci": "workflow_installed",
+    "ci_checkout_verified": false,
+    "cleanup": {
+      "containers_remaining": [],
+      "expected_volumes": [
+        "purple-17c3ef400505_wordpress-db",
+        "purple-17c3ef400505_wordpress-files"
+      ],
+      "networks_remaining": [],
+      "passed": true,
+      "project": "purple-17c3ef400505",
+      "volumes_before_teardown": [
+        "purple-17c3ef400505_wordpress-db",
+        "purple-17c3ef400505_wordpress-files"
+      ],
+      "volumes_remaining": []
+    },
+    "compose_sha256": "383ec9371bb929381715bd03d375f544899a3a9ce575c71966f687aac5ae2a83",
+    "defensive_checks": "passed",
+    "defensive_image": {
+      "expected_image_id": "sha256:b1af92432bf5c5a306996ea27a9b22d35879e12690f976a3e69331249a18bd15",
+      "image": "purple-team/local/wordpress-seed:lab",
+      "image_id": "sha256:b1af92432bf5c5a306996ea27a9b22d35879e12690f976a3e69331249a18bd15",
+      "image_id_verified": true,
+      "service": "seed"
+    },
+    "expected_image_id": "sha256:04b49043a5cc733ef08e785f8f20eeaf5dac568e04371cd4336b0710986f280b",
+    "health": "/wp-json/catalog/v1/health",
+    "http_status": 200,
+    "image_id_verified": true,
+    "isolated_bridges": [
+      "origin",
+      "edge"
+    ],
+    "isolated_startup": true,
+    "live_status": "prelaunch",
+    "monitoring_mode": "not_enabled",
+    "monitoring_readiness": "not_assessed",
+    "passed": true,
+    "port": 80,
+    "proxy_access": true,
+    "revision": "a0c519be4159b9f0e2e29b2b7826ea8ae3d9273d",
+    "running_image_id": "sha256:04b49043a5cc733ef08e785f8f20eeaf5dac568e04371cd4336b0710986f280b",
+    "service": "web",
+    "teardown": true
+  },
+  "local_passed": true,
+  "normal_compose_unchanged": true,
+  "reinstall_files_added": 0,
+  "revision": "a0c519be4159b9f0e2e29b2b7826ea8ae3d9273d"
+}

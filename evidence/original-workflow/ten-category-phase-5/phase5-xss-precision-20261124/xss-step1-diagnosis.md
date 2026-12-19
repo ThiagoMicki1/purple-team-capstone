@@ -1,0 +1,22 @@
+# Controlled XSS precision improvement — Step 1 diagnosis — 2026-11-24
+
+**Step 1: PASS for diagnosis; no fitting or threshold changes performed.** The diagnosis used only saved aggregate reports, redacted score records, manifests, the public-source audit, and verified benign handoff evidence. It did not open either failed final's raw fixture. The original capstone holdouts and private splits remain sealed.
+
+## Findings
+
+| Check | Expected | Actual | Evidence |
+| --- | --- | --- | --- |
+| Compare both failed final score outputs against their manifests | Every score ID, label, group, and detection flag matches the frozen manifest and threshold. | PASS for both 220-row scores. All record IDs were unique and matched; labels and groups matched; each decision equaled `score >= frozen threshold`. No raw values were emitted or read. | [Redacted diagnosis](xss-failure-diagnosis.json) |
+| Explain the benign false-alert discrepancy | Identify differences in controls and measure clustering without reusing final rows. | The original model at threshold `0.23780463217514838` detected `83/120` and alerted on `0/100` synthetic ordinary-search controls. The later candidate at threshold `0.12230724995156012` detected `120/120` and alerted on `35/100` source-derived benign examples. Latest false alerts: technical `20/20`, Unicode `5/20`, apostrophe `4/20`, ordinary `3/20`, near-limit prose `3/20`. This is a control-mix and threshold sensitivity discrepancy, not a metric/label alignment error. | [First failed final](../phase5-xss-controlled-20261123/xss-offline-results.json) · [Latest failed final](../phase5-xss-improvement-20261124/xss-offline-results.json) · [diagnosis](xss-failure-diagnosis.json) |
+| Audit labels and attribution | Establish source rights, label meaning, app attribution, and remaining label uncertainty. | The newest dataset is pinned to the MIT-licensed `fmereani/Cross-Site-Scripting-XSS` revision `17241cafedba2833d8206934c06fcaa0184289e5`; labels are repository `Malicious`/`Benign`. The cited methodology describes manual labels, but supplies no row-level execution result or app attribution. The old final used public documentation attack-intent examples and synthetic benign controls. Labels are suitable for controlled offline experiments with ambiguous cases excluded; they do not establish app exploit success or independent app coverage. | [Public source audit](../phase5-xss-improvement-20261124/xss-public-source-audit.json) · [original controlled manifest](../phase5-xss-controlled-20261123/xss-final-manifest.json) |
+| Verify encoding and length parity | Match training/evaluation transforms to the approved Juice Shop scorer fields and caps. | PASS for the projected `xss_search` profile: `GET`, encoded `/search?q=encodeURIComponent(value)`, empty body; app decodes once. Detector receives request context with encoded target. Target cap is 2,048 UTF-8 bytes; empty input scores; missing/non-string and over-limit values do not score. The prior at-limit repeated-character benign probe produced one alert at the old threshold; it remains an explicit boundary case. | [Input profile](../phase5-xss-controlled-20261123/xss-input-profile-report.json) · [handoff verification](../phase5-xss-controlled-20261123/xss-input-handoff-verification-final.json) |
+
+The latest benign failure is concentrated on technical text, but the source provides only one repository/CSV lineage and no per-record source or app metadata. We can measure input-family behavior, not true source-specific or app-specific false-alert rates. Both failed final manifests and their related template groups are designated exclusion sets for all new fitting, calibration, development-evaluation, and final data. The previous raw fixtures remain untouched.
+
+## Step 1 command and evidence
+
+`python -B evidence/original-workflow/ten-category-phase-5/phase5-xss-precision-20261124/diagnose_xss_failures.py`
+
+Expected: recompute aggregate counts from redacted scores, verify score-to-label and threshold alignment, summarize benign-group alerts, and emit no raw inputs. Actual: exit 0; both score/manifests aligned, source/control-mix diagnosis above recorded, `raw_values_read_or_emitted:false`, and `failed_final_rows_reused:false`.
+
+The next development set must separately track repository-labeled controls and synthetic controls. It must keep template families together, exclude both failures, and reserve a development-evaluation group unseen during calibration. Full source/provenance limits remain in the prior audit linked above.

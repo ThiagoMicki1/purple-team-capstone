@@ -1,0 +1,17 @@
+{
+  "config_sha256": "42e03292f8401e11983b1f3a8df16f4638e76780dd371b29e30789e733722c5f",
+  "decision": "alert",
+  "disposition": "monitor_only",
+  "enforcement_outcome": "forwarded",
+  "event": "detector_alert",
+  "finding_id": "PT-DDOS-FLOW-001",
+  "incident_action": "incident_updated",
+  "model_sha256": "d94492337b3247cfb8ebdee9ba32a6ffbf0e12ffdcd3cbf8aeaaecd27a1372cb",
+  "model_version": "pt-ddos-flow-logreg-synthetic-v1",
+  "raw_summary_serialized": false,
+  "route": "/ddos-recorder/targeted",
+  "score": 0.99998932,
+  "service_id": "capstone-ddos-recorder",
+  "source": "frozen_ddos_flow_model",
+  "threshold": 0.95946843334675
+}

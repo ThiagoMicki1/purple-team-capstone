@@ -1,0 +1,33 @@
+docker :  Container phase2-django-e9cfb63e-purple-proxy-1 Stopping 
+At C:\Users\Thiago Micki\School\Capstone\evidence\compose-onboarding-matrix\phase2-discovery-verified-20261125\run_phas
+e2_discovery_verified.ps1:207 char:17
++                 docker @composeArgs down --volumes --remove-orphans
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Container phas...oxy-1 Stopping :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Container phase2-django-e9cfb63e-purple-proxy-1 Stopped 
+ Container phase2-django-e9cfb63e-purple-proxy-1 Removing 
+ Container phase2-django-e9cfb63e-purple-proxy-1 Removed 
+ Container phase2-django-e9cfb63e-web-1 Stopping 
+ Container phase2-django-e9cfb63e-detector-1 Stopping 
+ Container phase2-django-e9cfb63e-detector-1 Stopped 
+ Container phase2-django-e9cfb63e-detector-1 Removing 
+ Container phase2-django-e9cfb63e-detector-1 Removed 
+ Container phase2-django-e9cfb63e-web-1 Stopped 
+ Container phase2-django-e9cfb63e-web-1 Removing 
+ Container phase2-django-e9cfb63e-web-1 Removed 
+ Container phase2-django-e9cfb63e-db-1 Stopping 
+ Container phase2-django-e9cfb63e-db-1 Stopped 
+ Container phase2-django-e9cfb63e-db-1 Removing 
+ Container phase2-django-e9cfb63e-db-1 Removed 
+ Network phase2-django-e9cfb63e_origin Removing 
+ Volume phase2-django-e9cfb63e_pgdata Removing 
+ Network phase2-django-e9cfb63e_edge Removing 
+ Volume phase2-django-e9cfb63e_ids-state Removing 
+ Network phase2-django-e9cfb63e_app-events Removing 
+ Volume phase2-django-e9cfb63e_pgdata Removed 
+ Volume phase2-django-e9cfb63e_ids-state Removed 
+ Network phase2-django-e9cfb63e_edge Removed 
+ Network phase2-django-e9cfb63e_origin Removed 
+ Network phase2-django-e9cfb63e_app-events Removed 

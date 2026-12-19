@@ -1,0 +1,2 @@
+proxy host_bindings={"8000/tcp":[{"HostIp":"127.0.0.1","HostPort":"8083"}]} active_ports={"8000/tcp":[]}
+monitor host_bindings={"9000/tcp":[{"HostIp":"127.0.0.1","HostPort":"9001"}]} active_ports={"9000/tcp":[]}

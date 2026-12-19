@@ -1,0 +1,40 @@
+{
+    "before_retest":  {
+                          "search_gate_http":  403,
+                          "login_gate_http":  403
+                      },
+    "after_retest":  {
+                         "login_ids":  {
+                                           "actual_http":  401,
+                                           "expected_http":  401,
+                                           "method":  "POST",
+                                           "passed":  true,
+                                           "path":  "/rest/user/login",
+                                           "scenario":  "login-ids"
+                                       },
+                         "search_eligible_gate":  {
+                                                      "actual_http":  403,
+                                                      "expected_http":  403,
+                                                      "method":  "GET",
+                                                      "passed":  true,
+                                                      "path":  "/rest/products/search?q=orange",
+                                                      "scenario":  "search-gate"
+                                                  },
+                         "root":  {
+                                      "actual_http":  200,
+                                      "expected_http":  200,
+                                      "method":  "GET",
+                                      "passed":  true,
+                                      "path":  "/",
+                                      "scenario":  "root"
+                                  },
+                         "search_benign":  {
+                                               "actual_http":  200,
+                                               "expected_http":  200,
+                                               "method":  "GET",
+                                               "passed":  true,
+                                               "path":  "/rest/products/search?q=orange",
+                                               "scenario":  "search-open"
+                                           }
+                     }
+}

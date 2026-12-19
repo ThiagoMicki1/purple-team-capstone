@@ -1,0 +1,36 @@
+{
+  "advisory_database": null,
+  "deployment_id": "ccee330de63409fb403e189fed760dace0007b9a552ac0109920871da8f8af88",
+  "image_manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+  "match_count": 1,
+  "matches": [
+    {
+      "advisory_id": "CAPSTONE-SYNTHETIC-20261204-01",
+      "components": [
+        {
+          "fix_versions": [
+            "1.38.0-r9"
+          ],
+          "name": "busybox",
+          "purl": "pkg:apk/alpine/busybox@1.37.0-r32?arch=x86_64&distro=alpine-3.24.4",
+          "type": "apk",
+          "version": "1.37.0-r32"
+        }
+      ],
+      "severity": "High"
+    }
+  ],
+  "reasons": [],
+  "release_digest": "18ce41dd382bd3f22bcae3407bb898eb32abf8faf0653f8edc229b4671fc14fb",
+  "replay_reason": "Synthetic later-advisory replay for monitor lifecycle testing. This is not a real advisory or scanner detection.",
+  "replay_source_reference": "local://capstone-expansion/synthetic-advisory/CAPSTONE-SYNTHETIC-20261204-01",
+  "repository_id": "local:capstone-secure-ci-demo-20261204-06",
+  "result": "replayed",
+  "sbom_sha256": "bb96a6dce6ee4ff067bd707d4d3d7f43edecdd523e32821bb87f167d26c9d06e",
+  "scan_id": "e4f793b2a2b244fc919c1802606606b6",
+  "scan_time_utc": "2026-12-04T18:55:49.332707+00:00",
+  "scanner": null,
+  "schema_version": "capstone-sbom-scan/v1",
+  "source": "redacted_replay",
+  "source_revision": "cda5defb4b6bc6efe2da92c156fff2b526c788de"
+}

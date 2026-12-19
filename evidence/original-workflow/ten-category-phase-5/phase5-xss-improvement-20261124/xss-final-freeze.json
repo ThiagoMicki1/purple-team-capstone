@@ -1,0 +1,58 @@
+{
+  "acceptance_gates": {
+    "benign_controls": 100,
+    "detections_minimum": 114,
+    "false_alerts_maximum": 1,
+    "positive_group_recall_minimum": 0.8,
+    "positives": 120,
+    "qualifying_group_minimum": 20
+  },
+  "candidate_selection": "calibrated frozen request model; no model/vectorizer change",
+  "contract_sha256": "7f46c1b0e7ac08902f7db8df0a35009b972761279ec92f54bb0e5b83175abb39",
+  "curation_script_sha256": "70f3c02931b89d05f799d3e8427c75c3ef3ee6d7842fe372c61f4bf66bb6ec16",
+  "decision": "flag xss when probability >= threshold",
+  "fallback": "missing/non-string/over-target values no-score; empty q remains scoreable; no second model fallback",
+  "input_profile": {
+    "app_attribution": false,
+    "body": "empty",
+    "encoding": "encodeURIComponent-compatible UTF-8 percent encoding",
+    "method": "GET",
+    "model_features": [
+      "method",
+      "encoded target",
+      "body"
+    ],
+    "name": "xss_search",
+    "parameter": "q",
+    "projected_inputs": true,
+    "route": "/search",
+    "target_utf8_cap": 2048
+  },
+  "manifest_group_counts": {
+    "benign": {
+      "apostrophe_text": 20,
+      "near_limit_prose": 20,
+      "ordinary_text": 20,
+      "technical_text": 20,
+      "unicode_text": 20
+    },
+    "positive": {
+      "encoded_or_obfuscated": 24,
+      "event_handler": 24,
+      "javascript_uri": 24,
+      "markup_or_script": 24,
+      "other_malicious": 24
+    }
+  },
+  "manifest_sha256": "1412fda61781aa9cb8d7d33390f5f3a4a0ddefcf71a4d72fa7e5c62a63dcd0a0",
+  "model_sha256": "05a49b0bf0c70fa289b976010aa61b1c9ddf0902eb485c852f37dd229f5c2828",
+  "model_version": "p5-xss-baseline-calibrated-20261124-v1",
+  "raw_fixture_sha256": "0d6ff7d8573cb28cbf35de432d3c7a3d7f316c467f426379112d2024c68eb1b2",
+  "request_text_preprocessor_sha256": "683e282c5f34b2419279eafaa61aea193ea79865b9d30c383317cf5fb3e4bf68",
+  "scoring_performed": false,
+  "scoring_script_sha256": "99a783131ff62a198d8bad3b877a4a3a52b6126c49c46724ff7b46f8f23459af",
+  "status": "FROZEN_BEFORE_SCORING",
+  "threshold": 0.12230724995156012,
+  "threshold_policy": "Highest overall recall under 1% benign FPR with at least 80% recall in each predeclared source group, selected only on development/calibration data.",
+  "vectorizer_sha256": "bd9ec5824b779b263e4b6ac17891ef64e9b43a86063abc1c04a8fffe145180cd"
+}

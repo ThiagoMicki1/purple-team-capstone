@@ -1,0 +1,30 @@
+$root = 'C:\Users\Thiago Micki\School\Capstone'
+$app = 'C:\Users\Thiago Micki\School\Juice Shop Purple Team'
+$p3 = 'C:\Users\Thiago Micki\School\Capstone\evidence\original-workflow\juice-shop-purple-team\phase-3'
+$project = 'juice-shop-phase3-20261118'
+$compose = @('-f', (Join-Path $app '.purple-team\compose.json'), '-f', (Join-Path $p3 'compose.overlay.yaml'), '-p', $project)
+py -3 -m py_compile (Join-Path $p3 'gate.py') (Join-Path $p3 'probe.py') (Join-Path $p3 'self_check.py')  # passed
+docker compose @compose config --format json  # passed; internal edge/origin; no published ports
+docker build --platform linux/amd64 -t juice-shop-purple-ids:phase3 (Join-Path $p3 'build-context')  # passed
+docker run --rm --platform linux/amd64 --mount ('type=bind,source=' + $p3 + ',target=/phase3,readonly') juice-shop-purple-ids:phase3 python -B /phase3/self_check.py  # all assertions passed
+docker run --rm --platform linux/amd64 --add-host shop:127.0.0.1 --add-host purple-ids:127.0.0.1 --mount ('type=bind,source=' + (Join-Path $p3 'nginx.conf') + ',target=/etc/nginx/conf.d/default.conf,readonly') docker.io/library/nginx@sha256:0dcc88822d45581e65ae329f8be769762bf628d3b2bb7d2a077d4aa5c98b30e3 nginx -t  # syntax test passed
+docker compose @compose up -d --wait shop purple-ids purple-proxy  # all three started
+docker compose @compose ps -q shop  # docker inspect showed .Image=sha256:6fa80d5d31a3802d0182371ed6daac407555159577c29d23986dc623ca90472d and revision label=9df9ee38fbd97ac6fb8bbfda9f13388d9a5abff4
+docker compose @compose exec -T purple-ids python -B /protection/ids.py gate arm JS-LOGIN-SQLI-001
+docker compose @compose exec -T purple-ids python -B /protection/ids.py gate arm JS-SEARCH-XSS-001
+docker compose @compose exec -T purple-ids python -B /protection/ids.py gate pr-pass JS-LOGIN-SQLI-001  # simulated PR pass; status-after-pr.json keeps both active
+docker compose @compose exec -T purple-ids python -B /protection/ids.py gate signal JS-LOGIN-SQLI-001 eligible
+docker compose @compose exec -T purple-ids python -B /protection/ids.py gate signal JS-SEARCH-XSS-001 eligible
+docker compose --profile probe @compose run --rm --no-deps -T purple-probe root  # HTTP 200
+docker compose --profile probe @compose run --rm --no-deps -T purple-probe login-gate  # HTTP 403
+docker compose --profile probe @compose run --rm --no-deps -T purple-probe search-gate  # HTTP 403
+docker compose @compose exec -T purple-ids python -B /protection/ids.py gate retire JS-LOGIN-SQLI-001  # verified Phase 2 report and host-inspected running image
+docker compose @compose exec -T purple-ids python -B /protection/ids.py gate status  # login retired/IDS; search active/gate
+docker compose --profile probe @compose run --rm --no-deps -T purple-probe login-ids  # HTTP 401 from Juice Shop for inert invalid credentials
+docker compose --profile probe @compose run --rm --no-deps -T purple-probe search-gate  # HTTP 403 with eligible controlled signal
+docker compose @compose exec -T purple-ids python -B /protection/ids.py gate signal JS-SEARCH-XSS-001 benign
+docker compose --profile probe @compose run --rm --no-deps -T purple-probe search-open  # HTTP 200
+docker compose @compose exec -T purple-ids python -B /protection/ids.py list  # captured redacted IDS incident records
+docker compose @compose exec -T purple-ids python -B /protection/ids.py gate audit  # captured control and transition audit
+docker compose @compose down --volumes --remove-orphans  # passed; cleanup.json confirms no project containers, networks, or volumes
+docker ps -aq --filter label=com.docker.compose.project=$project; docker network ls -q --filter label=com.docker.compose.project=$project; docker volume ls -q --filter label=com.docker.compose.project=$project  # all empty

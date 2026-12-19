@@ -1,0 +1,17 @@
+{
+  "approval_recorded_at_utc": "2026-12-04T22:30:41.528243+00:00",
+  "approval_request_sha256": "a417ddff4a31118b5791c9948519bee1d574f69f92484dd7111a1e58234bfb09",
+  "approved_at_utc": "2026-12-04T22:30:41.528243+00:00",
+  "approved_by": "Owner; explicit Codex approval bound to the saved request SHA-256",
+  "approved_scope": "exactly one isolated local Compose project; no published ports; internal network; no external GitHub or registry action",
+  "case": "failed_defensive_test",
+  "decision": "approve",
+  "image_manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+  "method": "manual",
+  "project": "capstone-express-manual-failed-defensive-20261204-01",
+  "release_digest": "da8200ab53af1ce26ba5484f29f4b1588605c86fbec6d3209ead00b54091cc8a",
+  "repository_id": "local:capstone-secure-ci-express-exp-express-20261204-01",
+  "schema_version": "secure-ci-promotion-approval/v1",
+  "simulation": false,
+  "source_revision": "cd8e42b5a3d223b840c7806900db909af0150493"
+}

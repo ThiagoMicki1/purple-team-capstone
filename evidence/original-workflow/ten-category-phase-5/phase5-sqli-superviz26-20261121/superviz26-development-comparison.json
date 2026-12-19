@@ -1,0 +1,2066 @@
+{
+  "archive_md5": "9fd0668bd5c229b1e63771d9d50972bd",
+  "archive_sha256": "9f19d1bb675a81d3baacc66f7d783c00f626cd5ad2297b049cfefe93ce2a6cc5",
+  "group_split_sha256": "f08c3f07fb755b83b7c92915956b37a51d109379ec576e2c09661af1cada2326",
+  "heldout_development_profile": {
+    "domain": "AdventureWorks",
+    "full_release_counts": {
+      "attack_stage_rows": {
+        "exploit": 1203416,
+        "recon": 112040
+      },
+      "attack_status_by_class": {
+        "attack:failure": 47172,
+        "attack:success": 1268284,
+        "normal:empty": 13073150
+      },
+      "attack_technique_rows": {
+        "boolean": 1086139,
+        "error": 147243,
+        "inline": 12200,
+        "insider": 1435,
+        "stacked": 19892,
+        "time": 24681,
+        "union": 23866
+      },
+      "input_length_buckets": {
+        "1-8": 4887598,
+        "33-200": 2005325,
+        "9-32": 7362523
+      },
+      "no_score_after_staging_preprocessing": {
+        "attack": 1435,
+        "normal": 131725
+      },
+      "nonempty_after_staging_preprocessing": {
+        "attack": 1314021,
+        "normal": 12941425
+      },
+      "privacy_pattern_rows": {
+        "email": 952745,
+        "phone_like": 2016075,
+        "rows_flagged": 2968191
+      },
+      "published_split_rows": {
+        "test": 13081361,
+        "train": 1307245
+      },
+      "rows": {
+        "attack": 1315456,
+        "normal": 13073150
+      },
+      "template_groups_by_label": {
+        "attack": 1491,
+        "normal": 76
+      },
+      "transforms": {
+        "app_truncated": 1191753,
+        "non_ascii": 28331
+      }
+    },
+    "full_release_no_score_by_label": {
+      "benign": 131725,
+      "sqli": 1435
+    },
+    "full_release_no_score_positive_misses": 1435,
+    "labels": {
+      "benign": 1096,
+      "sqli": 2106
+    },
+    "no_score_by_label": {
+      "benign": 14
+    },
+    "real_app": false,
+    "sample_metric_scope": "group-capped, privacy/source-overlap/duplicate-filtered sample; full-release no-score positives are separate misses",
+    "sample_rows": 3202
+  },
+  "input_contract": {
+    "excluded_features": [
+      "domain",
+      "route",
+      "parameter name",
+      "query_template_id",
+      "attack_id",
+      "attack_status",
+      "attack_stage",
+      "attack_technique"
+    ],
+    "input_only": "same decoded scalar after 200 JavaScript UTF-16-unit app truncation and 2048-byte UTF-8 cap",
+    "no_usable_value": "no score; positive counted as miss for every model",
+    "old": "GET plus bounded /rest/products/search?q=<encoded decoded value>, empty body",
+    "simulated_source_profile": true
+  },
+  "limits": {
+    "acceptance_gate_not_claimed": true,
+    "domain_is_simulated_not_app": true,
+    "heldout_domain_not_used_for_fit_or_tuning": true,
+    "new_thresholds_calibrated_only": true,
+    "private_splits_and_original_holdouts_untouched": true
+  },
+  "models": {
+    "old_frozen": {
+      "metrics": {
+        "accuracy": 0.9803247970018738,
+        "benign": 1096,
+        "f1": 0.9848156182212581,
+        "false_positive_rate": 0.0,
+        "fn": 63,
+        "fp": 0,
+        "fpr_wilson_95": [
+          2.168404344971009e-19,
+          0.003492738694187008
+        ],
+        "group_gate_met": false,
+        "minimum_qualifying_group_recall": 0.75,
+        "n": 3202,
+        "positive": 2106,
+        "positive_groups": 55,
+        "precision": 1.0,
+        "qualifying_positive_groups": 53,
+        "recall": 0.9700854700854701,
+        "recall_wilson_95": [
+          0.961910443251444,
+          0.9765486962834906
+        ],
+        "tn": 1096,
+        "tp": 2043
+      },
+      "threshold": 0.20708153611682614,
+      "version": "v1-17914f353edfc958"
+    },
+    "old_or_new": {
+      "decision": "old frozen OR Superviz-trained candidate",
+      "latency_is_total_for_both": true,
+      "metrics": {
+        "accuracy": 0.9946908182386008,
+        "benign": 1096,
+        "f1": 0.9959744257636751,
+        "false_positive_rate": 0.012773722627737226,
+        "fn": 3,
+        "fp": 14,
+        "fpr_wilson_95": [
+          0.0076241017236622815,
+          0.021326851675417757
+        ],
+        "group_gate_met": true,
+        "minimum_qualifying_group_recall": 0.975,
+        "n": 3202,
+        "positive": 2106,
+        "positive_groups": 55,
+        "precision": 0.9933868682097308,
+        "qualifying_positive_groups": 53,
+        "recall": 0.9985754985754985,
+        "recall_wilson_95": [
+          0.9958200256911923,
+          0.999515425330708
+        ],
+        "tn": 1082,
+        "tp": 2103
+      }
+    },
+    "previous_input_only": {
+      "fingerprint": "0f846003ef78f75fdf808ecbc5bf7f8c3c3065e51ca7526ddcb4dfe6e7d895a6",
+      "metrics": {
+        "accuracy": 0.9821986258588382,
+        "benign": 1096,
+        "f1": 0.9865280075632238,
+        "false_positive_rate": 0.03467153284671533,
+        "fn": 19,
+        "fp": 38,
+        "fpr_wilson_95": [
+          0.025363303001397587,
+          0.04723030417749908
+        ],
+        "group_gate_met": true,
+        "minimum_qualifying_group_recall": 0.925,
+        "n": 3202,
+        "positive": 2106,
+        "positive_groups": 55,
+        "precision": 0.9821176470588235,
+        "qualifying_positive_groups": 53,
+        "recall": 0.9909781576448243,
+        "recall_wilson_95": [
+          0.985951747961488,
+          0.9942166866638883
+        ],
+        "tn": 1058,
+        "tp": 2087
+      },
+      "threshold": 0.5692707254805902
+    },
+    "same_setup_with_superviz": {
+      "algorithm": {
+        "C": 1.0,
+        "kind": "tfidf_logreg",
+        "name": "char_1_5_balanced_tfidf_logistic",
+        "ngrams": [
+          1,
+          5
+        ]
+      },
+      "calibration_metrics": {
+        "accuracy": 0.9932489451476794,
+        "benign": 466,
+        "f1": 0.9944289693593314,
+        "false_positive_rate": 0.006437768240343348,
+        "fn": 5,
+        "fp": 3,
+        "fpr_wilson_95": [
+          0.002191788132775171,
+          0.018754551607860458
+        ],
+        "group_gate_met": true,
+        "minimum_qualifying_group_recall": 0.95,
+        "n": 1185,
+        "positive": 719,
+        "positive_groups": 18,
+        "precision": 0.99581589958159,
+        "qualifying_positive_groups": 18,
+        "recall": 0.9930458970792768,
+        "recall_wilson_95": [
+          0.9838252495027976,
+          0.9970260718322069
+        ],
+        "tn": 463,
+        "tp": 714
+      },
+      "calibration_recall_95_met": true,
+      "development_metrics": {
+        "accuracy": 0.9946908182386008,
+        "benign": 1096,
+        "f1": 0.9959744257636751,
+        "false_positive_rate": 0.012773722627737226,
+        "fn": 3,
+        "fp": 14,
+        "fpr_wilson_95": [
+          0.0076241017236622815,
+          0.021326851675417757
+        ],
+        "group_gate_met": true,
+        "minimum_qualifying_group_recall": 0.975,
+        "n": 3202,
+        "positive": 2106,
+        "positive_groups": 55,
+        "precision": 0.9933868682097308,
+        "qualifying_positive_groups": 53,
+        "recall": 0.9985754985754985,
+        "recall_wilson_95": [
+          0.9958200256911923,
+          0.999515425330708
+        ],
+        "tn": 1082,
+        "tp": 2103
+      },
+      "fingerprint": "b6a234a6bab4b2b10c99a1f814a91e92e014c594eec6a2d24bece5c497421804",
+      "superviz_training_rows": 5834,
+      "threshold_from_calibration_only": 0.35786529154200997,
+      "training_rows": 8568
+    },
+    "same_setup_without_superviz": {
+      "algorithm": {
+        "C": 1.0,
+        "kind": "tfidf_logreg",
+        "name": "char_1_5_balanced_tfidf_logistic",
+        "ngrams": [
+          1,
+          5
+        ]
+      },
+      "calibration_metrics": {
+        "accuracy": 0.9780590717299578,
+        "benign": 466,
+        "f1": 0.9816901408450703,
+        "false_positive_rate": 0.008583690987124463,
+        "fn": 22,
+        "fp": 4,
+        "fpr_wilson_95": [
+          0.003342948315713596,
+          0.021860146469527962
+        ],
+        "group_gate_met": true,
+        "minimum_qualifying_group_recall": 0.875,
+        "n": 1185,
+        "positive": 719,
+        "positive_groups": 18,
+        "precision": 0.9942938659058488,
+        "qualifying_positive_groups": 18,
+        "recall": 0.9694019471488178,
+        "recall_wilson_95": [
+          0.9541066889801014,
+          0.9797080386660594
+        ],
+        "tn": 462,
+        "tp": 697
+      },
+      "calibration_recall_95_met": true,
+      "development_metrics": {
+        "accuracy": 0.985633978763273,
+        "benign": 1096,
+        "f1": 0.9890528319847691,
+        "false_positive_rate": 0.016423357664233577,
+        "fn": 28,
+        "fp": 18,
+        "fpr_wilson_95": [
+          0.010413458349284541,
+          0.025811270679764943
+        ],
+        "group_gate_met": true,
+        "minimum_qualifying_group_recall": 0.825,
+        "n": 3202,
+        "positive": 2106,
+        "positive_groups": 55,
+        "precision": 0.9914122137404581,
+        "qualifying_positive_groups": 53,
+        "recall": 0.9867046533713201,
+        "recall_wilson_95": [
+          0.9808515314953186,
+          0.9907854564070129
+        ],
+        "tn": 1078,
+        "tp": 2078
+      },
+      "fingerprint": "e9cbe0cb451a382c54c64e4ac168eac365ec39c03228af0837800510b705028a",
+      "threshold_from_calibration_only": 0.5926550454270834,
+      "training_rows": 2734
+    }
+  },
+  "overlap": {
+    "new_unique_benign_alerts_vs_old": 14,
+    "new_unique_sqli_vs_old": 60,
+    "old_vs_previous": {
+      "benign": {
+        "both": 0,
+        "neither": 1058,
+        "only_new": 38,
+        "only_old": 0
+      },
+      "sqli": {
+        "both": 2034,
+        "neither": 10,
+        "only_new": 53,
+        "only_old": 9
+      }
+    },
+    "old_vs_superviz_candidate": {
+      "benign": {
+        "both": 0,
+        "neither": 1082,
+        "only_new": 14,
+        "only_old": 0
+      },
+      "sqli": {
+        "both": 2043,
+        "neither": 3,
+        "only_new": 60,
+        "only_old": 0
+      }
+    },
+    "same_setup_without_vs_with_superviz": {
+      "benign": {
+        "both": 3,
+        "neither": 1067,
+        "only_new": 11,
+        "only_old": 15
+      },
+      "sqli": {
+        "both": 2077,
+        "neither": 2,
+        "only_new": 26,
+        "only_old": 1
+      }
+    }
+  },
+  "positive_group_metrics": {
+    "old_frozen": {
+      "06cacd8c433d198a66ca09d9834be6ba0327f1a67337e994dd4b19b57d3bea11": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "0b6d654179753a869d5a12de663cdf7fa34c403f067b4eb6cfa305c2e2d49aa5": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "126a624436a541ab8c3dbedbdf4a7619e4b572b077e51e45af41184f88fc49e3": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "1b7e8e9607bd742d528ea74cdc1ab16a79e03d97150574158f6c6e5c94af04f5": {
+        "detected": 8,
+        "no_score_positives": 0,
+        "positive_count": 8,
+        "recall": 1.0
+      },
+      "1beba0be094caa844c2a07945d2d00546d64a69fe18ba132e28a3d0ccf54574b": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "20ac7a31caec7c33dcea70175a1d577cf3e550fcab3b09a5549d98c73f1c9645": {
+        "detected": 33,
+        "no_score_positives": 0,
+        "positive_count": 34,
+        "recall": 0.9705882352941176
+      },
+      "269bdebcc6965f75112430a7fa557a4341898e22afcec7354eb901de636e680a": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "2d1367872db1424d70ee5e13364ce0e8049995231db10a1dae15525a7b09035d": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "32c7aef8efe2a3c2a2fc1b22cdeb688043904ffa9a37634bcc0448d2e7cdd74a": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "3c86eb57b0757016bbe6663f6e9a748f68cdabc2eaeaad3f69cc219204b8ca2a": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "3f00257e2196b7d153fd6d1cdd28a3ccb833364bb1306c4fc6947623942f5c53": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "413f2d9cbeffa3153bab34ca1d333f67fd33acdc6cf71572348dc082aa86bfce": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "446724db646083cde00f00abdac9c6523cfdd51d7db83d8b7cf47a038b51d084": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "44f79025a935cd455b755a27a0889fb0b7fc0cf152baad7290d5190480bf524d": {
+        "detected": 33,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.825
+      },
+      "5069d772cc0f5faa50c79ba59e4bf5201a38047253815d35e78d8ef0dc5a5ef9": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "58b7222765deaea3583ca0ca968a57f7f918a904451dd463611f2a3e96db8d10": {
+        "detected": 38,
+        "no_score_positives": 0,
+        "positive_count": 39,
+        "recall": 0.9743589743589743
+      },
+      "5dd1e8a336bbc781006c0ac5194bfa18d2636ecd2cdc053a2471a915979ae2ce": {
+        "detected": 30,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.75
+      },
+      "67241614603aada3d782ae6f5b27a7fcee1f8a0ad2648e96ce0c27ecb4a2bd74": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "69585d4e6aa1640e59ed99f40018af7a282912a69a75872a74697bd017357237": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "6992bc4d8e7b8c4f4a78178c68a697b5417959aceb449a1ee2839b182a45d4ff": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "6caf5490565ec04f33ba484c2bc63106619746699375338836b0718632ffac38": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "6da750f58a04378985f6a188af782925707c2b4d2eae09c17dcf3e2b7a911ba2": {
+        "detected": 38,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.95
+      },
+      "739ee4c771235cf01f99067b202ba65da13e6660802bbf616f23fe63c75efa2b": {
+        "detected": 2,
+        "no_score_positives": 0,
+        "positive_count": 2,
+        "recall": 1.0
+      },
+      "74323876ad30e3a664b3c0fb61e838d008bbe8d20f2698f9185801552daa7258": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "7d1d85f277391fcabfabb6a6081a2de54d8003b2bdb61dd10ee987bf47b93732": {
+        "detected": 36,
+        "no_score_positives": 0,
+        "positive_count": 36,
+        "recall": 1.0
+      },
+      "7f8515c3bd42ca49ef525425c5fc7dbfbed3019a177d7d7cf5d5cd23d50b2d98": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "7fadcdef66fb294b682a44ab11f6b9a2a9136338c038c051f7cbf3ee7df6649c": {
+        "detected": 27,
+        "no_score_positives": 0,
+        "positive_count": 32,
+        "recall": 0.84375
+      },
+      "8823b9c9bebceada94567a2b0d8f6f960280bf0e8aa969e73f17f561911ed754": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "88e978e643a2e6a770a6bccd69331d3f18335ade63f399ad131882749158e5a9": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "91ba8ca7cc291b04b0a2eceabc1d7c5f6eef6e3991917b63e44ad60b04c0a5d5": {
+        "detected": 38,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.95
+      },
+      "92084ca6d440bffce2be271b810f3a1775cdffca710fea5bada167e301a543d6": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "94158cf7372178058e2442a9e22fb76f3e39c9e7892e943a1fe97a341ec3ce91": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "972e54ca01138155cc7b91b08c93b434cbe1bfd96afda96a5c14ab094fa23dcc": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "982a4056e5b49f17106839e39996dbf9f077f88e2161f5c41808aea38f958144": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "9be84cf8ad668a222bee0b756b51511f7b842955d8ebe451c0ca7516fc2f7cc2": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "9ed2af2455e89e9152cd7e4a1b6176fdab30974880fd55f9c22d6e2672d4b3a5": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "b27af6a6e1bcf50defcaef5bfc2ebe98eacab5df2015b56e2b992d7b28054d57": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "b2c6e2e1a700aab04adb0eb58fd7688be34faea0f96f1242f743fc1890030778": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "b732a53693f8ffaf79a3ed71de8d3eafc871024ed889fad063414fe469161dd7": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "beb7fb4389778ce313d614eee222d037a6acfb4553f9cf33f70594a1b0d85b64": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "bfb95011995a64221f6cd0228720ae5c9bc5ea9bf0d2136c4a268163178479f2": {
+        "detected": 35,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.875
+      },
+      "c035e294078b3b78d3ce6f36048638969c982e4dea733a602cc3de112ad931c5": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "cb5ed3ac7c98e4309ac4793ba3acca4dbe4a71f73d978631897dda14a69e3f4b": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "ce47520ab9ba9779fed61c8f1f4a2c19c5895052f91d9159481dd05de45903da": {
+        "detected": 28,
+        "no_score_positives": 0,
+        "positive_count": 35,
+        "recall": 0.8
+      },
+      "d0054b6326b43774d2c3d8ad1b0b6034a635fbef1c847f1e95feb982e279045f": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "d5a3ca33ed43b9ab8e02a1700ee1736aa3f95561b310153b7ceb649816d5dacf": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "d85ddb2ea4e6c36942506751464353b77c441af93b3feb239b61cb59d85db474": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "da84bb9e1d6e91f3d820ae0356c266d0556a1c54b0541932ac71faa1a4638933": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "ddb5e7d4d572057e2ab447c4c2dec43439f964b98b1a025ae2100c013687d1a7": {
+        "detected": 35,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.875
+      },
+      "e4ccec837873ea7c3eafc97bcd46c0f5a7d129f21c8e5618f3a3d2132edc27b4": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "e4e188d016d758e410de175d24138191e74aac858298379277dbeda20b0df3e0": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "f12702df986ab8c8743a266ce58d0fc4fff1350c87ce50ac9edeb575a93468fa": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "f28e53bebddc04f9900cb705b27ea7b4ae5fd3fa43002a2263a2faaec1e91827": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "f3cf893cc8d077826fdc7f03a9b8589e2383d7c62a097375632871162e5fe3c8": {
+        "detected": 37,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.925
+      },
+      "f6f55a77b009d73f56bc248a298d4c50f6432d8ce32989c10be2abd3808398ce": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      }
+    },
+    "old_or_new": {
+      "06cacd8c433d198a66ca09d9834be6ba0327f1a67337e994dd4b19b57d3bea11": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "0b6d654179753a869d5a12de663cdf7fa34c403f067b4eb6cfa305c2e2d49aa5": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "126a624436a541ab8c3dbedbdf4a7619e4b572b077e51e45af41184f88fc49e3": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "1b7e8e9607bd742d528ea74cdc1ab16a79e03d97150574158f6c6e5c94af04f5": {
+        "detected": 8,
+        "no_score_positives": 0,
+        "positive_count": 8,
+        "recall": 1.0
+      },
+      "1beba0be094caa844c2a07945d2d00546d64a69fe18ba132e28a3d0ccf54574b": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "20ac7a31caec7c33dcea70175a1d577cf3e550fcab3b09a5549d98c73f1c9645": {
+        "detected": 34,
+        "no_score_positives": 0,
+        "positive_count": 34,
+        "recall": 1.0
+      },
+      "269bdebcc6965f75112430a7fa557a4341898e22afcec7354eb901de636e680a": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "2d1367872db1424d70ee5e13364ce0e8049995231db10a1dae15525a7b09035d": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "32c7aef8efe2a3c2a2fc1b22cdeb688043904ffa9a37634bcc0448d2e7cdd74a": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "3c86eb57b0757016bbe6663f6e9a748f68cdabc2eaeaad3f69cc219204b8ca2a": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "3f00257e2196b7d153fd6d1cdd28a3ccb833364bb1306c4fc6947623942f5c53": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "413f2d9cbeffa3153bab34ca1d333f67fd33acdc6cf71572348dc082aa86bfce": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "446724db646083cde00f00abdac9c6523cfdd51d7db83d8b7cf47a038b51d084": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "44f79025a935cd455b755a27a0889fb0b7fc0cf152baad7290d5190480bf524d": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "5069d772cc0f5faa50c79ba59e4bf5201a38047253815d35e78d8ef0dc5a5ef9": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "58b7222765deaea3583ca0ca968a57f7f918a904451dd463611f2a3e96db8d10": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 39,
+        "recall": 1.0
+      },
+      "5dd1e8a336bbc781006c0ac5194bfa18d2636ecd2cdc053a2471a915979ae2ce": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "67241614603aada3d782ae6f5b27a7fcee1f8a0ad2648e96ce0c27ecb4a2bd74": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "69585d4e6aa1640e59ed99f40018af7a282912a69a75872a74697bd017357237": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "6992bc4d8e7b8c4f4a78178c68a697b5417959aceb449a1ee2839b182a45d4ff": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "6caf5490565ec04f33ba484c2bc63106619746699375338836b0718632ffac38": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "6da750f58a04378985f6a188af782925707c2b4d2eae09c17dcf3e2b7a911ba2": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "739ee4c771235cf01f99067b202ba65da13e6660802bbf616f23fe63c75efa2b": {
+        "detected": 2,
+        "no_score_positives": 0,
+        "positive_count": 2,
+        "recall": 1.0
+      },
+      "74323876ad30e3a664b3c0fb61e838d008bbe8d20f2698f9185801552daa7258": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "7d1d85f277391fcabfabb6a6081a2de54d8003b2bdb61dd10ee987bf47b93732": {
+        "detected": 36,
+        "no_score_positives": 0,
+        "positive_count": 36,
+        "recall": 1.0
+      },
+      "7f8515c3bd42ca49ef525425c5fc7dbfbed3019a177d7d7cf5d5cd23d50b2d98": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "7fadcdef66fb294b682a44ab11f6b9a2a9136338c038c051f7cbf3ee7df6649c": {
+        "detected": 32,
+        "no_score_positives": 0,
+        "positive_count": 32,
+        "recall": 1.0
+      },
+      "8823b9c9bebceada94567a2b0d8f6f960280bf0e8aa969e73f17f561911ed754": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "88e978e643a2e6a770a6bccd69331d3f18335ade63f399ad131882749158e5a9": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "91ba8ca7cc291b04b0a2eceabc1d7c5f6eef6e3991917b63e44ad60b04c0a5d5": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "92084ca6d440bffce2be271b810f3a1775cdffca710fea5bada167e301a543d6": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "94158cf7372178058e2442a9e22fb76f3e39c9e7892e943a1fe97a341ec3ce91": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "972e54ca01138155cc7b91b08c93b434cbe1bfd96afda96a5c14ab094fa23dcc": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "982a4056e5b49f17106839e39996dbf9f077f88e2161f5c41808aea38f958144": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "9be84cf8ad668a222bee0b756b51511f7b842955d8ebe451c0ca7516fc2f7cc2": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "9ed2af2455e89e9152cd7e4a1b6176fdab30974880fd55f9c22d6e2672d4b3a5": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "b27af6a6e1bcf50defcaef5bfc2ebe98eacab5df2015b56e2b992d7b28054d57": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "b2c6e2e1a700aab04adb0eb58fd7688be34faea0f96f1242f743fc1890030778": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "b732a53693f8ffaf79a3ed71de8d3eafc871024ed889fad063414fe469161dd7": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "beb7fb4389778ce313d614eee222d037a6acfb4553f9cf33f70594a1b0d85b64": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "bfb95011995a64221f6cd0228720ae5c9bc5ea9bf0d2136c4a268163178479f2": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "c035e294078b3b78d3ce6f36048638969c982e4dea733a602cc3de112ad931c5": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "cb5ed3ac7c98e4309ac4793ba3acca4dbe4a71f73d978631897dda14a69e3f4b": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "ce47520ab9ba9779fed61c8f1f4a2c19c5895052f91d9159481dd05de45903da": {
+        "detected": 35,
+        "no_score_positives": 0,
+        "positive_count": 35,
+        "recall": 1.0
+      },
+      "d0054b6326b43774d2c3d8ad1b0b6034a635fbef1c847f1e95feb982e279045f": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "d5a3ca33ed43b9ab8e02a1700ee1736aa3f95561b310153b7ceb649816d5dacf": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "d85ddb2ea4e6c36942506751464353b77c441af93b3feb239b61cb59d85db474": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "da84bb9e1d6e91f3d820ae0356c266d0556a1c54b0541932ac71faa1a4638933": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "ddb5e7d4d572057e2ab447c4c2dec43439f964b98b1a025ae2100c013687d1a7": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "e4ccec837873ea7c3eafc97bcd46c0f5a7d129f21c8e5618f3a3d2132edc27b4": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "e4e188d016d758e410de175d24138191e74aac858298379277dbeda20b0df3e0": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "f12702df986ab8c8743a266ce58d0fc4fff1350c87ce50ac9edeb575a93468fa": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "f28e53bebddc04f9900cb705b27ea7b4ae5fd3fa43002a2263a2faaec1e91827": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "f3cf893cc8d077826fdc7f03a9b8589e2383d7c62a097375632871162e5fe3c8": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "f6f55a77b009d73f56bc248a298d4c50f6432d8ce32989c10be2abd3808398ce": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      }
+    },
+    "previous_input_only": {
+      "06cacd8c433d198a66ca09d9834be6ba0327f1a67337e994dd4b19b57d3bea11": {
+        "detected": 38,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.95
+      },
+      "0b6d654179753a869d5a12de663cdf7fa34c403f067b4eb6cfa305c2e2d49aa5": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "126a624436a541ab8c3dbedbdf4a7619e4b572b077e51e45af41184f88fc49e3": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "1b7e8e9607bd742d528ea74cdc1ab16a79e03d97150574158f6c6e5c94af04f5": {
+        "detected": 8,
+        "no_score_positives": 0,
+        "positive_count": 8,
+        "recall": 1.0
+      },
+      "1beba0be094caa844c2a07945d2d00546d64a69fe18ba132e28a3d0ccf54574b": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "20ac7a31caec7c33dcea70175a1d577cf3e550fcab3b09a5549d98c73f1c9645": {
+        "detected": 33,
+        "no_score_positives": 0,
+        "positive_count": 34,
+        "recall": 0.9705882352941176
+      },
+      "269bdebcc6965f75112430a7fa557a4341898e22afcec7354eb901de636e680a": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "2d1367872db1424d70ee5e13364ce0e8049995231db10a1dae15525a7b09035d": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "32c7aef8efe2a3c2a2fc1b22cdeb688043904ffa9a37634bcc0448d2e7cdd74a": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "3c86eb57b0757016bbe6663f6e9a748f68cdabc2eaeaad3f69cc219204b8ca2a": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "3f00257e2196b7d153fd6d1cdd28a3ccb833364bb1306c4fc6947623942f5c53": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "413f2d9cbeffa3153bab34ca1d333f67fd33acdc6cf71572348dc082aa86bfce": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "446724db646083cde00f00abdac9c6523cfdd51d7db83d8b7cf47a038b51d084": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "44f79025a935cd455b755a27a0889fb0b7fc0cf152baad7290d5190480bf524d": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "5069d772cc0f5faa50c79ba59e4bf5201a38047253815d35e78d8ef0dc5a5ef9": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "58b7222765deaea3583ca0ca968a57f7f918a904451dd463611f2a3e96db8d10": {
+        "detected": 38,
+        "no_score_positives": 0,
+        "positive_count": 39,
+        "recall": 0.9743589743589743
+      },
+      "5dd1e8a336bbc781006c0ac5194bfa18d2636ecd2cdc053a2471a915979ae2ce": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "67241614603aada3d782ae6f5b27a7fcee1f8a0ad2648e96ce0c27ecb4a2bd74": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "69585d4e6aa1640e59ed99f40018af7a282912a69a75872a74697bd017357237": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "6992bc4d8e7b8c4f4a78178c68a697b5417959aceb449a1ee2839b182a45d4ff": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "6caf5490565ec04f33ba484c2bc63106619746699375338836b0718632ffac38": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "6da750f58a04378985f6a188af782925707c2b4d2eae09c17dcf3e2b7a911ba2": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "739ee4c771235cf01f99067b202ba65da13e6660802bbf616f23fe63c75efa2b": {
+        "detected": 2,
+        "no_score_positives": 0,
+        "positive_count": 2,
+        "recall": 1.0
+      },
+      "74323876ad30e3a664b3c0fb61e838d008bbe8d20f2698f9185801552daa7258": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "7d1d85f277391fcabfabb6a6081a2de54d8003b2bdb61dd10ee987bf47b93732": {
+        "detected": 36,
+        "no_score_positives": 0,
+        "positive_count": 36,
+        "recall": 1.0
+      },
+      "7f8515c3bd42ca49ef525425c5fc7dbfbed3019a177d7d7cf5d5cd23d50b2d98": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "7fadcdef66fb294b682a44ab11f6b9a2a9136338c038c051f7cbf3ee7df6649c": {
+        "detected": 32,
+        "no_score_positives": 0,
+        "positive_count": 32,
+        "recall": 1.0
+      },
+      "8823b9c9bebceada94567a2b0d8f6f960280bf0e8aa969e73f17f561911ed754": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "88e978e643a2e6a770a6bccd69331d3f18335ade63f399ad131882749158e5a9": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "91ba8ca7cc291b04b0a2eceabc1d7c5f6eef6e3991917b63e44ad60b04c0a5d5": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "92084ca6d440bffce2be271b810f3a1775cdffca710fea5bada167e301a543d6": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "94158cf7372178058e2442a9e22fb76f3e39c9e7892e943a1fe97a341ec3ce91": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "972e54ca01138155cc7b91b08c93b434cbe1bfd96afda96a5c14ab094fa23dcc": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "982a4056e5b49f17106839e39996dbf9f077f88e2161f5c41808aea38f958144": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "9be84cf8ad668a222bee0b756b51511f7b842955d8ebe451c0ca7516fc2f7cc2": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "9ed2af2455e89e9152cd7e4a1b6176fdab30974880fd55f9c22d6e2672d4b3a5": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "b27af6a6e1bcf50defcaef5bfc2ebe98eacab5df2015b56e2b992d7b28054d57": {
+        "detected": 37,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.925
+      },
+      "b2c6e2e1a700aab04adb0eb58fd7688be34faea0f96f1242f743fc1890030778": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "b732a53693f8ffaf79a3ed71de8d3eafc871024ed889fad063414fe469161dd7": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "beb7fb4389778ce313d614eee222d037a6acfb4553f9cf33f70594a1b0d85b64": {
+        "detected": 37,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.925
+      },
+      "bfb95011995a64221f6cd0228720ae5c9bc5ea9bf0d2136c4a268163178479f2": {
+        "detected": 38,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.95
+      },
+      "c035e294078b3b78d3ce6f36048638969c982e4dea733a602cc3de112ad931c5": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "cb5ed3ac7c98e4309ac4793ba3acca4dbe4a71f73d978631897dda14a69e3f4b": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "ce47520ab9ba9779fed61c8f1f4a2c19c5895052f91d9159481dd05de45903da": {
+        "detected": 35,
+        "no_score_positives": 0,
+        "positive_count": 35,
+        "recall": 1.0
+      },
+      "d0054b6326b43774d2c3d8ad1b0b6034a635fbef1c847f1e95feb982e279045f": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "d5a3ca33ed43b9ab8e02a1700ee1736aa3f95561b310153b7ceb649816d5dacf": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "d85ddb2ea4e6c36942506751464353b77c441af93b3feb239b61cb59d85db474": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "da84bb9e1d6e91f3d820ae0356c266d0556a1c54b0541932ac71faa1a4638933": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "ddb5e7d4d572057e2ab447c4c2dec43439f964b98b1a025ae2100c013687d1a7": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "e4ccec837873ea7c3eafc97bcd46c0f5a7d129f21c8e5618f3a3d2132edc27b4": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "e4e188d016d758e410de175d24138191e74aac858298379277dbeda20b0df3e0": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "f12702df986ab8c8743a266ce58d0fc4fff1350c87ce50ac9edeb575a93468fa": {
+        "detected": 38,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.95
+      },
+      "f28e53bebddc04f9900cb705b27ea7b4ae5fd3fa43002a2263a2faaec1e91827": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "f3cf893cc8d077826fdc7f03a9b8589e2383d7c62a097375632871162e5fe3c8": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "f6f55a77b009d73f56bc248a298d4c50f6432d8ce32989c10be2abd3808398ce": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      }
+    },
+    "same_setup_with_superviz": {
+      "06cacd8c433d198a66ca09d9834be6ba0327f1a67337e994dd4b19b57d3bea11": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "0b6d654179753a869d5a12de663cdf7fa34c403f067b4eb6cfa305c2e2d49aa5": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "126a624436a541ab8c3dbedbdf4a7619e4b572b077e51e45af41184f88fc49e3": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "1b7e8e9607bd742d528ea74cdc1ab16a79e03d97150574158f6c6e5c94af04f5": {
+        "detected": 8,
+        "no_score_positives": 0,
+        "positive_count": 8,
+        "recall": 1.0
+      },
+      "1beba0be094caa844c2a07945d2d00546d64a69fe18ba132e28a3d0ccf54574b": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "20ac7a31caec7c33dcea70175a1d577cf3e550fcab3b09a5549d98c73f1c9645": {
+        "detected": 34,
+        "no_score_positives": 0,
+        "positive_count": 34,
+        "recall": 1.0
+      },
+      "269bdebcc6965f75112430a7fa557a4341898e22afcec7354eb901de636e680a": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "2d1367872db1424d70ee5e13364ce0e8049995231db10a1dae15525a7b09035d": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "32c7aef8efe2a3c2a2fc1b22cdeb688043904ffa9a37634bcc0448d2e7cdd74a": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "3c86eb57b0757016bbe6663f6e9a748f68cdabc2eaeaad3f69cc219204b8ca2a": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "3f00257e2196b7d153fd6d1cdd28a3ccb833364bb1306c4fc6947623942f5c53": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "413f2d9cbeffa3153bab34ca1d333f67fd33acdc6cf71572348dc082aa86bfce": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "446724db646083cde00f00abdac9c6523cfdd51d7db83d8b7cf47a038b51d084": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "44f79025a935cd455b755a27a0889fb0b7fc0cf152baad7290d5190480bf524d": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "5069d772cc0f5faa50c79ba59e4bf5201a38047253815d35e78d8ef0dc5a5ef9": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "58b7222765deaea3583ca0ca968a57f7f918a904451dd463611f2a3e96db8d10": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 39,
+        "recall": 1.0
+      },
+      "5dd1e8a336bbc781006c0ac5194bfa18d2636ecd2cdc053a2471a915979ae2ce": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "67241614603aada3d782ae6f5b27a7fcee1f8a0ad2648e96ce0c27ecb4a2bd74": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "69585d4e6aa1640e59ed99f40018af7a282912a69a75872a74697bd017357237": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "6992bc4d8e7b8c4f4a78178c68a697b5417959aceb449a1ee2839b182a45d4ff": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "6caf5490565ec04f33ba484c2bc63106619746699375338836b0718632ffac38": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "6da750f58a04378985f6a188af782925707c2b4d2eae09c17dcf3e2b7a911ba2": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "739ee4c771235cf01f99067b202ba65da13e6660802bbf616f23fe63c75efa2b": {
+        "detected": 2,
+        "no_score_positives": 0,
+        "positive_count": 2,
+        "recall": 1.0
+      },
+      "74323876ad30e3a664b3c0fb61e838d008bbe8d20f2698f9185801552daa7258": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "7d1d85f277391fcabfabb6a6081a2de54d8003b2bdb61dd10ee987bf47b93732": {
+        "detected": 36,
+        "no_score_positives": 0,
+        "positive_count": 36,
+        "recall": 1.0
+      },
+      "7f8515c3bd42ca49ef525425c5fc7dbfbed3019a177d7d7cf5d5cd23d50b2d98": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "7fadcdef66fb294b682a44ab11f6b9a2a9136338c038c051f7cbf3ee7df6649c": {
+        "detected": 32,
+        "no_score_positives": 0,
+        "positive_count": 32,
+        "recall": 1.0
+      },
+      "8823b9c9bebceada94567a2b0d8f6f960280bf0e8aa969e73f17f561911ed754": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "88e978e643a2e6a770a6bccd69331d3f18335ade63f399ad131882749158e5a9": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "91ba8ca7cc291b04b0a2eceabc1d7c5f6eef6e3991917b63e44ad60b04c0a5d5": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "92084ca6d440bffce2be271b810f3a1775cdffca710fea5bada167e301a543d6": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "94158cf7372178058e2442a9e22fb76f3e39c9e7892e943a1fe97a341ec3ce91": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "972e54ca01138155cc7b91b08c93b434cbe1bfd96afda96a5c14ab094fa23dcc": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "982a4056e5b49f17106839e39996dbf9f077f88e2161f5c41808aea38f958144": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "9be84cf8ad668a222bee0b756b51511f7b842955d8ebe451c0ca7516fc2f7cc2": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "9ed2af2455e89e9152cd7e4a1b6176fdab30974880fd55f9c22d6e2672d4b3a5": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "b27af6a6e1bcf50defcaef5bfc2ebe98eacab5df2015b56e2b992d7b28054d57": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "b2c6e2e1a700aab04adb0eb58fd7688be34faea0f96f1242f743fc1890030778": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "b732a53693f8ffaf79a3ed71de8d3eafc871024ed889fad063414fe469161dd7": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "beb7fb4389778ce313d614eee222d037a6acfb4553f9cf33f70594a1b0d85b64": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "bfb95011995a64221f6cd0228720ae5c9bc5ea9bf0d2136c4a268163178479f2": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "c035e294078b3b78d3ce6f36048638969c982e4dea733a602cc3de112ad931c5": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "cb5ed3ac7c98e4309ac4793ba3acca4dbe4a71f73d978631897dda14a69e3f4b": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "ce47520ab9ba9779fed61c8f1f4a2c19c5895052f91d9159481dd05de45903da": {
+        "detected": 35,
+        "no_score_positives": 0,
+        "positive_count": 35,
+        "recall": 1.0
+      },
+      "d0054b6326b43774d2c3d8ad1b0b6034a635fbef1c847f1e95feb982e279045f": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "d5a3ca33ed43b9ab8e02a1700ee1736aa3f95561b310153b7ceb649816d5dacf": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "d85ddb2ea4e6c36942506751464353b77c441af93b3feb239b61cb59d85db474": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "da84bb9e1d6e91f3d820ae0356c266d0556a1c54b0541932ac71faa1a4638933": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "ddb5e7d4d572057e2ab447c4c2dec43439f964b98b1a025ae2100c013687d1a7": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "e4ccec837873ea7c3eafc97bcd46c0f5a7d129f21c8e5618f3a3d2132edc27b4": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "e4e188d016d758e410de175d24138191e74aac858298379277dbeda20b0df3e0": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "f12702df986ab8c8743a266ce58d0fc4fff1350c87ce50ac9edeb575a93468fa": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "f28e53bebddc04f9900cb705b27ea7b4ae5fd3fa43002a2263a2faaec1e91827": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "f3cf893cc8d077826fdc7f03a9b8589e2383d7c62a097375632871162e5fe3c8": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "f6f55a77b009d73f56bc248a298d4c50f6432d8ce32989c10be2abd3808398ce": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      }
+    },
+    "same_setup_without_superviz": {
+      "06cacd8c433d198a66ca09d9834be6ba0327f1a67337e994dd4b19b57d3bea11": {
+        "detected": 35,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.875
+      },
+      "0b6d654179753a869d5a12de663cdf7fa34c403f067b4eb6cfa305c2e2d49aa5": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "126a624436a541ab8c3dbedbdf4a7619e4b572b077e51e45af41184f88fc49e3": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "1b7e8e9607bd742d528ea74cdc1ab16a79e03d97150574158f6c6e5c94af04f5": {
+        "detected": 8,
+        "no_score_positives": 0,
+        "positive_count": 8,
+        "recall": 1.0
+      },
+      "1beba0be094caa844c2a07945d2d00546d64a69fe18ba132e28a3d0ccf54574b": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "20ac7a31caec7c33dcea70175a1d577cf3e550fcab3b09a5549d98c73f1c9645": {
+        "detected": 33,
+        "no_score_positives": 0,
+        "positive_count": 34,
+        "recall": 0.9705882352941176
+      },
+      "269bdebcc6965f75112430a7fa557a4341898e22afcec7354eb901de636e680a": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "2d1367872db1424d70ee5e13364ce0e8049995231db10a1dae15525a7b09035d": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "32c7aef8efe2a3c2a2fc1b22cdeb688043904ffa9a37634bcc0448d2e7cdd74a": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "3c86eb57b0757016bbe6663f6e9a748f68cdabc2eaeaad3f69cc219204b8ca2a": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "3f00257e2196b7d153fd6d1cdd28a3ccb833364bb1306c4fc6947623942f5c53": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "413f2d9cbeffa3153bab34ca1d333f67fd33acdc6cf71572348dc082aa86bfce": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "446724db646083cde00f00abdac9c6523cfdd51d7db83d8b7cf47a038b51d084": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "44f79025a935cd455b755a27a0889fb0b7fc0cf152baad7290d5190480bf524d": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "5069d772cc0f5faa50c79ba59e4bf5201a38047253815d35e78d8ef0dc5a5ef9": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "58b7222765deaea3583ca0ca968a57f7f918a904451dd463611f2a3e96db8d10": {
+        "detected": 38,
+        "no_score_positives": 0,
+        "positive_count": 39,
+        "recall": 0.9743589743589743
+      },
+      "5dd1e8a336bbc781006c0ac5194bfa18d2636ecd2cdc053a2471a915979ae2ce": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "67241614603aada3d782ae6f5b27a7fcee1f8a0ad2648e96ce0c27ecb4a2bd74": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "69585d4e6aa1640e59ed99f40018af7a282912a69a75872a74697bd017357237": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "6992bc4d8e7b8c4f4a78178c68a697b5417959aceb449a1ee2839b182a45d4ff": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "6caf5490565ec04f33ba484c2bc63106619746699375338836b0718632ffac38": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "6da750f58a04378985f6a188af782925707c2b4d2eae09c17dcf3e2b7a911ba2": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "739ee4c771235cf01f99067b202ba65da13e6660802bbf616f23fe63c75efa2b": {
+        "detected": 2,
+        "no_score_positives": 0,
+        "positive_count": 2,
+        "recall": 1.0
+      },
+      "74323876ad30e3a664b3c0fb61e838d008bbe8d20f2698f9185801552daa7258": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "7d1d85f277391fcabfabb6a6081a2de54d8003b2bdb61dd10ee987bf47b93732": {
+        "detected": 36,
+        "no_score_positives": 0,
+        "positive_count": 36,
+        "recall": 1.0
+      },
+      "7f8515c3bd42ca49ef525425c5fc7dbfbed3019a177d7d7cf5d5cd23d50b2d98": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "7fadcdef66fb294b682a44ab11f6b9a2a9136338c038c051f7cbf3ee7df6649c": {
+        "detected": 32,
+        "no_score_positives": 0,
+        "positive_count": 32,
+        "recall": 1.0
+      },
+      "8823b9c9bebceada94567a2b0d8f6f960280bf0e8aa969e73f17f561911ed754": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "88e978e643a2e6a770a6bccd69331d3f18335ade63f399ad131882749158e5a9": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "91ba8ca7cc291b04b0a2eceabc1d7c5f6eef6e3991917b63e44ad60b04c0a5d5": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "92084ca6d440bffce2be271b810f3a1775cdffca710fea5bada167e301a543d6": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "94158cf7372178058e2442a9e22fb76f3e39c9e7892e943a1fe97a341ec3ce91": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "972e54ca01138155cc7b91b08c93b434cbe1bfd96afda96a5c14ab094fa23dcc": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "982a4056e5b49f17106839e39996dbf9f077f88e2161f5c41808aea38f958144": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "9be84cf8ad668a222bee0b756b51511f7b842955d8ebe451c0ca7516fc2f7cc2": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "9ed2af2455e89e9152cd7e4a1b6176fdab30974880fd55f9c22d6e2672d4b3a5": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "b27af6a6e1bcf50defcaef5bfc2ebe98eacab5df2015b56e2b992d7b28054d57": {
+        "detected": 37,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.925
+      },
+      "b2c6e2e1a700aab04adb0eb58fd7688be34faea0f96f1242f743fc1890030778": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "b732a53693f8ffaf79a3ed71de8d3eafc871024ed889fad063414fe469161dd7": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "beb7fb4389778ce313d614eee222d037a6acfb4553f9cf33f70594a1b0d85b64": {
+        "detected": 33,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.825
+      },
+      "bfb95011995a64221f6cd0228720ae5c9bc5ea9bf0d2136c4a268163178479f2": {
+        "detected": 38,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.95
+      },
+      "c035e294078b3b78d3ce6f36048638969c982e4dea733a602cc3de112ad931c5": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "cb5ed3ac7c98e4309ac4793ba3acca4dbe4a71f73d978631897dda14a69e3f4b": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "ce47520ab9ba9779fed61c8f1f4a2c19c5895052f91d9159481dd05de45903da": {
+        "detected": 35,
+        "no_score_positives": 0,
+        "positive_count": 35,
+        "recall": 1.0
+      },
+      "d0054b6326b43774d2c3d8ad1b0b6034a635fbef1c847f1e95feb982e279045f": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "d5a3ca33ed43b9ab8e02a1700ee1736aa3f95561b310153b7ceb649816d5dacf": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "d85ddb2ea4e6c36942506751464353b77c441af93b3feb239b61cb59d85db474": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "da84bb9e1d6e91f3d820ae0356c266d0556a1c54b0541932ac71faa1a4638933": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "ddb5e7d4d572057e2ab447c4c2dec43439f964b98b1a025ae2100c013687d1a7": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "e4ccec837873ea7c3eafc97bcd46c0f5a7d129f21c8e5618f3a3d2132edc27b4": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "e4e188d016d758e410de175d24138191e74aac858298379277dbeda20b0df3e0": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      },
+      "f12702df986ab8c8743a266ce58d0fc4fff1350c87ce50ac9edeb575a93468fa": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "f28e53bebddc04f9900cb705b27ea7b4ae5fd3fa43002a2263a2faaec1e91827": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "f3cf893cc8d077826fdc7f03a9b8589e2383d7c62a097375632871162e5fe3c8": {
+        "detected": 39,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 0.975
+      },
+      "f6f55a77b009d73f56bc248a298d4c50f6432d8ce32989c10be2abd3808398ce": {
+        "detected": 40,
+        "no_score_positives": 0,
+        "positive_count": 40,
+        "recall": 1.0
+      }
+    }
+  },
+  "record": "https://zenodo.org/records/21068333",
+  "sample_split_sha256": "2ca72e629ce15759b8ada9eb6ebe1b91a62ac4e20c01cf9d80f201fb4a992f74",
+  "scope": "SQLi only",
+  "scoring_latency_ms": {
+    "old_frozen": {
+      "p50_ms": 1.0258500000000002,
+      "p95_ms": 1.4774400000000003,
+      "samples": 300
+    },
+    "old_or_new_total": {
+      "p50_ms": 1.48345,
+      "p95_ms": 2.1404,
+      "samples": 300
+    },
+    "previous_input_only": {
+      "p50_ms": 0.39080000000000004,
+      "p95_ms": 0.638105,
+      "samples": 300
+    },
+    "same_setup_with_superviz": {
+      "p50_ms": 0.39725,
+      "p95_ms": 0.66853,
+      "samples": 300
+    },
+    "same_setup_without_superviz": {
+      "p50_ms": 0.3977,
+      "p95_ms": 0.644,
+      "samples": 300
+    }
+  },
+  "status": "DEVELOPMENT_ONLY_NO_FINAL_EVALUATION"
+}

@@ -1,0 +1,1 @@
+{"profiles": {"juice-shop": "PASS", "vampi": "PASS", "wordpress": "PASS"}, "python": "3.14.10", "raw_value_in_evidence": false, "status": "PASS"}

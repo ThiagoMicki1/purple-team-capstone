@@ -1,0 +1,99 @@
+{
+  "app_identity_available": false,
+  "approved_exact_q_field_support": {
+    "train": {
+      "benign_q_values": 16,
+      "sqli_q_values": 7
+    },
+    "validation": {
+      "benign_q_values": 3,
+      "sqli_q_values": 0
+    }
+  },
+  "calibration_evaluation_group_overlap": 0,
+  "calibration_group_count": 304,
+  "calibration_group_manifest_sha256": "06a7041e8e915d3e3ca17bfadd9344164fb4c207aa91ada0fc034bbbcaec3092",
+  "calibration_row_manifest_sha256": "068520aed31a35ecfbaf05a8c10d1f0eb64ed5a2bcbf386e62eb39191ee9507a",
+  "calibration_rows": {
+    "benign": 242,
+    "sqli": 77
+  },
+  "created_before_fitting": true,
+  "evaluation_group_count": 1222,
+  "evaluation_group_manifest_sha256": "6709d0742536c78ebe8688677c6500d3d965a1f190ada5893a0cdb25791c2b41",
+  "evaluation_row_manifest_sha256": "38eb0f8cf54287576f4990abe840ce131a2448da2e2e6a6bcfc7e895b782a77b",
+  "evaluation_rows": {
+    "benign": 1074,
+    "sqli": 276
+  },
+  "filtered_validation_row_manifest_sha256": "df78e63d4a266900969ea5b32ef7427d573ac7bf6c53577129f78a46674043ea",
+  "independent_final_reserve_opened": false,
+  "manifest_version": "phase5-sqli-development-split/1",
+  "named_train_export_sha256": "34ecdde8fc9153419e1414377bce6408f0c124b7433feba8d317c5c14acdc88b",
+  "named_validation_export_sha256": "94b734e18cf9dd608cf9defbc117f5180e369bbcb57ba5e097383c68fc565bfc",
+  "original_capstone_holdouts_opened": false,
+  "original_train_validation_group_overlap": 0,
+  "synthetic_control_splits": {
+    "calibration": {
+      "families": {
+        "apostrophe": 20,
+        "long": 20,
+        "product_search": 20,
+        "technical": 20,
+        "unicode": 20
+      },
+      "group_manifest_sha256": "c0140fcdaa0cfb3d830509fbc59bd1d349f93518cfce2d0134a1321526930125",
+      "groups": 50,
+      "normalized_value_manifest_sha256": "d27be6dac5ed3df9cca01f1d5a08159e04a217fa84cd6a6c1db8b26805e9fb76",
+      "rows": 100
+    },
+    "evaluation": {
+      "families": {
+        "apostrophe": 20,
+        "long": 20,
+        "product_search": 20,
+        "technical": 20,
+        "unicode": 20
+      },
+      "group_manifest_sha256": "dfafef1812a7681112fe99be53885c15638416fbf220da79fefa2b1e904ee0f9",
+      "groups": 50,
+      "normalized_value_manifest_sha256": "ff1c3724fef3903a6a7a178ca67d9a1a873272288ebb5eaa3bcf75e8aff41cbe",
+      "rows": 100
+    },
+    "train": {
+      "families": {
+        "apostrophe": 40,
+        "long": 40,
+        "product_search": 40,
+        "technical": 40,
+        "unicode": 40
+      },
+      "group_manifest_sha256": "853da37a9be711c6c03dcdee142dc44e54f946c2bc18dde02c4e4098c57fb8de",
+      "groups": 50,
+      "normalized_value_manifest_sha256": "556edda3174c71d691f4bd77d0949527efb8437312af48e2342773ac3dfb4575",
+      "rows": 200
+    }
+  },
+  "synthetic_template_groups_cross_split": 0,
+  "synthetic_values_cross_split_or_source_overlap": 0,
+  "train_original_group_count": 8040,
+  "train_source_request_counts": {
+    "benign": 7211,
+    "sqli": 2208
+  },
+  "train_validation_exact_projected_value_overlap": 101,
+  "train_validation_normalized_projected_value_overlap": 165,
+  "train_value_count": 4177,
+  "training_conflicting_value_keys_removed": 68,
+  "validation_original_group_count": 1825,
+  "validation_rows_removed_for_train_near_duplicate": {
+    "benign": 230,
+    "sqli": 121
+  },
+  "validation_source_request_counts": {
+    "benign": 1546,
+    "sqli": 474
+  },
+  "validation_value_count": 879,
+  "whole_app_holdout_available": false
+}

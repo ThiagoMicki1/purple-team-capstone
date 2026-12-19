@@ -1,0 +1,5 @@
+NAME                                           IMAGE                                                                  COMMAND                  SERVICE           CREATED          STATUS                    PORTS
+purple-gate3-sqli-20261125-detector-1          purple-team/offline-ids:juice-shop-sqli-xss-v1-20261124-gate3          "python -B /protecti…"   detector          21 seconds ago   Up 20 seconds (healthy)   
+purple-gate3-sqli-20261125-fixture-release-1   purple-team/local/python-pinned:05a994d2344e                           "python -B /staging/…"   fixture-release   22 seconds ago   Up 19 seconds             
+purple-gate3-sqli-20261125-purple-proxy-1      purple-team/local/nginx-pinned:0dcc88822d45                            "/docker-entrypoint.…"   purple-proxy      21 seconds ago   Up 19 seconds             80/tcp
+purple-gate3-sqli-20261125-shop-1              purple-team/juice-shop-phase5-sqli-parameterized-search:ab63d9bf0122   "docker-entrypoint.s…"   shop              21 seconds ago   Up 19 seconds             3000/tcp

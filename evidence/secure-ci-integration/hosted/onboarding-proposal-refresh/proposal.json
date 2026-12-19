@@ -1,0 +1,191 @@
+{
+  "approval_inputs": [
+    "decision",
+    "approved_by",
+    "approved_at_utc",
+    "repository_id",
+    "target_root",
+    "base_revision",
+    "proposal_digest",
+    "scope",
+    "simulation"
+  ],
+  "approval_scope": [
+    ".github/workflows/security-ci.yml",
+    ".github/workflows/security-release.yml",
+    "ci/compose.ci.yaml",
+    "ci/secure_release.py",
+    "ci/security-policy.json",
+    "ci/security_ci.py",
+    "ci/semgrep.yml"
+  ],
+  "checks": [
+    {
+      "id": "unit",
+      "policy": "run the fixture test inside its network-disabled container",
+      "status": "managed addition"
+    },
+    {
+      "id": "semgrep",
+      "policy": "local reviewed rules; ERROR blocks, lower severities are reported candidates",
+      "status": "managed addition"
+    },
+    {
+      "id": "secrets",
+      "policy": "pinned detect-secrets; every new candidate blocks; reports omit values and hashes",
+      "status": "managed addition"
+    },
+    {
+      "id": "compose",
+      "policy": "render Compose and reject host ports, host network, privileged mode, external networks, and bind mounts",
+      "status": "managed addition"
+    },
+    {
+      "id": "required",
+      "policy": "all four jobs must be success; missing, skipped, canceled, or failed holds the change",
+      "status": "managed addition"
+    }
+  ],
+  "file_changes": [
+    {
+      "action": "add",
+      "path": ".github/workflows/security-ci.yml",
+      "sha256": "f922e7821cc78da193347405012eb711d74a7af22e221ba36af781625ea2d537",
+      "size": 3980
+    },
+    {
+      "action": "add",
+      "path": ".github/workflows/security-release.yml",
+      "sha256": "f855c7e9d42deb12218cfb1bc29039d9ba4896baf31aba60cc26c42e140a9120",
+      "size": 1261
+    },
+    {
+      "action": "add",
+      "path": "ci/compose.ci.yaml",
+      "sha256": "ee427812a7ff1bb9ac885b7a2ec6f07ac2e247767b190274543dbb77819878b1",
+      "size": 46
+    },
+    {
+      "action": "add",
+      "path": "ci/secure_release.py",
+      "sha256": "db1346590488343d07af9de0328dd6c0f865b234b32498e38e53808ac86f5392",
+      "size": 28293
+    },
+    {
+      "action": "add",
+      "path": "ci/security-policy.json",
+      "sha256": "004e64298fb6bf5447c2876781ede1bdde9620dde031b65cb16ef6b67e2bb820",
+      "size": 2795
+    },
+    {
+      "action": "add",
+      "path": "ci/security_ci.py",
+      "sha256": "a97f62eeb7a9cf86f0b018c29332ac62af63ae9e8f07c3f699809224f8f9ecfe",
+      "size": 12786
+    },
+    {
+      "action": "add",
+      "path": "ci/semgrep.yml",
+      "sha256": "44127d89e9f9bd3592738db3be4d04d32dc738f4e0a17eb412656bf4813662be",
+      "size": 686
+    }
+  ],
+  "gaps": [
+    {
+      "detail": "no workflow directory exists",
+      "item": "GitHub Actions",
+      "status": "managed addition"
+    },
+    {
+      "detail": "no npm lockfile; the candidate image is scanned after build, but builds are not dependency-reproducible",
+      "item": "Node dependency lock",
+      "status": "gap"
+    },
+    {
+      "detail": "Dockerfile uses a mutable base-image tag; exact built OCI bytes are still recorded and scanned",
+      "item": "base image identity",
+      "status": "gap"
+    }
+  ],
+  "github_settings": {
+    "branch_protection": "unknown",
+    "push_protection": "unknown",
+    "required_status_checks": "unknown",
+    "staging_environment_approval": "unknown"
+  },
+  "input_snapshot_sha256": "b0779c47325308607c10398f51e1354fa7be3b26f984ce21c7e853d6d711f14a",
+  "installable": true,
+  "inventory": {
+    "branch": "main",
+    "compose_test_file": "health.test.mjs",
+    "compose_test_service": "defensive",
+    "default_branch": null,
+    "existing_decisions": {
+      "security_ci": {
+        "path": ".github/workflows/security-ci.yml",
+        "status": "managed addition"
+      }
+    },
+    "existing_test": "docker compose run --rm -T defensive",
+    "health_path": "/health",
+    "revision": "a20d961d03ff0d7e44d688a8aadaa7b9bd564853",
+    "source_files": [
+      {
+        "path": "Dockerfile",
+        "sha256": "d77698d5c7a32070958bf44d77a579c163a735136b5883fc6cc7de94ec313819",
+        "size": 147
+      },
+      {
+        "path": "Dockerfile.phase2",
+        "sha256": "c29305bb0cb7e8f0e5caa2291a186fa88cc7ec9fdcba8634897f75c33856ef54",
+        "size": 106
+      },
+      {
+        "path": "app.mjs",
+        "sha256": "5b8fdeb8fcb7579423f13a9f637dd189b1614f7e1c4ecb5b286e3891bd40aee3",
+        "size": 4241
+      },
+      {
+        "path": "compose.yaml",
+        "sha256": "5780fc8e716621be947b38e22bda6cd8ce374eacc48e41375513ad4c395a122b",
+        "size": 328
+      },
+      {
+        "path": "health.test.mjs",
+        "sha256": "2a32763339f4521159c04d456ec82be4845ce6ef90a6d89c7683e0f2aa0f2753",
+        "size": 603
+      }
+    ],
+    "workflows": [],
+    "working_tree_dirty": false
+  },
+  "proposal_digest": "67f9d65ba462c67d3cae6be6a14ee3b0c69462a1f1276409cf03ec8870067418",
+  "release_policy": {
+    "approval": "required, binds target repository, source revision, release record digest, and OCI manifest digest",
+    "blocking": [
+      "Critical",
+      "High",
+      "Unknown"
+    ],
+    "build": "one linux/amd64 OCI build from the checked-out revision",
+    "rollback": "clean Compose teardown when no previous approved digest exists",
+    "sbom": "CycloneDX JSON generated from the OCI archive with pinned Syft",
+    "scan": "Grype scans that SBOM with a database no older than 168 hours",
+    "staging": "isolated internal Compose network, no published ports; compare loaded image and running container config digests",
+    "trigger": "push to the reviewed default branch"
+  },
+  "schema_version": "secure-ci-proposal/v1",
+  "supported_choices": [
+    "approve exact proposal digest",
+    "reject",
+    "defer for a missing prerequisite"
+  ],
+  "target": {
+    "base_revision": "a20d961d03ff0d7e44d688a8aadaa7b9bd564853",
+    "branch": "main",
+    "git_root": "C:/Users/Thiago Micki/AppData/Local/Temp/capstone-secure-ci-hosted-20261204",
+    "repository_id": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204.git",
+    "root": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-secure-ci-hosted-20261204"
+  },
+  "templates_sha256": "a819db0a357c65b45ef03e34634c66a03b6420998415e380594f087e40562f67"
+}

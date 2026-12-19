@@ -1,0 +1,18 @@
+{
+  "phase": "phase-1",
+  "result": "passed",
+  "expected": "read-only deterministic proposal and exact review diff",
+  "observed": "fresh and repeat discovery matched; compatibility, unsupported inputs, and unchanged source are covered",
+  "target_repository_id": "local:secure-ci-express-d10c7af8e3ea4074ad1e6cb52d37c744",
+  "target_base_revision": "3ae09130ded09bac1f75c59264634df5fe389cb9",
+  "proposal_digest": "39fcf7b1107d754320ad2f36e0f3ba024a341b1eb44457d7e7bd7f258514ee0e",
+  "repeat_digest": "39fcf7b1107d754320ad2f36e0f3ba024a341b1eb44457d7e7bd7f258514ee0e",
+  "deterministic": true,
+  "target_worktree_clean": true,
+  "target_ci_files_created": false,
+  "source_input_count": 5,
+  "github_settings": "unknown; no remote settings queried",
+  "superseded_digest": "d33b4775a8b8ed03bb58d84e8670f3ba024a341b1eb44457d7e7bd7f258514ee0e",
+  "superseded_reason": "reviewed release policy was completed with checksum-verified Windows tool assets; proposal regenerated and re-reviewed",
+  "local_checks": "15 passed"
+}

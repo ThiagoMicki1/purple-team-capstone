@@ -1,0 +1,10 @@
+docker :  Container phase2-express-f6af577e-configured-input-profile-probe-run-e9b6379c2c77 Creating 
+At C:\Users\Thiago Micki\School\Capstone\evidence\compose-onboarding-matrix\phase2-discovery-verified-20261125\run_phas
+e2_discovery_verified.ps1:42 char:9
++         docker @composeArgs run --rm --no-deps -T `
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Container phas...c2c77 Creating :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Container phase2-express-f6af577e-configured-input-profile-probe-run-e9b6379c2c77 Created 
+{"correlated": false, "http_status": 413, "mode": "body", "raw_values_written": false, "request_body_bytes": 8202, "scorer_status": null}

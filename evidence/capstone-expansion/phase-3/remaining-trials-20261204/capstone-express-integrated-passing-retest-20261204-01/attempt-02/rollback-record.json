@@ -1,0 +1,7 @@
+{
+  "image_manifest_digest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+  "release_digest": "77c9fa96769d87f8279a61e9d723a48be641c5eaa12eebd84d65778dcfaf0269",
+  "remaining_containers": 0,
+  "result": "clean_teardown",
+  "schema_version": "secure-ci-rollback/v1"
+}

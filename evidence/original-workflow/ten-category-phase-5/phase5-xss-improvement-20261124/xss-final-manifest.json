@@ -1,0 +1,2059 @@
+{
+  "allocation": {
+    "benign_groups": {
+      "apostrophe_text": 20,
+      "near_limit_prose": 20,
+      "ordinary_text": 20,
+      "technical_text": 20,
+      "unicode_text": 20
+    },
+    "positive_groups": {
+      "encoded_or_obfuscated": 24,
+      "event_handler": 24,
+      "javascript_uri": 24,
+      "markup_or_script": 24,
+      "other_malicious": 24
+    },
+    "synthetic_benign_controls": 0
+  },
+  "benign_rows": [
+    {
+      "group": "ordinary_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "ordinary_text",
+      "record_id": "e7fda1f5686bf475d37b39c8",
+      "source_row_number": 34370,
+      "template_group": "609f52f83a6465e1685158f6",
+      "value_sha256": "609f52f83a6465e1685158f6ab575f0d5f3741f5d119381637683e84d887f393"
+    },
+    {
+      "group": "ordinary_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "ordinary_text",
+      "record_id": "d234c56e544303785242527a",
+      "source_row_number": 37515,
+      "template_group": "947bb4792ecbf981a6703bda",
+      "value_sha256": "947bb4792ecbf981a6703bda7964e8f937be9d1f30a3186b27761f9167bced9c"
+    },
+    {
+      "group": "ordinary_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "ordinary_text",
+      "record_id": "a91e17658a552ad3f4234114",
+      "source_row_number": 35847,
+      "template_group": "6ecaffb9d30731328ab0f8ce",
+      "value_sha256": "6ecaffb9d30731328ab0f8ce2f06d51b3b04d51fc1b759d8869a5ee09a2b8cbb"
+    },
+    {
+      "group": "ordinary_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "ordinary_text",
+      "record_id": "4b889799521cd3759d75622f",
+      "source_row_number": 38626,
+      "template_group": "90cb94ea32f4bb35bfaf2763",
+      "value_sha256": "8234d3dd20d3c2a231d6bdf5353152c032c177598e47abf01691285c3f0147cc"
+    },
+    {
+      "group": "ordinary_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "ordinary_text",
+      "record_id": "f5e7e02f7cc0ae94ddbdbafe",
+      "source_row_number": 22192,
+      "template_group": "9919abdc23a04fe515201929",
+      "value_sha256": "02222fe693b517c45b875702728de52ad6e565f090aab53eedcbbaed197903e5"
+    },
+    {
+      "group": "ordinary_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "ordinary_text",
+      "record_id": "a78863f6d809cd3b308d5df2",
+      "source_row_number": 20995,
+      "template_group": "d0a6b1a8bfc87b54cbab0811",
+      "value_sha256": "d0a6b1a8bfc87b54cbab0811c48cae0551507b57a6fca0fa9b4c665896951a25"
+    },
+    {
+      "group": "ordinary_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "ordinary_text",
+      "record_id": "d21819b08be26c8c01deed66",
+      "source_row_number": 38554,
+      "template_group": "324927f7882a12ab95f521b4",
+      "value_sha256": "324927f7882a12ab95f521b4fe79d546916f3d97f67f76e21333f625fa0ea853"
+    },
+    {
+      "group": "ordinary_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "ordinary_text",
+      "record_id": "6d5dccfcae2df0520e6b08f3",
+      "source_row_number": 35073,
+      "template_group": "a9303171f014a3aec012d53b",
+      "value_sha256": "a9303171f014a3aec012d53b569fbe64079eb0a4a315838714b7a04e64d4d5ae"
+    },
+    {
+      "group": "ordinary_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "ordinary_text",
+      "record_id": "154e267fca36dff2343db9c4",
+      "source_row_number": 20335,
+      "template_group": "8b9f84abf4f4d165c49a6c2c",
+      "value_sha256": "8b9f84abf4f4d165c49a6c2c57cba6af80dd622efd46cb1373d791311bc46d07"
+    },
+    {
+      "group": "ordinary_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "ordinary_text",
+      "record_id": "584b98ad90c68ab13da0da3a",
+      "source_row_number": 23914,
+      "template_group": "6c0d266b62e6b480728d141e",
+      "value_sha256": "f7c64f7cec854a2fb716be4e8f8ded83e4b78f9920dd212f4cbecbb01184df91"
+    },
+    {
+      "group": "ordinary_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "ordinary_text",
+      "record_id": "fb6299039b92ecab270ab05e",
+      "source_row_number": 40453,
+      "template_group": "7b5a8ae0b302931225f7b5c7",
+      "value_sha256": "7b5a8ae0b302931225f7b5c7358fc7c1328fd930dd1a4868d0ded5ca7c4af792"
+    },
+    {
+      "group": "ordinary_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "ordinary_text",
+      "record_id": "734c2e001d0d51e828ef917a",
+      "source_row_number": 35717,
+      "template_group": "84f590e91b24db12b04973d6",
+      "value_sha256": "57cab0629c27077813157709035bf812c199deafc4f3fb061885e20069ad9122"
+    },
+    {
+      "group": "ordinary_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "ordinary_text",
+      "record_id": "d392c679a916434518f2734a",
+      "source_row_number": 37535,
+      "template_group": "ea1765e45dc5045e454510c6",
+      "value_sha256": "2e96ecd5575e14857b7297bed5ff5ed53fd7c24b111b06abcad8e0dfc1de763a"
+    },
+    {
+      "group": "ordinary_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "ordinary_text",
+      "record_id": "96bf8b0cef4223938e9c9e5d",
+      "source_row_number": 22794,
+      "template_group": "dc9f02052300e0356b17db36",
+      "value_sha256": "dc9f02052300e0356b17db3652aab5b7594a90190bf497d81821019015cf1932"
+    },
+    {
+      "group": "ordinary_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "ordinary_text",
+      "record_id": "f5c75ffe0f4759721853098f",
+      "source_row_number": 39800,
+      "template_group": "ccaf1ac4e8ca70b23533797d",
+      "value_sha256": "ccaf1ac4e8ca70b23533797de6649b784b0f67da2b802ed837ebfa35ddd1e31e"
+    },
+    {
+      "group": "ordinary_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "ordinary_text",
+      "record_id": "bf5ba73a8ab61be5869b5344",
+      "source_row_number": 42099,
+      "template_group": "d163dfeeb4f70d648b0f53eb",
+      "value_sha256": "d163dfeeb4f70d648b0f53ebbece9da5e7df825ee2335e920e4695551b288c7a"
+    },
+    {
+      "group": "ordinary_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "ordinary_text",
+      "record_id": "97fec8c9a00959dbca7e46ec",
+      "source_row_number": 38231,
+      "template_group": "848b02b8f40725829d3336b8",
+      "value_sha256": "848b02b8f40725829d3336b80969251ae70f2b69f1870d9c48e5ac89adafcac8"
+    },
+    {
+      "group": "ordinary_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "ordinary_text",
+      "record_id": "b3ff9fda7908e6c8ec6fb690",
+      "source_row_number": 20866,
+      "template_group": "86c8f998d1538ee226d7d293",
+      "value_sha256": "fb6161b505efcff6c0786783373cab053eb637dd48126e2b37ed72a17b8b1f47"
+    },
+    {
+      "group": "ordinary_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "ordinary_text",
+      "record_id": "ce77d6f22710ca4caa59a41e",
+      "source_row_number": 20390,
+      "template_group": "12c51b183260e3b885d53c2e",
+      "value_sha256": "493272f222455f3ac86cb62410988eea7fa460fb66636530196b340f91104d02"
+    },
+    {
+      "group": "ordinary_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "ordinary_text",
+      "record_id": "bd4c0c754eb2b14519554d33",
+      "source_row_number": 38577,
+      "template_group": "da51e9bb95847c4f3261faea",
+      "value_sha256": "da51e9bb95847c4f3261faea00b9f61de1d5c63fb0888e743d968e957e4de25a"
+    },
+    {
+      "group": "apostrophe_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "apostrophe_text",
+      "record_id": "689c2140f0fd0407cc2c64bf",
+      "source_row_number": 35330,
+      "template_group": "7ec2aa260db8061a4fb6f0fe",
+      "value_sha256": "2c93952697c6b4dbc85c5fd4a89a5c3d9ccad9c41dd86861d6c1ade4d1de2f73"
+    },
+    {
+      "group": "apostrophe_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "apostrophe_text",
+      "record_id": "4936b24ae1661d9c5bd6eecb",
+      "source_row_number": 34881,
+      "template_group": "9011b3826c2259aec7aaab34",
+      "value_sha256": "dc8c4d2304420cfbc37df65142fb344e4337423bcc2d2c38ef6f2dbb2795b158"
+    },
+    {
+      "group": "apostrophe_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "apostrophe_text",
+      "record_id": "b704e80de397503525f3f0a7",
+      "source_row_number": 21628,
+      "template_group": "1a5086672dd1e064f2c11acb",
+      "value_sha256": "1a5086672dd1e064f2c11acbaf44c45bc6a8bbb337bcc7b9698283f23a540eee"
+    },
+    {
+      "group": "apostrophe_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "apostrophe_text",
+      "record_id": "5c9a3c90707ad8831a902d77",
+      "source_row_number": 37616,
+      "template_group": "813e4cc260ac5d3c3309057d",
+      "value_sha256": "ccb4d84cca1e05b7a43e1e08c38834f393739dd4b9fece40cf8c241b1ab487ea"
+    },
+    {
+      "group": "apostrophe_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "apostrophe_text",
+      "record_id": "e929a2624b29c3a0b9690084",
+      "source_row_number": 35063,
+      "template_group": "2df92592389b8e70d34072c0",
+      "value_sha256": "3734683c5a475c189620eb509c1937127f99cbdb90593a581ceebff6b7c0978c"
+    },
+    {
+      "group": "apostrophe_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "apostrophe_text",
+      "record_id": "ccc73e989fb778d6dc08a663",
+      "source_row_number": 22276,
+      "template_group": "1c20213817f3eca8cb971faf",
+      "value_sha256": "c9eab8ae6368da526bc5322a602f5003d3c369c0986366634d2420a11f1ab9d3"
+    },
+    {
+      "group": "apostrophe_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "apostrophe_text",
+      "record_id": "da132a7e5d1666679ade5d6b",
+      "source_row_number": 38051,
+      "template_group": "d932dd46b489c87c7715a4a2",
+      "value_sha256": "7b43911064a08a2f173ca97c3931a0716a2bcbb78089e3fc9b1a626bd9ad7a5a"
+    },
+    {
+      "group": "apostrophe_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "apostrophe_text",
+      "record_id": "861e5b06d67ec83383eac654",
+      "source_row_number": 34840,
+      "template_group": "71a2e00be664fa82f9486cca",
+      "value_sha256": "71a2e00be664fa82f9486cca4863e9e151a1effc5ea429359dbe6323c767cc4f"
+    },
+    {
+      "group": "apostrophe_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "apostrophe_text",
+      "record_id": "0689145c874b8ed9041b5c28",
+      "source_row_number": 20074,
+      "template_group": "d030442f9bf826f54f7d21e4",
+      "value_sha256": "d030442f9bf826f54f7d21e4e99a12e96f9a013a628935bc20e2018a0743cee8"
+    },
+    {
+      "group": "apostrophe_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "apostrophe_text",
+      "record_id": "ab9371f6ffab5d6f59ebfd45",
+      "source_row_number": 34466,
+      "template_group": "c5cfcbbf588ecdad5694c6de",
+      "value_sha256": "4aa3d38a1ea14ee94a0cca687d448bf92a0ec9da91abb6e9fd047dc69b5702ef"
+    },
+    {
+      "group": "apostrophe_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "apostrophe_text",
+      "record_id": "61884b43a5b31e708a3f5a95",
+      "source_row_number": 34448,
+      "template_group": "37a25520f0c6e0ed18aaffea",
+      "value_sha256": "eb5b57696a2144cbc40e6603b7aec26eb3e453eb270faebf588fbd5aec6237a5"
+    },
+    {
+      "group": "apostrophe_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "apostrophe_text",
+      "record_id": "9ca45ade79663c28a7dfb379",
+      "source_row_number": 34988,
+      "template_group": "bd46e06aeddb775cd3868a4e",
+      "value_sha256": "61ca29d63db7eb0f6275745dd7e9d78d495ded626c59d4be3980566ca1128397"
+    },
+    {
+      "group": "apostrophe_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "apostrophe_text",
+      "record_id": "9604b545c64b7dd1693b0568",
+      "source_row_number": 26410,
+      "template_group": "9db6b367f81428565c709f92",
+      "value_sha256": "df87defbb6d73066fc42ebfb918360d571acdb526b0e82c32f04eb2d1a6d6180"
+    },
+    {
+      "group": "apostrophe_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "apostrophe_text",
+      "record_id": "a12800e98ab56c255c221bdc",
+      "source_row_number": 22983,
+      "template_group": "16157bbeb9755e91fdaae824",
+      "value_sha256": "7c10d764f78fd22ea0c768d7f78f766a411bec9523f0096f27e97bd3e067b1cf"
+    },
+    {
+      "group": "apostrophe_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "apostrophe_text",
+      "record_id": "3f7652879d40e1bed396b3bc",
+      "source_row_number": 21179,
+      "template_group": "4875bd9a978011af4befff7d",
+      "value_sha256": "64d32b75ab220d91568f59540ab89aba914784142e92a0c62e88ea430f4b8862"
+    },
+    {
+      "group": "apostrophe_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "apostrophe_text",
+      "record_id": "6f5c01446c682b85383ce510",
+      "source_row_number": 26449,
+      "template_group": "26fafe82ce8e460073469645",
+      "value_sha256": "9f6fef06ecc71f04b3ab5f5b250ce3026df54f65b5c7cfb10d1abd5475cd8a80"
+    },
+    {
+      "group": "apostrophe_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "apostrophe_text",
+      "record_id": "8511717787ef33a0edd998f8",
+      "source_row_number": 22106,
+      "template_group": "174461c554029c84bc50b78c",
+      "value_sha256": "e1e4ac58053dca9b1439efdc0ea9719fbda4684a452dc243618cac6f29579489"
+    },
+    {
+      "group": "apostrophe_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "apostrophe_text",
+      "record_id": "69feac1e485a325de4294699",
+      "source_row_number": 37007,
+      "template_group": "7b2fb8b597af78eed6c71373",
+      "value_sha256": "933bb80137cff36f0fe2e45690e46782b4297249bed7bd1dc6bf75f21d3af06f"
+    },
+    {
+      "group": "apostrophe_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "apostrophe_text",
+      "record_id": "d9a6f66c56192a0604067429",
+      "source_row_number": 26673,
+      "template_group": "cf68ef5570df8105e20beb4d",
+      "value_sha256": "df54936d137d72513f58d5b54a003f52acdf24c871ccef4fa5fbebbd42ac4364"
+    },
+    {
+      "group": "apostrophe_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "apostrophe_text",
+      "record_id": "33dc14daba563d6e1151d992",
+      "source_row_number": 21615,
+      "template_group": "06f78ca64ee5f9aabbe21355",
+      "value_sha256": "f5cee0c0a3f5cffd45e13e2469c1f407ec505f27f1cd6e4794b7eb7addf581d5"
+    },
+    {
+      "group": "unicode_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "unicode_text",
+      "record_id": "c5216079086cc75de0a570ca",
+      "source_row_number": 20428,
+      "template_group": "eedf1126a1fc11ee224ac903",
+      "value_sha256": "818e7da25298383155e178d3b61bfdac0ea5643d9c573e9e9afd719e5b4a136b"
+    },
+    {
+      "group": "unicode_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "unicode_text",
+      "record_id": "a60099a7460f8b22b62b3c9c",
+      "source_row_number": 36075,
+      "template_group": "15361466dd463bf49d12dbb6",
+      "value_sha256": "bdbd50c417adf826388947a96a78a075b5239f6deb9af5f6046dcb259baef3d0"
+    },
+    {
+      "group": "unicode_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "unicode_text",
+      "record_id": "b98b547d292dd519f5895d93",
+      "source_row_number": 22383,
+      "template_group": "107daa48bdd814ba7fe94956",
+      "value_sha256": "b759b2f5699322af6c624efbbbcbf944f010fb7679b06ba2863418a519040abb"
+    },
+    {
+      "group": "unicode_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "unicode_text",
+      "record_id": "6973755df61fb45adfc92acd",
+      "source_row_number": 38251,
+      "template_group": "8f017a9422bab706d5028ffb",
+      "value_sha256": "9b5ec4525ead642d29731fc1bfe01d9814da6eb11a9bb847b39cdd8e34298f6d"
+    },
+    {
+      "group": "unicode_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "unicode_text",
+      "record_id": "9954116d1158581c1789e959",
+      "source_row_number": 36096,
+      "template_group": "2e188f7c5ffc896bda065d03",
+      "value_sha256": "2e188f7c5ffc896bda065d03f760e6716647e45f77fb668ab24dc8bc848f2699"
+    },
+    {
+      "group": "unicode_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "unicode_text",
+      "record_id": "6c470bfb86b413cc32690a15",
+      "source_row_number": 34131,
+      "template_group": "e25f37fde5dfcc4b7e675387",
+      "value_sha256": "4d5894607795425cda4ab3b711385fd9b0e2e53d895cbddc34e2ea627f7ec0f3"
+    },
+    {
+      "group": "unicode_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "unicode_text",
+      "record_id": "3e72cbfe90088cc34377060c",
+      "source_row_number": 22610,
+      "template_group": "a96e8aead57fd14260e6b2e2",
+      "value_sha256": "5a4f92e87cddf84c7eb7172fcbfa345088bb497f74ef4c322389b3426ca761c3"
+    },
+    {
+      "group": "unicode_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "unicode_text",
+      "record_id": "c99bd14de3fc7b55d4fcde13",
+      "source_row_number": 23164,
+      "template_group": "bd32f165b7112dadb872a312",
+      "value_sha256": "a116a8015bd0e43be4c77b06c5d1fbef86031ce5cd6e63208ef77cfdf6ea10f6"
+    },
+    {
+      "group": "unicode_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "unicode_text",
+      "record_id": "c4af50eda390a0813d7c4aee",
+      "source_row_number": 21118,
+      "template_group": "8056262df046eee35977b138",
+      "value_sha256": "7e551502c134077bd5e4d7c6e0873595f7063a96aaa518bec692af0e139f01cc"
+    },
+    {
+      "group": "unicode_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "unicode_text",
+      "record_id": "33fc96f5a61a37b50a459a70",
+      "source_row_number": 37205,
+      "template_group": "29e13159397f50b49cea21ac",
+      "value_sha256": "f99b7ed67ad0f560db03fceb41c83df790808401b0cccf88f7bb82908e1d35bb"
+    },
+    {
+      "group": "unicode_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "unicode_text",
+      "record_id": "f9c7467ffb7938332da5ec80",
+      "source_row_number": 35371,
+      "template_group": "4952bf5fc77f10d53b2db762",
+      "value_sha256": "afe191af02651d90a4d9502d01e06d0889470429d60b0885e1e738305e2aa46f"
+    },
+    {
+      "group": "unicode_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "unicode_text",
+      "record_id": "5895937844d9de1f8be56c13",
+      "source_row_number": 20897,
+      "template_group": "d987f796c26bb958581591ae",
+      "value_sha256": "9e8dbf1173172eff83fb9d4e56eedad5d851e849674368d8972921e78d08a423"
+    },
+    {
+      "group": "unicode_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "unicode_text",
+      "record_id": "d5634e41cf853836db4bdc3d",
+      "source_row_number": 34637,
+      "template_group": "43d3fa419631e1e6de66f99f",
+      "value_sha256": "8b885bff1818c60d7ea26f54fa45de2d32af416779793c396a0077946eb98028"
+    },
+    {
+      "group": "unicode_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "unicode_text",
+      "record_id": "66e32f75b55cd00c7c56dbf7",
+      "source_row_number": 36887,
+      "template_group": "9ae1305d0209a74aaa78730b",
+      "value_sha256": "9ae1305d0209a74aaa78730b43bd1bcb871fe2acc3c6fba5bf5727bc4dbef3d5"
+    },
+    {
+      "group": "unicode_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "unicode_text",
+      "record_id": "8ed152cb495b6de4baf6301c",
+      "source_row_number": 26570,
+      "template_group": "b3e1c629e90f60f881ca4130",
+      "value_sha256": "bdb1c1b3d1f8c6e20d80085a52ab295f55201cde0098bcad9a1e1c9fb498d46a"
+    },
+    {
+      "group": "unicode_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "unicode_text",
+      "record_id": "e72898635e9e72581a30bf9e",
+      "source_row_number": 38297,
+      "template_group": "f884d67205aca19578ee139a",
+      "value_sha256": "dbef22426a929fa2a1724c62329bc041b30184c0adf5cf31e3af3831fdb2d869"
+    },
+    {
+      "group": "unicode_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "unicode_text",
+      "record_id": "79e94b61621eead77e96560a",
+      "source_row_number": 20968,
+      "template_group": "cfb4a3b6f4f3514a0c2b7c4b",
+      "value_sha256": "1431645aeb200569dd516e1b8d97a3fa801020e3943286406c51878772567d6d"
+    },
+    {
+      "group": "unicode_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "unicode_text",
+      "record_id": "c14981d71688666d9247b10a",
+      "source_row_number": 20088,
+      "template_group": "5671a6439c8e7b61581c4928",
+      "value_sha256": "5671a6439c8e7b61581c49280da3d752dd0d5361e1cd2dab1a02e60fa7ace850"
+    },
+    {
+      "group": "unicode_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "unicode_text",
+      "record_id": "9e37f266ee498ee79af547af",
+      "source_row_number": 38028,
+      "template_group": "6fe65b5c222a88998759852e",
+      "value_sha256": "6fe65b5c222a88998759852ef2f6987b9f9a86ce8a38db38e9bf0170f48ac2ae"
+    },
+    {
+      "group": "unicode_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "unicode_text",
+      "record_id": "2617dca11ab55ec4af1cfb5a",
+      "source_row_number": 36031,
+      "template_group": "0655bcc433058537a93d797c",
+      "value_sha256": "48df4df9251ea9c3721fa1f15a9c59cf001e4a22db69cec0ed417bbbb599acd7"
+    },
+    {
+      "group": "technical_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "technical_text",
+      "record_id": "d1ece19f1120dfe665e78f9e",
+      "source_row_number": 33956,
+      "template_group": "c6617c607a42328d7f75a85b",
+      "value_sha256": "954783407faba41e47b219bb542fb451baa6561d7c8a1027169cd952fe4bdd94"
+    },
+    {
+      "group": "technical_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "technical_text",
+      "record_id": "0436ff0de77b608cdaec0268",
+      "source_row_number": 19812,
+      "template_group": "da7ca73ff638502e270e8157",
+      "value_sha256": "c5f42f318aeb851ba513c20d9f02bf6859706f9495a6bc69aec897fce2410a51"
+    },
+    {
+      "group": "technical_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "technical_text",
+      "record_id": "fb1061126f410a92c84b0ed7",
+      "source_row_number": 31758,
+      "template_group": "19bf68b2f3a574ab7544d21c",
+      "value_sha256": "6a844ce87b5a7ece0beaa584a31c71c18cf544aaa887746b7c1d9837467a760a"
+    },
+    {
+      "group": "technical_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "technical_text",
+      "record_id": "41800f6ed71ade86074477f3",
+      "source_row_number": 16533,
+      "template_group": "d988f5aebf80b5ab754d4955",
+      "value_sha256": "898907be62284fe3b6ab0fb310e15851912dce19c11546e7fb008f742d41ece8"
+    },
+    {
+      "group": "technical_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "technical_text",
+      "record_id": "8beebc4fb7ea710dd8067a36",
+      "source_row_number": 17884,
+      "template_group": "2dfe190e3e002f2ba07d6b82",
+      "value_sha256": "1aa4c5a5b66d14a99665ee1400bb842133e13b379d360c327ae58c0c402a65ef"
+    },
+    {
+      "group": "technical_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "technical_text",
+      "record_id": "3e13573e3536109f9a6609dc",
+      "source_row_number": 19478,
+      "template_group": "b9ae0397f3c3ebc0d37199a5",
+      "value_sha256": "7ce65a6d6a6e3d194f668f020eeccad58d4fbcef0b7e97e04e44673820e6642f"
+    },
+    {
+      "group": "technical_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "technical_text",
+      "record_id": "3c74e2d6169a81e386849780",
+      "source_row_number": 16494,
+      "template_group": "4ab516752baccd55c6d92506",
+      "value_sha256": "8abf7caf5966872859184ad0d429d0dfd79e68cba812496be6c58b9d1186a98f"
+    },
+    {
+      "group": "technical_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "technical_text",
+      "record_id": "efb74cc30ff28bbf0e6904b9",
+      "source_row_number": 12110,
+      "template_group": "c0f54ff930da50dfc0689e8a",
+      "value_sha256": "dedfa4361de5f3d7eb4a03c3983bdfdfe0d0df5ac16828c9a63cfe8cf7a9b635"
+    },
+    {
+      "group": "technical_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "technical_text",
+      "record_id": "bb5c0e5072b82444bf79b247",
+      "source_row_number": 32204,
+      "template_group": "002e9234f7ab86128c009e7a",
+      "value_sha256": "1c9fb580b0e3f896267da26c50c3ce4f1a73c30857ef59402bf51539a868662c"
+    },
+    {
+      "group": "technical_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "technical_text",
+      "record_id": "25af2006d369161945d6e609",
+      "source_row_number": 31362,
+      "template_group": "58c53dbb71818ef4790eeebe",
+      "value_sha256": "29af542bfb374b9437079fe7de47b282bbb0ef5c740a0e3c7213bac7570b1bc6"
+    },
+    {
+      "group": "technical_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "technical_text",
+      "record_id": "03ccc22943105efd941d8b86",
+      "source_row_number": 17793,
+      "template_group": "99a60ee4a397a6792779635d",
+      "value_sha256": "6f45dd18b2d1f7a8a8f4070d2e1039ffc0c0dfe0edc1da5159ce553fb732f9a7"
+    },
+    {
+      "group": "technical_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "technical_text",
+      "record_id": "ecf4bb4b3cb27996b72ce252",
+      "source_row_number": 17620,
+      "template_group": "d0965f98335135e3900954fc",
+      "value_sha256": "9e100a8d8026829ae54c1ed80fe911f7b5395877a0aa804d5d31a2ce35726449"
+    },
+    {
+      "group": "technical_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "technical_text",
+      "record_id": "993f037d6ddd73942c8855d4",
+      "source_row_number": 18216,
+      "template_group": "9507370e1358018db7943edc",
+      "value_sha256": "3abd18f32d979f529a77dad7c6bdd09bfd09397f6f0f1a52c9beaa91e75ed719"
+    },
+    {
+      "group": "technical_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "technical_text",
+      "record_id": "f73f9678618762ad00167456",
+      "source_row_number": 19196,
+      "template_group": "a0274f2d4b8c7fbba411120a",
+      "value_sha256": "8aa6d15789f4400980308e9853ac6de7ae9e6689b171d3a968e2b3126eacae5b"
+    },
+    {
+      "group": "technical_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "technical_text",
+      "record_id": "0d689d0d3f601121b4157f15",
+      "source_row_number": 19372,
+      "template_group": "c6a8d1363a834b9ebf3bd03e",
+      "value_sha256": "1a0ae35d0d6f3fd1d09c316223c15cb7a66f5043dd7a328581c0f3f0abf1dba3"
+    },
+    {
+      "group": "technical_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "technical_text",
+      "record_id": "7d6c5cb41184b3afe8af306a",
+      "source_row_number": 15379,
+      "template_group": "334d0ed00938d14676cb5200",
+      "value_sha256": "864d42192c764e6c00904642ac8e721568307299a2912016b7eea8903a65335f"
+    },
+    {
+      "group": "technical_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "technical_text",
+      "record_id": "7537a0272e63b186aa2d575f",
+      "source_row_number": 15735,
+      "template_group": "4b39b1b02af2d99c0fb643d5",
+      "value_sha256": "7f02732bc9915ffbd60e693d69ec30eb69dffbcac907aed4669da99caef250bb"
+    },
+    {
+      "group": "technical_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "technical_text",
+      "record_id": "e78cc0c69479533467b9c075",
+      "source_row_number": 33187,
+      "template_group": "3b2f06f4b8318e5d84e03d0a",
+      "value_sha256": "87af24766d3f3250cd39bab3bda4acae41a6ff4fa1a4b2c6ff356ce8d4457edc"
+    },
+    {
+      "group": "technical_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "technical_text",
+      "record_id": "902d6b888d6eb638531cbd2e",
+      "source_row_number": 32473,
+      "template_group": "d9de9d0e3b42d03a2294c607",
+      "value_sha256": "cc5190373cb2c08ca75f498393decbf575c81781b888869fc30894898dd661f5"
+    },
+    {
+      "group": "technical_text",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "technical_text",
+      "record_id": "bbdbe636d5f50e13fc8fb160",
+      "source_row_number": 15780,
+      "template_group": "5ac85430946627c16587b798",
+      "value_sha256": "546e48aab7aedef0eb3ceabc8c8f2427d9e4ecdffd6b931ab22b1857a23c9732"
+    },
+    {
+      "group": "near_limit_prose",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "near_limit_prose",
+      "record_id": "01fa67efece97816a1f5f78f",
+      "source_row_number": 36464,
+      "template_group": "85056d161056eb588cc2fc6b",
+      "value_sha256": "65b49a7c25a48f2e950f38bde3eb8e572a229291ede532f6c3103f81d4046364"
+    },
+    {
+      "group": "near_limit_prose",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "near_limit_prose",
+      "record_id": "6025d3425d9ff20359492bea",
+      "source_row_number": 36722,
+      "template_group": "57bd34e4b3badd38c3af06f3",
+      "value_sha256": "d5366bd46179a33bfb48f8be02b66124080f222bb1b18873ac150b9fc45f296f"
+    },
+    {
+      "group": "near_limit_prose",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "near_limit_prose",
+      "record_id": "2631b18bf489126cdd61337e",
+      "source_row_number": 35709,
+      "template_group": "68b4f15b1a72373e38a708c0",
+      "value_sha256": "48900a99bd68bdaef392654a570e89c652bf144e1456b6034b47804343f230f8"
+    },
+    {
+      "group": "near_limit_prose",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "near_limit_prose",
+      "record_id": "5605519a4334686086ae44cc",
+      "source_row_number": 22508,
+      "template_group": "06e6d52daeeba9160f016964",
+      "value_sha256": "4a1eaad0426fc60922213661b8b90a121124675314daf3e4859767c64edb8c24"
+    },
+    {
+      "group": "near_limit_prose",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "near_limit_prose",
+      "record_id": "eaa5cf60dda66d30adc37e96",
+      "source_row_number": 26259,
+      "template_group": "847bb6f8b9a4f8f3e4585522",
+      "value_sha256": "4379937ffac216ebbd88c7f60f4afa94105c42af880b2369e51c7dcf92778e43"
+    },
+    {
+      "group": "near_limit_prose",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "near_limit_prose",
+      "record_id": "4c426d6a22c6b150a24c6752",
+      "source_row_number": 37267,
+      "template_group": "179fa5540ad6f724c48b45d5",
+      "value_sha256": "87eb43058fa5a0168f965ced4cae8b9514724b5f78178e4368a9f3c60992f73c"
+    },
+    {
+      "group": "near_limit_prose",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "near_limit_prose",
+      "record_id": "831400d984de1d240c107540",
+      "source_row_number": 35442,
+      "template_group": "bc1810da5101c033711194d5",
+      "value_sha256": "69cb997a3800083bcbef6dda9f4aa23a8b36e146d56222a8c7ce7d65ede69d84"
+    },
+    {
+      "group": "near_limit_prose",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "near_limit_prose",
+      "record_id": "4ed675b9dfde35d277954b11",
+      "source_row_number": 22099,
+      "template_group": "6ece9bc5cba89e8198191141",
+      "value_sha256": "19b5693e456bf32e294325660c5481fd4575da7ebb455e8c9f5981a9232bd584"
+    },
+    {
+      "group": "near_limit_prose",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "near_limit_prose",
+      "record_id": "a29ca45aea037d4e7821c397",
+      "source_row_number": 21569,
+      "template_group": "1e4b4049dba5aca87078099e",
+      "value_sha256": "803e62032ab78ea4db122c789b473934570a52ada1745ff57d2671e27be76639"
+    },
+    {
+      "group": "near_limit_prose",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "near_limit_prose",
+      "record_id": "9ceeb579984a5da58d9b423b",
+      "source_row_number": 36635,
+      "template_group": "9fac895a9fcfdc50bac1e779",
+      "value_sha256": "4c6a0f0264f1d9e89850178dce3cb2f39e788f5c04e1e0c8892458578303a14e"
+    },
+    {
+      "group": "near_limit_prose",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "near_limit_prose",
+      "record_id": "c7b235cf69837b6f2fb65c85",
+      "source_row_number": 23143,
+      "template_group": "d22d5c0a2d51fc17d0629417",
+      "value_sha256": "d22d5c0a2d51fc17d06294179abecdf4109420ca8090f391a8028e694632ae34"
+    },
+    {
+      "group": "near_limit_prose",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "near_limit_prose",
+      "record_id": "142e4b2c67bc7c2dea890849",
+      "source_row_number": 24029,
+      "template_group": "cd54d71b5417ec40ed8784c4",
+      "value_sha256": "685633df586286ab9f0c9364474463b823f49a5e011d9e3748788f7f47dfaed1"
+    },
+    {
+      "group": "near_limit_prose",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "near_limit_prose",
+      "record_id": "d1b6e222604148a7771e76d1",
+      "source_row_number": 20138,
+      "template_group": "4873ae137456779558900a38",
+      "value_sha256": "ac2b7d8df30934be17182a26729594c99f557400741bf40ebca836e0768b285f"
+    },
+    {
+      "group": "near_limit_prose",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "near_limit_prose",
+      "record_id": "d3bcecdc84a8c12546e0e4fe",
+      "source_row_number": 34255,
+      "template_group": "80d954e4aa5fd7db0e0a3442",
+      "value_sha256": "d5523a8ec71c8b3a8ae1dd576ee9f4798e99c3f54c704127ba378458406e8a08"
+    },
+    {
+      "group": "near_limit_prose",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "near_limit_prose",
+      "record_id": "6a8ec8b299072c22d5a2deb9",
+      "source_row_number": 26906,
+      "template_group": "6810a07595ab62015ada7d8e",
+      "value_sha256": "4e01909d22800fe765a0b2097ca17a07b7d78218ee848e7c5b24a3d40b52a96f"
+    },
+    {
+      "group": "near_limit_prose",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "near_limit_prose",
+      "record_id": "3150d8d36f4d1dc8efb0af59",
+      "source_row_number": 27104,
+      "template_group": "1eef29420e8836306855a6e1",
+      "value_sha256": "2e353544d49eaaff8ad3e2cdb3e27e95411f284aee05dc4767251f9a0ed3d6c8"
+    },
+    {
+      "group": "near_limit_prose",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "near_limit_prose",
+      "record_id": "ed407f7d934a0c3c413daef7",
+      "source_row_number": 37453,
+      "template_group": "303a50de5f7edaab67c29942",
+      "value_sha256": "bca57ad420d506f8b9beacbbe361e484d67d04024b6033464e14595af1644807"
+    },
+    {
+      "group": "near_limit_prose",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "near_limit_prose",
+      "record_id": "1e6e1759c849b8ff0aa71934",
+      "source_row_number": 38930,
+      "template_group": "5770e7559fa27608463d63fb",
+      "value_sha256": "cf04ad7774d6b13c354c483503e410abe7d4105aa60ea75627c016675e424a84"
+    },
+    {
+      "group": "near_limit_prose",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "near_limit_prose",
+      "record_id": "5b5abd75df67fdac0c2725fc",
+      "source_row_number": 21207,
+      "template_group": "8ca5b5307e8fb82b94479a67",
+      "value_sha256": "02eefbeb3d78ec6e4518abd245a3edd6e6be4c8e204ff71a7ad38f9ad660dd55"
+    },
+    {
+      "group": "near_limit_prose",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "near_limit_prose",
+      "record_id": "c17ea53553d60565c7f586a2",
+      "source_row_number": 38733,
+      "template_group": "03319fda5aa223662ae7c227",
+      "value_sha256": "0e14e68ec1fac26f580a0a8bf382a6269b663bdbf7d53deff06533f9538d0aab"
+    }
+  ],
+  "curation_script_sha256": "70f3c02931b89d05f799d3e8427c75c3ef3ee6d7842fe372c61f4bf66bb6ec16",
+  "final_scoring_performed": false,
+  "grouping": "Each positive group is a 24-row regex-derived structural family; each benign group is a 20-row ordinary-input family. Values within a source/template group are kept together.",
+  "input_profile": {
+    "app_attribution": false,
+    "body": "empty",
+    "encoding": "encodeURIComponent-compatible UTF-8 percent encoding",
+    "method": "GET",
+    "model_features": [
+      "method",
+      "encoded target",
+      "body"
+    ],
+    "name": "xss_search",
+    "parameter": "q",
+    "projected_inputs": true,
+    "route": "/search",
+    "target_utf8_cap": 2048
+  },
+  "labels": {
+    "benign": 100,
+    "xss": 120
+  },
+  "original_capstone_holdouts_opened": false,
+  "overlap_checks": {
+    "cross_label_exact_conflicts_excluded": 0,
+    "development_exact_values": 0,
+    "development_template_groups": 0,
+    "duplicates_removed_by_exact_and_template_hash": true,
+    "previous_failed_final_exact_values": 0,
+    "previous_failed_final_template_groups": 0
+  },
+  "positive_rows": [
+    {
+      "group": "encoded_or_obfuscated",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "4a1c3137dfd90abb5ef4825b",
+      "source_row_number": 29852,
+      "template_group": "1b5b88e0847b8ec5781f65c9",
+      "value_sha256": "93be9fc6b70beb16f06fe99f4b3ebd73aaa831c61eaf3c219fa869fe7bf10253"
+    },
+    {
+      "group": "encoded_or_obfuscated",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "3859eb1f548e4312789be0c6",
+      "source_row_number": 30413,
+      "template_group": "dd1328eb7ca0e3af588d86da",
+      "value_sha256": "193f71190b70a37cea84f012c1e2562bc747868712f0449e4c7e0cf004380dfc"
+    },
+    {
+      "group": "encoded_or_obfuscated",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "572fde62d1317cc28f6c7e0a",
+      "source_row_number": 8748,
+      "template_group": "ac6446d30ff9713307e2c2b5",
+      "value_sha256": "ebd9b73ba80016485a05a78028f9ce1516cab420aefdeea29b3bbafab81634c3"
+    },
+    {
+      "group": "encoded_or_obfuscated",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "e49288facecec2dcbd817ab3",
+      "source_row_number": 1287,
+      "template_group": "37ee941f5be10e6e84366ef2",
+      "value_sha256": "f502a5c6a0c53a055431ea0630015f73335a8d5666e98763bd44177113508cca"
+    },
+    {
+      "group": "encoded_or_obfuscated",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "af6da0e25bd5fe510afd71a3",
+      "source_row_number": 1533,
+      "template_group": "c9dc059759ec68458bf12c12",
+      "value_sha256": "c95357d2c903149075922fc58a6941b79ff059c8e1c6b9a7c85a34ee4f245410"
+    },
+    {
+      "group": "encoded_or_obfuscated",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "caa08d4c7aafa8df2b77233e",
+      "source_row_number": 1787,
+      "template_group": "a1cfa45bd2345381679dad7d",
+      "value_sha256": "7c56d83b5b333fb602254605d1898f5f4a7537bc21009d44c2966d86f8f81ed0"
+    },
+    {
+      "group": "encoded_or_obfuscated",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "0230228eef8f34ddccff2944",
+      "source_row_number": 7938,
+      "template_group": "8cc4dc634f3211fa2ebe29c3",
+      "value_sha256": "0ab8b7c44b7801a80cc5e0ac63af371dbc79ec509e4d31ae1aebfff1765b8633"
+    },
+    {
+      "group": "encoded_or_obfuscated",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "4e42c02803fac8ec972295cd",
+      "source_row_number": 8742,
+      "template_group": "c6eec802eb2fdc6d3c818172",
+      "value_sha256": "bfc5cfaa08b4326caf1b384104fe3df8753c09786062499a41cd0ccd78ad23de"
+    },
+    {
+      "group": "encoded_or_obfuscated",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "80347264b3b5fd8703496bde",
+      "source_row_number": 6737,
+      "template_group": "523e63540037e5b5ccdf44a4",
+      "value_sha256": "39c5a331c0a6440e1bfda85416db6413eca15eeb75bb99261422f6dade1ec22f"
+    },
+    {
+      "group": "encoded_or_obfuscated",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "15383f8ea68ffecb037ee1e2",
+      "source_row_number": 9400,
+      "template_group": "7ba833fa8207dfad278deb2a",
+      "value_sha256": "7ba833fa8207dfad278deb2a2d59b2dc218134c6f395a0dc2d5dd6446be120af"
+    },
+    {
+      "group": "encoded_or_obfuscated",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "04a4cfc3d41d6e17bbaf7de0",
+      "source_row_number": 6988,
+      "template_group": "9b985f946ceb8e552cd22bc3",
+      "value_sha256": "f98465595ceaaa790b8d1dc15625b233a7b689394c3b37d4c1c9a2490c2750bf"
+    },
+    {
+      "group": "encoded_or_obfuscated",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "c15b1c6143baf84e08ac3897",
+      "source_row_number": 1012,
+      "template_group": "45a4521abc6afbd1aeac5d1d",
+      "value_sha256": "604668d6c7a1c033b41a601d4dae13e12a34236524fe16256c4d4e5d3b2f1ccc"
+    },
+    {
+      "group": "encoded_or_obfuscated",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "d066a32468655a4713dcee64",
+      "source_row_number": 6085,
+      "template_group": "5cce037c8aef41b3ab625362",
+      "value_sha256": "5cce037c8aef41b3ab625362fc86f454ff3ff3c1af13184adfbae5dde393b24b"
+    },
+    {
+      "group": "encoded_or_obfuscated",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "a7092e190346b52d1d7d659e",
+      "source_row_number": 7425,
+      "template_group": "f918674c65cb3354fcc0931b",
+      "value_sha256": "8a46b22f25f791f4ed29924f57da2547f8e3c49e08f0f9e8989f732fcfe66696"
+    },
+    {
+      "group": "encoded_or_obfuscated",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "665d894ae9c7424d2c3c3777",
+      "source_row_number": 977,
+      "template_group": "e85f5ff41b5b9ceefc7ff799",
+      "value_sha256": "236eae8594e70d057dfa426240b5c086f85519532bdb816c8213de3f56282995"
+    },
+    {
+      "group": "encoded_or_obfuscated",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "61b613b415f4688b32d71d45",
+      "source_row_number": 9629,
+      "template_group": "89eeb0a2431194d3c280978a",
+      "value_sha256": "89eeb0a2431194d3c280978aee687a38c99c65976b0b21cd068e63bfa864b3c1"
+    },
+    {
+      "group": "encoded_or_obfuscated",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "1f18baa17bb5789f5439a34f",
+      "source_row_number": 6041,
+      "template_group": "ffc56d5914cb5a99649c969f",
+      "value_sha256": "8c49000bce7bc39444961f66d1e27a90438281d5ad50ce165d20cab5f45737f7"
+    },
+    {
+      "group": "encoded_or_obfuscated",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "0ea2d25e082cbf7712b8077c",
+      "source_row_number": 2122,
+      "template_group": "02890d4a56bb9d68b9dcf584",
+      "value_sha256": "c513dc5a7a1ed9b4260beec09d3c47497d67a145a79fe00bbe57cdc77af428ea"
+    },
+    {
+      "group": "encoded_or_obfuscated",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "ec03fa2deb6cff3ee95ac860",
+      "source_row_number": 28135,
+      "template_group": "d8dfd0ed62b7aa7cd87a6be9",
+      "value_sha256": "919ae4452da50ca9b0197f659d144681b3fb808aebfd4251c95c94ff012831af"
+    },
+    {
+      "group": "encoded_or_obfuscated",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "537b27e369aa790f8b5d66dd",
+      "source_row_number": 5479,
+      "template_group": "1d0c02f5b595d9e8f74dac1b",
+      "value_sha256": "a33053392a004600bca0f225e2e8ce1c7e28b8ace2274f45b66c8a75acc28f14"
+    },
+    {
+      "group": "encoded_or_obfuscated",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "fc1f96272753dec4d8a17780",
+      "source_row_number": 2277,
+      "template_group": "7a74c3c24695c982a0a9d199",
+      "value_sha256": "38567bf5d9e2a67ee73b445bab7310b66e5612793ce2a6f44c946418f037826b"
+    },
+    {
+      "group": "encoded_or_obfuscated",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "59f78db0e7b825324469c17d",
+      "source_row_number": 8717,
+      "template_group": "3d6d39f2464524cf2c96a836",
+      "value_sha256": "f8fd6b7182ad1a9d49d261f152fbae77e061d3956dfab017ffbd9226a03020e4"
+    },
+    {
+      "group": "encoded_or_obfuscated",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "a4b90e6ad38979faa0f53635",
+      "source_row_number": 2297,
+      "template_group": "a29c28fe166d913f9f234567",
+      "value_sha256": "41d6f00869095131c4830dfafad5ad888781330e6a170be9bf6d6beaf455be77"
+    },
+    {
+      "group": "encoded_or_obfuscated",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "encoded_or_obfuscated",
+      "record_id": "1c29d133c7c3d4d28e60591d",
+      "source_row_number": 7206,
+      "template_group": "8a76fb00151981d84eb23a48",
+      "value_sha256": "812398fc407f2797a8b7ed499fc9eb37f30e424f3c1945fb16fd86de150d4c8c"
+    },
+    {
+      "group": "event_handler",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "event_handler",
+      "record_id": "0e4a9de953ad12ce153c359f",
+      "source_row_number": 2490,
+      "template_group": "583b56b133ee55881578c08c",
+      "value_sha256": "f1e4e6f4995b36bf5757c1fbbf9c2878477df35b3a6e2fe3a0a8217fa967617d"
+    },
+    {
+      "group": "event_handler",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "event_handler",
+      "record_id": "3307830ac73e8443d7f1a4aa",
+      "source_row_number": 8709,
+      "template_group": "b3636b7bedd96d7cc2a0efac",
+      "value_sha256": "70d3c570584e3cdc03d3a4a04d8987a6baa310cdb32fc8c15b6f1e89bb7d33c0"
+    },
+    {
+      "group": "event_handler",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "event_handler",
+      "record_id": "de705e14e53c107853c9939c",
+      "source_row_number": 24985,
+      "template_group": "7acbabbbb9faf6fc86d6ca33",
+      "value_sha256": "9ad2f5f9e870ff37324d5797d1291f8e4e65688e65b656ce6c035f3ef586f6ea"
+    },
+    {
+      "group": "event_handler",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "event_handler",
+      "record_id": "f5875ae6f3903d67508df4f8",
+      "source_row_number": 24757,
+      "template_group": "632c663e92cb67d02942fbc8",
+      "value_sha256": "c32ac0d5b6baae389753c915abee5c53fadf1c34b0c24bcb1e0ac82596970b3f"
+    },
+    {
+      "group": "event_handler",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "event_handler",
+      "record_id": "6a18210eb76486ba2b5174c8",
+      "source_row_number": 25130,
+      "template_group": "ad39de05c36372b9b19025a8",
+      "value_sha256": "dd8d0cbbc3e30493904b371aff803084f7f0a45980ba96006f9512b1e29c354d"
+    },
+    {
+      "group": "event_handler",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "event_handler",
+      "record_id": "0c3e5884c88a9cc9ce8a9fab",
+      "source_row_number": 30296,
+      "template_group": "1793a4062262399030879279",
+      "value_sha256": "a2b2effb920e5ad41773224c0234ccfce003bd780496a3541dcfa6e256f8bddb"
+    },
+    {
+      "group": "event_handler",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "event_handler",
+      "record_id": "8bf4078121c13ae25c9133c6",
+      "source_row_number": 393,
+      "template_group": "ea3f3809c34f081aa0ebf131",
+      "value_sha256": "40b24ce75239fd1dc18f356435917c6c3f745c76b64755a185fcaf3c31197909"
+    },
+    {
+      "group": "event_handler",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "event_handler",
+      "record_id": "cb6a98215352a7c7cc521d31",
+      "source_row_number": 24922,
+      "template_group": "dd2c7923322953a85308c8b5",
+      "value_sha256": "d80b8cd75ce025f63d9e5e4e4c319e2c4cec465e46db74147ccc2fbd18722754"
+    },
+    {
+      "group": "event_handler",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "event_handler",
+      "record_id": "b0dd3bb8136145d7f34f0c7a",
+      "source_row_number": 28430,
+      "template_group": "89a28597abc6b8db4d4384ce",
+      "value_sha256": "f28a8388c78b177ae80d283fb9c20ebe7634f5941435c5f9e7cd1a3205158098"
+    },
+    {
+      "group": "event_handler",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "event_handler",
+      "record_id": "bd0e9b4382b91ebfa081ea2f",
+      "source_row_number": 3158,
+      "template_group": "f49f446c7a8532478d9423b1",
+      "value_sha256": "250245083c27b57ac17a7e1c8b9776dabffa9ec9d141910b42d6151a82b2adaf"
+    },
+    {
+      "group": "event_handler",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "event_handler",
+      "record_id": "5e2ce4ae1c55e95d89b887eb",
+      "source_row_number": 43072,
+      "template_group": "ff83fd8fd5c2229bc658745e",
+      "value_sha256": "6feb6a4e6bd6235611e07036ce4ed307baa22b787b537b751ebd0b283ad73826"
+    },
+    {
+      "group": "event_handler",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "event_handler",
+      "record_id": "f9682deabb70d3609e708937",
+      "source_row_number": 30291,
+      "template_group": "d622e46b45b88092a1d7a723",
+      "value_sha256": "fe61d70a4711187e1531301e8d25511befac62ded18d76c233ba8856ad7434f4"
+    },
+    {
+      "group": "event_handler",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "event_handler",
+      "record_id": "648c27acff0c4cd92bafcb9c",
+      "source_row_number": 8558,
+      "template_group": "11a3d4ddbdd2243b0b7f9277",
+      "value_sha256": "5500d774cd668cc90d740d281726553213b6dfcf149df5f1635a0da6dfd7e997"
+    },
+    {
+      "group": "event_handler",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "event_handler",
+      "record_id": "9f128d9e44a46760bb900120",
+      "source_row_number": 43121,
+      "template_group": "737d35c8bc3b176922f71a0a",
+      "value_sha256": "3dff379035b728378416c893e5b72206e7fd8a8c98843726b57418149218b4dc"
+    },
+    {
+      "group": "event_handler",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "event_handler",
+      "record_id": "0c689b5366b76d7f91d4e313",
+      "source_row_number": 9683,
+      "template_group": "e385f4dbe5ab3912c903fde5",
+      "value_sha256": "5cfb76fc6c3dd07793ef8bc1b62e157b3b385e1efb8e3d1a1bffb7b563afcb7f"
+    },
+    {
+      "group": "event_handler",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "event_handler",
+      "record_id": "f3ec0a5184dcead65fdde0d8",
+      "source_row_number": 43145,
+      "template_group": "5f07d662850eefcb81dbd89e",
+      "value_sha256": "ee5d28dae36f03307e383c8531bf28cb5ffee90cffd3cd2b1db1d4d427e136a3"
+    },
+    {
+      "group": "event_handler",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "event_handler",
+      "record_id": "74bf990c9e4c9650e9e9cdd2",
+      "source_row_number": 24742,
+      "template_group": "51d4fe8ceebb66f63ff6f5d1",
+      "value_sha256": "448aa18bfa6aa04e395f5f04745507d9d9a9847ba80fcf080cab75dc53c1024e"
+    },
+    {
+      "group": "event_handler",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "event_handler",
+      "record_id": "c264fe8b8f181731ab8b3d85",
+      "source_row_number": 43135,
+      "template_group": "c062667fca976b78d601697f",
+      "value_sha256": "123fa07b977c00d2ae08ec0622a69c853d3e949292045a74cf3a7712e3c6560e"
+    },
+    {
+      "group": "event_handler",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "event_handler",
+      "record_id": "7e38f9ff9f7e529db0d07e18",
+      "source_row_number": 25115,
+      "template_group": "425ff4601447a0ae18dee3c2",
+      "value_sha256": "4314a32ff9f7c8e539b364e2bb9483718d3dceb86d0508aee27f0de8c3c2c5d3"
+    },
+    {
+      "group": "event_handler",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "event_handler",
+      "record_id": "2887e3c29d71ee28dd1de8eb",
+      "source_row_number": 43144,
+      "template_group": "e48e5cd6559421e5e8cd933b",
+      "value_sha256": "fc3cba53019cb61f116bdd7dee38a0157102a7f349bf69719b88d61a09edeb94"
+    },
+    {
+      "group": "event_handler",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "event_handler",
+      "record_id": "6161dc39c2bcf138f3864c01",
+      "source_row_number": 43083,
+      "template_group": "c08604184f06ead9682cfe65",
+      "value_sha256": "643a23c4ba0e7274b07162f8f77665213b042da4cd34d5dc51a488f6d87a51ff"
+    },
+    {
+      "group": "event_handler",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "event_handler",
+      "record_id": "6da796d992eeb4fc413a33bd",
+      "source_row_number": 25231,
+      "template_group": "9bb19317be1d85d58b289b18",
+      "value_sha256": "facd35b17c530902a4bd828952b643e207d4da2ebb520e01bc835263a5e0ce86"
+    },
+    {
+      "group": "event_handler",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "event_handler",
+      "record_id": "982c49e849daed8abd1ca132",
+      "source_row_number": 9927,
+      "template_group": "65c697922f5a715654457879",
+      "value_sha256": "42b09ac5b04b85e94b1f552f4aba6939ab6006e6e83f9b7e268924071552d611"
+    },
+    {
+      "group": "event_handler",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "event_handler",
+      "record_id": "6a31ad78fed08e484e9cb160",
+      "source_row_number": 43122,
+      "template_group": "935947bc203585f3f75f457c",
+      "value_sha256": "b2bb6064517fd54b11208333f993b183547993a6d55f37d36ffc8e09e6d39dd9"
+    },
+    {
+      "group": "javascript_uri",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "javascript_uri",
+      "record_id": "253602cd38bc552753879681",
+      "source_row_number": 24882,
+      "template_group": "eb20740199c7efa7ff08fbbc",
+      "value_sha256": "bb6c8d94eaff07f6623e4c1255bc8d7ca709cce0a222e0f08a64d9ea096dd9ad"
+    },
+    {
+      "group": "javascript_uri",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "javascript_uri",
+      "record_id": "cebc38f88829806da918dd69",
+      "source_row_number": 25417,
+      "template_group": "305c78aac9642023364b2ac7",
+      "value_sha256": "d3b620f723be0faca90855fd497daac30cd966efd3709a6b2e5e8f8097d45450"
+    },
+    {
+      "group": "javascript_uri",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "javascript_uri",
+      "record_id": "e4ced0dbee0a9d212e335616",
+      "source_row_number": 25202,
+      "template_group": "af39f18636391a7c4ff32fab",
+      "value_sha256": "215bd1c0c999a73deb33d56cebfe8d6256bda45334359823532fb6f8d34fd56b"
+    },
+    {
+      "group": "javascript_uri",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "javascript_uri",
+      "record_id": "cafe1ca3c46395bc0d5d341d",
+      "source_row_number": 24931,
+      "template_group": "3e28f97b9ed85851099470b5",
+      "value_sha256": "d704d9ca40e869fd9bca744d558300ca722f99edb185b564ac2e808a843acde9"
+    },
+    {
+      "group": "javascript_uri",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "javascript_uri",
+      "record_id": "a60ccc89c45a0681f90b39c4",
+      "source_row_number": 25247,
+      "template_group": "5f1eb20da91800f07b43d89f",
+      "value_sha256": "ea026968adac0caffcd0badca956443938e2e93ef6c76594049bb11ca7352db4"
+    },
+    {
+      "group": "javascript_uri",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "javascript_uri",
+      "record_id": "33e6c2b999f4916c16bc07cf",
+      "source_row_number": 24956,
+      "template_group": "e750d14d16d306e8e84fef60",
+      "value_sha256": "50ada700f7d6a1ba8bf754f3e8461905a1689d233c808af4e877be415f0274bb"
+    },
+    {
+      "group": "javascript_uri",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "javascript_uri",
+      "record_id": "69e5b6acfa0e0c892579acaa",
+      "source_row_number": 2954,
+      "template_group": "fb94c80ffd7ab823f750818a",
+      "value_sha256": "d926d1683757b80d0f5fe91886b3daea86380dd00b69972bee2ab267f499b0b9"
+    },
+    {
+      "group": "javascript_uri",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "javascript_uri",
+      "record_id": "4dc20e1806437a6673413a3c",
+      "source_row_number": 9002,
+      "template_group": "0cc79e1b3b3486e1ec5aabf4",
+      "value_sha256": "fa72f11fc0f011b364993c72d70b14738227243db8dd9e1ea46b24ce6bafd603"
+    },
+    {
+      "group": "javascript_uri",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "javascript_uri",
+      "record_id": "d0a9b0332d164965d4294df3",
+      "source_row_number": 30743,
+      "template_group": "5714c16076119a1a74a414ee",
+      "value_sha256": "ecb914cb8df767a863f083874fc27c3115f914bc4b459dfa90ed7e295cc87d2c"
+    },
+    {
+      "group": "javascript_uri",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "javascript_uri",
+      "record_id": "7a46ece95a54cff41d919803",
+      "source_row_number": 43116,
+      "template_group": "d91503a657f6747b483befa5",
+      "value_sha256": "59a07d81ec48ee617eee682f069d797a703669808d7f0746595da1a899b0c21c"
+    },
+    {
+      "group": "javascript_uri",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "javascript_uri",
+      "record_id": "7c482dccfc3b24c799a90ba1",
+      "source_row_number": 2860,
+      "template_group": "57d9abe4c5b6fb6453b574f6",
+      "value_sha256": "288268f19b7d4ac8cda8700070f640e4954b79708b80a8b961bd7d74f90d7d04"
+    },
+    {
+      "group": "javascript_uri",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "javascript_uri",
+      "record_id": "d0a3e88cc9f3a6df73e5e1dd",
+      "source_row_number": 24327,
+      "template_group": "c94d52dff6650534793f43d7",
+      "value_sha256": "1f9e2762d4a0e831cb88ddddfc6245444ea34f5b50d07ec3944ad1e11ca183c7"
+    },
+    {
+      "group": "javascript_uri",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "javascript_uri",
+      "record_id": "e05fa09f1bcfeda02230c6a6",
+      "source_row_number": 24691,
+      "template_group": "7fe0ba4811e44ee93d8f7891",
+      "value_sha256": "5bfee8ec027103a7a648378d71db2af06ead0505b747b8ffbb7b2cb184470fce"
+    },
+    {
+      "group": "javascript_uri",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "javascript_uri",
+      "record_id": "90fa53187447a34c6bda52b4",
+      "source_row_number": 25254,
+      "template_group": "543748950ce0da2165b64eb1",
+      "value_sha256": "ea25480724e701cb56dd17639dd64164e76164736b25cfb47805175096f7f932"
+    },
+    {
+      "group": "javascript_uri",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "javascript_uri",
+      "record_id": "dfb1b72f3e5d789f11250387",
+      "source_row_number": 24306,
+      "template_group": "f9d1e39e79aa999d33151885",
+      "value_sha256": "ce3a09d5884df9a3a619558c45021b294f234da7db64e208de1cdf63b406084c"
+    },
+    {
+      "group": "javascript_uri",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "javascript_uri",
+      "record_id": "ac91a6194fd99661e526712b",
+      "source_row_number": 24932,
+      "template_group": "6f3c6911a18ddb250c670319",
+      "value_sha256": "079e4b02ad1160873c14daad8fb1a6ee0e3e5c49f9e2d5bfa2541481482e1287"
+    },
+    {
+      "group": "javascript_uri",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "javascript_uri",
+      "record_id": "d3de82116e91d64ce4de4a3d",
+      "source_row_number": 25218,
+      "template_group": "1254f6831ed62925aae0cfe0",
+      "value_sha256": "51e1ad4524a211bc3c7fb1e22b40d04a267ecddff890513c87e93c81763aec18"
+    },
+    {
+      "group": "javascript_uri",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "javascript_uri",
+      "record_id": "b02667cfa07266c9b49d2e2a",
+      "source_row_number": 2959,
+      "template_group": "a39b0c2bc5a0d80dc40fb44b",
+      "value_sha256": "f2af09ee83163c4683093b30c1fcc8872ccdfc2d185c8df0a620edd61aad9393"
+    },
+    {
+      "group": "javascript_uri",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "javascript_uri",
+      "record_id": "1bc1a92092458a15c7bc1ca5",
+      "source_row_number": 3144,
+      "template_group": "71dee12eb05ef99b3ec0cba8",
+      "value_sha256": "d060cbb87dee08ffabad9a90259b6bfc5e9c21f97b12e94785e98feecf917736"
+    },
+    {
+      "group": "javascript_uri",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "javascript_uri",
+      "record_id": "bc8681182203826340c8ee5b",
+      "source_row_number": 25192,
+      "template_group": "0afa886069e388783229e3e0",
+      "value_sha256": "1e9232293c8bd72290292f07ea8bd6538615d92ed9141f3e46c2bfdbdd39fa3e"
+    },
+    {
+      "group": "javascript_uri",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "javascript_uri",
+      "record_id": "51f9b21f3d07885011ba4e83",
+      "source_row_number": 24964,
+      "template_group": "928ef2bf4b24c5763ee26249",
+      "value_sha256": "23f3c162741c09854af8effa5b062055d8c6bb4b82a404680b3b4e76e32f25ce"
+    },
+    {
+      "group": "javascript_uri",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "javascript_uri",
+      "record_id": "4a9938478ea60754cf68d3af",
+      "source_row_number": 24317,
+      "template_group": "a03ee42bd4fb4b79a97f74d0",
+      "value_sha256": "52c32a91f8a797abb3c55d8974663b51c1c0424cd28f6fd6f3ef4f83e0f7d304"
+    },
+    {
+      "group": "javascript_uri",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "javascript_uri",
+      "record_id": "46a402c7f79292773f95b2ed",
+      "source_row_number": 6206,
+      "template_group": "bff24dce3349312e228c7a07",
+      "value_sha256": "0318230497e7c148e46ed46127244fdfc212f3f2e204a895c0ae4c7719c67694"
+    },
+    {
+      "group": "javascript_uri",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "javascript_uri",
+      "record_id": "1f8039247aa11e39011d56d9",
+      "source_row_number": 24325,
+      "template_group": "07942cbb42260fadd830b318",
+      "value_sha256": "b644107baa488ad6deb5cedcd7dfe19cc2facdbf78e60f7eafb1757306f71971"
+    },
+    {
+      "group": "markup_or_script",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "markup_or_script",
+      "record_id": "335bc06483c2317120171eb3",
+      "source_row_number": 24666,
+      "template_group": "7a01ffa911f7e62c4a2d2166",
+      "value_sha256": "acd08b916f326c53fbe30855ee064198701f0139ad0b7fa20d40d018f497f1be"
+    },
+    {
+      "group": "markup_or_script",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "markup_or_script",
+      "record_id": "c72a8b2eb8e164e28c07ca53",
+      "source_row_number": 25021,
+      "template_group": "7d5d60335f2c3c5b59d29a0c",
+      "value_sha256": "4832856e176a73ae7ff371964479130765c9b08e1bd2b43be43b60e03c59c018"
+    },
+    {
+      "group": "markup_or_script",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "markup_or_script",
+      "record_id": "fb141a574c94ebbcf38cf72c",
+      "source_row_number": 24569,
+      "template_group": "aa255017a0e210b5ea364d68",
+      "value_sha256": "21adc5318c35638c4c80c998053fd9854d888d19336cffcffea0503deacc54db"
+    },
+    {
+      "group": "markup_or_script",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "markup_or_script",
+      "record_id": "5ca17ad9d4147ef79d4b0efd",
+      "source_row_number": 25081,
+      "template_group": "1a902d49db1976a9da0cebd8",
+      "value_sha256": "831c9d4e98a2b5caac017342f67b12286ca8c37ac8184de52b8a968f4b2190f6"
+    },
+    {
+      "group": "markup_or_script",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "markup_or_script",
+      "record_id": "6138aea7a85f76fc5708bc48",
+      "source_row_number": 25264,
+      "template_group": "ce8495f46dfbf14a3c5b8633",
+      "value_sha256": "dec0b5eac8eaa775f4cdb4d7c7493ef3377b23c4ab009efa73bd3e6e1f7e437f"
+    },
+    {
+      "group": "markup_or_script",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "markup_or_script",
+      "record_id": "e07fc9c729dc3287fad65f5e",
+      "source_row_number": 24602,
+      "template_group": "8c29c14baba7b619859dfc7b",
+      "value_sha256": "b3edf34a17fbb66c27d82d3a4bd0f06f1fb3735aea379241065081c3ac9f02fb"
+    },
+    {
+      "group": "markup_or_script",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "markup_or_script",
+      "record_id": "ec869cb13fef1c21828c4423",
+      "source_row_number": 24193,
+      "template_group": "64049dbf3fc4e994a9b7289a",
+      "value_sha256": "f0c8f39a4acc717dbaf5eb7ac00d51f421dfb54af60dfa251308af5ea3f31646"
+    },
+    {
+      "group": "markup_or_script",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "markup_or_script",
+      "record_id": "03615406d9908568ba436716",
+      "source_row_number": 24595,
+      "template_group": "2b9646a37bd239726d4daef8",
+      "value_sha256": "9e8171367ea1ba011a97117fc90a47c0ff80ddc93dafd2d2938d6cd5dada4fe1"
+    },
+    {
+      "group": "markup_or_script",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "markup_or_script",
+      "record_id": "b39278c3a5f5245f635f5156",
+      "source_row_number": 24510,
+      "template_group": "35c127f39caa65d8e0b1d937",
+      "value_sha256": "07d67571acc9c1868c5d2dd2ce85fcbe0d519581a27445739b35767e5b13f99f"
+    },
+    {
+      "group": "markup_or_script",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "markup_or_script",
+      "record_id": "29d72a6889d542f67ef67de1",
+      "source_row_number": 24527,
+      "template_group": "c2a9e563d6ec98a735333114",
+      "value_sha256": "db40a789f55e0a0ff4b92e9d33a73dfcf654c1ff4de83caec1eead119abb6077"
+    },
+    {
+      "group": "markup_or_script",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "markup_or_script",
+      "record_id": "927962d4f250d526d816b012",
+      "source_row_number": 24725,
+      "template_group": "274abc167fb7250814862aa5",
+      "value_sha256": "407f3ea1c809512470519eecc909f2f912370e6ac41f62fea3dcc554081ec9ef"
+    },
+    {
+      "group": "markup_or_script",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "markup_or_script",
+      "record_id": "97a485408901282c504d2547",
+      "source_row_number": 24665,
+      "template_group": "24a7ef24990447b21292d6be",
+      "value_sha256": "3e5abb51fa1b6084c2d62ce86670a7a4f7d22ee608c46907b910cc19cd41408f"
+    },
+    {
+      "group": "markup_or_script",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "markup_or_script",
+      "record_id": "9dd66a7508a58913c596fcf4",
+      "source_row_number": 25429,
+      "template_group": "8e3dd28489240725e496d422",
+      "value_sha256": "148014daf5387b7229795b14cf8df23a159a513b06b8c989c3c073c83b49b98b"
+    },
+    {
+      "group": "markup_or_script",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "markup_or_script",
+      "record_id": "1b8df6b73d276c96d97147b8",
+      "source_row_number": 24189,
+      "template_group": "fb02c404f35afefb4bb4ed34",
+      "value_sha256": "b1bd38bdf029398b42596bc8862cd37010833cb6b9f0a0c2f68469a8f2547841"
+    },
+    {
+      "group": "markup_or_script",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "markup_or_script",
+      "record_id": "898e468834dacea44a063925",
+      "source_row_number": 24196,
+      "template_group": "a02bc74afe7629eb2757f199",
+      "value_sha256": "1dbf0bcf05a0cebc59787bd4af42de6b13f796cfc75249a3922f4c6f804502bb"
+    },
+    {
+      "group": "markup_or_script",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "markup_or_script",
+      "record_id": "5059c22ce94bb7689321846b",
+      "source_row_number": 25186,
+      "template_group": "1c040f0cbca540f3fb18dc54",
+      "value_sha256": "513c7e9922371ad02e91d6d2b2fe45ceed33cb79cf2b4778e4492c4327f07b47"
+    },
+    {
+      "group": "markup_or_script",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "markup_or_script",
+      "record_id": "2b5ee0b867291daa93b21e70",
+      "source_row_number": 24869,
+      "template_group": "112d04a461acec41beec6630",
+      "value_sha256": "51b67c6c73bc82edce2c854294d7eac5195cdf750ec52da09cdb4ed0e38712b2"
+    },
+    {
+      "group": "markup_or_script",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "markup_or_script",
+      "record_id": "c296523565fecc639fbb799e",
+      "source_row_number": 25238,
+      "template_group": "16854358c3dac77e684bd3cf",
+      "value_sha256": "6dde34038a9665fa397546eb55a3812ede787866e1f6eb4c256120a9fa47aabe"
+    },
+    {
+      "group": "markup_or_script",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "markup_or_script",
+      "record_id": "01cacd6fc92b03cea3b2fde9",
+      "source_row_number": 25414,
+      "template_group": "617978355dcfa99c0fb59926",
+      "value_sha256": "8114eeae471b5fb997397bc841e7633c044b76be0d093e3945583a482f5d1477"
+    },
+    {
+      "group": "markup_or_script",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "markup_or_script",
+      "record_id": "c60626412752b7ee8389e499",
+      "source_row_number": 24284,
+      "template_group": "667c0ba3c50b98e5bf3a4530",
+      "value_sha256": "f1df6eb6ba706777282fc6c4321980e074159306ea510c4d569dd98fa29ecc3c"
+    },
+    {
+      "group": "markup_or_script",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "markup_or_script",
+      "record_id": "ff002cf35d08ccc90b25e6bb",
+      "source_row_number": 43098,
+      "template_group": "660274323a6349ad75c5fe7a",
+      "value_sha256": "7fe355dd146350176eede1b9da98301c55d845a91549fc269b61667bc2ee79b6"
+    },
+    {
+      "group": "markup_or_script",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "markup_or_script",
+      "record_id": "fd238706b5612ad9e8352ddc",
+      "source_row_number": 25024,
+      "template_group": "199773762d19377399bf1935",
+      "value_sha256": "eeb3d187ddbac7264acd813e5d1cc07aea17dde390ddb1d861714f94153908ce"
+    },
+    {
+      "group": "markup_or_script",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "markup_or_script",
+      "record_id": "b9628cffdba0e74ba7bbd63d",
+      "source_row_number": 24170,
+      "template_group": "59a1f4ef268934f6c3c017e6",
+      "value_sha256": "2039838ede74f5ecc653c5eed4a6cdb35f3d6e0552ce3caad859aa9233b9e515"
+    },
+    {
+      "group": "markup_or_script",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "markup_or_script",
+      "record_id": "5f2c81d1a0fc837f7f837202",
+      "source_row_number": 43078,
+      "template_group": "7e9c44712fbbf10ea46cc801",
+      "value_sha256": "4e3d9e0d85c95a75ab67905221ff85d2792301afc83cf59deb4a251caeab4f90"
+    },
+    {
+      "group": "other_malicious",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "other_malicious",
+      "record_id": "0eef26b00fe76435ed6f1df7",
+      "source_row_number": 28569,
+      "template_group": "b84468b34a01d47daa1750aa",
+      "value_sha256": "220cbb9486016935fabddb2612242196c724f37c54e97f13583cf565c323050a"
+    },
+    {
+      "group": "other_malicious",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "other_malicious",
+      "record_id": "77ce3e005bcb00fe1b51213d",
+      "source_row_number": 26066,
+      "template_group": "50fdd1325edc0c352a680e82",
+      "value_sha256": "8e3c7f65d58b81d6c3becfe41e7f98a957acee128595d9c0e24585d06e6bbf4b"
+    },
+    {
+      "group": "other_malicious",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "other_malicious",
+      "record_id": "2bcec8f1e17241912f5b0a37",
+      "source_row_number": 4636,
+      "template_group": "0907973d8b16eb841fa628ed",
+      "value_sha256": "e3dd15c6e03752b1486e9f521c27e60c4a549b2ac20e218762ba155ec749fca8"
+    },
+    {
+      "group": "other_malicious",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "other_malicious",
+      "record_id": "7b464f5e264ab4239ad4f29c",
+      "source_row_number": 5086,
+      "template_group": "1f7e4dacc4dd1027c9825663",
+      "value_sha256": "e66ec3e473a0456977f3b8effb6f1250db6ae7287fc29248e7bb35945b60dab9"
+    },
+    {
+      "group": "other_malicious",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "other_malicious",
+      "record_id": "e0004eea426b9274ae9fbc21",
+      "source_row_number": 7568,
+      "template_group": "a14695fd397657e8482476c3",
+      "value_sha256": "fc04cb772498930e9c188e64af3d1dc58ac17efa3299f3c248914c45ca1b6cff"
+    },
+    {
+      "group": "other_malicious",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "other_malicious",
+      "record_id": "dc4c8f9d595a2a06fbee0325",
+      "source_row_number": 5100,
+      "template_group": "529668f2200e63512beb74ca",
+      "value_sha256": "9cf4c95b33ad0ed42d1fe978af288f14e778cd7c669f0bc5fbfa64f2bdd90c12"
+    },
+    {
+      "group": "other_malicious",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "other_malicious",
+      "record_id": "23ca246b5051364906feeb8f",
+      "source_row_number": 905,
+      "template_group": "65f8b373a491c3d8ed45e62a",
+      "value_sha256": "07e6aeb005b50adbfb7fe5c672306dcb346fe895cae57988340da5459b2dd7c2"
+    },
+    {
+      "group": "other_malicious",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "other_malicious",
+      "record_id": "e43f308f55c8bbc6e96550ab",
+      "source_row_number": 7984,
+      "template_group": "89577e6f67814c1567bca514",
+      "value_sha256": "f842d54265fa6d55a4adfc4c99269d041b893249effe327dced827b6995cb508"
+    },
+    {
+      "group": "other_malicious",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "other_malicious",
+      "record_id": "893059dff05d5e3084ad15f4",
+      "source_row_number": 3489,
+      "template_group": "447a447c7397c6af72d093dc",
+      "value_sha256": "f4a4445438451b59d5af1bd140913866222fc475eeb605049107a5344ae4f385"
+    },
+    {
+      "group": "other_malicious",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "other_malicious",
+      "record_id": "99baa8da4604bf05c055989d",
+      "source_row_number": 2819,
+      "template_group": "b927410d17e1bc48b5dda5f3",
+      "value_sha256": "2d8fce38b42d152f4278c7f3e7de5629f6bcc39ce72eafc15fd0e83fc39b193f"
+    },
+    {
+      "group": "other_malicious",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "other_malicious",
+      "record_id": "8392f201c5d0a8bd915c6999",
+      "source_row_number": 382,
+      "template_group": "72ccbc4c3045a43e2bd16e2b",
+      "value_sha256": "6f224e5a3e5eb369714c0b0e13aeb5f2e70959dbe0467c082b946bbf7f1c5876"
+    },
+    {
+      "group": "other_malicious",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "other_malicious",
+      "record_id": "71e1aa43d4c0f0f3b275492e",
+      "source_row_number": 4437,
+      "template_group": "da5b5d8642fe3217393bd87f",
+      "value_sha256": "af68ba8198b3cbe16f7ae6b135b7748c6a521638d279d235464dfcb0edafbfb4"
+    },
+    {
+      "group": "other_malicious",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "other_malicious",
+      "record_id": "07e81d223b2027c4cec263f9",
+      "source_row_number": 30484,
+      "template_group": "c2bd61f4d02ec4e3ada67e1e",
+      "value_sha256": "ca2685d675d88ce22c5423a3fad1801aa98b794de7da2331b6313fc5908b53e5"
+    },
+    {
+      "group": "other_malicious",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "other_malicious",
+      "record_id": "c22efb1f04d2252e4b35ff5c",
+      "source_row_number": 1853,
+      "template_group": "b41564c813461e62ebd9e50b",
+      "value_sha256": "e77702bccab7f00465b378ede4d1ab33cf7fd4d08caff8c963665fd6ab8cb9c1"
+    },
+    {
+      "group": "other_malicious",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "other_malicious",
+      "record_id": "ef19bb93cb98064b45e350b6",
+      "source_row_number": 1717,
+      "template_group": "9fc2126658a4c7c57dc5c1b5",
+      "value_sha256": "f2920b7ca67eb0259d563ec7ba4da81d50103fa11ee07ec669a4ecc7a6681e99"
+    },
+    {
+      "group": "other_malicious",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "other_malicious",
+      "record_id": "9a25aec22778aa696a942a9d",
+      "source_row_number": 28482,
+      "template_group": "cef944eb2955b90a72fd8d48",
+      "value_sha256": "5b9762bcb864a2c2d62f44f1a99d6c1dc0ffab4c53f3030b5026fb08f1a22e6f"
+    },
+    {
+      "group": "other_malicious",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "other_malicious",
+      "record_id": "bc6c1183ea5c9a02aa254068",
+      "source_row_number": 29261,
+      "template_group": "402777580f445e9e9d79d7a2",
+      "value_sha256": "eaa170ebc5e364ccac02acd3ad65a1a16e4dd782cbee450415e6ce8f6dbfd9ad"
+    },
+    {
+      "group": "other_malicious",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "other_malicious",
+      "record_id": "b6540febd7a2ef93957f502d",
+      "source_row_number": 1335,
+      "template_group": "d1469b4c21f430c4553f5064",
+      "value_sha256": "e7b54635146f83f52fe9d46d0ab84b6c91f1109102c4c97f0556c0914c72e408"
+    },
+    {
+      "group": "other_malicious",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "other_malicious",
+      "record_id": "77e0cd50f996102b04d50add",
+      "source_row_number": 8229,
+      "template_group": "f74db037757e6ef336e50241",
+      "value_sha256": "9e6b4029de5c62365a55156c809702cb90fcd540859ab29b69496e775f935024"
+    },
+    {
+      "group": "other_malicious",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "other_malicious",
+      "record_id": "b2d430466cad1bb6f4edbddb",
+      "source_row_number": 5626,
+      "template_group": "a3569a05452b0fc4915737fa",
+      "value_sha256": "4c91a0666e1d15fe543ac41058115fe414220155a4fcbe4c16d7fa3ce276f7c0"
+    },
+    {
+      "group": "other_malicious",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "other_malicious",
+      "record_id": "6ae079c64251fbc668959d1e",
+      "source_row_number": 243,
+      "template_group": "cb4e7a1c037f3df959041059",
+      "value_sha256": "0ad9460e1e588e71f8b8ccb05dc58d751d835c3d10c998eb54cd0bf2e37c6358"
+    },
+    {
+      "group": "other_malicious",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "other_malicious",
+      "record_id": "8cecef972dad7a99d3df96a8",
+      "source_row_number": 9026,
+      "template_group": "64a1c5d48a943cfdea4bc6dc",
+      "value_sha256": "726ff70060d91a460e425e8aefada2acafbb56f241081780f1644a47071a45b0"
+    },
+    {
+      "group": "other_malicious",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "other_malicious",
+      "record_id": "2455c9cfa02fad0eb3ab6e60",
+      "source_row_number": 8232,
+      "template_group": "97446758bfebd379ba54b05b",
+      "value_sha256": "65521a1f48169d91b54c7f4e92afc0ff6295782bbad3b447a190bf6ebe42819c"
+    },
+    {
+      "group": "other_malicious",
+      "label_source": "FMereani-Payloads.csv",
+      "pattern_family": "other_malicious",
+      "record_id": "9710f594fbabdad2796abd6e",
+      "source_row_number": 4296,
+      "template_group": "1f2244c7b237b167b517643d",
+      "value_sha256": "9af3d7bf85809e4bb68075cebac912a7f9cf4b73b979e005776f2fef6ebe08e1"
+    }
+  ],
+  "protocol": "controlled-xss-final/v2",
+  "raw_fixture_path_outside_repo": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\phase5-xss-improvement-20261124\\xss-final-fixture.json",
+  "raw_fixture_sha256": "0d6ff7d8573cb28cbf35de432d3c7a3d7f316c467f426379112d2024c68eb1b2",
+  "raw_values_in_manifest": false,
+  "rows": 220,
+  "scoring_script_sha256": "99a783131ff62a198d8bad3b877a4a3a52b6126c49c46724ff7b46f8f23459af",
+  "source": {
+    "bytes": 19129118,
+    "dataset": "XSSDataSets/Payloads.csv",
+    "dataset_sha256": "e2066cf19015c5169330487bd86f0803042b3fe0da287ac39798852d52fab5cb",
+    "encoding": "cp1252",
+    "license": "MIT",
+    "license_sha256": "d25f0796d0e5586618091edd9e29e61a5f65f4dc9b68424211a5065992ad00b1",
+    "repo": "fmereani/Cross-Site-Scripting-XSS",
+    "revision": "17241cafedba2833d8206934c06fcaa0184289e5"
+  },
+  "source_label_semantics": "repository labels Malicious/Benign; cited paper describes manual labels, but no row-level execution outcome or app attribution is supplied",
+  "source_lineage_limits": [
+    "The source has no app attribution; all values are projected to the verified Juice Shop query profile.",
+    "The repository labels Malicious/Benign and cites manual labeling, but no per-row execution outcome is supplied.",
+    "MIT rights are verified at the pinned repository; this does not independently verify upstream lineage or source-level rights for every copied payload.",
+    "Exact and conservative normalized-template overlap with development and the previous failed final was checked; broader source lineage overlap with the frozen model's training data cannot be ruled out.",
+    "The public CSV did not provide a qualifying Angular-expression group; this family has only one eligible unique template and is not claimed at n>=20."
+  ]
+}

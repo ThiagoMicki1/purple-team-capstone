@@ -1,0 +1,178 @@
+{
+    "status":  "PASS",
+    "scope":  "Superviz SQLi candidate package; benign app handoff and real-model monitor-only incident in isolated staging",
+    "source_revision":  "57ffbd0982e2f8d7583bccbbe690446b1d2c911c",
+    "app_image":  "purple-team/juice-shop-phase5-sqli-parameterized-search:ab63d9bf0122",
+    "app_image_id":  "sha256:e17045a4da7f5aea32e13d3671440e4f9ed966a27b6566273913e213ba0203b2",
+    "local_patch_id":  "sqli-param-ab63d9bf0122",
+    "search_module_sha256":  "ab63d9bf0122683b9ecdf70b53e937b81e31716474b99175820d02b40c15478c",
+    "detector_image":  "purple-team/offline-ids-phase5-score-input:244fafd667a43063be9a981ea3bfb7aa1a973a68",
+    "detector_image_id":  "sha256:e0537cf92a25197c96456f4c6ffee0579889ed3ac67de670fd10dd544dffce83",
+    "frozen_model":  "v1-17914f353edfc958",
+    "old_threshold":  0.20708153611682614,
+    "candidate_fingerprint":  "b6a234a6bab4b2b10c99a1f814a91e92e014c594eec6a2d24bece5c497421804",
+    "candidate_threshold":  0.35786529154200997,
+    "candidate_model_sha256":  "e8f8e610ae56f9d9169b1a8bff582ec9c22bf27738e0659408a3716839d76f76",
+    "candidate_vectorizer_sha256":  "daf8b2330557e9ca4feb28a340417626bc4c9394f0b4474891ec28c7fce184cb",
+    "candidate_contract_sha256":  "82a450fde161f3f86dbda103eb0839ef75fafea1dcd99084b6d29fc0e0a1b0f3",
+    "truncated_app_input_chars":  200,
+    "truncated_input_only_value_bytes":  200,
+    "input_contract":  {
+                           "app_feature":  "decoded req.query.q after the app 200-JavaScript-code-unit limit",
+                           "old_model_fields":  [
+                                                    "method=GET",
+                                                    "target=decoded q re-encoded as query target",
+                                                    "body=empty"
+                                                ],
+                           "input_only_feature":  "decoded q value only, UTF-8 capped at 2048 bytes",
+                           "metadata_only":  [
+                                                 "app_id",
+                                                 "environment",
+                                                 "route",
+                                                 "signal_profile",
+                                                 "source_revision"
+                                             ],
+                           "excluded":  [
+                                            "parameter name",
+                                            "headers",
+                                            "credentials",
+                                            "cookies",
+                                            "response"
+                                        ]
+                       },
+    "signed_input_events":  8,
+    "route_only_events":  9,
+    "input_only_no_score_cases":  2,
+    "benign_alert_counts":  {
+                                "old_frozen":  0,
+                                "input_only":  0,
+                                "either":  0
+                            },
+    "unique_alert_counts":  {
+                                "old_only":  0,
+                                "new_only":  0,
+                                "both":  0
+                            },
+    "raw_search_values_in_ids_log":  false,
+    "raw_offline_fixture_in_ids_log":  false,
+    "candidate_positive_fixture":  {
+                                       "fixture_sha256":  "824a362b55d17e550c2f0b2c7e503861b45c9296fa805d97d1ab9a0ae546988d",
+                                       "fixture_bytes":  26,
+                                       "source_domain":  "AdventureWorks",
+                                       "source_group_sha256":  "44f79025a935cd455b755a27a0889fb0b7fc0cf152baad7290d5190480bf524d",
+                                       "development_model_score":  0.882592759733467,
+                                       "candidate_threshold":  0.35786529154200997,
+                                       "offline_scoring_destination":  "isolated IDS scorer only",
+                                       "incident":  {
+                                                        "candidate_alert":  true,
+                                                        "candidate_fingerprint":  "b6a234a6bab4b2b10c99a1f814a91e92e014c594eec6a2d24bece5c497421804",
+                                                        "candidate_threshold":  0.35786529154200997,
+                                                        "categories":  [
+                                                                           "sqli"
+                                                                       ],
+                                                        "correlation_id":  "323fd3a997ec40e29577fa5928fe9b28",
+                                                        "disposition":  "monitor_only",
+                                                        "event":  "detector_alert",
+                                                        "incident_id":  "96ffcbff0f5641aca212d144f5018e34",
+                                                        "old_frozen_alert":  false,
+                                                        "overlap":  "new_only",
+                                                        "raw_fixture_in_incident":  false,
+                                                        "raw_target_recorded":  false,
+                                                        "source":  "signed_app_input",
+                                                        "status":  "PASS"
+                                                    }
+                                   },
+    "cases":  [
+                  {
+                      "case":  "plain",
+                      "http_status":  200,
+                      "old_alert":  false,
+                      "input_only_scored":  true,
+                      "input_only_alert":  false,
+                      "either_alert":  false,
+                      "overlap":  "neither",
+                      "decoded_handoff_matches_expected":  true
+                  },
+                  {
+                      "case":  "apostrophe",
+                      "http_status":  200,
+                      "old_alert":  false,
+                      "input_only_scored":  true,
+                      "input_only_alert":  false,
+                      "either_alert":  false,
+                      "overlap":  "neither",
+                      "decoded_handoff_matches_expected":  true
+                  },
+                  {
+                      "case":  "escaped_apostrophe",
+                      "http_status":  200,
+                      "old_alert":  false,
+                      "input_only_scored":  true,
+                      "input_only_alert":  false,
+                      "either_alert":  false,
+                      "overlap":  "neither",
+                      "decoded_handoff_matches_expected":  true
+                  },
+                  {
+                      "case":  "unicode",
+                      "http_status":  200,
+                      "old_alert":  false,
+                      "input_only_scored":  true,
+                      "input_only_alert":  false,
+                      "either_alert":  false,
+                      "overlap":  "neither",
+                      "decoded_handoff_matches_expected":  true
+                  },
+                  {
+                      "case":  "cpp_technical",
+                      "http_status":  200,
+                      "old_alert":  false,
+                      "input_only_scored":  true,
+                      "input_only_alert":  false,
+                      "either_alert":  false,
+                      "overlap":  "neither",
+                      "decoded_handoff_matches_expected":  true
+                  },
+                  {
+                      "case":  "http_technical",
+                      "http_status":  200,
+                      "old_alert":  false,
+                      "input_only_scored":  true,
+                      "input_only_alert":  false,
+                      "either_alert":  false,
+                      "overlap":  "neither",
+                      "decoded_handoff_matches_expected":  true
+                  },
+                  {
+                      "case":  "truncated_q",
+                      "http_status":  200,
+                      "old_alert":  false,
+                      "input_only_scored":  true,
+                      "input_only_alert":  false,
+                      "either_alert":  false,
+                      "overlap":  "neither",
+                      "decoded_handoff_matches_expected":  true
+                  },
+                  {
+                      "case":  "empty_q",
+                      "http_status":  200,
+                      "old_alert":  false,
+                      "input_only_scored":  false,
+                      "input_only_alert":  null,
+                      "either_alert":  false,
+                      "overlap":  "neither",
+                      "decoded_handoff_matches_expected":  false
+                  },
+                  {
+                      "case":  "missing_q",
+                      "http_status":  200,
+                      "old_alert":  false,
+                      "input_only_scored":  false,
+                      "input_only_alert":  null,
+                      "either_alert":  false,
+                      "overlap":  "neither",
+                      "decoded_handoff_matches_expected":  false
+                  }
+              ],
+    "cleanup_verified":  true
+}

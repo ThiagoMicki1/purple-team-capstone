@@ -1,0 +1,96 @@
+﻿[
+    {
+        "run_id":  44432838637,
+        "kind":  "app-specific push",
+        "workflow":  "Juice Shop Purple Team CI",
+        "event":  "push",
+        "head_sha":  "b27525b911b8bbf9f7b83131149197e2461d2964",
+        "checkout_sha":  "b27525b911b8bbf9f7b83131149197e2461d2964",
+        "status":  "completed",
+        "conclusion":  "success",
+        "url":  "https://github.com/ThiagoMicki1/juice-shop-purple-team/actions/runs/44432838637",
+        "expected_image_id":  "sha256:5188241372abe0edd0f594079d7c66e6fbd6bf41d591fb6b70499e91efe4310e",
+        "running_image_id":  "sha256:5188241372abe0edd0f594079d7c66e6fbd6bf41d591fb6b70499e91efe4310e",
+        "http_status":  200,
+        "proxy_access":  true,
+        "teardown":  true,
+        "passed":  true,
+        "defensive_checks":  {
+                                 "search":  "success",
+                                 "blocking_enabled":  false,
+                                 "dependencies":  "success",
+                                 "login":  "success"
+                             },
+        "report":  "../evidence/original-workflow/juice-shop-purple-team/phase-1/hosted/push/juice-shop-ci/purple-team-report.json",
+        "verified":  true
+    },
+    {
+        "run_id":  44432838732,
+        "kind":  "generic onboarding push",
+        "workflow":  "Purple Team Compose",
+        "event":  "push",
+        "head_sha":  "b27525b911b8bbf9f7b83131149197e2461d2964",
+        "checkout_sha":  "b27525b911b8bbf9f7b83131149197e2461d2964",
+        "status":  "completed",
+        "conclusion":  "success",
+        "url":  "https://github.com/ThiagoMicki1/juice-shop-purple-team/actions/runs/44432838732",
+        "expected_image_id":  "sha256:b4c59373235266a371ec57650ff7b3da7266f0c5166c40d4a99a7b1213c32a3b",
+        "running_image_id":  "sha256:b4c59373235266a371ec57650ff7b3da7266f0c5166c40d4a99a7b1213c32a3b",
+        "http_status":  200,
+        "proxy_access":  true,
+        "teardown":  true,
+        "passed":  true,
+        "defensive_checks":  {
+                                 "defensive_checks":  "not_provided"
+                             },
+        "report":  "../evidence/original-workflow/juice-shop-purple-team/phase-1/hosted/push/generic-onboarding/purple-team.json",
+        "verified":  true
+    },
+    {
+        "run_id":  44434202040,
+        "kind":  "app-specific draft PR",
+        "workflow":  "Juice Shop Purple Team CI",
+        "event":  "pull_request",
+        "head_sha":  "b27525b911b8bbf9f7b83131149197e2461d2964",
+        "checkout_sha":  "35113fa70e1b471224bf3026298d186ddf626ec1",
+        "status":  "completed",
+        "conclusion":  "success",
+        "url":  "https://github.com/ThiagoMicki1/juice-shop-purple-team/actions/runs/44434202040",
+        "expected_image_id":  "sha256:7eb21952daa7ed978ebab63548b2582a36c02b132be5bbe13fb18ac4217ed3d2",
+        "running_image_id":  "sha256:7eb21952daa7ed978ebab63548b2582a36c02b132be5bbe13fb18ac4217ed3d2",
+        "http_status":  200,
+        "proxy_access":  true,
+        "teardown":  true,
+        "passed":  true,
+        "defensive_checks":  {
+                                 "search":  "success",
+                                 "blocking_enabled":  false,
+                                 "dependencies":  "success",
+                                 "login":  "success"
+                             },
+        "report":  "../evidence/original-workflow/juice-shop-purple-team/phase-1/hosted/pull-request/juice-shop-ci/purple-team-35113fa70e1b471224bf3026298d186ddf626ec1/purple-team-report.json",
+        "verified":  true
+    },
+    {
+        "run_id":  44434202105,
+        "kind":  "generic onboarding draft PR",
+        "workflow":  "Purple Team Compose",
+        "event":  "pull_request",
+        "head_sha":  "b27525b911b8bbf9f7b83131149197e2461d2964",
+        "checkout_sha":  "35113fa70e1b471224bf3026298d186ddf626ec1",
+        "status":  "completed",
+        "conclusion":  "success",
+        "url":  "https://github.com/ThiagoMicki1/juice-shop-purple-team/actions/runs/44434202105",
+        "expected_image_id":  "sha256:09adeced2cca2db903296e7c55c601857297b1aac15e02777ff983511271a98f",
+        "running_image_id":  "sha256:09adeced2cca2db903296e7c55c601857297b1aac15e02777ff983511271a98f",
+        "http_status":  200,
+        "proxy_access":  true,
+        "teardown":  true,
+        "passed":  true,
+        "defensive_checks":  {
+                                 "defensive_checks":  "not_provided"
+                             },
+        "report":  "../evidence/original-workflow/juice-shop-purple-team/phase-1/hosted/pull-request/generic-onboarding/purple-team-35113fa70e1b471224bf3026298d186ddf626ec1/purple-team.json",
+        "verified":  true
+    }
+]

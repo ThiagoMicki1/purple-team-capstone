@@ -1,0 +1,20 @@
+{
+  "schema_version": "secure-ci-owner-approval/v1",
+  "decision": "approve",
+  "approved_by": "Disposable Fixture Owner (synthetic)",
+  "approved_at_utc": "2026-12-03T22:35:13.431072Z",
+  "repository_id": "local:secure-ci-approved-express-2cv2_o04",
+  "target_root": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\secure-ci-approved-express-2cv2_o04",
+  "base_revision": "0879a2b2f00fa4e15ee70b4eef5f82f4ec4b06c6",
+  "proposal_digest": "812beb410b193d7d9e2b2150ab338526f1781b1fa2d96a30f70158e3f25c5e90",
+  "scope": [
+    ".github/workflows/security-ci.yml",
+    ".github/workflows/security-release.yml",
+    "ci/compose.ci.yaml",
+    "ci/secure_release.py",
+    "ci/security-policy.json",
+    "ci/security_ci.py",
+    "ci/semgrep.yml"
+  ],
+  "simulation": true
+}

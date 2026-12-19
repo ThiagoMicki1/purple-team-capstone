@@ -1,0 +1,6 @@
+PT-SQLI-001 archived pre-fix SHA-256 matched: 63922f8fbd484c86231519b576012a4424777b06077989dee67424ad67d12aac
+PT-XSS-001 archived pre-fix SHA-256 matched: 13f8dd600787a4c458bd4eaf8be989d3ce99d5f4eb84529c47e8b6dcd2c1fceb
+Command (before): docker compose --env-file onboarding.env -p purple-phase2-before-18644 -f compose.yaml -f compose.checks.yaml -f compose.isolated.yaml run --rm -T checks
+before expected exit=1 actual=1; two fixtures open; 5/5 ordinary, 2/2 application, 16/16 retest rules passed
+Command (after): docker compose --env-file onboarding.env -p purple-phase2-after-18644 -f compose.yaml -f compose.checks.yaml -f compose.isolated.yaml run --rm -T checks
+after expected exit=0 actual=0; two fixtures verified; 5/5 ordinary, 2/2 application, 16/16 retest rules passed

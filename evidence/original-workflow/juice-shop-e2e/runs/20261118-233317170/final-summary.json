@@ -1,0 +1,137 @@
+{
+  "evidence_directory": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\original-workflow\\juice-shop-e2e\\runs\\20261118-233317170",
+  "local_running_image_id": "sha256:38dfc586129a950429ca01f04951bd6f923fb2cb0f15fcbf2e899adb0512dc60",
+  "model_version": "v1-17914f353edfc958",
+  "steps": {
+    "fix_to_ids": {
+      "evidence": [
+        "wrong-image-verification.json",
+        "retest-negative-controls.json",
+        "runtime-attestation.json",
+        "gate-transition.json",
+        "sql-retired-http.json"
+      ],
+      "finding_modes": {
+        "JS-LOGIN-SQLI-001": "ids",
+        "JS-SEARCH-XSS-001": "gate"
+      },
+      "hosted_image_config_digest": "sha256:669c171a88c7954c364ff2e697f44479856762be25690b686a0f33cc2ab9ea44",
+      "local_engine_container_image_id": "sha256:38dfc586129a950429ca01f04951bd6f923fb2cb0f15fcbf2e899adb0512dc60",
+      "model_version": "v1-17914f353edfc958",
+      "observed_http": {
+        "after_retirement": {
+          "catalog": 200,
+          "search": 403,
+          "storefront": 200
+        },
+        "wrong_image": {
+          "catalog": 200,
+          "search": 200,
+          "storefront": 200
+        }
+      },
+      "result": "PASS",
+      "tested_revision": "5960fe0d01019b794858f9d5af58c1f95ecfbf79"
+    },
+    "ids_incident_outage_recovery": {
+      "evidence": [
+        "incidents-created.json",
+        "incident-lifecycle.json",
+        "detector-outage.json",
+        "detector-recovery.json"
+      ],
+      "hosted_image_config_digest": "sha256:669c171a88c7954c364ff2e697f44479856762be25690b686a0f33cc2ab9ea44",
+      "incident_lifecycle_count": 3,
+      "local_engine_container_image_id": "sha256:38dfc586129a950429ca01f04951bd6f923fb2cb0f15fcbf2e899adb0512dc60",
+      "model_version": "v1-17914f353edfc958",
+      "new_unavailable_health_alerts": 4,
+      "observed_http": {
+        "controlled_ids_alert": {
+          "catalog": 200,
+          "search": 403,
+          "storefront": 200
+        },
+        "detector_outage": {
+          "catalog": 200,
+          "search": 503,
+          "storefront": 200
+        },
+        "recovery": {
+          "catalog": 200,
+          "search": 200,
+          "storefront": 200
+        }
+      },
+      "result": "PASS",
+      "tested_revision": "5960fe0d01019b794858f9d5af58c1f95ecfbf79"
+    },
+    "ml_gate": {
+      "evidence": [
+        "offline-fixture-scores.json",
+        "real-model-proxy.json",
+        "sqli-gated-http.json",
+        "both-gated-http.json"
+      ],
+      "hosted_image_config_digest": "sha256:669c171a88c7954c364ff2e697f44479856762be25690b686a0f33cc2ab9ea44",
+      "local_engine_container_image_id": "sha256:38dfc586129a950429ca01f04951bd6f923fb2cb0f15fcbf2e899adb0512dc60",
+      "model_version": "v1-17914f353edfc958",
+      "observed_http": {
+        "controlled_both_eligible": {
+          "catalog": 403,
+          "search": 403,
+          "storefront": 200
+        },
+        "controlled_sqli_eligible": {
+          "catalog": 403,
+          "search": 200,
+          "storefront": 200
+        },
+        "real_model": {
+          "catalog": 200,
+          "search": 200,
+          "storefront": 200
+        }
+      },
+      "reason": "No approved inert fixture produced a true finding-family flag at the frozen threshold.",
+      "result": "UNVERIFIED",
+      "tested_revision": "5960fe0d01019b794858f9d5af58c1f95ecfbf79"
+    },
+    "rollback_cleanup": {
+      "evidence": [
+        "rollback.json",
+        "teardown.json",
+        "docker-cleanup.json"
+      ],
+      "model_version": "v1-17914f353edfc958",
+      "observed_http": {
+        "benign": {
+          "catalog": 200,
+          "search": 200,
+          "storefront": 200
+        },
+        "controlled_eligible": {
+          "catalog": 403,
+          "search": 403,
+          "storefront": 200
+        }
+      },
+      "result": "PASS",
+      "running_image_id": "sha256:a25f1f4ece7c7ef149157c4ad91b6540b969b3badd7e9db8377fed7305f27bab",
+      "tested_revision": "b27525b911b8bbf9f7b83131149197e2461d2964"
+    }
+  },
+  "teardown": {
+    "compose_down_exit_code": 0,
+    "passed": true,
+    "remaining_containers": [],
+    "remaining_networks": [],
+    "remaining_volumes": []
+  },
+  "tested_checkout_sha": "5960fe0d01019b794858f9d5af58c1f95ecfbf79",
+  "tested_hosted_image_id": "sha256:669c171a88c7954c364ff2e697f44479856762be25690b686a0f33cc2ab9ea44",
+  "thresholds": {
+    "sqli": 0.20708153611682614,
+    "xss": 0.23780463217514838
+  },
+  "verdict": "Partial; do not claim full end-to-end model-driven blocking"
+}

@@ -1,0 +1,159 @@
+{
+  "baseline": {
+    "failed_attempts": 10,
+    "fires_on": "request arrival after 10 prior failures",
+    "name": "PT-LOGIN-RATE-001 fixed rate limit",
+    "window_seconds": 300
+  },
+  "classifier": {
+    "C": 1.0,
+    "class_weight": "balanced",
+    "max_iter": 1000,
+    "random_state": 17,
+    "solver": "liblinear",
+    "type": "LogisticRegression"
+  },
+  "created_utc": "2026-12-05T03:30:07.268074+00:00",
+  "cutoff": 0.8574210422508087,
+  "dataset_archive_sha256": null,
+  "dataset_type": "synthetic",
+  "dataset_version": "synthetic-scenarios-v2-random-test-seed",
+  "dependencies": {
+    "joblib": "1.5.3",
+    "numpy": "2.4.2",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.1",
+    "threadpoolctl": "3.6.0"
+  },
+  "development_scenario_counts": {
+    "train": {
+      "benign_failures": 103,
+      "benign_rapid_failure_burst": 15,
+      "ordinary_success": 827,
+      "takeover_after_four_failures": 84,
+      "takeover_after_six_failures": 288,
+      "typo_retries": 307,
+      "valid_credential_takeover": 46
+    },
+    "validation": {
+      "benign_failures": 27,
+      "benign_rapid_failure_burst": 1,
+      "ordinary_success": 176,
+      "takeover_after_four_failures": 15,
+      "takeover_after_six_failures": 72,
+      "typo_retries": 82,
+      "valid_credential_takeover": 9
+    }
+  },
+  "feature_names": [
+    "attempts_5m",
+    "failures_5m",
+    "successes_5m",
+    "failure_fraction_5m",
+    "consecutive_failures",
+    "seconds_since_last"
+  ],
+  "label": "predeclared account-takeover scenario onset",
+  "model_size_bytes": 921,
+  "model_version": "pt-login-rate-logreg-v3-synthetic",
+  "preprocessing": "StandardScaler fitted on train only",
+  "split_support_pass": true,
+  "threshold_selected_on": "validation only; maximum recall under 1% benign-window false alerts",
+  "training_converged": true,
+  "training_iterations": 6,
+  "validation": {
+    "empty_prior_history_rows": 382,
+    "fixed_rule": {
+      "confusion": {
+        "fn": 96,
+        "fp": 0,
+        "tn": 1035,
+        "tp": 0
+      },
+      "false_alert_groups": 0,
+      "false_alert_rate_per_benign_group": 0.0,
+      "false_alert_rate_per_benign_window": 0.0,
+      "missed_positive_events": 96,
+      "positive_group_recall": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "support": {
+        "benign_events": 1035,
+        "benign_groups": 286,
+        "positive_events": 96,
+        "positive_groups": 96,
+        "scored_events": 1131
+      },
+      "time_to_first_alert_seconds": {
+        "detected_groups": 0,
+        "median": null,
+        "p95": null
+      },
+      "uncertainty": {
+        "false_alert_rate_95_ci": [
+          0.0,
+          0.0
+        ],
+        "method": "account-group bootstrap",
+        "recall_95_ci": [
+          0.0,
+          0.0
+        ],
+        "replicates": 1000
+      }
+    },
+    "model": {
+      "confusion": {
+        "fn": 24,
+        "fp": 8,
+        "tn": 1027,
+        "tp": 72
+      },
+      "false_alert_groups": 1,
+      "false_alert_rate_per_benign_group": 0.0034965034965034965,
+      "false_alert_rate_per_benign_window": 0.007729468599033816,
+      "missed_positive_events": 24,
+      "positive_group_recall": 0.75,
+      "precision": 0.9,
+      "recall": 0.75,
+      "support": {
+        "benign_events": 1035,
+        "benign_groups": 286,
+        "positive_events": 96,
+        "positive_groups": 96,
+        "scored_events": 1131
+      },
+      "time_to_first_alert_seconds": {
+        "detected_groups": 72,
+        "median": 0.0,
+        "p95": 0.0
+      },
+      "uncertainty": {
+        "false_alert_rate_95_ci": [
+          0.0028489352730339448,
+          0.012863069921931963
+        ],
+        "method": "account-group bootstrap",
+        "recall_95_ci": [
+          0.6595744680851063,
+          0.8383838383838383
+        ],
+        "replicates": 1000
+      }
+    },
+    "no_score_rows": 0,
+    "paired_disagreements": {
+      "model_only": 80,
+      "rule_only": 0
+    }
+  },
+  "warm_latency": {
+    "measured_events": 131,
+    "p50_ms": 0.2725,
+    "p95_ms": 0.3228,
+    "scope": "warm per-event feature projection plus predict_proba; validation stream",
+    "target_ms": 20.0,
+    "warmup_events": 1000
+  },
+  "window_seconds": 300
+}

@@ -1,0 +1,272 @@
+[
+    {
+        "name":  "express-discovery-first",
+        "expected":  "One pending q field proposal is returned without changing config",
+        "exit_code":  0,
+        "evidence":  "express-discovery-first.txt"
+    },
+    {
+        "name":  "express-discovery-repeat",
+        "expected":  "Repeated discovery output is identical",
+        "exit_code":  0,
+        "evidence":  "express-discovery-repeat.txt"
+    },
+    {
+        "name":  "django-discovery",
+        "expected":  "Django proposal matches Express byte for byte",
+        "exit_code":  0,
+        "evidence":  "django-discovery.txt"
+    },
+    {
+        "name":  "approve-q-profile",
+        "expected":  "Only explicitly approved q proposal is compiled to the existing schema",
+        "exit_code":  0,
+        "evidence":  "approve-q-profile.txt"
+    },
+    {
+        "name":  "openapi-discovery-unchanged",
+        "expected":  "Sensitive/unverified OpenAPI proposals remain proposal-only",
+        "exit_code":  0,
+        "evidence":  "openapi-discovery-unchanged.txt"
+    },
+    {
+        "name":  "express-git-init",
+        "expected":  "Temporary adapter checkout initializes",
+        "exit_code":  0,
+        "evidence":  "express-git-init.txt"
+    },
+    {
+        "name":  "express-git-add",
+        "expected":  "Only fixture inputs are committed to the temporary checkout",
+        "exit_code":  0,
+        "evidence":  "express-git-add.txt"
+    },
+    {
+        "name":  "express-git-commit",
+        "expected":  "Temporary checkout has a deterministic local commit",
+        "exit_code":  0,
+        "evidence":  "express-git-commit.txt"
+    },
+    {
+        "name":  "express-source-revision",
+        "expected":  "A 40-character test checkout revision is recorded",
+        "exit_code":  0,
+        "evidence":  "express-source-revision.txt"
+    },
+    {
+        "name":  "express-inspect",
+        "expected":  "Inspect identifies only the approved q form profile",
+        "exit_code":  0,
+        "evidence":  "express-inspect.txt"
+    },
+    {
+        "name":  "express-install-first",
+        "expected":  "First install adds managed monitor-only files",
+        "exit_code":  0,
+        "evidence":  "express-install-first.txt"
+    },
+    {
+        "name":  "express-install-repeat",
+        "expected":  "Second install is idempotent and adds zero files",
+        "exit_code":  0,
+        "evidence":  "express-install-repeat.txt"
+    },
+    {
+        "name":  "express-check-ids-off",
+        "expected":  "The ordinary app path returns HTTP 200 with IDS off",
+        "exit_code":  0,
+        "evidence":  "express-check-ids-off.txt"
+    },
+    {
+        "name":  "express-check-ids",
+        "expected":  "All configured field controls are acknowledged in monitor-only mode",
+        "exit_code":  0,
+        "evidence":  "express-check-ids.txt"
+    },
+    {
+        "name":  "express-outage-compose-up",
+        "expected":  "Isolated installer Compose stack starts without published ports",
+        "exit_code":  0,
+        "evidence":  "express-outage-compose-up.txt"
+    },
+    {
+        "name":  "express-outage-active-control",
+        "expected":  "HTTP 200 with scorer 204 and correlation=true",
+        "exit_code":  0,
+        "evidence":  "express-outage-active-control.txt"
+    },
+    {
+        "name":  "express-outage-stop-detector",
+        "expected":  "Detector stops inside the isolated Compose project",
+        "exit_code":  0,
+        "evidence":  "express-outage-stop-detector.txt"
+    },
+    {
+        "name":  "express-outage-forward-control",
+        "expected":  "HTTP 200 with scorer 0 and correlation=true",
+        "exit_code":  0,
+        "evidence":  "express-outage-forward-control.txt"
+    },
+    {
+        "name":  "express-outage-start-detector",
+        "expected":  "Detector restarts after the outage control",
+        "exit_code":  0,
+        "evidence":  "express-outage-start-detector.txt"
+    },
+    {
+        "name":  "express-recovery-forward-control",
+        "expected":  "HTTP 200 with scorer 204 and correlation=true",
+        "exit_code":  0,
+        "evidence":  "express-recovery-forward-control.txt"
+    },
+    {
+        "name":  "express-body-limit-control",
+        "expected":  "HTTP 413 with scorer none and correlation=false",
+        "exit_code":  0,
+        "evidence":  "express-body-limit-control.txt"
+    },
+    {
+        "name":  "express-redacted-detector-logs",
+        "expected":  "Detector output contains metadata only",
+        "exit_code":  0,
+        "evidence":  "express-redacted-detector-logs.txt"
+    },
+    {
+        "name":  "express-outage-compose-down",
+        "expected":  "The isolated outage stack and volumes are removed",
+        "exit_code":  0,
+        "evidence":  "express-outage-compose-down.txt"
+    },
+    {
+        "name":  "express-rollback",
+        "expected":  "Rollback removes the generated installer files",
+        "exit_code":  0,
+        "evidence":  "express-rollback.txt"
+    },
+    {
+        "name":  "express-post-rollback-git-status",
+        "expected":  "Temporary checkout is clean after rollback",
+        "exit_code":  0,
+        "evidence":  "express-post-rollback-git-status.txt"
+    },
+    {
+        "name":  "django-git-init",
+        "expected":  "Temporary adapter checkout initializes",
+        "exit_code":  0,
+        "evidence":  "django-git-init.txt"
+    },
+    {
+        "name":  "django-git-add",
+        "expected":  "Only fixture inputs are committed to the temporary checkout",
+        "exit_code":  0,
+        "evidence":  "django-git-add.txt"
+    },
+    {
+        "name":  "django-git-commit",
+        "expected":  "Temporary checkout has a deterministic local commit",
+        "exit_code":  0,
+        "evidence":  "django-git-commit.txt"
+    },
+    {
+        "name":  "django-source-revision",
+        "expected":  "A 40-character test checkout revision is recorded",
+        "exit_code":  0,
+        "evidence":  "django-source-revision.txt"
+    },
+    {
+        "name":  "django-inspect",
+        "expected":  "Inspect identifies only the approved q form profile",
+        "exit_code":  0,
+        "evidence":  "django-inspect.txt"
+    },
+    {
+        "name":  "django-install-first",
+        "expected":  "First install adds managed monitor-only files",
+        "exit_code":  0,
+        "evidence":  "django-install-first.txt"
+    },
+    {
+        "name":  "django-install-repeat",
+        "expected":  "Second install is idempotent and adds zero files",
+        "exit_code":  0,
+        "evidence":  "django-install-repeat.txt"
+    },
+    {
+        "name":  "django-check-ids-off",
+        "expected":  "The ordinary app path returns HTTP 200 with IDS off",
+        "exit_code":  0,
+        "evidence":  "django-check-ids-off.txt"
+    },
+    {
+        "name":  "django-check-ids",
+        "expected":  "All configured field controls are acknowledged in monitor-only mode",
+        "exit_code":  0,
+        "evidence":  "django-check-ids.txt"
+    },
+    {
+        "name":  "django-outage-compose-up",
+        "expected":  "Isolated installer Compose stack starts without published ports",
+        "exit_code":  0,
+        "evidence":  "django-outage-compose-up.txt"
+    },
+    {
+        "name":  "django-outage-active-control",
+        "expected":  "HTTP 200 with scorer 204 and correlation=true",
+        "exit_code":  0,
+        "evidence":  "django-outage-active-control.txt"
+    },
+    {
+        "name":  "django-outage-stop-detector",
+        "expected":  "Detector stops inside the isolated Compose project",
+        "exit_code":  0,
+        "evidence":  "django-outage-stop-detector.txt"
+    },
+    {
+        "name":  "django-outage-forward-control",
+        "expected":  "HTTP 200 with scorer 0 and correlation=true",
+        "exit_code":  0,
+        "evidence":  "django-outage-forward-control.txt"
+    },
+    {
+        "name":  "django-outage-start-detector",
+        "expected":  "Detector restarts after the outage control",
+        "exit_code":  0,
+        "evidence":  "django-outage-start-detector.txt"
+    },
+    {
+        "name":  "django-recovery-forward-control",
+        "expected":  "HTTP 200 with scorer 204 and correlation=true",
+        "exit_code":  0,
+        "evidence":  "django-recovery-forward-control.txt"
+    },
+    {
+        "name":  "django-body-limit-control",
+        "expected":  "HTTP 200 with scorer 0 and correlation=true",
+        "exit_code":  0,
+        "evidence":  "django-body-limit-control.txt"
+    },
+    {
+        "name":  "django-redacted-detector-logs",
+        "expected":  "Detector output contains metadata only",
+        "exit_code":  0,
+        "evidence":  "django-redacted-detector-logs.txt"
+    },
+    {
+        "name":  "django-outage-compose-down",
+        "expected":  "The isolated outage stack and volumes are removed",
+        "exit_code":  0,
+        "evidence":  "django-outage-compose-down.txt"
+    },
+    {
+        "name":  "django-rollback",
+        "expected":  "Rollback removes the generated installer files",
+        "exit_code":  0,
+        "evidence":  "django-rollback.txt"
+    },
+    {
+        "name":  "django-post-rollback-git-status",
+        "expected":  "Temporary checkout is clean after rollback",
+        "exit_code":  0,
+        "evidence":  "django-post-rollback-git-status.txt"
+    }
+]

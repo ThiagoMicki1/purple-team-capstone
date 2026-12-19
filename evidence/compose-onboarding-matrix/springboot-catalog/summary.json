@@ -1,0 +1,112 @@
+{
+  "app": "springboot-catalog",
+  "git_root": "C:\\Users\\Thiago Micki\\School\\Purple Team Test Apps\\springboot-catalog",
+  "hosted_ci": "not run; no repo creation or push authorized",
+  "image": "purple-team/local/springboot-catalog:lab",
+  "image_id": "sha256:788157544c22130b190f19319838e33c29316f31502cc46dc200e8b2f32628f6",
+  "image_revision_label": "1b0fa76132a48c2ecbfb3d29b17d07f5c712e249",
+  "installer_check": {
+    "blocking_enabled": false,
+    "blocking_readiness": "not_assessed",
+    "ci": "workflow_installed",
+    "ci_checkout_verified": false,
+    "compose_sha256": "2b90e9dd608efed84d2fcc59c324c8e40c8209d018b9248b102d51770097fade",
+    "defensive_checks": "not_provided",
+    "expected_image_id": "sha256:788157544c22130b190f19319838e33c29316f31502cc46dc200e8b2f32628f6",
+    "health": "/health",
+    "http_status": 200,
+    "image_id_verified": true,
+    "isolated_bridges": [
+      "origin",
+      "edge"
+    ],
+    "isolated_startup": true,
+    "live_status": "prelaunch",
+    "monitoring_mode": "not_enabled",
+    "monitoring_readiness": "not_assessed",
+    "passed": true,
+    "port": 8080,
+    "proxy_access": true,
+    "revision": "1b0fa76132a48c2ecbfb3d29b17d07f5c712e249",
+    "running_image_id": "sha256:788157544c22130b190f19319838e33c29316f31502cc46dc200e8b2f32628f6",
+    "service": "web",
+    "teardown": true
+  },
+  "installer_inspect": {
+    "candidates": [
+      "web"
+    ],
+    "defensive_service": null,
+    "health": "/health",
+    "ids": null,
+    "live_status": "prelaunch",
+    "next_action": "Review the isolated result. Confirm launch before any live action.",
+    "port": 8080,
+    "service": "web"
+  },
+  "installer_install": {
+    "candidates": [
+      "web"
+    ],
+    "defensive_service": null,
+    "files_added": 0,
+    "health": "/health",
+    "ids": null,
+    "live_status": "prelaunch",
+    "next_action": "Review the isolated result. Confirm launch before any live action.",
+    "port": 8080,
+    "service": "web"
+  },
+  "local_only_commit_files": [
+    "lab/compose.purple-team.yaml"
+  ],
+  "normal_compose_unchanged": true,
+  "proxy_catalog": {
+    "image_id": "sha256:788157544c22130b190f19319838e33c29316f31502cc46dc200e8b2f32628f6",
+    "probe": {
+      "passed": true,
+      "results": [
+        {
+          "attempts": 3,
+          "check": "health",
+          "http_status": 200,
+          "passed": true,
+          "path": "/health"
+        },
+        {
+          "attempts": 1,
+          "check": "products",
+          "http_status": 200,
+          "passed": true,
+          "path": "/api/products"
+        }
+      ]
+    },
+    "project": "pt-matrix-springboot-catalog",
+    "resources_after_teardown": {
+      "containers": [],
+      "networks": [],
+      "volumes": []
+    },
+    "resources_before_teardown": {
+      "containers": [
+        "52e1b892d934",
+        "ef61ed9a25ee"
+      ],
+      "networks": [
+        "cf859cbe95a4",
+        "0d5eb49a9537"
+      ],
+      "volumes": []
+    },
+    "revision": "1b0fa76132a48c2ecbfb3d29b17d07f5c712e249",
+    "teardown": true
+  },
+  "reinstall_files_added": 0,
+  "reinstall_hashes_unchanged": true,
+  "seed_image_id": null,
+  "starting_branch": "main",
+  "starting_revision": "f71098cbb0dc23d3051021042ec4197386943bd2",
+  "tested_branch": "purple-team/local-onboarding",
+  "tested_revision": "1b0fa76132a48c2ecbfb3d29b17d07f5c712e249"
+}

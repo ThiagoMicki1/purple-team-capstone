@@ -1,0 +1,35 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Detector.ConfiguredProfiles.Dockerfile
+#1 transferring dockerfile: 442B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/purple-team/offline-ids:v1-17914f353edfc958
+#2 DONE 0.1s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 153B done
+#4 DONE 0.0s
+
+#5 [1/2] FROM docker.io/purple-team/offline-ids:v1-17914f353edfc958@sha256:444d5a13e9713bb8885cd6933d6b8c8e03ec23154bcb7da201999d5798093b29
+#5 resolve docker.io/purple-team/offline-ids:v1-17914f353edfc958@sha256:444d5a13e9713bb8885cd6933d6b8c8e03ec23154bcb7da201999d5798093b29 0.0s done
+#5 DONE 0.0s
+
+#6 [2/2] COPY lab/protection/ids.py lab/protection/input_profiles.py /protection/
+#6 CACHED
+
+#7 exporting to image
+#7 exporting layers 0.0s done
+#7 exporting manifest sha256:6d002b6f60261e5fa7d9003e9e6092aa8aec0de49a97a6fb6c86353077237f47 done
+#7 exporting config sha256:0b6a81f0ad28767304104e49975d43d0464f3088e8fd882f7600f69d83dda1c4 done
+#7 exporting attestation manifest sha256:022f3a13467522015bccb7646f2d0948669a8dce6837ab075a6c253d9673538f 0.0s done
+#7 exporting manifest list sha256:35b69258112f35dfc0afa2d0a4126c74cdf95b96ac0b5a9ba4aaa9f6d6a13472 0.0s done
+#7 naming to docker.io/purple-team/offline-ids:configured-input-profiles-v1-20261124 done
+#7 unpacking to docker.io/purple-team/offline-ids:configured-input-profiles-v1-20261124 0.0s done
+#7 DONE 0.2s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/suf937idp90kwz5dtull4tlb9

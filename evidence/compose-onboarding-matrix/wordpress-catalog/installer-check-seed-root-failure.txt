@@ -1,0 +1,29 @@
+$ python -B .purple-team/onboard.py check
+{
+  "blocking_enabled": false,
+  "blocking_readiness": "not_assessed",
+  "ci": "workflow_installed",
+  "ci_checkout_verified": false,
+  "compose_sha256": "383ec9371bb929381715bd03d375f544899a3a9ce575c71966f687aac5ae2a83",
+  "defensive_checks": "not_run",
+  "error": "docker start failed (exit 1); review the isolated configuration",
+  "expected_image_id": "sha256:2b415cbcdc480844ad1bd5f1d90e0a1ee79e501372189e5309e4e4f483cbf862",
+  "health": "/wp-json/catalog/v1/health",
+  "image_id_verified": null,
+  "isolated_bridges": [
+    "origin",
+    "edge"
+  ],
+  "isolated_startup": false,
+  "live_status": "prelaunch",
+  "monitoring_mode": "not_enabled",
+  "monitoring_readiness": "not_assessed",
+  "passed": false,
+  "port": 80,
+  "proxy_access": false,
+  "revision": "b0f83d4d7e57ef4ef9eaca47625e21b7b08d56b7",
+  "service": "web",
+  "teardown": true
+}
+
+[exit_code=1]

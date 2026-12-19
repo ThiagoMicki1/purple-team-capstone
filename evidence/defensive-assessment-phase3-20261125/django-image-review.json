@@ -1,0 +1,76 @@
+{
+  "app": "django",
+  "images": [
+    {
+      "actual_id": "sha256:8108906fd06f1a57bd1a3f03aa854a2a717b0aca1ddcb8f264773757a89f8ee3",
+      "checks": [
+        {
+          "affected_location": "/rest/basket/:id",
+          "app": "django",
+          "app_check_exit_codes": {
+            "policy": 1
+          },
+          "app_check_image": "purple-onboarding-django:phase2-input-profiles-20261124",
+          "category": "reviewed_app_defensive_check",
+          "evidence_source": "Image-pinned defensive check did not meet its expected result; process output withheld.",
+          "id": "PT-BAC-001-check",
+          "image_id": "sha256:8108906fd06f1a57bd1a3f03aa854a2a717b0aca1ddcb8f264773757a89f8ee3",
+          "observed": {
+            "other_owner": 404,
+            "owner": 404,
+            "policy": "PT-BAC-001",
+            "root": 404
+          },
+          "result": "scanner_candidate",
+          "severity": "high",
+          "source_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+          "source_snapshot_sha256": "1dfdf4c2176cf7bc81a0487cd5bc754477555c496ef5fdc7aaa1b7d85ecbedcd",
+          "suggested_remediation": "Review the failed defensive check against the app revision before proposing a fix."
+        }
+      ],
+      "embedded_app_sha256": "1224faf3e084fadf95917af65d801fae0d463157734ed33d3863e5d7a59027d3",
+      "expected_id": "sha256:8108906fd06f1a57bd1a3f03aa854a2a717b0aca1ddcb8f264773757a89f8ee3",
+      "identity_matches": true,
+      "reference": "purple-onboarding-django:phase2-input-profiles-20261124",
+      "source_matches_workspace": false
+    },
+    {
+      "actual_id": "sha256:a5626236433f698bf01604a3e0bf2dc69e3b9e2b0a9e54785c777ccbb32624e4",
+      "checks": [
+        {
+          "affected_location": "/rest/basket/:id",
+          "app": "django",
+          "app_check_exit_codes": {
+            "policy": 0
+          },
+          "app_check_image": "purple-onboarding-django:assessment-reviewed-20261125",
+          "category": "reviewed_app_defensive_check",
+          "evidence_source": "Image-pinned Django PT-BAC-001 owner/denial check; synthetic identity only; no database-backed route invoked.",
+          "id": "PT-BAC-001-check",
+          "image_id": "sha256:a5626236433f698bf01604a3e0bf2dc69e3b9e2b0a9e54785c777ccbb32624e4",
+          "observed": {
+            "other_owner": 403,
+            "owner": 200,
+            "policy": "PT-BAC-001",
+            "root": 200
+          },
+          "result": "successful_check",
+          "severity": "info",
+          "source_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+          "source_snapshot_sha256": "1dfdf4c2176cf7bc81a0487cd5bc754477555c496ef5fdc7aaa1b7d85ecbedcd",
+          "suggested_remediation": "Keep the reviewed ownership check in the defensive regression suite."
+        }
+      ],
+      "embedded_app_sha256": "cc97fc64f8568ff55e0179cd6fe2a6303bfc3e552ad371164daa721ed8fa2109",
+      "expected_id": "sha256:a5626236433f698bf01604a3e0bf2dc69e3b9e2b0a9e54785c777ccbb32624e4",
+      "identity_matches": true,
+      "reference": "purple-onboarding-django:assessment-reviewed-20261125",
+      "source_matches_workspace": true
+    }
+  ],
+  "network_mode": "none",
+  "raw_values_or_credentials_recorded": false,
+  "repository_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+  "source_snapshot_sha256": "1dfdf4c2176cf7bc81a0487cd5bc754477555c496ef5fdc7aaa1b7d85ecbedcd",
+  "workspace_app_py_sha256": "cc97fc64f8568ff55e0179cd6fe2a6303bfc3e552ad371164daa721ed8fa2109"
+}

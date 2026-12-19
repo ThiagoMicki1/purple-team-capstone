@@ -1,0 +1,11 @@
+{
+    "container_image_id":  "sha256:a25f1f4ece7c7ef149157c4ad91b6540b969b3badd7e9db8377fed7305f27bab",
+    "revision_label":  "b27525b911b8bbf9f7b83131149197e2461d2964",
+    "image_archive_sha256":  "rollback image",
+    "image_config_sha256":  "sha256:a25f1f4ece7c7ef149157c4ad91b6540b969b3badd7e9db8377fed7305f27bab",
+    "engine_image_id":  "sha256:a25f1f4ece7c7ef149157c4ad91b6540b969b3badd7e9db8377fed7305f27bab",
+    "rootfs_diff_ids_match":  true,
+    "checkout_sha":  "b27525b911b8bbf9f7b83131149197e2461d2964",
+    "run_id":  "44443853604",
+    "container_id":  "f56c6dc3e8eba0e344790d9f935f64e6b6a87cab2387bd75fba92d233b01de43"
+}

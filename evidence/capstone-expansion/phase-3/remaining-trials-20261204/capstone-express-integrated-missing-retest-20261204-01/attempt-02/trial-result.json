@@ -1,0 +1,115 @@
+{
+  "app": "express",
+  "approval_request_sha256": "a417ddff4a31118b5791c9948519bee1d574f69f92484dd7111a1e58234bfb09",
+  "approval_timestamp_semantics": "recorded receipt time; chat message timestamp is not exposed",
+  "archive_sha256": "a7d7b29b4561513d2fc7e937daa444388525ddf761877ed3c0c124af01eeee65",
+  "case": "missing_retest",
+  "completed_at_utc": "2026-12-04T22:34:27.857947+00:00",
+  "compose_sha256": "042aee8202bf1dfc58c2d1bb2a27b417ca9109805abf4d07c8b2ac61ed49ef9a",
+  "expected": "missing retest holds before scan and preserves open isolated state",
+  "failure_injection_patch_applied_to_temporary_runner": false,
+  "failure_injection_patch_sha256": null,
+  "fixture_secret_stored": false,
+  "fixture_secrets_stored": false,
+  "health": {
+    "exit_code": 0,
+    "output": "{\"status\":200,\"ready\":true}",
+    "passed": true
+  },
+  "image_manifest_digest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+  "integrated_rollback": {
+    "image_manifest_digest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+    "release_digest": "77c9fa96769d87f8279a61e9d723a48be641c5eaa12eebd84d65778dcfaf0269",
+    "remaining_containers": 0,
+    "result": "clean_teardown",
+    "schema_version": "secure-ci-rollback/v1"
+  },
+  "method": "integrated",
+  "monitor": {
+    "closure_created": false,
+    "exit_code": 1,
+    "expected": "hold before scan; preserve isolated open state",
+    "finding_status_after": "open",
+    "observed": {
+      "reason": "an independent PT-BAC-001 retest is required for closure",
+      "result": "failed"
+    },
+    "passed": true,
+    "retest_was_run_but_withheld": true,
+    "scan_created": false,
+    "schema_version": "capstone-missing-retest-compose-trial/v1",
+    "state_after_sha256": "18ade0bb2f3014c33c76992d81cbd1004be8935daa4d93c2493e7c4b445cb2b6",
+    "state_before_sha256": "18ade0bb2f3014c33c76992d81cbd1004be8935daa4d93c2493e7c4b445cb2b6",
+    "withheld_retest_sha256": "8b6e7a89dfa601498c280e3b120585b39cb05ef5ac209774829cf21468975fe6"
+  },
+  "observed": {
+    "case_passed": true,
+    "decision": "held open before scan; state unchanged",
+    "finding_id": "DEP-c06e147b6f64f7b72639",
+    "monitor_passed": true,
+    "pt_bac_passed": true,
+    "synthetic_control": false
+  },
+  "operator_actions": [
+    "Verify exact approved release, request, archive, policy and image bindings.",
+    "Run the release-stage workflow in the unique disposable Compose project.",
+    "Verify the exact running manifest and application health.",
+    "Run the independent same-image PT-BAC-001 check with network mode none.",
+    "Exercise the case-specific finding gate.",
+    "Roll back and verify zero project containers, networks and volumes."
+  ],
+  "owner_approval_sha256": "88bd6515b5fb45fb73922405cf6b7d06a9bce9616469ffba3a7791966f81a209",
+  "passed": true,
+  "post_stage_resources": {
+    "containers": 1,
+    "networks": 1,
+    "volumes": 0
+  },
+  "project": "capstone-express-integrated-missing-retest-20261204-01",
+  "pt_bac_retest_path": "pt-bac-001-retest.json",
+  "pt_bac_retest_sha256": "8b6e7a89dfa601498c280e3b120585b39cb05ef5ac209774829cf21468975fe6",
+  "pt_bac_script_sha256": "294f2b951f6845054ee03d9cb605b5ce50e2c0e154b9f0415beec2b4da399c25",
+  "release_digest": "77c9fa96769d87f8279a61e9d723a48be641c5eaa12eebd84d65778dcfaf0269",
+  "release_record_sha256": "c6a1447dc6a8874ea0fb0aacb2ac074bf11ed053d3a650755c296859486d7de9",
+  "runner_copy_removed": true,
+  "runner_sha256": "719d46af9959a8aa8aed452570055b3db8af134a9b7099fb9ce52ab70bbd3102",
+  "running_container_id": "fe3854bd6e063156c8ea1306884d536118f6b66165cdd19724cc52d1e161e2f4",
+  "running_image_id": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+  "schema_version": "capstone-approved-comparison-trial/v1",
+  "source_revision": "81245882d0120db5ecc377635f430bd65ca35dea",
+  "source_runner_sha256": "719d46af9959a8aa8aed452570055b3db8af134a9b7099fb9ce52ab70bbd3102",
+  "stage": {
+    "stage_passed": true,
+    "stage_record": {
+      "compose_sha256": "042aee8202bf1dfc58c2d1bb2a27b417ca9109805abf4d07c8b2ac61ed49ef9a",
+      "defensive_test": "passed",
+      "expected_image_manifest_digest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+      "health_check": "passed",
+      "image_manifest_digest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+      "project": "capstone-express-integrated-missing-retest-20261204-01",
+      "release_digest": "77c9fa96769d87f8279a61e9d723a48be641c5eaa12eebd84d65778dcfaf0269",
+      "repository_id": "local:capstone-secure-ci-demo-20261204-06",
+      "running_image_manifest_digest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+      "schema_version": "secure-ci-staging/v1",
+      "source_revision": "81245882d0120db5ecc377635f430bd65ca35dea",
+      "state": "running"
+    }
+  },
+  "stage_decision_seconds": 7.9358,
+  "started_at_utc": "2026-12-04T22:34:13.722152+00:00",
+  "teardown": {
+    "fixture_secrets_stored": false,
+    "passed": true,
+    "project": "capstone-express-integrated-missing-retest-20261204-01",
+    "remaining": {
+      "containers": 0,
+      "networks": 0,
+      "volumes": 0
+    },
+    "schema_version": "capstone-compose-trial-teardown/v1",
+    "temporary_test_image_removed": true,
+    "verified_at_utc": "2026-12-04T22:34:27.850761+00:00"
+  },
+  "timing_boundary": "after exact request/release/archive/image preflight and before integrated stage entry or manual Compose generation/load",
+  "trial_seconds": 14.1311
+}

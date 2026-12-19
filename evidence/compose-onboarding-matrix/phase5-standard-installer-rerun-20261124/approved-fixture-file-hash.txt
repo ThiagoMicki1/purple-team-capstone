@@ -1,0 +1,5 @@
+
+Path : C:\Users\THIAGO~1\AppData\Local\Temp\capstone-superviz26-sqli-monitor-fixture-20261121-v2.json
+Hash : 121F22F1FCC3A900B13F3EF18927F04362856094729901EAFC7429FD3AEBFDFC
+
+

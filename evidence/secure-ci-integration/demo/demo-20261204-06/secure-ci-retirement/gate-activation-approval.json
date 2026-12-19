@@ -1,0 +1,24 @@
+{
+  "schema_version": "secure-ci-temporary-gate-approval/v1",
+  "decision": "approve",
+  "approved_by": "Thiago Micki via explicit Codex approval",
+  "approved_at_utc": "2026-12-04T08:16:23.1963787Z",
+  "finding_id": "PT-BAC-001",
+  "app_id": "capstone-express-fixture",
+  "environment": "secure-staging",
+  "category": "broken_access_control",
+  "route": "/rest/basket/:id",
+  "operation": "basket.read",
+  "source_revision": "cda5defb4b6bc6efe2da92c156fff2b526c788de",
+  "release_digest": "18ce41dd382bd3f22bcae3407bb898eb32abf8faf0653f8edc229b4671fc14fb",
+  "image_manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+  "retest_report_sha256": "d4d7404b08985d2811d784abcfd1066837817f3ef5c4576997412ff678399faa",
+  "scope": [
+    "activate PT-BAC-001 in isolated local gate state",
+    "retire only PT-BAC-001 using secure-ci trusted retest",
+    "send one synthetic post-retirement denial to IDS",
+    "cleanup all local containers and staging project"
+  ],
+  "production_traffic": false,
+  "other_findings_mutated": false
+}

@@ -1,0 +1,23 @@
+{"action": "enable", "finding_id": "PT-SQLI-001", "mode": "ids", "previous": "ids", "rejected": "Unsupported operation for this approval or mode", "time": "2026-11-18T07:11:56.884245+00:00"}
+{"action": "enable", "approval": "owner-approved-phase-4-lab", "finding_id": "PT-SQLI-001", "mode": "active", "previous": "ids", "time": "2026-11-18T07:11:57.564240+00:00"}
+{"action": "signal", "finding_id": "PT-SQLI-001", "mode": "active", "previous": "active", "signal": "eligible", "time": "2026-11-18T07:11:58.221702+00:00"}
+{"action": "enable", "approval": "owner-approved-phase-4-lab", "finding_id": "PT-XSS-001", "mode": "active", "previous": "ids", "time": "2026-11-18T07:11:58.955243+00:00"}
+{"action": "signal", "finding_id": "PT-XSS-001", "mode": "active", "previous": "active", "signal": "eligible", "time": "2026-11-18T07:11:59.631877+00:00"}
+{"action": "signal", "finding_id": "PT-SQLI-001", "mode": "active", "previous": "active", "signal": "benign", "time": "2026-11-18T07:12:02.168857+00:00"}
+{"action": "signal", "finding_id": "PT-SQLI-001", "mode": "active", "previous": "active", "signal": "uncertain", "time": "2026-11-18T07:12:04.241582+00:00"}
+{"action": "signal", "finding_id": "PT-SQLI-001", "mode": "active", "previous": "active", "signal": "unsupported", "time": "2026-11-18T07:12:06.303221+00:00"}
+{"action": "signal", "finding_id": "PT-SQLI-001", "mode": "active", "previous": "active", "signal": "ineligible", "time": "2026-11-18T07:12:08.522852+00:00"}
+{"action": "signal", "finding_id": "PT-SQLI-001", "mode": "active", "previous": "active", "signal": "other-family", "time": "2026-11-18T07:12:10.734620+00:00"}
+{"action": "signal", "finding_id": "PT-SQLI-001", "mode": "active", "previous": "active", "signal": "learned", "time": "2026-11-18T07:12:12.920093+00:00"}
+{"action": "signal", "finding_id": "PT-SQLI-001", "mode": "active", "previous": "active", "signal": "eligible", "time": "2026-11-18T07:12:15.138847+00:00"}
+{"action": "retire", "finding_id": "PT-SQLI-001", "mode": "active", "previous": "active", "rejected": "Untrusted or stale retest evidence", "time": "2026-11-18T07:12:15.934976+00:00"}
+{"action": "retire", "finding_id": "PT-SQLI-001", "mode": "active", "previous": "active", "rejected": "Untrusted or stale retest evidence", "time": "2026-11-18T07:12:16.730658+00:00"}
+{"action": "retire", "finding_id": "PT-SQLI-001", "mode": "active", "previous": "active", "rejected": "Missing retest evidence", "time": "2026-11-18T07:12:17.510105+00:00"}
+{"action": "retire", "finding_id": "PT-SQLI-001", "mode": "active", "previous": "active", "rejected": "Approved fix is not the running revision", "time": "2026-11-18T07:12:18.327544+00:00"}
+{"action": "retire", "finding_id": "PT-SQLI-001", "mode": "active", "previous": "active", "rejected": "Release is pending", "time": "2026-11-18T07:12:21.170218+00:00"}
+{"action": "retire", "finding_id": "PT-SQLI-001", "mode": "active", "previous": "active", "rejected": "Missing retest evidence", "time": "2026-11-18T07:12:30.137348+00:00"}
+{"action": "retire", "checkout": "56b352c5efc49a0973f750bd691622e4b4098bf8", "finding_id": "PT-SQLI-001", "fixture_revision": "fd6fe9a28129bfe255944d0c5eb7099def6050c1e9ecd02e0fd8def1acbf09cb", "mode": "retired", "previous": "active", "time": "2026-11-18T07:12:32.141507+00:00"}
+{"action": "retire", "finding_id": "PT-XSS-001", "mode": "active", "previous": "active", "rejected": "Approved fix is not the running revision", "time": "2026-11-18T07:12:32.942034+00:00"}
+{"action": "prepare-release", "approval": "owner-approved-phase-4-lab", "finding_id": "PT-SQLI-001", "mode": "active", "previous": "retired", "release": "previous", "time": "2026-11-18T07:12:52.892014+00:00"}
+{"action": "retire", "finding_id": "PT-SQLI-001", "mode": "active", "previous": "active", "rejected": "Release is pending", "time": "2026-11-18T07:12:53.655830+00:00"}
+{"action": "monitor", "approval": "owner-approved-phase-4-lab", "finding_id": "PT-SQLI-001", "mode": "manual", "previous": "active", "time": "2026-11-18T07:13:09.556764+00:00"}

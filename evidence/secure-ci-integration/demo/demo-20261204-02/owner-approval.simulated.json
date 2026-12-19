@@ -1,0 +1,20 @@
+{
+  "schema_version": "secure-ci-owner-approval/v1",
+  "decision": "approve",
+  "approved_by": "Disposable fixture owner",
+  "approved_at_utc": "2026-12-04T06:57:00.8244694Z",
+  "repository_id": "local:capstone-secure-ci-demo-20261204-02",
+  "target_root": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-secure-ci-demo-20261204-02",
+  "base_revision": "ded0967da9a8bad82fa07c1e939008db928064bc",
+  "proposal_digest": "6b736061bfa20e645f98219453dec175b24903c7e2f9e1024c5e427c2c933992",
+  "scope": [
+    ".github/workflows/security-ci.yml",
+    ".github/workflows/security-release.yml",
+    "ci/compose.ci.yaml",
+    "ci/secure_release.py",
+    "ci/security_ci.py",
+    "ci/security-policy.json",
+    "ci/semgrep.yml"
+  ],
+  "simulation": true
+}

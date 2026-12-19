@@ -1,0 +1,35 @@
+{
+  "active_configuration_changed": false,
+  "ambiguities": [],
+  "excluded_fields": [],
+  "installable_as_monitoring_config": false,
+  "profiles": [
+    {
+      "approval_required": true,
+      "approval_status": "pending",
+      "coverage_gaps": [
+        "app-to-scorer value parity is not tested by static discovery",
+        "runtime decoding, repeated or missing fields, content type, and length limits are unverified"
+      ],
+      "detector_compatibility": "unverified",
+      "discovery_source": "route_manifest:routes/0/fields/0",
+      "field": "q",
+      "input_type": "form",
+      "method": "POST",
+      "route": "/lookup"
+    }
+  ],
+  "proposal_only": true,
+  "report_version": 1,
+  "route_scope": [
+    "/lookup"
+  ],
+  "sample_values_stored": false,
+  "source": {
+    "kind": "reviewed_route_manifest",
+    "path": "discovery-routes.json",
+    "sha256": "25c6acb3af33ae1dda484443d19e36ed67aadc97b9c8483ddb6bed5b94e8eec1"
+  },
+  "traffic_sent": false,
+  "unsupported_shapes": []
+}

@@ -1,0 +1,4 @@
+$ docker image inspect --format "{{ index .Config.Labels \"org.opencontainers.image.revision\" }}" purple-team/local/fastapi-catalog:lab
+71230d7f2a32e420a2f075b8d715b43175e49ccd
+
+[exit_code=0]

@@ -1,0 +1,67 @@
+diff --git a/ci/secure_release.py b/ci/secure_release.py
+index 22f785f..27d6578 100644
+--- a/ci/secure_release.py
++++ b/ci/secure_release.py
+@@ -62,6 +62,26 @@ def command(argv: list[str], *, timeout: int = 900, cwd: Path = ROOT) -> subproc
+         raise RuntimeError(f"required tool unavailable or timed out: {argv[0]}") from error
+ 
+ 
++def failure_diagnostic(result: subprocess.CompletedProcess, *, fallback: str) -> dict:
++    output = f"{result.stdout or ''}\n{result.stderr or ''}"
++    lowered = output.lower()
++    if "toomanyrequests" in lowered or "too many requests" in lowered or "rate limit" in lowered:
++        failure_class = "registry_rate_limited"
++    elif "no space left on device" in lowered:
++        failure_class = "runner_disk_full"
++    elif any(value in lowered for value in ("network is unreachable", "connection reset", "i/o timeout",
++                                             "tls handshake timeout", "context deadline exceeded")):
++        failure_class = "network_error"
++    else:
++        failure_class = fallback
++
++    steps = {match.group(1): match.group(2) for match in
++             re.finditer(r"(?m)^#(\d+)\s+\[((?:\d+/\d+)|internal)\]", output)}
++    failed = re.search(r"(?m)^#(\d+)\s+ERROR(?:\s|:)", output)
++    return {"exit_code": result.returncode, "failure_class": failure_class,
++            "build_step": steps.get(failed.group(1)) if failed else None}
++
++
+ def require_tool_version(executable: str, expected: str) -> str:
+     result = command([executable, "version"], timeout=30)
+     if result.returncode:
+@@ -274,6 +294,8 @@ def release_run(output: Path, expected_revision: str | None = None) -> dict:
+                      "--sbom=false", "--file", policy["dockerfile"], "--tag", image_tag,
+                      "--output", f"type=oci,dest={archive.as_posix()}", policy["build_context"]], timeout=1800)
+     build_ok = build.returncode == 0 and archive.is_file()
++    build_diagnostic = None if build_ok else failure_diagnostic(
++        build, fallback="build_failed" if build.returncode else "oci_output_missing")
+     identity = archive_identity(archive) if build_ok else None
+ 
+     syft_path = os.environ.get("SYFT_BIN", "syft")
+@@ -328,6 +350,9 @@ def release_run(output: Path, expected_revision: str | None = None) -> dict:
+     else:
+         db_status = {}
+     db_built, db_version, db_schema = db_built_at(scan, db_status)
++    db_metadata_ok = bool(db_status_ok and db_status_valid(db_status) and db_built and db_version and db_schema is not None)
++    db_diagnostic = None if db_metadata_ok else failure_diagnostic(
++        db_status_result, fallback="database_metadata_unavailable")
+ 
+     loaded = command(["docker", "load", "--input", str(archive)], timeout=600) if build_ok else None
+     image_id = identity["manifest_digest"] if identity else None
+@@ -338,7 +363,6 @@ def release_run(output: Path, expected_revision: str | None = None) -> dict:
+                           image_id, "--test", f"/app/{policy['test_file']}"], timeout=300) if loaded_identity_ok else None
+     test_ok = bool(image_test and image_test.returncode == 0)
+ 
+-    db_metadata_ok = bool(db_status_ok and db_status_valid(db_status) and db_built and db_version and db_schema is not None)
+     evidence_ok = bool(sbom_ok and scan_ok and db_metadata_ok and identity)
+     artifact_ok = bool(identity and loaded_identity_ok and sbom_ok)
+     scan_time = datetime.now(timezone.utc)
+@@ -359,6 +383,8 @@ def release_run(output: Path, expected_revision: str | None = None) -> dict:
+         "tools": {"syft": syft_version, "grype": grype_version},
+         "advisory_database": {"valid": db_status_valid(db_status), "built_at_utc": db_built, "version": db_version,
+                                "schema": db_schema, "max_age_hours": policy["max_grype_db_age_hours"]},
++        "diagnostics": {name: item for name, item in (("docker_build", build_diagnostic),
++                                                       ("grype_db_status", db_diagnostic)) if item is not None},
+         "image": ({"reference": image_tag, "platform": "linux/amd64", **identity} if identity else None),
+         "evidence": {
+             "sbom": {"path": sbom.name if sbom_ok else None,

@@ -1,0 +1,16 @@
+{
+  "check": "semgrep",
+  "checked_at_utc": "2026-12-04T07:37:02.069910+00:00",
+  "findings": [],
+  "parse_error_count": 0,
+  "policy_sha256": "5925f3173781e432fa61ca2ec78aaa4994d468b98a23487aeb03cd2e307b366a",
+  "pull_request_head": "be453a68f4e0128fa5c183ee12d764c5e2f44998",
+  "redaction": {
+    "source_lines": false,
+    "source_snippets": false
+  },
+  "result": "passed",
+  "revision": "be453a68f4e0128fa5c183ee12d764c5e2f44998",
+  "tool": "semgrep",
+  "tool_version": "1.173.0"
+}

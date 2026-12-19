@@ -1,0 +1,38 @@
+{
+  "schema_version": "capstone-express-stage-preflight/v1",
+  "verified_at_utc": "2026-12-04T18:21:44.3690949Z",
+  "request": "evidence/capstone-expansion/phase-3/express-stage-approval-request.json",
+  "request_sha256": "dc2ceb4b233bfc11c3296f0589c6f908adb8420619d4966890cc6556b7c009a0",
+  "request_decision_at_creation": "pending_owner_approval",
+  "user_approval_record": "approval.json",
+  "checks": {
+    "approved_source_revision": true,
+    "approved_release_digest": true,
+    "release_record_hash": true,
+    "archive_hash": true,
+    "oci_manifest": true,
+    "oci_config": true,
+    "eligible_release": true
+  },
+  "release_record_path": "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\express-exp-express-20261204-01\\release-record.json",
+  "release_record_sha256": "a7fa772ac79eb4eef6fadb2269a5e83d62c025d86d6e1e2d73cc90a2f256e1e8",
+  "evidence_copy_sha256": "a7fa772ac79eb4eef6fadb2269a5e83d62c025d86d6e1e2d73cc90a2f256e1e8",
+  "archive_path": "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\express-exp-express-20261204-01\\candidate.oci.tar",
+  "archive_sha256": "ff0c37544152a2f19e2ffe70070711ea6f7d34741dce9bed0101185b45a67232",
+  "archive_oci_identity": {
+    "manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+    "manifest_bytes_sha256": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+    "config_digest": "sha256:8d26e5befd83b8ee15dd15fc7ddb2d25e82e8f7b63e8b337628a50aa37b39d96",
+    "config_bytes_sha256": "sha256:8d26e5befd83b8ee15dd15fc7ddb2d25e82e8f7b63e8b337628a50aa37b39d96"
+  },
+  "docker_image_reference": "purple-onboarding-express:release-cd8e42b5a3d2",
+  "docker_loaded_image_id": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+  "docker_loaded_image_id_matches_approved_manifest": true,
+  "image_config_descriptor_matches_approved_config": true,
+  "image_identity_validator": "The existing release entrypoint compares Docker image ID with the release manifest digest.",
+  "integrated_compose_project": "secure-staging",
+  "integrated_project_previously_empty": true,
+  "manual_compose_project": "capstone-express-manual-20261204-01",
+  "manual_project_previously_empty": true,
+  "status": "passed_before_staging"
+}

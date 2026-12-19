@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\evidence\original-workflow\ten-category-phase-5\phase5-sqli-controlled-dvwa-20261123\curate_dvwa_benchmark.py", line 455, in <module>
+    main()
+  File "C:\Users\Thiago Micki\School\Capstone\evidence\original-workflow\ten-category-phase-5\phase5-sqli-controlled-dvwa-20261123\curate_dvwa_benchmark.py", line 450, in main
+    result = curate(args.archive_dir, args.raw_out, args.manifest_out, args.audit_out)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Thiago Micki\School\Capstone\evidence\original-workflow\ten-category-phase-5\phase5-sqli-controlled-dvwa-20261123\curate_dvwa_benchmark.py", line 327, in curate
+    raise ValueError(f"Insufficient distinct reviewed rows for {family}: {family_rows}/24")
+ValueError: Insufficient distinct reviewed rows for inline_query: 10/24

@@ -1,0 +1,27 @@
+--- a/ci/secure_release.py
++++ b/ci/secure_release.py
+@@ -515,6 +515,7 @@
+       DB_PASSWORD: ${{DB_PASSWORD:?}}
+       PURPLE_FIXTURE_AUTH_MATERIAL: ${{PURPLE_FIXTURE_AUTH_MATERIAL:?}}
+     network_mode: none
++    entrypoint: ["python", "-c", "raise SystemExit(1)"]
+ networks:
+   staging:
+     internal: true
+@@ -538,6 +539,7 @@
+     platform: linux/amd64
+     command: ["node", "--test", "/app/{policy["test_file"]}"]
+     network_mode: none
++    entrypoint: ["node", "-e", "process.exit(1)"]
+ networks:
+   staging:
+     internal: true
+@@ -567,7 +569,7 @@
+     output.mkdir(parents=True, exist_ok=True)
+     test_image = f"purple-secure-ci/django-test:{uuid.uuid4().hex[:12]}" if django else None
+     compose_file = stage_compose(release, archive, output, test_image)
+-    project = "secure-staging"
++    project = os.environ.get("CAPSTONE_TEST_COMPOSE_PROJECT", "secure-staging")
+     config_check = command(["docker", "compose", "-p", project, "-f", str(compose_file), "config", "--quiet"], timeout=60, env=compose_env)
+     if config_check.returncode:
+         raise RuntimeError("isolated staging Compose configuration is invalid")

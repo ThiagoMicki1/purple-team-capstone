@@ -1,0 +1,7 @@
+{
+  "classification": "synthetic replay only; no real advisory or Grype detection",
+  "first_synthetic_publication_utc": "2026-12-04T18:55:49.0856167Z",
+  "first_replay_scan_utc": "2026-12-04T13:55:49.225281-05:00",
+  "advisory_to_alert_seconds": 0.14,
+  "measurement": "UTC-aware ISO-8601 subtraction; original PowerShell DateTime conversion preserved in result.json as failed measurement"
+}

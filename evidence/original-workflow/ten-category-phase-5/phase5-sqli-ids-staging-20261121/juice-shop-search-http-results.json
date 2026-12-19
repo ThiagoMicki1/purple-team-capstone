@@ -1,0 +1,40 @@
+{
+    "cases":  [
+                  {
+                      "case":  "plain",
+                      "http_status":  200,
+                      "response_bytes":  30,
+                      "value_forwarded_by_app":  true
+                  },
+                  {
+                      "case":  "apostrophe",
+                      "http_status":  500,
+                      "response_bytes":  982,
+                      "value_forwarded_by_app":  true
+                  },
+                  {
+                      "case":  "escaped_apostrophe",
+                      "http_status":  200,
+                      "response_bytes":  30,
+                      "value_forwarded_by_app":  true
+                  },
+                  {
+                      "case":  "unicode",
+                      "http_status":  200,
+                      "response_bytes":  30,
+                      "value_forwarded_by_app":  true
+                  },
+                  {
+                      "case":  "empty_q",
+                      "http_status":  200,
+                      "response_bytes":  13644,
+                      "value_forwarded_by_app":  false
+                  },
+                  {
+                      "case":  "missing_q",
+                      "http_status":  200,
+                      "response_bytes":  13644,
+                      "value_forwarded_by_app":  false
+                  }
+              ]
+}

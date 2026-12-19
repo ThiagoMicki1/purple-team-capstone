@@ -1,0 +1,53 @@
+Compose args: -p purple-phase3-faults-31060 --env-file lab/onboarding.env -f lab/compose.yaml -f lab/compose.checks.yaml -f lab/compose.isolated.yaml -f lab/compose.ids.yaml
+#1 [internal] load local bake definitions
+#1 reading from stdin 647B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Detector.Dockerfile
+#2 transferring dockerfile: 406B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177
+#3 DONE 0.0s
+
+#4 [1/3] FROM docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177
+#4 resolve docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 46B done
+#5 DONE 0.0s
+
+#6 [2/3] COPY requirements-detector.txt /tmp/requirements-detector.txt
+#6 CACHED
+
+#7 [3/3] RUN python -m pip install --disable-pip-version-check --no-cache-dir -r /tmp/requirements-detector.txt
+#7 CACHED
+
+#8 exporting to image
+#8 exporting layers done
+#8 exporting manifest sha256:9a40d0a9967b65a28edcfe15c537f9e507ef02aed2db789f8bcca58c1a4b081a 0.0s done
+#8 exporting config sha256:3b4e3cfe66d388910243253136079efa16f13f7df8e75059d1f0e23734e6278b
+#8 exporting config sha256:3b4e3cfe66d388910243253136079efa16f13f7df8e75059d1f0e23734e6278b 0.0s done
+#8 exporting attestation manifest sha256:86711a0134bb564640caff05735ed711349ee010dd465ada7257ac01e994c0e5 0.0s done
+#8 exporting manifest list sha256:5e0e51a323ad2fd4a69dc7a8163f014c543e85b258c508c16c8be40c690e7a7a 0.0s done
+#8 naming to docker.io/library/purple-phase3-faults-31060-detector:latest done
+#8 unpacking to docker.io/library/purple-phase3-faults-31060-detector:latest 0.0s done
+#8 DONE 0.1s
+
+#9 resolving provenance for metadata file
+#9 DONE 0.0s
+Detector HTTP readiness: True
+Application search ready: HTTP 200 on attempt 2.
+HEAD / and GET /favicon.ico forwarded with zero scores. External score endpoint returned HTTP 404.
+Stopped detector via docker compose stop detector
+Detector HTTP readiness: False
+Detector HTTP readiness: True
+Stop/start recovered scoring on the existing container.
+Paused detector via docker pause <detector id>
+Detector HTTP readiness: False
+Paused detector health events: 1
+Detector HTTP readiness: True
+Detector HTTP readiness: True
+All response bytes, HTTP status, media type and nosniff matched across fault and recovery probes.
+Health reasons: unavailable, timeout. Zero raw query, body, authorization, or cookie markers in detector and proxy logs.

@@ -1,0 +1,36 @@
+{
+    "source_revision":  "1f98d2496e17271a0b99e20f107ede94cb012397",
+    "gate_enabled":  false,
+    "findings":  {
+                     "PT-SSRF-001":  {
+                                         "occurrences":  3,
+                                         "trusted":  true,
+                                         "revision_bound":  true,
+                                         "redacted":  true
+                                     },
+                     "PT-LOGIN-RATE-001":  {
+                                               "occurrences":  4,
+                                               "trusted":  true,
+                                               "revision_bound":  true,
+                                               "redacted":  true
+                                           },
+                     "PT-UPLOAD-001":  {
+                                           "occurrences":  4,
+                                           "trusted":  true,
+                                           "revision_bound":  true,
+                                           "redacted":  true
+                                       },
+                     "PT-UPLOAD-003":  {
+                                           "occurrences":  2,
+                                           "trusted":  true,
+                                           "revision_bound":  true,
+                                           "redacted":  true
+                                       },
+                     "PT-UPLOAD-002":  {
+                                           "occurrences":  2,
+                                           "trusted":  true,
+                                           "revision_bound":  true,
+                                           "redacted":  true
+                                       }
+                 }
+}

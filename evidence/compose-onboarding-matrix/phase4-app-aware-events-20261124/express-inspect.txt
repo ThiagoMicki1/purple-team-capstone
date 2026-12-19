@@ -1,0 +1,1 @@
+Use configured input profiles separately from fixed app profiles and inert routes

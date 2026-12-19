@@ -1,0 +1,62 @@
+{
+  "advisory_database": {
+    "built_at_utc": "2026-12-03T06:27:31+00:00",
+    "max_age_hours": 168,
+    "schema": 6,
+    "valid": true,
+    "version": "v6.1.10"
+  },
+  "checks": {
+    "build": "passed",
+    "compose": "passed",
+    "image_test": "passed",
+    "secrets": "passed",
+    "semgrep": "passed"
+  },
+  "created_at_utc": "2026-12-03T22:52:08.917253+00:00",
+  "decision": "held",
+  "evidence": {
+    "database_status": {
+      "path": "grype-db-status.json",
+      "sha256": "3b2128adf4379762c74a6177b9c446b73494abdebc2e3afb161e2d1cd4492e9e"
+    },
+    "grype_scan": {
+      "path": "grype.json",
+      "sha256": "52e0edc1c168bbc8a690ec83f0fa1e5934956a324f4b5e7dd10498337bd25c19"
+    },
+    "sbom": {
+      "format": "CycloneDX JSON",
+      "path": "candidate.cdx.json",
+      "sha256": "ecffcc59bf900e408c0a37d2a4f129dd8922994dccebb08a7b884ff773f58ad4"
+    }
+  },
+  "hold_reasons": [
+    "blocking Critical or High advisory found"
+  ],
+  "image": {
+    "archive_sha256": "44d6557f55e89830bd5a9a08b65fc00230077f42142a36b38499a20825dd8c42",
+    "config_digest": "sha256:d53dd22b40f2622071bf50489d22e3ea0ae12dc5858ea3987986ebf77d4b4117",
+    "manifest_digest": "sha256:ac5ef8da132ab4f8ec77578beabc8a8bcc816504ac369fc4c8d8bcdf1ae36252",
+    "media_type": "application/vnd.oci.image.manifest.v1+json",
+    "platform": "linux/amd64",
+    "reference": "purple-onboarding-express:release-788970d8531f"
+  },
+  "policy_sha256": "811245d1429b7aaa2ca4e8479790d9e985cd72a1b5d687eb8b6ea0fb135a5375",
+  "policy_version": "secure-ci/v1",
+  "release_digest": "a2dd693a5c274f996677ea08d4fa67cc065752202e5f403cbdaf3e31d12caa3e",
+  "repository_id": "local:secure-ci-approved-express-2cv2_o04",
+  "schema_version": "secure-ci-release/v1",
+  "severity_counts": {
+    "Critical": 1,
+    "High": 0,
+    "Low": 0,
+    "Medium": 3,
+    "Negligible": 0,
+    "Unknown": 0
+  },
+  "source_revision": "788970d8531f0f12e4b03c65b42804a20226a4ca",
+  "tools": {
+    "grype": "0.121.3",
+    "syft": "1.57.2"
+  }
+}

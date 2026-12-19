@@ -1,0 +1,47 @@
+{
+  "schema_version": "capstone-expansion-phase1/v1",
+  "status": "passed",
+  "frozen_at_utc": "2026-12-04",
+  "workspace_git_root": "C:/Users/Thiago Micki/School/Capstone",
+  "workspace_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+  "working_tree_was_dirty": true,
+  "protocol": "docs/capstone-expansion-protocol.md",
+  "express": {
+    "status": "local_integrated_baseline_verified; hosted_trusted_release_held",
+    "source_revision": "cda5defb4b6bc6efe2da92c156fff2b526c788de",
+    "release_digest": "18ce41dd382bd3f22bcae3407bb898eb32abf8faf0653f8edc229b4671fc14fb",
+    "manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+    "staging_result": "passed",
+    "pt_bac_001_retest": "passed",
+    "hosted_pr_run": 47299211521,
+    "hosted_main_push_run": 47299367201,
+    "hosted_trusted_release_run": 47299367361,
+    "hosted_trusted_release_artifact_count": 0,
+    "approved_release_fix_applied_locally": true,
+    "approved_release_fix_policy_tests": "11 passed",
+    "hosted_retry": "not yet evidenced",
+    "historical_local_secret_scanner_version": "1.5.49",
+    "paired_comparison_requires_rerun_at_pinned_version": "1.5.0"
+  },
+  "frozen_scanners": {
+    "semgrep": "1.173.0",
+    "detect-secrets": "1.5.0",
+    "syft": "1.57.2",
+    "grype": "0.121.3",
+    "grype_database_max_age_hours": 168,
+    "blocking_grype_severities": ["Critical", "High", "Unknown"]
+  },
+  "evidence_sha256": {
+    "evidence/secure-ci-integration/demo/demo-20261204-06/traceable-demo.json": "ce2b4358f14e09f5d663206906ff7576b2606e96d8c547a067f91a6f854671a4",
+    "evidence/secure-ci-integration/demo/demo-20261204-06/release-record.json": "0fec455d64d70d8a99dcc694ba4ef764ca37d4045183e3d6ac913251d0da2e6a",
+    "evidence/secure-ci-integration/demo/demo-20261204-06/staging/staging-record.json": "3f1f191fa775ac409dedf0d8d5defb71094462e643f7274677bd53b2493a65ea",
+    "evidence/secure-ci-integration/demo/demo-20261204-06/pt-bac-001-retest.json": "d4d7404b08985d2811d784abcfd1066837817f3ef5c4576997412ff678399faa",
+    "evidence/secure-ci-integration/demo/demo-20261204-06/promotion-approval.json": "10ff993bc8aa194ab34c783b49a7891848c49842af260eaac12f135665d88739",
+    "evidence/secure-ci-integration/hosted/current-runs-audit.json": "a884278982adfe3e6113499dd04bc7aa2b8a6c48aafc408432210810f64a393c",
+    "evidence/secure-ci-integration/hosted/trusted-release-run-01-failure.log": "52fc9d8c894b24511131fc22512ded0eb46a38f5426f8bed96dcdea85c53709d",
+    "evidence/secure-ci-integration/hosted/release-clean-check-fix-application.json": "82e7fc55523683d676c1df87be5e51872e5f2be6f7793a49c8225d601aef285e",
+    "evidence/secure-ci-integration/hosted/release-clean-check-fix.patch": "54024092ecfc00ebd9b257d21b261459daa030917284b0dce339db28a40997b1",
+    "evidence/secure-ci-integration/hosted/release-clean-check-fix-applied-test.txt": "37e7283fd0e2c48105f6d368ed148dc7707af761f86272a1077b118833e6beb6"
+  },
+  "holdout_access": "none"
+}

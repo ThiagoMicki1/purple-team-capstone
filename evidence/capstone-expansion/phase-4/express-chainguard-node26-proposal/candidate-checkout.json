@@ -1,0 +1,17 @@
+{
+  "schema_version": "capstone-express-disposable-candidate/v1",
+  "candidate_checkout": "C:\\Users\\THIAGO~1\\AppData\\Local\\Temp\\capstone-secure-ci-express-chainguard-node26-20261204-01",
+  "approved_source_base_revision": "cd8e42b5a3d223b840c7806900db909af0150493",
+  "candidate_revision": "fdec81b28624119c68803df47c0bebfa04f8b3a9",
+  "repository_id": "local:capstone-secure-ci-demo-20261204-06",
+  "change_scope": [
+    "Dockerfile runtime base and command",
+    "policy repository correlation identity for closing the registered demo finding"
+  ],
+  "target_fixture_modified": false,
+  "staging_performed": false,
+  "node_runtime_major": "26",
+  "dockerfile_sha256": "e9b052122de1029a71d5d03a694d3d1c6d5a52a4fcb5a165b8bd7c8dab836340",
+  "policy_sha256": "0881b2fafc8faec623b4a146818ab3205d97898b0bf192a79dc8c2bcbeae88ea",
+  "base_image": "cgr.dev/chainguard/node@sha256:e928b3bf38b886c2e9db6e31e592372f26b29a15558c259dc57d94b8fce06d0b"
+}

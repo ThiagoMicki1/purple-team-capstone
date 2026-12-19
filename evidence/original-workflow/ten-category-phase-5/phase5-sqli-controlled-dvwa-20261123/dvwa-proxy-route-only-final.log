@@ -1,0 +1,112 @@
+proxy-1  | /docker-entrypoint.sh: /docker-entrypoint.d/ is not empty, will attempt to perform configuration
+proxy-1  | /docker-entrypoint.sh: Looking for shell scripts in /docker-entrypoint.d/
+proxy-1  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/10-listen-on-ipv6-by-default.sh
+proxy-1  | 10-listen-on-ipv6-by-default.sh: info: can not modify /etc/nginx/conf.d/default.conf (read-only file system?)
+proxy-1  | /docker-entrypoint.sh: Sourcing /docker-entrypoint.d/15-local-resolvers.envsh
+proxy-1  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/20-envsubst-on-templates.sh
+proxy-1  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/30-tune-worker-processes.sh
+proxy-1  | /docker-entrypoint.sh: Configuration complete; ready for start up
+proxy-1  | 2026/11/24 03:40:50 [notice] 1#1: using the "epoll" event method
+proxy-1  | 2026/11/24 03:40:50 [notice] 1#1: nginx/1.31.10
+proxy-1  | 2026/11/24 03:40:50 [notice] 1#1: built by gcc 15.2.0 (Alpine 15.2.0) 
+proxy-1  | 2026/11/24 03:40:50 [notice] 1#1: OS: Linux 6.6.87.2-microsoft-standard-WSL2
+proxy-1  | 2026/11/24 03:40:50 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
+proxy-1  | 2026/11/24 03:40:50 [notice] 1#1: start worker processes
+proxy-1  | 2026/11/24 03:40:50 [notice] 1#1: start worker process 21
+proxy-1  | 2026/11/24 03:40:50 [notice] 1#1: start worker process 22
+proxy-1  | 2026/11/24 03:40:50 [notice] 1#1: start worker process 23
+proxy-1  | 2026/11/24 03:40:50 [notice] 1#1: start worker process 24
+proxy-1  | 2026/11/24 03:40:50 [notice] 1#1: start worker process 25
+proxy-1  | 2026/11/24 03:40:50 [notice] 1#1: start worker process 26
+proxy-1  | 2026/11/24 03:40:50 [notice] 1#1: start worker process 27
+proxy-1  | 2026/11/24 03:40:50 [notice] 1#1: start worker process 28
+proxy-1  | 2026/11/24 03:40:50 [notice] 1#1: start worker process 29
+proxy-1  | 2026/11/24 03:40:50 [notice] 1#1: start worker process 30
+proxy-1  | 2026/11/24 03:40:50 [notice] 1#1: start worker process 31
+proxy-1  | 2026/11/24 03:40:50 [notice] 1#1: start worker process 32
+proxy-1  | 22222222222222222222222222222222 GET /__purple_dvwa_score /vulnerabilities/sqli/ 204
+proxy-1  | 22222222222222222222222222222222 GET /vulnerabilities/sqli/ /vulnerabilities/sqli/ 302
+proxy-1  | fbdad7e64774426198332586fcff747e GET /__purple_dvwa_score  204
+proxy-1  | fbdad7e64774426198332586fcff747e GET /login.php  200
+proxy-1  | b87384c709604de892769ba98f7c5e76 GET /__purple_dvwa_score  204
+proxy-1  | b87384c709604de892769ba98f7c5e76 GET /setup.php  200
+proxy-1  | 6930974d836f464696e34809b540d8bd POST /__purple_dvwa_score  204
+proxy-1  | 6930974d836f464696e34809b540d8bd POST /setup.php  302
+proxy-1  | 6930974d836f464696e34809b540d8bd GET /__purple_dvwa_score  204
+proxy-1  | 6930974d836f464696e34809b540d8bd GET /setup.php  200
+proxy-1  | 89abc5a662ae41509d7e7193bbd86310 GET /__purple_dvwa_score  204
+proxy-1  | 89abc5a662ae41509d7e7193bbd86310 GET /login.php  200
+proxy-1  | 1b4392ebce3e4717aa6f2c1c07e51cde POST /__purple_dvwa_score  204
+proxy-1  | 1b4392ebce3e4717aa6f2c1c07e51cde POST /login.php  302
+proxy-1  | 1b4392ebce3e4717aa6f2c1c07e51cde GET /__purple_dvwa_score  204
+proxy-1  | 1b4392ebce3e4717aa6f2c1c07e51cde GET /index.php  200
+proxy-1  | 96eb30abfd7b47eabab306bf199ff65f GET /__purple_dvwa_score /vulnerabilities/sqli/ 204
+proxy-1  | 96eb30abfd7b47eabab306bf199ff65f GET /vulnerabilities/sqli/ /vulnerabilities/sqli/ 200
+proxy-1  | 1665491fc6f7485e921ce837965ba2f8 GET /__purple_dvwa_score /vulnerabilities/sqli/ 204
+proxy-1  | 1665491fc6f7485e921ce837965ba2f8 GET /vulnerabilities/sqli/ /vulnerabilities/sqli/ 200
+proxy-1  | a8849d27a0c343f1a07e2292cf24dea7 GET /__purple_dvwa_score /vulnerabilities/sqli/ 204
+proxy-1  | a8849d27a0c343f1a07e2292cf24dea7 GET /vulnerabilities/sqli/ /vulnerabilities/sqli/ 302
+proxy-1  | a8849d27a0c343f1a07e2292cf24dea7 GET /__purple_dvwa_score  204
+proxy-1  | a8849d27a0c343f1a07e2292cf24dea7 GET /vulnerabilities/sqli/index.php  200
+proxy-1  | 47c41f3d12a44997ba4b09d8c7b605dc GET /__purple_dvwa_score /vulnerabilities/sqli/ 204
+proxy-1  | 47c41f3d12a44997ba4b09d8c7b605dc GET /vulnerabilities/sqli/ /vulnerabilities/sqli/ 302
+proxy-1  | 47c41f3d12a44997ba4b09d8c7b605dc GET /__purple_dvwa_score  204
+proxy-1  | 47c41f3d12a44997ba4b09d8c7b605dc GET /vulnerabilities/sqli/index.php  200
+proxy-1  | 571cc581cfcd47efbeaba429c5c61d77 GET /__purple_dvwa_score /vulnerabilities/sqli/ 204
+proxy-1  | 571cc581cfcd47efbeaba429c5c61d77 GET /vulnerabilities/sqli/ /vulnerabilities/sqli/ 302
+proxy-1  | 571cc581cfcd47efbeaba429c5c61d77 GET /__purple_dvwa_score  204
+proxy-1  | 571cc581cfcd47efbeaba429c5c61d77 GET /vulnerabilities/sqli/index.php  200
+proxy-1  | 7595e37abf12481c9b72a05f41069218 GET /__purple_dvwa_score /vulnerabilities/sqli/ 204
+proxy-1  | 7595e37abf12481c9b72a05f41069218 GET /vulnerabilities/sqli/ /vulnerabilities/sqli/ 302
+proxy-1  | 7595e37abf12481c9b72a05f41069218 GET /__purple_dvwa_score  204
+proxy-1  | 7595e37abf12481c9b72a05f41069218 GET /vulnerabilities/sqli/index.php  200
+proxy-1  | 1b3964edff6b4bcaa7c699bb0dfb3afc GET /__purple_dvwa_score  204
+proxy-1  | 1b3964edff6b4bcaa7c699bb0dfb3afc GET /__purple_dvwa_score /vulnerabilities/sqli/ 204
+proxy-1  | 1b3964edff6b4bcaa7c699bb0dfb3afc GET /vulnerabilities/sqli/ /vulnerabilities/sqli/ 302
+proxy-1  | 1b3964edff6b4bcaa7c699bb0dfb3afc GET /vulnerabilities/sqli/index.php  200
+proxy-1  | ebed7b48aff543e8a5bf83afbfe1dad4 GET /__purple_dvwa_score /vulnerabilities/sqli/ 204
+proxy-1  | ebed7b48aff543e8a5bf83afbfe1dad4 GET /vulnerabilities/sqli/ /vulnerabilities/sqli/ 302
+proxy-1  | ebed7b48aff543e8a5bf83afbfe1dad4 GET /__purple_dvwa_score  204
+proxy-1  | ebed7b48aff543e8a5bf83afbfe1dad4 GET /vulnerabilities/sqli/index.php  200
+proxy-1  | d2458a513e794f6f9e9e3cf8add87662 GET /__purple_dvwa_score  204
+proxy-1  | d2458a513e794f6f9e9e3cf8add87662 GET /login.php  200
+proxy-1  | bc32c1ddf44a4aa9a7379e0b948d149c GET /__purple_dvwa_score  204
+proxy-1  | bc32c1ddf44a4aa9a7379e0b948d149c GET /setup.php  200
+proxy-1  | f0f75b197cbc400d992169088d0df679 POST /__purple_dvwa_score  204
+proxy-1  | f0f75b197cbc400d992169088d0df679 POST /setup.php  302
+proxy-1  | f0f75b197cbc400d992169088d0df679 GET /__purple_dvwa_score  204
+proxy-1  | f0f75b197cbc400d992169088d0df679 GET /setup.php  200
+proxy-1  | b15c4f9123d14b62a90c2110ddff657c GET /__purple_dvwa_score  204
+proxy-1  | b15c4f9123d14b62a90c2110ddff657c GET /login.php  200
+proxy-1  | 8683f3b9b2224e959d84142d8c6e3546 POST /__purple_dvwa_score  204
+proxy-1  | 8683f3b9b2224e959d84142d8c6e3546 POST /login.php  302
+proxy-1  | 8683f3b9b2224e959d84142d8c6e3546 GET /__purple_dvwa_score  204
+proxy-1  | 8683f3b9b2224e959d84142d8c6e3546 GET /index.php  200
+proxy-1  | da3aeb2d408147db86e81613167b60b4 GET /__purple_dvwa_score /vulnerabilities/sqli/ 204
+proxy-1  | da3aeb2d408147db86e81613167b60b4 GET /vulnerabilities/sqli/ /vulnerabilities/sqli/ 200
+proxy-1  | 68a1d22468d3446381b45bd1fcd2a1d6 GET /__purple_dvwa_score /vulnerabilities/sqli/ 204
+proxy-1  | 68a1d22468d3446381b45bd1fcd2a1d6 GET /vulnerabilities/sqli/ /vulnerabilities/sqli/ 200
+proxy-1  | 8581864def23441f8e2cb9776cca3185 GET /__purple_dvwa_score /vulnerabilities/sqli/ 204
+proxy-1  | 8581864def23441f8e2cb9776cca3185 GET /vulnerabilities/sqli/ /vulnerabilities/sqli/ 302
+proxy-1  | 8581864def23441f8e2cb9776cca3185 GET /__purple_dvwa_score  204
+proxy-1  | 8581864def23441f8e2cb9776cca3185 GET /vulnerabilities/sqli/index.php  200
+proxy-1  | b5f6e83a8e3546d3887729ccda04b521 GET /__purple_dvwa_score /vulnerabilities/sqli/ 204
+proxy-1  | b5f6e83a8e3546d3887729ccda04b521 GET /vulnerabilities/sqli/ /vulnerabilities/sqli/ 302
+proxy-1  | b5f6e83a8e3546d3887729ccda04b521 GET /__purple_dvwa_score  204
+proxy-1  | b5f6e83a8e3546d3887729ccda04b521 GET /vulnerabilities/sqli/index.php  200
+proxy-1  | 5b4768e7f58d43698409156b76ec18a1 GET /__purple_dvwa_score /vulnerabilities/sqli/ 204
+proxy-1  | 5b4768e7f58d43698409156b76ec18a1 GET /vulnerabilities/sqli/ /vulnerabilities/sqli/ 302
+proxy-1  | 5b4768e7f58d43698409156b76ec18a1 GET /__purple_dvwa_score  204
+proxy-1  | 5b4768e7f58d43698409156b76ec18a1 GET /vulnerabilities/sqli/index.php  200
+proxy-1  | f639860792134118adfc7f47b679396a GET /__purple_dvwa_score /vulnerabilities/sqli/ 204
+proxy-1  | f639860792134118adfc7f47b679396a GET /vulnerabilities/sqli/ /vulnerabilities/sqli/ 302
+proxy-1  | f639860792134118adfc7f47b679396a GET /__purple_dvwa_score  204
+proxy-1  | f639860792134118adfc7f47b679396a GET /vulnerabilities/sqli/index.php  200
+proxy-1  | 50f4f2e4b05546b3955b84cd8ca0bede GET /__purple_dvwa_score /vulnerabilities/sqli/ 204
+proxy-1  | 50f4f2e4b05546b3955b84cd8ca0bede GET /vulnerabilities/sqli/ /vulnerabilities/sqli/ 302
+proxy-1  | 50f4f2e4b05546b3955b84cd8ca0bede GET /__purple_dvwa_score  204
+proxy-1  | 50f4f2e4b05546b3955b84cd8ca0bede GET /vulnerabilities/sqli/index.php  200
+proxy-1  | 1deeb37b345140ae9847d7ec5424bc28 GET /__purple_dvwa_score /vulnerabilities/sqli/ 204
+proxy-1  | 1deeb37b345140ae9847d7ec5424bc28 GET /vulnerabilities/sqli/ /vulnerabilities/sqli/ 302
+proxy-1  | 1deeb37b345140ae9847d7ec5424bc28 GET /__purple_dvwa_score  204
+proxy-1  | 1deeb37b345140ae9847d7ec5424bc28 GET /vulnerabilities/sqli/index.php  200

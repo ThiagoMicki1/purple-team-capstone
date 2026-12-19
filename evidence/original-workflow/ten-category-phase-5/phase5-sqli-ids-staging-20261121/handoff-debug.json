@@ -1,0 +1,7 @@
+{
+    "case":  "unicode",
+    "expected_sha256":  "1f023555bb6fbce86c7aeec637d90cfd5ba33c049e288794e3c09cf1227d8547",
+    "actual_sha256":  "850f7dc43910ff890f8879c0ed26fe697c93a067ad93a7d50f466a7028a9bf4e",
+    "expected_utf8_bytes":  7,
+    "received_utf8_bytes":  5
+}

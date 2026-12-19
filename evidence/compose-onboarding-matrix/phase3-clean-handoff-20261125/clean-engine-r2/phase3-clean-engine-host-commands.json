@@ -1,0 +1,442 @@
+[
+  {
+    "command": [
+      "docker",
+      "--context",
+      "desktop-linux",
+      "container",
+      "inspect",
+      "purple-team-phase3-clean-engine-20261125"
+    ],
+    "exit_code": 1,
+    "name": "preflight-container-purple-team-phase3-clean-engine-20261125",
+    "stderr": "Error response from daemon: No such container: purple-team-phase3-clean-engine-20261125\n",
+    "stdout": "[]\n"
+  },
+  {
+    "command": [
+      "docker",
+      "--context",
+      "desktop-linux",
+      "volume",
+      "inspect",
+      "purple-team-phase3-socket-20261125"
+    ],
+    "exit_code": 1,
+    "name": "preflight-volume-purple-team-phase3-socket-20261125",
+    "stderr": "Error response from daemon: get purple-team-phase3-socket-20261125: no such volume\n",
+    "stdout": "[]\n"
+  },
+  {
+    "command": [
+      "docker",
+      "--context",
+      "desktop-linux",
+      "volume",
+      "inspect",
+      "purple-team-phase3-data-20261125"
+    ],
+    "exit_code": 1,
+    "name": "preflight-volume-purple-team-phase3-data-20261125",
+    "stderr": "Error response from daemon: get purple-team-phase3-data-20261125: no such volume\n",
+    "stdout": "[]\n"
+  },
+  {
+    "command": [
+      "docker",
+      "--context",
+      "desktop-linux",
+      "image",
+      "inspect",
+      "--format",
+      "{{.Id}}",
+      "purple-team/clean-runner:phase3-input-discovery-20261125"
+    ],
+    "exit_code": 1,
+    "name": "preflight-runner-image",
+    "stderr": "Error response from daemon: No such image: purple-team/clean-runner:phase3-input-discovery-20261125\n",
+    "stdout": "\n"
+  },
+  {
+    "command": [
+      "docker",
+      "--context",
+      "desktop-linux",
+      "load",
+      "--input",
+      "C:\\Users\\Thiago Micki\\School\\Purple Team Artifacts\\purple-team-phase3-input-discovery-20261125-r2\\clean-runner.tar"
+    ],
+    "exit_code": 0,
+    "name": "load-clean-runner-from-saved-tar",
+    "stderr": "",
+    "stdout": "Loaded image: purple-team/clean-runner:phase3-input-discovery-20261125\n"
+  },
+  {
+    "command": [
+      "docker",
+      "--context",
+      "desktop-linux",
+      "image",
+      "inspect",
+      "--format",
+      "{{.Id}}",
+      "purple-team/clean-runner:phase3-input-discovery-20261125"
+    ],
+    "exit_code": 0,
+    "name": "verify-clean-runner-id",
+    "stderr": "",
+    "stdout": "sha256:ac84bbde1a8bc1b77f976bb28b6a661fb25fa6db9cb7ef8abdc93a8aa4de3d86\n"
+  },
+  {
+    "command": [
+      "docker",
+      "--context",
+      "desktop-linux",
+      "volume",
+      "create",
+      "purple-team-phase3-socket-20261125"
+    ],
+    "exit_code": 0,
+    "name": "create-socket-volume",
+    "stderr": "",
+    "stdout": "purple-team-phase3-socket-20261125\n"
+  },
+  {
+    "command": [
+      "docker",
+      "--context",
+      "desktop-linux",
+      "volume",
+      "create",
+      "purple-team-phase3-data-20261125"
+    ],
+    "exit_code": 0,
+    "name": "create-data-volume",
+    "stderr": "",
+    "stdout": "purple-team-phase3-data-20261125\n"
+  },
+  {
+    "command": [
+      "docker",
+      "--context",
+      "desktop-linux",
+      "run",
+      "--detach",
+      "--privileged",
+      "--network",
+      "none",
+      "--name",
+      "purple-team-phase3-clean-engine-20261125",
+      "--mount",
+      "type=volume,source=purple-team-phase3-socket-20261125,target=/var/run",
+      "--mount",
+      "type=volume,source=purple-team-phase3-data-20261125,target=/var/lib/docker",
+      "--mount",
+      "type=bind,source=C:/Users/Thiago Micki/School/Purple Team Artifacts/purple-team-phase3-input-discovery-20261125-r2,target=/bundle,readonly",
+      "--mount",
+      "type=bind,source=C:/Users/Thiago Micki/School/Capstone/evidence/compose-onboarding-matrix/phase3-clean-handoff-20261125/clean-engine-r2,target=/out",
+      "purple-team/clean-runner:phase3-input-discovery-20261125"
+    ],
+    "exit_code": 0,
+    "name": "start-network-isolated-clean-engine",
+    "stderr": "",
+    "stdout": "46503e2523cec22fde29552fd27fc75b1e1f5006aa607e3a4aa15e48a0209225\n"
+  },
+  {
+    "command": [
+      "docker",
+      "--context",
+      "desktop-linux",
+      "exec",
+      "--env",
+      "DOCKER_HOST=unix:///var/run/docker.sock",
+      "purple-team-phase3-clean-engine-20261125",
+      "docker",
+      "info",
+      "--format",
+      "{{.ServerVersion}}"
+    ],
+    "exit_code": 1,
+    "name": "wait-inner-engine",
+    "stderr": "failed to connect to the docker API at unix:///var/run/docker.sock; check if the path is correct and if the daemon is running: dial unix /var/run/docker.sock: connect: no such file or directory\n",
+    "stdout": "\n"
+  },
+  {
+    "command": [
+      "docker",
+      "--context",
+      "desktop-linux",
+      "exec",
+      "--env",
+      "DOCKER_HOST=unix:///var/run/docker.sock",
+      "purple-team-phase3-clean-engine-20261125",
+      "docker",
+      "info",
+      "--format",
+      "{{.ServerVersion}}"
+    ],
+    "exit_code": 1,
+    "name": "wait-inner-engine",
+    "stderr": "failed to connect to the docker API at unix:///var/run/docker.sock; check if the path is correct and if the daemon is running: dial unix /var/run/docker.sock: connect: no such file or directory\n",
+    "stdout": "\n"
+  },
+  {
+    "command": [
+      "docker",
+      "--context",
+      "desktop-linux",
+      "exec",
+      "--env",
+      "DOCKER_HOST=unix:///var/run/docker.sock",
+      "purple-team-phase3-clean-engine-20261125",
+      "docker",
+      "info",
+      "--format",
+      "{{.ServerVersion}}"
+    ],
+    "exit_code": 1,
+    "name": "wait-inner-engine",
+    "stderr": "failed to connect to the docker API at unix:///var/run/docker.sock; check if the path is correct and if the daemon is running: dial unix /var/run/docker.sock: connect: no such file or directory\n",
+    "stdout": "\n"
+  },
+  {
+    "command": [
+      "docker",
+      "--context",
+      "desktop-linux",
+      "exec",
+      "--env",
+      "DOCKER_HOST=unix:///var/run/docker.sock",
+      "purple-team-phase3-clean-engine-20261125",
+      "docker",
+      "info",
+      "--format",
+      "{{.ServerVersion}}"
+    ],
+    "exit_code": 1,
+    "name": "wait-inner-engine",
+    "stderr": "failed to connect to the docker API at unix:///var/run/docker.sock; check if the path is correct and if the daemon is running: dial unix /var/run/docker.sock: connect: no such file or directory\n",
+    "stdout": "\n"
+  },
+  {
+    "command": [
+      "docker",
+      "--context",
+      "desktop-linux",
+      "exec",
+      "--env",
+      "DOCKER_HOST=unix:///var/run/docker.sock",
+      "purple-team-phase3-clean-engine-20261125",
+      "docker",
+      "info",
+      "--format",
+      "{{.ServerVersion}}"
+    ],
+    "exit_code": 0,
+    "name": "wait-inner-engine",
+    "stderr": "",
+    "stdout": "29.10.1\n"
+  },
+  {
+    "command": [
+      "docker",
+      "--context",
+      "desktop-linux",
+      "exec",
+      "--env",
+      "DOCKER_HOST=unix:///var/run/docker.sock",
+      "purple-team-phase3-clean-engine-20261125",
+      "python3",
+      "-B",
+      "-m",
+      "zipfile",
+      "-e",
+      "/bundle/installer-source.zip",
+      "/tmp/phase3-installer-source"
+    ],
+    "exit_code": 0,
+    "name": "extract-installer-source-from-bundle",
+    "stderr": "",
+    "stdout": ""
+  },
+  {
+    "command": [
+      "docker",
+      "--context",
+      "desktop-linux",
+      "exec",
+      "--env",
+      "DOCKER_HOST=unix:///var/run/docker.sock",
+      "purple-team-phase3-clean-engine-20261125",
+      "python3",
+      "-B",
+      "/tmp/phase3-installer-source/evidence/compose-onboarding-matrix/phase3-clean-handoff/run_phase3_clean_operator.py",
+      "--bundle",
+      "/bundle",
+      "--out",
+      "/out"
+    ],
+    "exit_code": 1,
+    "name": "run-exact-saved-package",
+    "stderr": "express-check-ids-off failed with exit 1; see saved output\n",
+    "stdout": ""
+  },
+  {
+    "command": [
+      "docker",
+      "--context",
+      "desktop-linux",
+      "container",
+      "inspect",
+      "purple-team-phase3-clean-engine-20261125"
+    ],
+    "exit_code": 0,
+    "name": "pre-cleanup-container-inspect",
+    "stderr": "",
+    "stdout": "[\n    {\n        \"Id\": \"46503e2523cec22fde29552fd27fc75b1e1f5006aa607e3a4aa15e48a0209225\",\n        \"Created\": \"2026-11-25T08:37:08.866209033Z\",\n        \"Path\": \"dockerd-entrypoint.sh\",\n        \"Args\": [],\n        \"State\": {\n            \"Status\": \"running\",\n            \"Running\": true,\n            \"Paused\": false,\n            \"Restarting\": false,\n            \"OOMKilled\": false,\n            \"Dead\": false,\n            \"Pid\": 312896,\n            \"ExitCode\": 0,\n            \"Error\": \"\",\n            \"StartedAt\": \"2026-11-25T08:37:09.004478361Z\",\n            \"FinishedAt\": \"0001-01-01T00:00:00Z\"\n        },\n        \"Image\": \"sha256:ac84bbde1a8bc1b77f976bb28b6a661fb25fa6db9cb7ef8abdc93a8aa4de3d86\",\n        \"ResolvConfPath\": \"/var/lib/docker/containers/46503e2523cec22fde29552fd27fc75b1e1f5006aa607e3a4aa15e48a0209225/resolv.conf\",\n        \"HostnamePath\": \"/var/lib/docker/containers/46503e2523cec22fde29552fd27fc75b1e1f5006aa607e3a4aa15e48a0209225/hostname\",\n        \"HostsPath\": \"/var/lib/docker/containers/46503e2523cec22fde29552fd27fc75b1e1f5006aa607e3a4aa15e48a0209225/hosts\",\n        \"LogPath\": \"\",\n        \"Name\": \"/purple-team-phase3-clean-engine-20261125\",\n        \"RestartCount\": 0,\n        \"Driver\": \"overlayfs\",\n        \"Platform\": \"linux\",\n        \"MountLabel\": \"\",\n        \"ProcessLabel\": \"\",\n        \"AppArmorProfile\": \"\",\n        \"ExecIDs\": null,\n        \"HostConfig\": {\n            \"Binds\": null,\n            \"ContainerIDFile\": \"\",\n            \"LogConfig\": {\n                \"Type\": \"local\",\n                \"Config\": {}\n            },\n            \"NetworkMode\": \"none\",\n            \"PortBindings\": {},\n            \"RestartPolicy\": {\n                \"Name\": \"no\",\n                \"MaximumRetryCount\": 0\n            },\n            \"AutoRemove\": false,\n            \"VolumeDriver\": \"\",\n            \"VolumesFrom\": null,\n            \"ConsoleSize\": [\n                0,\n                0\n            ],\n            \"CapAdd\": null,\n            \"CapDrop\": null,\n            \"CgroupnsMode\": \"private\",\n            \"Dns\": null,\n            \"DnsOptions\": [],\n            \"DnsSearch\": [],\n            \"ExtraHosts\": null,\n            \"GroupAdd\": null,\n            \"IpcMode\": \"private\",\n            \"Cgroup\": \"\",\n            \"Links\": null,\n            \"OomScoreAdj\": 0,\n            \"PidMode\": \"\",\n            \"Privileged\": true,\n            \"PublishAllPorts\": false,\n            \"ReadonlyRootfs\": false,\n            \"SecurityOpt\": [\n                \"label=disable\"\n            ],\n            \"UTSMode\": \"\",\n            \"UsernsMode\": \"\",\n            \"ShmSize\": 67108864,\n            \"Runtime\": \"runc\",\n            \"Isolation\": \"\",\n            \"CpuShares\": 0,\n            \"Memory\": 0,\n            \"NanoCpus\": 0,\n            \"CgroupParent\": \"\",\n            \"BlkioWeight\": 0,\n            \"BlkioWeightDevice\": [],\n            \"BlkioDeviceReadBps\": [],\n            \"BlkioDeviceWriteBps\": [],\n            \"BlkioDeviceReadIOps\": [],\n            \"BlkioDeviceWriteIOps\": [],\n            \"CpuPeriod\": 0,\n            \"CpuQuota\": 0,\n            \"CpuRealtimePeriod\": 0,\n            \"CpuRealtimeRuntime\": 0,\n            \"CpusetCpus\": \"\",\n            \"CpusetMems\": \"\",\n            \"Devices\": [],\n            \"DeviceCgroupRules\": null,\n            \"DeviceRequests\": null,\n            \"MemoryReservation\": 0,\n            \"MemorySwap\": 0,\n            \"MemorySwappiness\": null,\n            \"OomKillDisable\": null,\n            \"PidsLimit\": null,\n            \"Ulimits\": null,\n            \"CpuCount\": 0,\n            \"CpuPercent\": 0,\n            \"IOMaximumIOps\": 0,\n            \"IOMaximumBandwidth\": 0,\n            \"Mounts\": [\n                {\n                    \"Type\": \"volume\",\n                    \"Source\": \"purple-team-phase3-socket-20261125\",\n                    \"Target\": \"/var/run\"\n                },\n                {\n                    \"Type\": \"volume\",\n                    \"Source\": \"purple-team-phase3-data-20261125\",\n                    \"Target\": \"/var/lib/docker\"\n                },\n                {\n                    \"Type\": \"bind\",\n                    \"Source\": \"/run/desktop/mnt/host/c/Users/Thiago Micki/School/Purple Team Artifacts/purple-team-phase3-input-discovery-20261125-r2\",\n                    \"Target\": \"/bundle\",\n                    \"ReadOnly\": true\n                },\n                {\n                    \"Type\": \"bind\",\n                    \"Source\": \"/run/desktop/mnt/host/c/Users/Thiago Micki/School/Capstone/evidence/compose-onboarding-matrix/phase3-clean-handoff-20261125/clean-engine-r2\",\n                    \"Target\": \"/out\"\n                }\n            ],\n            \"MaskedPaths\": null,\n            \"ReadonlyPaths\": null\n        },\n        \"Storage\": {\n            \"RootFS\": {\n                \"Snapshot\": {\n                    \"Name\": \"overlayfs\"\n                }\n            }\n        },\n        \"Mounts\": [\n            {\n                \"Type\": \"bind\",\n                \"Source\": \"/run/desktop/mnt/host/c/Users/Thiago Micki/School/Purple Team Artifacts/purple-team-phase3-input-discovery-20261125-r2\",\n                \"Destination\": \"/bundle\",\n                \"Mode\": \"\",\n                \"RW\": false,\n                \"Propagation\": \"rprivate\"\n            },\n            {\n                \"Type\": \"bind\",\n                \"Source\": \"/run/desktop/mnt/host/c/Users/Thiago Micki/School/Capstone/evidence/compose-onboarding-matrix/phase3-clean-handoff-20261125/clean-engine-r2\",\n                \"Destination\": \"/out\",\n                \"Mode\": \"\",\n                \"RW\": true,\n                \"Propagation\": \"rprivate\"\n            },\n            {\n                \"Type\": \"volume\",\n                \"Name\": \"purple-team-phase3-socket-20261125\",\n                \"Source\": \"/var/lib/docker/volumes/purple-team-phase3-socket-20261125/_data\",\n                \"Destination\": \"/var/run\",\n                \"Driver\": \"local\",\n                \"Mode\": \"z\",\n                \"RW\": true,\n                \"Propagation\": \"\"\n            },\n            {\n                \"Type\": \"volume\",\n                \"Name\": \"purple-team-phase3-data-20261125\",\n                \"Source\": \"/var/lib/docker/volumes/purple-team-phase3-data-20261125/_data\",\n                \"Destination\": \"/var/lib/docker\",\n                \"Driver\": \"local\",\n                \"Mode\": \"z\",\n                \"RW\": true,\n                \"Propagation\": \"\"\n            }\n        ],\n        \"Config\": {\n            \"Hostname\": \"46503e2523ce\",\n            \"Domainname\": \"\",\n            \"User\": \"\",\n            \"AttachStdin\": false,\n            \"AttachStdout\": false,\n            \"AttachStderr\": false,\n            \"ExposedPorts\": {\n                \"2375/tcp\": {},\n                \"2376/tcp\": {}\n            },\n            \"Tty\": false,\n            \"OpenStdin\": false,\n            \"StdinOnce\": false,\n            \"Env\": [\n                \"PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin\",\n                \"DOCKER_VERSION=29.10.1\",\n                \"DOCKER_BUILDX_VERSION=0.39.1\",\n                \"DOCKER_COMPOSE_VERSION=5.8.0\",\n                \"DOCKER_TLS_CERTDIR=/certs\",\n                \"DIND_COMMIT=8d9e3502aba39127e4d12196dae16d306f76993d\"\n            ],\n            \"Cmd\": null,\n            \"Image\": \"purple-team/clean-runner:phase3-input-discovery-20261125\",\n            \"Volumes\": {\n                \"/var/lib/docker\": {}\n            },\n            \"WorkingDir\": \"/\",\n            \"Entrypoint\": [\n                \"dockerd-entrypoint.sh\"\n            ],\n            \"Labels\": {}\n        },\n        \"NetworkSettings\": {\n            \"SandboxID\": \"451e4c9fc13d47dc92b18218c9b5f0e3b88cfe647e038302acb09bd8a15600c5\",\n            \"SandboxKey\": \"/var/run/docker/netns/451e4c9fc13d\",\n            \"Ports\": {},\n            \"Networks\": {\n                \"none\": {\n                    \"IPAMConfig\": null,\n                    \"Links\": null,\n                    \"Aliases\": null,\n                    \"DriverOpts\": null,\n                    \"GwPriority\": 0,\n                    \"NetworkID\": \"8e2b782f51fecfd6125f9717f1bca4a4c37ea1a9a74fd3b2b12f2ce7395e05db\",\n                    \"EndpointID\": \"8c96f8da75590ff50204089c3b1adc7079009fda583e7703cfd923a67aae31c4\",\n                    \"Gateway\": \"\",\n                    \"IPAddress\": \"\",\n                    \"MacAddress\": \"\",\n                    \"IPPrefixLen\": 0,\n                    \"IPv6Gateway\": \"\",\n                    \"GlobalIPv6Address\": \"\",\n                    \"GlobalIPv6PrefixLen\": 0,\n                    \"DNSNames\": null\n                }\n            }\n        },\n        \"ImageManifestDescriptor\": {\n            \"mediaType\": \"application/vnd.oci.image.manifest.v1+json\",\n            \"digest\": \"sha256:4c3964de5587514650659ee61c96f0bc313591b78c29a2d1af43c5ddaefb5434\",\n            \"size\": 3528,\n            \"platform\": {\n                \"architecture\": \"amd64\",\n                \"os\": \"linux\"\n            }\n        }\n    }\n]\n"
+  },
+  {
+    "command": [
+      "docker",
+      "--context",
+      "desktop-linux",
+      "rm",
+      "--force",
+      "purple-team-phase3-clean-engine-20261125"
+    ],
+    "exit_code": 0,
+    "name": "remove-clean-engine-container",
+    "stderr": "",
+    "stdout": "purple-team-phase3-clean-engine-20261125\n"
+  },
+  {
+    "command": [
+      "docker",
+      "--context",
+      "desktop-linux",
+      "container",
+      "inspect",
+      "purple-team-phase3-clean-engine-20261125"
+    ],
+    "exit_code": 1,
+    "name": "verify-container-absent",
+    "stderr": "Error response from daemon: No such container: purple-team-phase3-clean-engine-20261125\n",
+    "stdout": "[]\n"
+  },
+  {
+    "command": [
+      "docker",
+      "--context",
+      "desktop-linux",
+      "volume",
+      "rm",
+      "--force",
+      "purple-team-phase3-socket-20261125"
+    ],
+    "exit_code": 0,
+    "name": "remove-purple-team-phase3-socket-20261125",
+    "stderr": "",
+    "stdout": "purple-team-phase3-socket-20261125\n"
+  },
+  {
+    "command": [
+      "docker",
+      "--context",
+      "desktop-linux",
+      "volume",
+      "inspect",
+      "purple-team-phase3-socket-20261125"
+    ],
+    "exit_code": 1,
+    "name": "verify-purple-team-phase3-socket-20261125-absent",
+    "stderr": "Error response from daemon: get purple-team-phase3-socket-20261125: no such volume\n",
+    "stdout": "[]\n"
+  },
+  {
+    "command": [
+      "docker",
+      "--context",
+      "desktop-linux",
+      "volume",
+      "rm",
+      "--force",
+      "purple-team-phase3-data-20261125"
+    ],
+    "exit_code": 0,
+    "name": "remove-purple-team-phase3-data-20261125",
+    "stderr": "",
+    "stdout": "purple-team-phase3-data-20261125\n"
+  },
+  {
+    "command": [
+      "docker",
+      "--context",
+      "desktop-linux",
+      "volume",
+      "inspect",
+      "purple-team-phase3-data-20261125"
+    ],
+    "exit_code": 1,
+    "name": "verify-purple-team-phase3-data-20261125-absent",
+    "stderr": "Error response from daemon: get purple-team-phase3-data-20261125: no such volume\n",
+    "stdout": "[]\n"
+  },
+  {
+    "command": [
+      "docker",
+      "--context",
+      "desktop-linux",
+      "image",
+      "rm",
+      "--force",
+      "sha256:ac84bbde1a8bc1b77f976bb28b6a661fb25fa6db9cb7ef8abdc93a8aa4de3d86"
+    ],
+    "exit_code": 0,
+    "name": "remove-task-clean-runner-image",
+    "stderr": "",
+    "stdout": "Untagged: purple-team/clean-runner:phase3-input-discovery-20261125\nDeleted: sha256:ac84bbde1a8bc1b77f976bb28b6a661fb25fa6db9cb7ef8abdc93a8aa4de3d86\n"
+  },
+  {
+    "command": [
+      "docker",
+      "--context",
+      "desktop-linux",
+      "image",
+      "inspect",
+      "purple-team/clean-runner:phase3-input-discovery-20261125"
+    ],
+    "exit_code": 1,
+    "name": "verify-clean-runner-image-absent",
+    "stderr": "Error response from daemon: No such image: purple-team/clean-runner:phase3-input-discovery-20261125\n",
+    "stdout": "[]\n"
+  },
+  {
+    "command": [
+      "docker",
+      "--context",
+      "desktop-linux",
+      "image",
+      "rm",
+      "--force",
+      "sha256:1c90c08b6c8fc312aa4afd066d19edeb94b0c25384e9e7f2cd9e74a28a670be8"
+    ],
+    "exit_code": 0,
+    "name": "remove-task-dind-base-image",
+    "stderr": "Error response from daemon: No such image: sha256:1c90c08b6c8fc312aa4afd066d19edeb94b0c25384e9e7f2cd9e74a28a670be8\n",
+    "stdout": ""
+  },
+  {
+    "command": [
+      "docker",
+      "--context",
+      "desktop-linux",
+      "image",
+      "inspect",
+      "sha256:1c90c08b6c8fc312aa4afd066d19edeb94b0c25384e9e7f2cd9e74a28a670be8"
+    ],
+    "exit_code": 1,
+    "name": "verify-dind-base-image-absent",
+    "stderr": "Error response from daemon: No such image: sha256:1c90c08b6c8fc312aa4afd066d19edeb94b0c25384e9e7f2cd9e74a28a670be8\n",
+    "stdout": "[]\n"
+  }
+]

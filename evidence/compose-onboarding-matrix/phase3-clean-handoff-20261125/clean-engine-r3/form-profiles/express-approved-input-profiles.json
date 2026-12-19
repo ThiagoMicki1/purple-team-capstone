@@ -1,0 +1,14 @@
+{
+  "profiles": [
+    {
+      "detector": "sqli",
+      "field": "q",
+      "id": "form_search_sqli",
+      "input_type": "form",
+      "max_bytes": 2048,
+      "method": "POST",
+      "route": "/lookup"
+    }
+  ],
+  "schema_version": 1
+}

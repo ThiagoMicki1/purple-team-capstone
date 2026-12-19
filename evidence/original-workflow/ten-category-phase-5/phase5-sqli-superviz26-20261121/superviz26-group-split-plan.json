@@ -1,0 +1,27 @@
+{
+  "connected_components": 260,
+  "created_before_fitting": true,
+  "fit_domains": [
+    "OurAirports",
+    "Sakila",
+    "OHR"
+  ],
+  "group_overlap_between_roles": 0,
+  "grouping": "domain-scoped query_template_id and attack_id campaign components",
+  "groups_by_role": {
+    "calibration": 37,
+    "evaluation": 80,
+    "train": 143
+  },
+  "heldout_domain_profile": "AdventureWorks",
+  "heldout_is_real_app": false,
+  "independent_final_reserve_opened": false,
+  "manifest_version": "superviz26-sqli-grouped-dev/v1",
+  "original_capstone_holdouts_opened": false,
+  "role_group_hashes_sha256": {
+    "calibration": "fe311739a94b7c55a7ce62b369d77bb109510e090aae34e2cd469dd265df640b",
+    "evaluation": "bc265bcafd0142c5fcaf1a5e8a29727f5e3065df665bafda5253b54e082dff9d",
+    "train": "3ec69fdaf1e5526ffde0bce9215ee66a072bd7ba8d85c2af3f8c83c0ee56b913"
+  },
+  "seed": "phase5-superviz26-grouped-dev-v1"
+}

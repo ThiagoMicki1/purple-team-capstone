@@ -1,0 +1,40 @@
+{
+  "check": "release input freeze",
+  "source_revision": "edeaac2a4f124785b325ca8f30e48883d2763ed0",
+  "working_tree": "clean",
+  "files": [
+    {
+      "path": "Dockerfile",
+      "sha256": "abde387e3f4e432fb56d4341de25fd2187a5bf3a73e6a93a67f315b7635747a9"
+    },
+    {
+      "path": "app.mjs",
+      "sha256": "7bbfdddbc7a834b3aa578fae8f17843a4f53bfa2d9234a475180e62690139141"
+    },
+    {
+      "path": "health.test.mjs",
+      "sha256": "2a32763339f4521159c04d456ec82be4845ce6ef90a6d89c7683e0f2aa0f2753"
+    },
+    {
+      "path": "ci/security-policy.json",
+      "sha256": "811245d1429b7aaa2ca4e8479790d9e985cd72a1b5d687eb8b6ea0fb135a5375"
+    },
+    {
+      "path": "ci/secure_release.py",
+      "sha256": "76e8f10dbc0444fd5b183db454c71f9d0696c6dcdbcaa3cc9176ed537d1f0860"
+    },
+    {
+      "path": "ci/security_ci.py",
+      "sha256": "61d0f2b173212332e8496c36b274db1118cecf4ccbae9528c0fb433464d78d0c"
+    },
+    {
+      "path": ".github/workflows/security-ci.yml",
+      "sha256": "e36275938a6ad59afe7b5e54d7129fc50fb99bc036bbad1f7b21676c0bce86d8"
+    },
+    {
+      "path": ".github/workflows/security-release.yml",
+      "sha256": "ae2d65539de0bd4c764ccb2f2461e23d39db66ba397469dd1eee6fadc54ad9b3"
+    }
+  ],
+  "result": "passed"
+}

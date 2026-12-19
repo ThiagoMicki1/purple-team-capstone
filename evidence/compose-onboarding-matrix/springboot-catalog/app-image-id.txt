@@ -1,0 +1,4 @@
+$ docker image inspect --format {{.Id}} purple-team/local/springboot-catalog:lab
+sha256:788157544c22130b190f19319838e33c29316f31502cc46dc200e8b2f32628f6
+
+[exit_code=0]

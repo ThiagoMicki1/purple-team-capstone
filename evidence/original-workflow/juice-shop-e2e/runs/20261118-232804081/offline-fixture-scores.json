@@ -1,0 +1,92 @@
+{
+  "fixture_sources": {
+    "juice_catalog": "lab/checks/checks.py and the fixed proxy route in lab/protection/verify_ids.py",
+    "juice_search": "lab/checks/checks.py and the fixed proxy route in lab/protection/verify_ids.py",
+    "ordinary_note": "lab/protection/demo.py",
+    "ordinary_read": "lab/protection/demo.py"
+  },
+  "fixtures": {
+    "juice_catalog": {
+      "decision": {
+        "contract_version": 1,
+        "flags": {
+          "sqli": false,
+          "xss": false
+        },
+        "model_version": "v1-17914f353edfc958",
+        "scores": {
+          "sqli": 0.018472887936811292,
+          "xss": 0.019342635477473308
+        }
+      },
+      "input": {
+        "body": "",
+        "method": "GET",
+        "target": "/api/Products"
+      }
+    },
+    "juice_search": {
+      "decision": {
+        "contract_version": 1,
+        "flags": {
+          "sqli": false,
+          "xss": false
+        },
+        "model_version": "v1-17914f353edfc958",
+        "scores": {
+          "sqli": 0.04796552765001481,
+          "xss": 0.03310646840982108
+        }
+      },
+      "input": {
+        "body": "",
+        "method": "GET",
+        "target": "/rest/products/search"
+      }
+    },
+    "ordinary_note": {
+      "decision": {
+        "contract_version": 1,
+        "flags": {
+          "sqli": false,
+          "xss": false
+        },
+        "model_version": "v1-17914f353edfc958",
+        "scores": {
+          "sqli": 0.15460545556115846,
+          "xss": 0.04405273098976723
+        }
+      },
+      "input": {
+        "body": "Pear & Plum",
+        "method": "POST",
+        "target": "/notes"
+      }
+    },
+    "ordinary_read": {
+      "decision": {
+        "contract_version": 1,
+        "flags": {
+          "sqli": false,
+          "xss": false
+        },
+        "model_version": "v1-17914f353edfc958",
+        "scores": {
+          "sqli": 0.04852573747850998,
+          "xss": 0.06368588805250433
+        }
+      },
+      "input": {
+        "body": "",
+        "method": "GET",
+        "target": "/products?q=orange"
+      }
+    }
+  },
+  "frozen_manifest_sha256": "a739015d32e2e500f523de4e9118e6c6527fc459d1445a7e47222d34c9117246",
+  "model_version": "v1-17914f353edfc958",
+  "thresholds": {
+    "sqli": 0.20708153611682614,
+    "xss": 0.23780463217514838
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "verdict": "RUNTIME_CLEAN; INERT_CHECKOUTS_RETAINED",
+  "checked_at": "2026-11-25",
+  "scratch_root": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase2-discovery-verified-20261125\\existing-profiles-scratch",
+  "containment": "The resolved scratch root is under the phase2-discovery-verified-20261125 evidence directory.",
+  "checkout_checks": [
+    {"name": "juice-shop", "git_status": "clean", "managed_onboarding_config_present": false},
+    {"name": "vampi", "git_status": "clean", "managed_onboarding_config_present": false},
+    {"name": "wordpress", "git_status": "clean", "managed_onboarding_config_present": false}
+  ],
+  "compose_cleanup": "The framework outage projects were brought down with volumes and orphans; runtime summaries report no remaining project containers, networks, or volumes.",
+  "scratch_removal": "Not completed. The host rejected Remove-Item -LiteralPath <verified exact scratch root> -Recurse -Force by policy. The clean source-only checkouts remain inert for reproducibility.",
+  "unrelated_docker_resources_removed": false
+}

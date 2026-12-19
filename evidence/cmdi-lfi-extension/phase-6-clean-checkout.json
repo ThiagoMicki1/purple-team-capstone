@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "phase": 6,
+  "date": "2026-12-03",
+  "status": "passed for the documented local scope",
+  "snapshot": {
+    "path": "C:/Users/Thiago Micki/AppData/Local/CapstoneCmdiLfiExtension/phase6-clean-checkout-20261203-143204-280",
+    "git_root_verified": true,
+    "revision": "ff005387242007205c3ce450e9dbbaa03020c3b9",
+    "clean_at_start": true,
+    "contents": "allowlisted code, redacted reports, and trusted SQLi/XSS model artifacts only; no holdout, raw source, private audit, or split-membership files"
+  },
+  "checks": {
+    "legacy_lab": {
+      "command": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/verify_lab.ps1 -EvidenceDirectory evidence/cmdi-lfi-extension/phase-6-lab-regression",
+      "exit_code": 0,
+      "defensive_fixtures_passed": 2,
+      "ordinary_routes_passed": 5,
+      "simulated_decisions": 24,
+      "simulated_decision_mismatches": 0,
+      "offline_model_fixtures": 2,
+      "proxy_restart": "0 -> 1; healthy",
+      "proxy_outage_and_recovery": "outage detected; HTTP 200 after recovery",
+      "direct_origin": "unreachable from host and edge client",
+      "state_before_after_restart_sha256": "70ecc9c24397dfc845171b6e1d5437731caedd7f6fa7b303f8ea3c7149ff05d2"
+    },
+    "extension_freeze": {
+      "model_version": "cmdi-lfi-v2-b85d4c2e277d6ec3",
+      "manifest_sha256": "6091cd1a76a1f409ddfa728b889180b6dafd7f567f5927de9f9a43d31f6a8ef8",
+      "contract_sha256": "557dcd0417ab606f62ed2bc1584f97e62b5ca69ea97a9b072e5f91eea07f8749",
+      "fresh_test_opened": false,
+      "development_exports_verified": 2
+    },
+    "extension_monitor_rerun": {
+      "cmdi_mode": "monitor",
+      "path_mode": "monitor",
+      "eligible_statuses": {"cmdi": 200, "path": 200},
+      "benign_statuses": {"cmdi": 200, "path": 200},
+      "recorder_delta": {"cmdi": 2, "path": 2},
+      "incident_delta": {"cmdi": 1, "path": 1}
+    }
+  },
+  "cleanup": {
+    "legacy_compose_projects_removed": true,
+    "extension_compose_project_and_network_removed": true,
+    "matching_containers_remaining": 0
+  },
+  "limitations": [
+    "The extension bridge accepts only predeclared signed controls and does not route live Juice Shop requests through CMDi/path profiles.",
+    "Path traversal evidence does not establish LFI behavior.",
+    "Positive application metrics remain unmeasured."
+  ],
+  "evidence": {
+    "legacy_lab_directory": "phase-6-clean-checkout-lab-regression/",
+    "extension_monitor": "phase-6-clean-checkout-monitor-rerun.json",
+    "extension_control_preparation": "phase-6-clean-checkout-control-preparation-20261203-193336-0948be.json"
+  }
+}

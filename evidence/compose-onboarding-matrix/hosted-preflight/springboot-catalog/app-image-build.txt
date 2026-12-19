@@ -1,0 +1,66 @@
+$ docker build --label org.opencontainers.image.revision=cbb0128a0d1b04b7111b4b379a24531342a6d87b --tag purple-team/onboarded-app:cbb0128a0d1b04b7111b4b379a24531342a6d87b .
+
+[stderr]
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 334B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/maven:3.10.0-eclipse-temurin-21-alpine
+#2 ...
+
+#3 [internal] load metadata for docker.io/library/eclipse-temurin:21-jre-alpine
+#3 DONE 0.3s
+
+#2 [internal] load metadata for docker.io/library/maven:3.10.0-eclipse-temurin-21-alpine
+#2 DONE 0.3s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 52B done
+#4 DONE 0.0s
+
+#5 [build 1/5] FROM docker.io/library/maven:3.10.0-eclipse-temurin-21-alpine@sha256:b82c5423496a4ac8df790adb5a5673c296692fe8c868c2a5ad94a11f2ad83cdd
+#5 resolve docker.io/library/maven:3.10.0-eclipse-temurin-21-alpine@sha256:b82c5423496a4ac8df790adb5a5673c296692fe8c868c2a5ad94a11f2ad83cdd 0.0s done
+#5 DONE 0.0s
+
+#6 [stage-1 1/3] FROM docker.io/library/eclipse-temurin:21-jre-alpine@sha256:ac05c3c42b7c2f1a52c9bd52f01041fa1958231b15ebeae7420429cbc5baf474
+#6 resolve docker.io/library/eclipse-temurin:21-jre-alpine@sha256:ac05c3c42b7c2f1a52c9bd52f01041fa1958231b15ebeae7420429cbc5baf474 0.0s done
+#6 DONE 0.0s
+
+#7 [internal] load build context
+#7 transferring context: 374B done
+#7 DONE 0.0s
+
+#8 [build 3/5] COPY pom.xml ./
+#8 CACHED
+
+#9 [build 4/5] COPY src ./src
+#9 CACHED
+
+#10 [build 5/5] RUN mvn -q -DskipTests package
+#10 CACHED
+
+#11 [build 2/5] WORKDIR /src
+#11 CACHED
+
+#12 [stage-1 2/3] WORKDIR /app
+#12 CACHED
+
+#13 [stage-1 3/3] COPY --from=build /src/target/springboot-catalog-1.0.0.jar app.jar
+#13 CACHED
+
+#14 exporting to image
+#14 exporting layers done
+#14 exporting manifest sha256:09c31eea224dc0ae6f7777c08a5db5d4f06defde9431dda42b7e695f099a1ba9 0.0s done
+#14 exporting config sha256:52a30969c4afa32a36d976bf5c52cf987152976aa3ed2178e6aa69ffb76fdb13 0.0s done
+#14 exporting attestation manifest sha256:ab21c1bb9a4d9c04068730455dd618fddbd635b24ab296e5d4dc2bdf2aa31568
+#14 exporting attestation manifest sha256:ab21c1bb9a4d9c04068730455dd618fddbd635b24ab296e5d4dc2bdf2aa31568 0.0s done
+#14 exporting manifest list sha256:f0aa7ce6551926c27d3087f9726d697eeccf164349b55ad6cb397a94eeecb73e done
+#14 naming to docker.io/purple-team/onboarded-app:cbb0128a0d1b04b7111b4b379a24531342a6d87b done
+#14 unpacking to docker.io/purple-team/onboarded-app:cbb0128a0d1b04b7111b4b379a24531342a6d87b done
+#14 DONE 0.1s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/q71ar16p46mbhkhos9jfdze97
+
+[exit_code=0]

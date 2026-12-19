@@ -1,0 +1,876 @@
+{
+  "repository": "ThiagoMicki1/capstone-secure-ci-integration-20261204",
+  "private": true,
+  "base_commit": "a20d961",
+  "positive_pr": {
+    "files": [
+      {
+        "path": ".github/workflows/security-ci.yml",
+        "additions": 118,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": ".github/workflows/security-release.yml",
+        "additions": 36,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "ci/compose.ci.yaml",
+        "additions": 3,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "ci/secure_release.py",
+        "additions": 538,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "ci/security-policy.json",
+        "additions": 78,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "ci/security_ci.py",
+        "additions": 264,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "ci/semgrep.yml",
+        "additions": 19,
+        "deletions": 0,
+        "changeType": "ADDED"
+      }
+    ],
+    "headRefName": "codex/secure-ci-integration",
+    "headRefOid": "e6490594eacce932d4d99aed719ccd6879af68be",
+    "isDraft": true,
+    "mergedAt": null,
+    "number": 1,
+    "state": "OPEN",
+    "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/pull/1"
+  },
+  "positive_run": {
+    "conclusion": "failure",
+    "databaseId": 47288753268,
+    "event": "pull_request",
+    "headSha": "e6490594eacce932d4d99aed719ccd6879af68be",
+    "jobs": [
+      {
+        "completedAt": "2026-12-04T07:23:17Z",
+        "conclusion": "failure",
+        "databaseId": 144891738718,
+        "name": "secrets",
+        "startedAt": "2026-12-04T07:23:06Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-12-04T07:23:08Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-12-04T07:23:07Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:09Z",
+            "conclusion": "success",
+            "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+            "number": 2,
+            "startedAt": "2026-12-04T07:23:08Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:12Z",
+            "conclusion": "success",
+            "name": "Install pinned detect-secrets",
+            "number": 3,
+            "startedAt": "2026-12-04T07:23:09Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:13Z",
+            "conclusion": "failure",
+            "name": "Scan and write a redacted report",
+            "number": 4,
+            "startedAt": "2026-12-04T07:23:12Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:15Z",
+            "conclusion": "success",
+            "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+            "number": 5,
+            "startedAt": "2026-12-04T07:23:13Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:15Z",
+            "conclusion": "success",
+            "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+            "number": 10,
+            "startedAt": "2026-12-04T07:23:15Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:15Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 11,
+            "startedAt": "2026-12-04T07:23:15Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47288753268/job/144891738718"
+      },
+      {
+        "completedAt": "2026-12-04T07:23:35Z",
+        "conclusion": "success",
+        "databaseId": 144891739068,
+        "name": "semgrep",
+        "startedAt": "2026-12-04T07:23:06Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-12-04T07:23:08Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-12-04T07:23:07Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:09Z",
+            "conclusion": "success",
+            "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+            "number": 2,
+            "startedAt": "2026-12-04T07:23:08Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:27Z",
+            "conclusion": "success",
+            "name": "Install pinned Semgrep",
+            "number": 3,
+            "startedAt": "2026-12-04T07:23:09Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:31Z",
+            "conclusion": "success",
+            "name": "Scan with reviewed local rules",
+            "number": 4,
+            "startedAt": "2026-12-04T07:23:27Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:33Z",
+            "conclusion": "success",
+            "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+            "number": 5,
+            "startedAt": "2026-12-04T07:23:31Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:33Z",
+            "conclusion": "success",
+            "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+            "number": 10,
+            "startedAt": "2026-12-04T07:23:33Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:33Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 11,
+            "startedAt": "2026-12-04T07:23:33Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47288753268/job/144891739068"
+      },
+      {
+        "completedAt": "2026-12-04T07:23:14Z",
+        "conclusion": "success",
+        "databaseId": 144891739348,
+        "name": "compose",
+        "startedAt": "2026-12-04T07:23:06Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-12-04T07:23:08Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-12-04T07:23:08Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:10Z",
+            "conclusion": "success",
+            "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+            "number": 2,
+            "startedAt": "2026-12-04T07:23:08Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:10Z",
+            "conclusion": "success",
+            "name": "Validate isolated Compose configuration",
+            "number": 3,
+            "startedAt": "2026-12-04T07:23:10Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:12Z",
+            "conclusion": "success",
+            "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+            "number": 4,
+            "startedAt": "2026-12-04T07:23:10Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:12Z",
+            "conclusion": "success",
+            "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+            "number": 8,
+            "startedAt": "2026-12-04T07:23:12Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:12Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 9,
+            "startedAt": "2026-12-04T07:23:12Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47288753268/job/144891739348"
+      },
+      {
+        "completedAt": "2026-12-04T07:23:22Z",
+        "conclusion": "success",
+        "databaseId": 144891739466,
+        "name": "unit",
+        "startedAt": "2026-12-04T07:23:06Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-12-04T07:23:08Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-12-04T07:23:07Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:09Z",
+            "conclusion": "success",
+            "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+            "number": 2,
+            "startedAt": "2026-12-04T07:23:08Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:19Z",
+            "conclusion": "success",
+            "name": "Run the existing isolated fixture test",
+            "number": 3,
+            "startedAt": "2026-12-04T07:23:09Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:20Z",
+            "conclusion": "success",
+            "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+            "number": 4,
+            "startedAt": "2026-12-04T07:23:19Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:20Z",
+            "conclusion": "success",
+            "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+            "number": 8,
+            "startedAt": "2026-12-04T07:23:20Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:20Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 9,
+            "startedAt": "2026-12-04T07:23:20Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47288753268/job/144891739466"
+      },
+      {
+        "completedAt": "2026-12-04T07:23:41Z",
+        "conclusion": "failure",
+        "databaseId": 144891968001,
+        "name": "required",
+        "startedAt": "2026-12-04T07:23:37Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-12-04T07:23:39Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-12-04T07:23:38Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:39Z",
+            "conclusion": "failure",
+            "name": "Reject missing, skipped, canceled, or failed required checks",
+            "number": 2,
+            "startedAt": "2026-12-04T07:23:39Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:39Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 3,
+            "startedAt": "2026-12-04T07:23:39Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47288753268/job/144891968001"
+      }
+    ],
+    "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47288753268"
+  },
+  "positive_artifacts": [
+    {
+      "id": 15819496420,
+      "node_id": "MDg6QXJ0aWZhY3QxNTgxOTQ5NjQyMA==",
+      "name": "security-ci-unit-081dbf7519fef3210f44c478984ed57f67bba7d7",
+      "size_in_bytes": 394,
+      "url": "https://api.github.com/repos/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/artifacts/15819496420",
+      "archive_download_url": "https://api.github.com/repos/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/artifacts/15819496420/zip",
+      "expired": false,
+      "digest": "sha256:8bc670b421cc4718774b45c5014531d5d3ba6afad22cb79fc11b5714873ee87a",
+      "created_at": "2026-12-04T07:23:20Z",
+      "updated_at": "2026-12-04T07:23:20Z",
+      "expires_at": "2026-12-18T07:23:19Z",
+      "workflow_run": {
+        "id": 47288753268,
+        "repository_id": 1483162165,
+        "head_repository_id": 1483162165,
+        "head_branch": "codex/secure-ci-integration",
+        "head_sha": "e6490594eacce932d4d99aed719ccd6879af68be"
+      }
+    },
+    {
+      "id": 15819380443,
+      "node_id": "MDg6QXJ0aWZhY3QxNTgxOTM4MDQ0Mw==",
+      "name": "security-ci-compose-081dbf7519fef3210f44c478984ed57f67bba7d7",
+      "size_in_bytes": 398,
+      "url": "https://api.github.com/repos/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/artifacts/15819380443",
+      "archive_download_url": "https://api.github.com/repos/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/artifacts/15819380443/zip",
+      "expired": false,
+      "digest": "sha256:10adb39c03f606bc13150019721eeee983bf88fd915c32c48549d1785ec3e6b3",
+      "created_at": "2026-12-04T07:23:12Z",
+      "updated_at": "2026-12-04T07:23:12Z",
+      "expires_at": "2026-12-18T07:23:11Z",
+      "workflow_run": {
+        "id": 47288753268,
+        "repository_id": 1483162165,
+        "head_repository_id": 1483162165,
+        "head_branch": "codex/secure-ci-integration",
+        "head_sha": "e6490594eacce932d4d99aed719ccd6879af68be"
+      }
+    },
+    {
+      "id": 15819351632,
+      "node_id": "MDg6QXJ0aWZhY3QxNTgxOTM1MTYzMg==",
+      "name": "security-ci-secrets-081dbf7519fef3210f44c478984ed57f67bba7d7",
+      "size_in_bytes": 569,
+      "url": "https://api.github.com/repos/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/artifacts/15819351632",
+      "archive_download_url": "https://api.github.com/repos/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/artifacts/15819351632/zip",
+      "expired": false,
+      "digest": "sha256:c8a4153fdd0c4c614821940216d0f6ec13469240e6faed605749fc26804ec642",
+      "created_at": "2026-12-04T07:23:14Z",
+      "updated_at": "2026-12-04T07:23:14Z",
+      "expires_at": "2026-12-18T07:23:13Z",
+      "workflow_run": {
+        "id": 47288753268,
+        "repository_id": 1483162165,
+        "head_repository_id": 1483162165,
+        "head_branch": "codex/secure-ci-integration",
+        "head_sha": "e6490594eacce932d4d99aed719ccd6879af68be"
+      }
+    },
+    {
+      "id": 15819140865,
+      "node_id": "MDg6QXJ0aWZhY3QxNTgxOTE0MDg2NQ==",
+      "name": "security-ci-semgrep-081dbf7519fef3210f44c478984ed57f67bba7d7",
+      "size_in_bytes": 450,
+      "url": "https://api.github.com/repos/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/artifacts/15819140865",
+      "archive_download_url": "https://api.github.com/repos/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/artifacts/15819140865/zip",
+      "expired": false,
+      "digest": "sha256:d7e40630214a52a600ac43c7bf36bab7c5be72371099a595cfaf247f94702a28",
+      "created_at": "2026-12-04T07:23:32Z",
+      "updated_at": "2026-12-04T07:23:32Z",
+      "expires_at": "2026-12-18T07:23:32Z",
+      "workflow_run": {
+        "id": 47288753268,
+        "repository_id": 1483162165,
+        "head_repository_id": 1483162165,
+        "head_branch": "codex/secure-ci-integration",
+        "head_sha": "e6490594eacce932d4d99aed719ccd6879af68be"
+      }
+    }
+  ],
+  "synthetic_pr": {
+    "files": [
+      {
+        "path": ".github/workflows/security-ci.yml",
+        "additions": 118,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": ".github/workflows/security-release.yml",
+        "additions": 36,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "ci/compose.ci.yaml",
+        "additions": 3,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "ci/secure_release.py",
+        "additions": 538,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "ci/security-policy.json",
+        "additions": 78,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "ci/security_ci.py",
+        "additions": 264,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "ci/semgrep.yml",
+        "additions": 19,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "health.test.mjs",
+        "additions": 1,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      }
+    ],
+    "headRefName": "codex/synthetic-failing-control",
+    "headRefOid": "49e8a6b95eac9b209a570aac3412a8c90f97ce5c",
+    "isDraft": true,
+    "mergedAt": null,
+    "number": 2,
+    "state": "OPEN",
+    "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/pull/2"
+  },
+  "synthetic_run": {
+    "conclusion": "failure",
+    "databaseId": 47288755256,
+    "event": "pull_request",
+    "headSha": "49e8a6b95eac9b209a570aac3412a8c90f97ce5c",
+    "jobs": [
+      {
+        "completedAt": "2026-12-04T07:23:28Z",
+        "conclusion": "success",
+        "databaseId": 144891745836,
+        "name": "semgrep",
+        "startedAt": "2026-12-04T07:23:07Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-12-04T07:23:09Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-12-04T07:23:08Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:10Z",
+            "conclusion": "success",
+            "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+            "number": 2,
+            "startedAt": "2026-12-04T07:23:09Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:23Z",
+            "conclusion": "success",
+            "name": "Install pinned Semgrep",
+            "number": 3,
+            "startedAt": "2026-12-04T07:23:10Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:26Z",
+            "conclusion": "success",
+            "name": "Scan with reviewed local rules",
+            "number": 4,
+            "startedAt": "2026-12-04T07:23:23Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:27Z",
+            "conclusion": "success",
+            "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+            "number": 5,
+            "startedAt": "2026-12-04T07:23:26Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:27Z",
+            "conclusion": "success",
+            "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+            "number": 10,
+            "startedAt": "2026-12-04T07:23:27Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:27Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 11,
+            "startedAt": "2026-12-04T07:23:27Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47288755256/job/144891745836"
+      },
+      {
+        "completedAt": "2026-12-04T07:23:18Z",
+        "conclusion": "failure",
+        "databaseId": 144891746292,
+        "name": "secrets",
+        "startedAt": "2026-12-04T07:23:07Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-12-04T07:23:09Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-12-04T07:23:08Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:11Z",
+            "conclusion": "success",
+            "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+            "number": 2,
+            "startedAt": "2026-12-04T07:23:09Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:15Z",
+            "conclusion": "success",
+            "name": "Install pinned detect-secrets",
+            "number": 3,
+            "startedAt": "2026-12-04T07:23:11Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:15Z",
+            "conclusion": "failure",
+            "name": "Scan and write a redacted report",
+            "number": 4,
+            "startedAt": "2026-12-04T07:23:15Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:16Z",
+            "conclusion": "success",
+            "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+            "number": 5,
+            "startedAt": "2026-12-04T07:23:15Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:17Z",
+            "conclusion": "success",
+            "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+            "number": 10,
+            "startedAt": "2026-12-04T07:23:16Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:17Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 11,
+            "startedAt": "2026-12-04T07:23:17Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47288755256/job/144891746292"
+      },
+      {
+        "completedAt": "2026-12-04T07:23:15Z",
+        "conclusion": "success",
+        "databaseId": 144891746416,
+        "name": "compose",
+        "startedAt": "2026-12-04T07:23:07Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-12-04T07:23:09Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-12-04T07:23:09Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:10Z",
+            "conclusion": "success",
+            "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+            "number": 2,
+            "startedAt": "2026-12-04T07:23:09Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:11Z",
+            "conclusion": "success",
+            "name": "Validate isolated Compose configuration",
+            "number": 3,
+            "startedAt": "2026-12-04T07:23:10Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:12Z",
+            "conclusion": "success",
+            "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+            "number": 4,
+            "startedAt": "2026-12-04T07:23:11Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:12Z",
+            "conclusion": "success",
+            "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+            "number": 8,
+            "startedAt": "2026-12-04T07:23:12Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:12Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 9,
+            "startedAt": "2026-12-04T07:23:12Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47288755256/job/144891746416"
+      },
+      {
+        "completedAt": "2026-12-04T07:23:24Z",
+        "conclusion": "failure",
+        "databaseId": 144891746466,
+        "name": "unit",
+        "startedAt": "2026-12-04T07:23:07Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-12-04T07:23:09Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-12-04T07:23:08Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:10Z",
+            "conclusion": "success",
+            "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+            "number": 2,
+            "startedAt": "2026-12-04T07:23:09Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:21Z",
+            "conclusion": "failure",
+            "name": "Run the existing isolated fixture test",
+            "number": 3,
+            "startedAt": "2026-12-04T07:23:10Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:22Z",
+            "conclusion": "success",
+            "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+            "number": 4,
+            "startedAt": "2026-12-04T07:23:21Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:23Z",
+            "conclusion": "success",
+            "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+            "number": 8,
+            "startedAt": "2026-12-04T07:23:22Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:23Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 9,
+            "startedAt": "2026-12-04T07:23:23Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47288755256/job/144891746466"
+      },
+      {
+        "completedAt": "2026-12-04T07:23:37Z",
+        "conclusion": "failure",
+        "databaseId": 144891921922,
+        "name": "required",
+        "startedAt": "2026-12-04T07:23:31Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-12-04T07:23:33Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-12-04T07:23:32Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:35Z",
+            "conclusion": "failure",
+            "name": "Reject missing, skipped, canceled, or failed required checks",
+            "number": 2,
+            "startedAt": "2026-12-04T07:23:33Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-04T07:23:35Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 3,
+            "startedAt": "2026-12-04T07:23:35Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47288755256/job/144891921922"
+      }
+    ],
+    "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47288755256"
+  },
+  "synthetic_artifacts": [
+    {
+      "id": 15819676186,
+      "node_id": "MDg6QXJ0aWZhY3QxNTgxOTY3NjE4Ng==",
+      "name": "security-ci-unit-146f7258fc5f1180f59da5b77ae5250b480342f4",
+      "size_in_bytes": 394,
+      "url": "https://api.github.com/repos/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/artifacts/15819676186",
+      "archive_download_url": "https://api.github.com/repos/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/artifacts/15819676186/zip",
+      "expired": false,
+      "digest": "sha256:41de55b6c982834e7ea19a76c6dbef5ef1ced94ead87caefb915596d19a2af6e",
+      "created_at": "2026-12-04T07:23:22Z",
+      "updated_at": "2026-12-04T07:23:22Z",
+      "expires_at": "2026-12-18T07:23:21Z",
+      "workflow_run": {
+        "id": 47288755256,
+        "repository_id": 1483162165,
+        "head_repository_id": 1483162165,
+        "head_branch": "codex/synthetic-failing-control",
+        "head_sha": "49e8a6b95eac9b209a570aac3412a8c90f97ce5c"
+      }
+    },
+    {
+      "id": 15819480386,
+      "node_id": "MDg6QXJ0aWZhY3QxNTgxOTQ4MDM4Ng==",
+      "name": "security-ci-secrets-146f7258fc5f1180f59da5b77ae5250b480342f4",
+      "size_in_bytes": 568,
+      "url": "https://api.github.com/repos/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/artifacts/15819480386",
+      "archive_download_url": "https://api.github.com/repos/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/artifacts/15819480386/zip",
+      "expired": false,
+      "digest": "sha256:8d768cbbfdf87fb0499745a443bf4d125811953cc3a73ca8be88b74342bcba83",
+      "created_at": "2026-12-04T07:23:16Z",
+      "updated_at": "2026-12-04T07:23:16Z",
+      "expires_at": "2026-12-18T07:23:16Z",
+      "workflow_run": {
+        "id": 47288755256,
+        "repository_id": 1483162165,
+        "head_repository_id": 1483162165,
+        "head_branch": "codex/synthetic-failing-control",
+        "head_sha": "49e8a6b95eac9b209a570aac3412a8c90f97ce5c"
+      }
+    },
+    {
+      "id": 15819370358,
+      "node_id": "MDg6QXJ0aWZhY3QxNTgxOTM3MDM1OA==",
+      "name": "security-ci-compose-146f7258fc5f1180f59da5b77ae5250b480342f4",
+      "size_in_bytes": 396,
+      "url": "https://api.github.com/repos/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/artifacts/15819370358",
+      "archive_download_url": "https://api.github.com/repos/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/artifacts/15819370358/zip",
+      "expired": false,
+      "digest": "sha256:88588b6bf2907764caa9af7eff053f83755b91b02073bcc54904ed13351ea740",
+      "created_at": "2026-12-04T07:23:12Z",
+      "updated_at": "2026-12-04T07:23:12Z",
+      "expires_at": "2026-12-18T07:23:11Z",
+      "workflow_run": {
+        "id": 47288755256,
+        "repository_id": 1483162165,
+        "head_repository_id": 1483162165,
+        "head_branch": "codex/synthetic-failing-control",
+        "head_sha": "49e8a6b95eac9b209a570aac3412a8c90f97ce5c"
+      }
+    },
+    {
+      "id": 15818975734,
+      "node_id": "MDg6QXJ0aWZhY3QxNTgxODk3NTczNA==",
+      "name": "security-ci-semgrep-146f7258fc5f1180f59da5b77ae5250b480342f4",
+      "size_in_bytes": 446,
+      "url": "https://api.github.com/repos/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/artifacts/15818975734",
+      "archive_download_url": "https://api.github.com/repos/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/artifacts/15818975734/zip",
+      "expired": false,
+      "digest": "sha256:5535377e2c811d44a05b93fe4c0561e321eb144f632ee9a9bfc99b915b0bdf07",
+      "created_at": "2026-12-04T07:23:27Z",
+      "updated_at": "2026-12-04T07:23:27Z",
+      "expires_at": "2026-12-18T07:23:26Z",
+      "workflow_run": {
+        "id": 47288755256,
+        "repository_id": 1483162165,
+        "head_repository_id": 1483162165,
+        "head_branch": "codex/synthetic-failing-control",
+        "head_sha": "49e8a6b95eac9b209a570aac3412a8c90f97ce5c"
+      }
+    }
+  ],
+  "trusted_release": "not run",
+  "repository_settings": "unchanged",
+  "merged": false
+}

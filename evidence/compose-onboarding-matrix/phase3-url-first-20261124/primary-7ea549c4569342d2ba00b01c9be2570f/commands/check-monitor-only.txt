@@ -1,0 +1,305 @@
+{
+  "app_id": "web-429f9092eb52aef4",
+  "app_image": null,
+  "app_image_expected_id": null,
+  "app_profile": null,
+  "app_source_revision": null,
+  "app_url": "http://web:3000",
+  "blocking_enabled": false,
+  "blocking_readiness": "not_assessed",
+  "catalog_response": {
+    "expected_contains": [
+      "Ordinary reference result"
+    ],
+    "http_status": 200,
+    "matched_contains": [
+      "Ordinary reference result"
+    ],
+    "passed": true,
+    "response_sha256": "eb8b094ca4f2e9017bdcae4e08a00b0133cd89452f947eec7f68e31dd9117f19",
+    "route": "/search"
+  },
+  "ci": "workflow_installed",
+  "ci_checkout_verified": false,
+  "cleanup": {
+    "containers_remaining": [],
+    "expected_volumes": [
+      "purple-ce71afd89fa1_ids-state"
+    ],
+    "networks_remaining": [],
+    "passed": true,
+    "project": "purple-ce71afd89fa1",
+    "volumes_before_teardown": [
+      "purple-ce71afd89fa1_ids-state"
+    ],
+    "volumes_remaining": []
+  },
+  "compose_sha256": "429f9092eb52aef4809a70d3610e24c6e525b8cfab419dff0222b5b6dd1cd574",
+  "coverage": {
+    "categories": {
+      "broken_access_control": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "credential_stuffing": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "csrf": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "os_command_injection": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "path_traversal": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "sqli": {
+        "check": null,
+        "enforcement": "monitor_only",
+        "missing_prerequisites": [
+          "payload-bearing signal",
+          "independent category-specific app check"
+        ],
+        "routes": [
+          "/health",
+          "/search"
+        ],
+        "signal": null,
+        "status": "configured"
+      },
+      "ssrf": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "unsafe_deserialization": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "unsafe_file_uploads": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "xss": {
+        "check": null,
+        "enforcement": "monitor_only",
+        "missing_prerequisites": [
+          "payload-bearing signal",
+          "independent category-specific app check"
+        ],
+        "routes": [
+          "/health",
+          "/search"
+        ],
+        "signal": "GET fixed path only; query and body omitted",
+        "status": "configured"
+      }
+    },
+    "per_route": [
+      {
+        "alert_basis": "route string only; not a user-input detection claim",
+        "can_alert": [
+          "sqli",
+          "xss"
+        ],
+        "input": "fixed route only",
+        "inspectable": [
+          "method",
+          "path"
+        ],
+        "method": "GET",
+        "mode": "monitor_only",
+        "needs_app_integration": [
+          "approved decoded query, path, form, JSON, or socket value"
+        ],
+        "route": "/health"
+      },
+      {
+        "alert_basis": "route string only; not a user-input detection claim",
+        "can_alert": [
+          "sqli",
+          "xss"
+        ],
+        "input": "fixed route only",
+        "inspectable": [
+          "method",
+          "path"
+        ],
+        "method": "GET",
+        "mode": "monitor_only",
+        "needs_app_integration": [
+          "approved decoded query, path, form, JSON, or socket value"
+        ],
+        "route": "/search"
+      }
+    ],
+    "telemetry_redaction": "No raw values, query strings, bodies, credentials, cookies, or client addresses are logged or retained."
+  },
+  "defensive_checks": "not_provided",
+  "defensive_image": null,
+  "detector_image_id": "sha256:444d5a13e9713bb8885cd6933d6b8c8e03ec23154bcb7da201999d5798093b29",
+  "environment": "isolated-lab",
+  "expected_image_id": null,
+  "health": "/health",
+  "http_status": 200,
+  "ids_incident": {
+    "app_id": "web-429f9092eb52aef4",
+    "categories": [
+      "sqli"
+    ],
+    "classification": [
+      "sqli"
+    ],
+    "disposition": "monitor_only",
+    "enforcement_outcome": "monitor_only",
+    "environment": "isolated-lab",
+    "event": "detector_alert",
+    "finding_id": null,
+    "model_version": "v1-17914f353edfc958",
+    "route": "/health",
+    "rule_version": null,
+    "source": "inert_test"
+  },
+  "ids_incidents_after_recovery": [
+    {
+      "evidence": {
+        "app_id": "web-429f9092eb52aef4",
+        "categories": [
+          "sqli"
+        ],
+        "classification": [
+          "sqli"
+        ],
+        "disposition": "monitor_only",
+        "enforcement_outcome": "monitor_only",
+        "environment": "isolated-lab",
+        "event": "detector_alert",
+        "finding_id": null,
+        "model_version": "v1-17914f353edfc958",
+        "route": "/health",
+        "rule_version": null,
+        "source": "inert_test"
+      },
+      "history": [],
+      "id": "246bfd3710ee4d388620d95a1e6e1904",
+      "status": "open"
+    }
+  ],
+  "ids_outage": {
+    "health_alert": {
+      "app_id": "web-429f9092eb52aef4",
+      "categories": [],
+      "classification": [],
+      "disposition": "forwarded",
+      "enforcement_outcome": "forwarded",
+      "environment": "isolated-lab",
+      "event": "monitoring_health_alert",
+      "finding_id": null,
+      "model_version": null,
+      "reason": "unavailable",
+      "route": "/health",
+      "rule_version": null
+    },
+    "http_status": 200
+  },
+  "ids_recovery": {
+    "http_status": 200,
+    "new_outage_alerts": 0,
+    "readiness": "ready"
+  },
+  "ids_test_http_status": 200,
+  "image_id_verified": null,
+  "isolated_bridges": [
+    "edge",
+    "origin"
+  ],
+  "isolated_startup": true,
+  "live_status": "prelaunch",
+  "monitoring_mode": "controlled_inert_test",
+  "monitoring_readiness": "ready",
+  "owner_verification": {
+    "expected_sha256": "ba8aca8850d5a30204e4aaba96c8d1ada048be0b9d4d4e978a29054877ca17fb",
+    "http_status": 200,
+    "matched": true,
+    "passed": true,
+    "response_bytes": 48,
+    "response_sha256": "ba8aca8850d5a30204e4aaba96c8d1ada048be0b9d4d4e978a29054877ca17fb",
+    "route": "/.well-known/purple-team/verify.txt"
+  },
+  "passed": true,
+  "port": 3000,
+  "proxy_access": true,
+  "revision": "42b660fa4c36daf0af1124ca33d2196c5f63a832",
+  "running_image_id": "sha256:f275b6c5325d0c6a8e82d353c0b506af9829d6ec17cf30cd15e92ac77c34e86c",
+  "runtime_images": {
+    "probe": {
+      "image_id": "sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177",
+      "reference": "purple-team/local/python-pinned:05a994d2344e"
+    },
+    "proxy": {
+      "image_id": "sha256:0dcc88822d45581e65ae329f8be769762bf628d3b2bb7d2a077d4aa5c98b30e3",
+      "reference": "purple-team/local/nginx-pinned:0dcc88822d45"
+    }
+  },
+  "service": "web",
+  "teardown": true
+}

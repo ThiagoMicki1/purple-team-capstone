@@ -1,0 +1,210 @@
+Command: python -B evidence\original-workflow\ten-category-phase-5\phase5-sqli-superviz26-ids-staging-20261121\rebuild-v2\rebuild_candidate.py
+Started: 2026-11-21T16:52:53.1276224-05:00
+audited_rows=1000000
+audited_rows=2000000
+audited_rows=3000000
+prepared_rows=1000000
+prepared_rows=2000000
+prepared_rows=3000000
+split_frozen_before_fitting sha256=2ca72e629ce15759b8ada9eb6ebe1b91a62ac4e20c01cf9d80f201fb4a992f74
+{
+  "status": "DEVELOPMENT_ONLY_NO_FINAL_EVALUATION",
+  "audit": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\original-workflow\\ten-category-phase-5\\phase5-sqli-superviz26-ids-staging-20261121\\rebuild-v2\\superviz26-audit-report.json",
+  "group_plan": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\original-workflow\\ten-category-phase-5\\phase5-sqli-superviz26-ids-staging-20261121\\rebuild-v2\\superviz26-group-split-plan.json",
+  "split": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\original-workflow\\ten-category-phase-5\\phase5-sqli-superviz26-ids-staging-20261121\\rebuild-v2\\superviz26-development-split-manifest.json",
+  "comparison": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\original-workflow\\ten-category-phase-5\\phase5-sqli-superviz26-ids-staging-20261121\\rebuild-v2\\superviz26-development-comparison.json",
+  "split_sha256": "2ca72e629ce15759b8ada9eb6ebe1b91a62ac4e20c01cf9d80f201fb4a992f74",
+  "report_sha256": "da7040d1d7673f74fcadd62041a3d81626a2a1e26252cf0050e6ba8ff7eac7d6",
+  "rows_by_domain": {
+    "OurAirports": {
+      "attack": 336281,
+      "normal": 3352696
+    },
+    "Sakila": {
+      "attack": 1068249,
+      "normal": 10599527
+    },
+    "AdventureWorks": {
+      "attack": 1315456,
+      "normal": 13073150
+    },
+    "OHR": {
+      "attack": 383338,
+      "normal": 3785340
+    }
+  },
+  "nonempty_by_domain": {
+    "OurAirports": {
+      "attack": 335192,
+      "normal": 3319206
+    },
+    "Sakila": {
+      "attack": 1067054,
+      "normal": 10491804
+    },
+    "AdventureWorks": {
+      "attack": 1314021,
+      "normal": 12941425
+    },
+    "OHR": {
+      "attack": 382284,
+      "normal": 3746666
+    }
+  },
+  "duplicates": {
+    "nonempty_rows": 33597652,
+    "unique_exact_values": 10385618,
+    "exact_duplicate_rows": 23212034,
+    "unique_near_normalized_values": 9450106,
+    "near_duplicate_rows": 24147546,
+    "near_normalized_label_conflict_keys": 1001,
+    "near_normalized_keys_shared_across_domains": 75449
+  },
+  "source_overlap": {
+    "source": "Multi-Class Web Attack Dataset v2, DOI 10.17632/zhzd5j9ffy.2; compared only with approved named train/validation exports",
+    "train_sha256": "34ecdde8fc9153419e1414377bce6408f0c124b7433feba8d317c5c14acdc88b",
+    "validation_sha256": "94b734e18cf9dd608cf9defbc117f5180e369bbcb57ba5e097383c68fc565bfc",
+    "exact_overlap_rows": 2235660,
+    "near_normalized_overlap_rows": 2584072,
+    "unique_exact_overlap_keys": 271,
+    "unique_near_normalized_overlap_keys": 415,
+    "sealed_or_private_artifacts_opened": false,
+    "unresolved": "Exact and normalized input overlap is measured against the named exports only; SQLMap/source-template lineage can share patterns beyond string overlap and sealed artifacts remain untouched."
+  },
+  "model_metrics": {
+    "old_frozen": {
+      "n": 3202,
+      "positive": 2106,
+      "benign": 1096,
+      "tp": 2043,
+      "fp": 0,
+      "fn": 63,
+      "tn": 1096,
+      "accuracy": 0.9803247970018738,
+      "precision": 1.0,
+      "recall": 0.9700854700854701,
+      "f1": 0.9848156182212581,
+      "false_positive_rate": 0.0,
+      "recall_wilson_95": [
+        0.961910443251444,
+        0.9765486962834906
+      ],
+      "fpr_wilson_95": [
+        2.168404344971009e-19,
+        0.003492738694187008
+      ],
+      "positive_groups": 55,
+      "qualifying_positive_groups": 53,
+      "minimum_qualifying_group_recall": 0.75,
+      "group_gate_met": false
+    },
+    "previous_input_only": {
+      "n": 3202,
+      "positive": 2106,
+      "benign": 1096,
+      "tp": 2087,
+      "fp": 38,
+      "fn": 19,
+      "tn": 1058,
+      "accuracy": 0.9821986258588382,
+      "precision": 0.9821176470588235,
+      "recall": 0.9909781576448243,
+      "f1": 0.9865280075632238,
+      "false_positive_rate": 0.03467153284671533,
+      "recall_wilson_95": [
+        0.985951747961488,
+        0.9942166866638883
+      ],
+      "fpr_wilson_95": [
+        0.025363303001397587,
+        0.04723030417749908
+      ],
+      "positive_groups": 55,
+      "qualifying_positive_groups": 53,
+      "minimum_qualifying_group_recall": 0.925,
+      "group_gate_met": true
+    },
+    "same_setup_without_superviz": {
+      "n": 3202,
+      "positive": 2106,
+      "benign": 1096,
+      "tp": 2078,
+      "fp": 18,
+      "fn": 28,
+      "tn": 1078,
+      "accuracy": 0.985633978763273,
+      "precision": 0.9914122137404581,
+      "recall": 0.9867046533713201,
+      "f1": 0.9890528319847691,
+      "false_positive_rate": 0.016423357664233577,
+      "recall_wilson_95": [
+        0.9808515314953186,
+        0.9907854564070129
+      ],
+      "fpr_wilson_95": [
+        0.010413458349284541,
+        0.025811270679764943
+      ],
+      "positive_groups": 55,
+      "qualifying_positive_groups": 53,
+      "minimum_qualifying_group_recall": 0.825,
+      "group_gate_met": true
+    },
+    "same_setup_with_superviz": {
+      "n": 3202,
+      "positive": 2106,
+      "benign": 1096,
+      "tp": 2103,
+      "fp": 14,
+      "fn": 3,
+      "tn": 1082,
+      "accuracy": 0.9946908182386008,
+      "precision": 0.9933868682097308,
+      "recall": 0.9985754985754985,
+      "f1": 0.9959744257636751,
+      "false_positive_rate": 0.012773722627737226,
+      "recall_wilson_95": [
+        0.9958200256911923,
+        0.999515425330708
+      ],
+      "fpr_wilson_95": [
+        0.0076241017236622815,
+        0.021326851675417757
+      ],
+      "positive_groups": 55,
+      "qualifying_positive_groups": 53,
+      "minimum_qualifying_group_recall": 0.975,
+      "group_gate_met": true
+    },
+    "old_or_new": {
+      "n": 3202,
+      "positive": 2106,
+      "benign": 1096,
+      "tp": 2103,
+      "fp": 14,
+      "fn": 3,
+      "tn": 1082,
+      "accuracy": 0.9946908182386008,
+      "precision": 0.9933868682097308,
+      "recall": 0.9985754985754985,
+      "f1": 0.9959744257636751,
+      "false_positive_rate": 0.012773722627737226,
+      "recall_wilson_95": [
+        0.9958200256911923,
+        0.999515425330708
+      ],
+      "fpr_wilson_95": [
+        0.0076241017236622815,
+        0.021326851675417757
+      ],
+      "positive_groups": 55,
+      "qualifying_positive_groups": 53,
+      "minimum_qualifying_group_recall": 0.975,
+      "group_gate_met": true
+    }
+  },
+  "new_unique_sqli_vs_old": 60,
+  "new_unique_benign_vs_old": 14
+}
+Exit code: 0
+Finished: 2026-11-21T17:37:16.3178025-05:00

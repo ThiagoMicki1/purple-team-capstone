@@ -1,0 +1,6 @@
+v22.23.5
+3.24.4
+busybox-1.37.0-r32 x86_64 {busybox} (GPL-2.0-only) [installed]
+libcrypto3-3.5.10-r0 x86_64 {openssl} (Apache-2.0) [installed]
+libssl3-3.5.10-r0 x86_64 {openssl} (Apache-2.0) [installed]
+zlib-1.4-r0 x86_64 {zlib} (Zlib) [installed]

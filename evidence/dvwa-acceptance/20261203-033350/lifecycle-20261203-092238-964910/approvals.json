@@ -1,0 +1,8 @@
+{
+  "finding_id": "DVWA-SQLI-001",
+  "review_sha256": "ab480fcf0cc02dec6e97b3e9c8abfbfc0821b50d8df1506b43f26b2ccc68efac",
+  "patch_sha256": "a0cabf32673897fca8856c5029166fe2b458d7d5492f8ef6c68a61fa1528b5f4",
+  "recorder_approval": "Owner approved the local recorder with a simulated decision",
+  "fix_approval": "Owner approved the patch in a separate local DVWA checkout",
+  "recorder_image_id": "sha256:f548a4c41ec2ffa8260dc74afd2b988bcefde095ce55045d064bf513bf3652e0"
+}

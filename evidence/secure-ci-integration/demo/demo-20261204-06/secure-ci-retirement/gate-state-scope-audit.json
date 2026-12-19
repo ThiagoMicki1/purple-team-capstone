@@ -1,0 +1,32 @@
+{
+  "schema_version": "secure-ci-gate-scope-audit/v1",
+  "finding": "PT-BAC-001",
+  "before": {
+    "PT-SQLI-001": "ids",
+    "PT-XSS-001": "ids",
+    "PT-PATH-TRAVERSAL-001": "ids",
+    "PT-BAC-001": "ids"
+  },
+  "active": {
+    "PT-SQLI-001": "ids",
+    "PT-XSS-001": "ids",
+    "PT-PATH-TRAVERSAL-001": "ids",
+    "PT-BAC-001": "active"
+  },
+  "after": {
+    "PT-SQLI-001": "ids",
+    "PT-XSS-001": "ids",
+    "PT-PATH-TRAVERSAL-001": "ids",
+    "PT-BAC-001": "retired"
+  },
+  "changed_findings": [
+    "PT-BAC-001"
+  ],
+  "other_findings_unchanged": [
+    "PT-SQLI-001",
+    "PT-XSS-001",
+    "PT-PATH-TRAVERSAL-001"
+  ],
+  "assertion": "only PT-BAC-001 transitioned from IDS to active to retired/IDS",
+  "result": "passed"
+}

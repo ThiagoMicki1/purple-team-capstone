@@ -1,0 +1,25 @@
+{
+  "bounds_utf8_bytes": {
+    "body": 8192,
+    "method": 32,
+    "target": 2048
+  },
+  "contract_version": "pt-http-text/2-experimental",
+  "feature_fields": [
+    "method",
+    "target",
+    "body"
+  ],
+  "files": {
+    "shared.joblib": "490026e5b19e488e26a053bb7867e7ebc06216bf9a54c3d2922775982eeea3f5",
+    "vectorizer.joblib": "3ff6801858336db24a0ed4e2b9db693d9b822ed475cd0812b554e7177e54ac06"
+  },
+  "model_version": "p5dev-4943262b67e4a631",
+  "organization": "shared",
+  "representation": "route-free-keys-v2",
+  "scope": "offline diagnostic only; not production or staging eligible",
+  "thresholds": {
+    "sqli": 0.36228309256617564,
+    "xss": 0.3683442977868399
+  }
+}

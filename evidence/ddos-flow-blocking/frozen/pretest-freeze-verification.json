@@ -1,0 +1,10 @@
+{
+  "code_hashes_match": true,
+  "config_sha256": "edae63705930d6ec1d49041abd1976f6dfbfb494d141e74a019ff9841854c9c6",
+  "freeze_sha256": "64e94b893f0607553f200f2d70e8e1bd0ab3ab5e212b5197a301cee513bbc7b0",
+  "frozen_utc": "2026-12-05T05:39:37.773905+00:00",
+  "model_sha256": "d94492337b3247cfb8ebdee9ba32a6ffbf0e12ffdcd3cbf8aeaaecd27a1372cb",
+  "test_artifact_sha256_from_seal": "4aa3014757f28bf6c395a3ed600d7bd2e8e18f35e4301070ef0086d14da2083b",
+  "test_rows_or_labels_read": false,
+  "verified_utc": "2026-12-05T05:42:28.797568+00:00"
+}

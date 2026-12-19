@@ -1,0 +1,37 @@
+[
+  {
+    "check": "monitoring recorder forwards",
+    "expected": 200,
+    "observed": 200
+  },
+  {
+    "check": "approved simulated decision denied at the proxy",
+    "expected": 403,
+    "observed": 403
+  },
+  {
+    "check": "ordinary recorder control forwards with gate active",
+    "expected": 200,
+    "observed": 200
+  },
+  {
+    "check": "ordinary DVWA page forwards with gate active",
+    "expected": 200,
+    "observed": 200
+  },
+  {
+    "check": "recorder outage produces scoped unavailability",
+    "expected": 503,
+    "observed": 503
+  },
+  {
+    "check": "DVWA stays reachable during recorder outage",
+    "expected": 200,
+    "observed": 200
+  },
+  {
+    "check": "gate state survives recorder recovery",
+    "expected": 403,
+    "observed": 403
+  }
+]

@@ -1,0 +1,241 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 358B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim@sha256:4a68d3169325c47e1bafbb86425220f03fbdff6f079a419e8d39407183288217
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/5] FROM docker.io/library/python:3.12-slim@sha256:4a68d3169325c47e1bafbb86425220f03fbdff6f079a419e8d39407183288217
+#4 resolve docker.io/library/python:3.12-slim@sha256:4a68d3169325c47e1bafbb86425220f03fbdff6f079a419e8d39407183288217 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 5.46kB done
+#5 DONE 0.0s
+
+#6 [2/5] RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get upgrade -y && rm -rf /var/lib/apt/lists/*
+#6 0.308 Hit:1 http://deb.debian.org/debian trixie InRelease
+#6 0.315 Get:2 http://deb.debian.org/debian trixie-updates InRelease [47.3 kB]
+#6 0.324 Get:3 http://deb.debian.org/debian-security trixie-security InRelease [43.4 kB]
+#6 0.358 Get:4 http://deb.debian.org/debian trixie/main amd64 Packages [9679 kB]
+#6 0.878 Get:5 http://deb.debian.org/debian trixie-updates/main amd64 Packages [1108 B]
+#6 0.910 Get:6 http://deb.debian.org/debian-security trixie-security/main amd64 Packages [315 kB]
+#6 1.561 Fetched 10.1 MB in 1s (7675 kB/s)
+#6 1.561 Reading package lists...
+#6 2.134 Reading package lists...
+#6 2.705 Building dependency tree...
+#6 2.830 Reading state information...
+#6 2.888 Calculating upgrade...
+#6 3.092 The following packages will be upgraded:
+#6 3.093   libssl3t64 libzstd1 login.defs openssl openssl-provider-legacy passwd
+#6 3.136 6 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+#6 3.136 Need to get 6041 kB of archives.
+#6 3.136 After this operation, 14.3 kB of additional disk space will be used.
+#6 3.136 Get:1 http://deb.debian.org/debian-security trixie-security/main amd64 login.defs all 1:4.17.4-2+deb13u1 [186 kB]
+#6 3.183 Get:2 http://deb.debian.org/debian-security trixie-security/main amd64 passwd amd64 1:4.17.4-2+deb13u1 [1228 kB]
+#6 3.299 Get:3 http://deb.debian.org/debian-security trixie-security/main amd64 openssl-provider-legacy amd64 3.5.10-1~deb13u1 [326 kB]
+#6 3.326 Get:4 http://deb.debian.org/debian-security trixie-security/main amd64 libzstd1 amd64 1.5.7+dfsg-1+deb13u1 [304 kB]
+#6 3.357 Get:5 http://deb.debian.org/debian-security trixie-security/main amd64 libssl3t64 amd64 3.5.10-1~deb13u1 [2472 kB]
+#6 3.635 Get:6 http://deb.debian.org/debian-security trixie-security/main amd64 openssl amd64 3.5.10-1~deb13u1 [1524 kB]
+#6 4.653 Fetched 6041 kB in 1s (8813 kB/s)
+#6 4.679 (Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 5657 files and directories currently installed.)
+#6 4.701 Preparing to unpack .../login.defs_1%3a4.17.4-2+deb13u1_all.deb ...
+#6 4.712 Unpacking login.defs (1:4.17.4-2+deb13u1) over (1:4.17.4-2) ...
+#6 4.752 Setting up login.defs (1:4.17.4-2+deb13u1) ...
+#6 4.798 (Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 5657 files and directories currently installed.)
+#6 4.802 Preparing to unpack .../passwd_1%3a4.17.4-2+deb13u1_amd64.deb ...
+#6 4.824 Unpacking passwd (1:4.17.4-2+deb13u1) over (1:4.17.4-2) ...
+#6 4.952 Setting up passwd (1:4.17.4-2+deb13u1) ...
+#6 5.010 (Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 5657 files and directories currently installed.)
+#6 5.014 Preparing to unpack .../openssl-provider-legacy_3.5.10-1~deb13u1_amd64.deb ...
+#6 5.025 Unpacking openssl-provider-legacy (3.5.10-1~deb13u1) over (3.5.9-1~deb13u1) ...
+#6 5.066 Setting up openssl-provider-legacy (3.5.10-1~deb13u1) ...
+#6 5.104 (Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 5657 files and directories currently installed.)
+#6 5.109 Preparing to unpack .../libzstd1_1.5.7+dfsg-1+deb13u1_amd64.deb ...
+#6 5.127 Unpacking libzstd1:amd64 (1.5.7+dfsg-1+deb13u1) over (1.5.7+dfsg-1) ...
+#6 5.180 Setting up libzstd1:amd64 (1.5.7+dfsg-1+deb13u1) ...
+#6 5.217 (Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 5657 files and directories currently installed.)
+#6 5.221 Preparing to unpack .../libssl3t64_3.5.10-1~deb13u1_amd64.deb ...
+#6 5.232 Unpacking libssl3t64:amd64 (3.5.10-1~deb13u1) over (3.5.9-1~deb13u1) ...
+#6 5.379 Setting up libssl3t64:amd64 (3.5.10-1~deb13u1) ...
+#6 5.413 (Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 5657 files and directories currently installed.)
+#6 5.419 Preparing to unpack .../openssl_3.5.10-1~deb13u1_amd64.deb ...
+#6 5.431 Unpacking openssl (3.5.10-1~deb13u1) over (3.5.9-1~deb13u1) ...
+#6 5.506 Setting up openssl (3.5.10-1~deb13u1) ...
+#6 5.524 Processing triggers for libc-bin (2.41-12+deb13u5) ...
+#6 DONE 5.6s
+
+#7 [3/5] WORKDIR /app
+#7 DONE 0.0s
+
+#8 [4/5] RUN pip install --no-cache-dir Django==5.2.20 psycopg2-binary==2.9.10
+#8 1.779 Collecting Django==5.2.20
+#8 1.871   Downloading django-5.2.20-py3-none-any.whl.metadata (4.1 kB)
+#8 1.935 Collecting psycopg2-binary==2.9.10
+#8 2.100   Downloading psycopg2_binary-2.9.10-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.9 kB)
+#8 2.121 Collecting asgiref>=3.8.1 (from Django==5.2.20)
+#8 2.152   Downloading asgiref-3.13.0-py3-none-any.whl.metadata (12 kB)
+#8 2.184 Collecting sqlparse>=0.3.1 (from Django==5.2.20)
+#8 2.194   Downloading sqlparse-0.6.1-py3-none-any.whl.metadata (6.9 kB)
+#8 2.245 Downloading django-5.2.20-py3-none-any.whl (8.3 MB)
+#8 2.957    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.3/8.3 MB 13.2 MB/s eta 0:00:00
+#8 3.019 Downloading psycopg2_binary-2.9.10-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.0 MB)
+#8 3.198    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 17.5 MB/s eta 0:00:00
+#8 3.220 Downloading asgiref-3.13.0-py3-none-any.whl (27 kB)
+#8 3.231 Downloading sqlparse-0.6.1-py3-none-any.whl (51 kB)
+#8 3.305 Installing collected packages: sqlparse, psycopg2-binary, asgiref, Django
+#8 5.483 Successfully installed Django-5.2.20 asgiref-3.13.0 psycopg2-binary-2.9.10 sqlparse-0.6.1
+#8 5.483 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#8 5.605 
+#8 5.605 [notice] A new release of pip is available: 25.0.1 -> 26.3
+#8 5.605 [notice] To update, run: pip install --upgrade pip
+#8 DONE 5.8s
+
+#9 [5/5] COPY app.py ./
+#9 DONE 0.1s
+
+#10 exporting to image
+#10 exporting layers
+#10 exporting layers 1.7s done
+#10 exporting manifest sha256:519bba5c1debccc03e1bc71e19e6bca8ed1b1e3d709b180af186524ca911f3be 0.0s done
+#10 exporting config sha256:66470359a5056058d5c1cce5b5e4200f098d97c11d36325f40554d0247857d0b 0.0s done
+#10 exporting attestation manifest sha256:a9bc9467ab6a07d42bf3890c25ae4e351d910f12ee282332e0bd88a90aae89e8 0.0s done
+#10 exporting manifest list sha256:7e51525c1fdd245271bc276c5a3c9f9a8b3a3ecdffffd3fa8eec7bb7caa49082 0.0s done
+#10 naming to docker.io/library/capstone-django-debian-proposal:20261204-01 done
+#10 unpacking to docker.io/library/capstone-django-debian-proposal:20261204-01
+#10 unpacking to docker.io/library/capstone-django-debian-proposal:20261204-01 1.6s done
+#10 DONE 3.5s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/6w304yf1prdl1ljp1qgn26ke8

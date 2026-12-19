@@ -1,0 +1,14 @@
+{
+  "schema_version": "capstone-package-verification-attempt/v1",
+  "attempt": 2,
+  "status": "diagnostic_text_assertion_failed",
+  "check": "phase3_counts_sum_to_plan",
+  "expected": "Validate complete/partial/unrun counts against the results table.",
+  "actual": "Text assertion searched for the literal phrase 3 cells are complete; the results table says Three cells are complete. Numeric counts are 3 complete, 1 partial, 20 unrun and sum to 24.",
+  "links_checked": 119,
+  "missing_links": 0,
+  "hashes_passed": 47,
+  "failed_evidence_check_count": 1,
+  "diagnosis": "The document uses equivalent spelled-out wording; this was a verifier assertion mismatch and did not change or invalidate any trial evidence.",
+  "next_action": "Verify the table metric rows numerically (3 of 24, 1 partial, 20 unrun), rerun package verification, and preserve this attempt."
+}

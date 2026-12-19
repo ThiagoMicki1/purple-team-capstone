@@ -1,0 +1,1 @@
+Command: docker compose --project-name capstone-phase4-followup-1f98d24 -f lab/compose.yaml -f lab/compose.ids.yaml -f lab/compose.phase4.yaml -f lab/compose.isolated.yaml -f lab/compose.checks.yaml config -q

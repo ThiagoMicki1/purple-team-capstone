@@ -1,0 +1,7 @@
+{
+  "finding_id": "DVWA-SQLI-001",
+  "source": "simulated",
+  "status": "open",
+  "source_revision": "aa6c6c623ed300d30af3adc51d9f35fa334da394",
+  "rule_version": "capstone-simulated-v1"
+}

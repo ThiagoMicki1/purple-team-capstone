@@ -1,0 +1,48 @@
+docker : #0 building with "desktop-linux" instance using docker driver
+At C:\Users\Thiago 
+Micki\School\Capstone\evidence\compose-onboarding-matrix\phase3-url-first-20261124\run_url_first_lab.ps1:63 char:46
++ ... -build-app' { docker build --pull=false --tag $image $buildContext })
++                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (#0 building wit...g docker driver:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 162B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/purple-team/local/python-pinned:05a994d2344e
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context:
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/3] FROM docker.io/purple-team/local/python-pinned:05a994d2344e@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f0
+0d0acc25bff33a08f4177
+#4 resolve docker.io/purple-team/local/python-pinned:05a994d2344e@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0
+acc25bff33a08f4177 0.1s done
+#4 CACHED
+
+#5 [internal] load build context
+#5 transferring context: 927B 0.0s done
+#5 DONE 0.1s
+
+#6 [2/3] WORKDIR /app
+#6 DONE 0.0s
+
+#7 [3/3] COPY server.py owner-token.txt ./
+#7 DONE 0.0s
+
+#8 exporting to image
+#8 exporting layers 0.1s done
+#8 exporting manifest sha256:6a884a548d6a4c5aad20cef6b3b08f256ad749a249ac9fba007a49e4b0950605 0.0s done
+#8 exporting config sha256:0e3e60f0374180618301ce8d35923b21a88e220f40c714fea5e019cdb3ccd1bc 0.0s done
+#8 exporting attestation manifest sha256:082847ec02bbe8b9a02a8714a1b7335be40f693bcd197dea3d30e2e3fc28772c 0.0s done
+#8 exporting manifest list sha256:f275b6c5325d0c6a8e82d353c0b506af9829d6ec17cf30cd15e92ac77c34e86c 0.0s done
+#8 naming to docker.io/purple-team/url-first-reference:phase3-7ea549c4569342d2ba00b01c9be2570f done
+#8 unpacking to docker.io/purple-team/url-first-reference:phase3-7ea549c4569342d2ba00b01c9be2570f 0.0s done
+#8 DONE 0.2s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/nm04xk8vuoa0oh5tywh3rvs13

@@ -1,0 +1,118 @@
+﻿{
+    "source_revision":  "a99717f13de3da789a0aabe35f526c63388356a3",
+    "image_id":  "sha256:2a875970a3c82116be18b29ccd9b82b1b3de5d27baf8a6e880b150c92fcdf3e0",
+    "gate_service_present":  false,
+    "phase4_events":  [
+                          {
+                              "finding_id":  "PT-SSRF-001",
+                              "occurrences":  2,
+                              "trusted_redacted_revision_bound":  true,
+                              "fields":  [
+                                             "app_id",
+                                             "categories",
+                                             "enforcement_outcome",
+                                             "environment",
+                                             "event",
+                                             "finding_id",
+                                             "gate_mode",
+                                             "model_version",
+                                             "operation",
+                                             "reason",
+                                             "route",
+                                             "rule_version",
+                                             "source",
+                                             "source_revision",
+                                             "timestamp"
+                                         ]
+                          },
+                          {
+                              "finding_id":  "PT-UPLOAD-001",
+                              "occurrences":  4,
+                              "trusted_redacted_revision_bound":  true,
+                              "fields":  [
+                                             "app_id",
+                                             "categories",
+                                             "enforcement_outcome",
+                                             "environment",
+                                             "event",
+                                             "finding_id",
+                                             "gate_mode",
+                                             "model_version",
+                                             "operation",
+                                             "reason",
+                                             "route",
+                                             "rule_version",
+                                             "source",
+                                             "source_revision",
+                                             "timestamp"
+                                         ]
+                          },
+                          {
+                              "finding_id":  "PT-UPLOAD-002",
+                              "occurrences":  2,
+                              "trusted_redacted_revision_bound":  true,
+                              "fields":  [
+                                             "app_id",
+                                             "categories",
+                                             "enforcement_outcome",
+                                             "environment",
+                                             "event",
+                                             "finding_id",
+                                             "gate_mode",
+                                             "model_version",
+                                             "operation",
+                                             "reason",
+                                             "route",
+                                             "rule_version",
+                                             "source",
+                                             "source_revision",
+                                             "timestamp"
+                                         ]
+                          },
+                          {
+                              "finding_id":  "PT-UPLOAD-003",
+                              "occurrences":  2,
+                              "trusted_redacted_revision_bound":  true,
+                              "fields":  [
+                                             "app_id",
+                                             "categories",
+                                             "enforcement_outcome",
+                                             "environment",
+                                             "event",
+                                             "finding_id",
+                                             "gate_mode",
+                                             "model_version",
+                                             "operation",
+                                             "reason",
+                                             "route",
+                                             "rule_version",
+                                             "source",
+                                             "source_revision",
+                                             "timestamp"
+                                         ]
+                          },
+                          {
+                              "finding_id":  "PT-LOGIN-RATE-001",
+                              "occurrences":  2,
+                              "trusted_redacted_revision_bound":  true,
+                              "fields":  [
+                                             "app_id",
+                                             "categories",
+                                             "enforcement_outcome",
+                                             "environment",
+                                             "event",
+                                             "finding_id",
+                                             "gate_mode",
+                                             "model_version",
+                                             "operation",
+                                             "reason",
+                                             "route",
+                                             "rule_version",
+                                             "source",
+                                             "source_revision",
+                                             "timestamp"
+                                         ]
+                          }
+                      ],
+    "passed":  true
+}

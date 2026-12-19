@@ -1,0 +1,20 @@
+{
+  "schema_version": "secure-ci-promotion-request/v1",
+  "decision": "pending_owner_approval",
+  "requested_at_utc": "2026-12-04T02:18:52.3000529Z",
+  "repository_id": "local:secure-ci-approved-express-2cv2_o04",
+  "source_revision": "edeaac2a4f124785b325ca8f30e48883d2763ed0",
+  "release_digest": "fb03c67cfc4853629d25fe4cbb32fa920950d329ff04c86c18cbc979bcb0ee6a",
+  "image_manifest_digest": "sha256:1b4588eae5c69b277561340922a8771ef44a2fbb28c463ffc421498912271d3f",
+  "release_record": "candidate-release-fixed-2/release-record.json",
+  "release_record_sha256": "4b840e3c32ad372f45bb65dcc9059c28849e93251f64ca1d336578a6f3f92614",
+  "approval_scope": "Start this exact OCI artifact in isolated local Compose staging, verify running manifest identity, health and the defensive test, then perform clean teardown.",
+  "hosted_actions": "not authorized and not requested",
+  "prior_approval": {
+    "release_digest": "d5585cbe83b3463e6b7c9ddce1d7d23cc3f7ab600e7f69b23b5ded7502e775d7",
+    "source_revision": "e99b258c2b12f0198fadd0397fb07e6faaf2cdfd",
+    "image_manifest_digest": "sha256:1b4588eae5c69b277561340922a8771ef44a2fbb28c463ffc421498912271d3f",
+    "accepted_response": "continue",
+    "applies_to_this_candidate": false
+  }
+}

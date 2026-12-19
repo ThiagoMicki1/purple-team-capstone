@@ -1,0 +1,21 @@
+PT-LOGIN-RATE-001 focused regression run — 2026-12-04
+Command: python -B -m unittest tests.test_phase2_app_events tests.test_login_abuse_ml -v
+
+test_forged_stale_and_wrong_scope_events_do_not_create_incidents (tests.test_phase2_app_events.Phase2AppEventTest.test_forged_stale_and_wrong_scope_events_do_not_create_incidents) ... ok
+test_injected_active_gate_returns_block_and_keeps_app_event_incident (tests.test_phase2_app_events.Phase2AppEventTest.test_injected_active_gate_returns_block_and_keeps_app_event_incident) ... ok
+test_phase3_events_are_scoped_redacted_and_revision_bound (tests.test_phase2_app_events.Phase2AppEventTest.test_phase3_events_are_scoped_redacted_and_revision_bound) ... ok
+test_valid_event_creates_one_redacted_incident_and_deduplicates_repeats (tests.test_phase2_app_events.Phase2AppEventTest.test_valid_event_creates_one_redacted_incident_and_deduplicates_repeats) ... ok
+test_empty_history_is_zeroed_and_fixed_rule_does_not_alert (tests.test_login_abuse_ml.LoginAbuseFeatureTest.test_empty_history_is_zeroed_and_fixed_rule_does_not_alert) ... ok
+test_group_split_and_sample_are_deterministic (tests.test_login_abuse_ml.LoginAbuseFeatureTest.test_group_split_and_sample_are_deterministic) ... ok
+test_labels_and_subject_keys_never_enter_features (tests.test_login_abuse_ml.LoginAbuseFeatureTest.test_labels_and_subject_keys_never_enter_features) ... ok
+test_projection_drops_boundary_and_caps_history (tests.test_login_abuse_ml.LoginAbuseFeatureTest.test_projection_drops_boundary_and_caps_history) ... ok
+test_rule_uses_ten_prior_failures_in_five_minutes (tests.test_login_abuse_ml.LoginAbuseFeatureTest.test_rule_uses_ten_prior_failures_in_five_minutes) ... ok
+test_synthetic_scenarios_label_only_predeclared_takeover_onset (tests.test_login_abuse_ml.LoginAbuseFeatureTest.test_synthetic_scenarios_label_only_predeclared_takeover_onset) ... ok
+test_v3_fixture_hides_test_scenario_counts_and_records_support (tests.test_login_abuse_ml.LoginAbuseFeatureTest.test_v3_fixture_hides_test_scenario_counts_and_records_support) ... ok
+test_validation_cutoff_obeys_benign_alert_budget (tests.test_login_abuse_ml.LoginAbuseFeatureTest.test_validation_cutoff_obeys_benign_alert_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 2.133s
+
+OK
+

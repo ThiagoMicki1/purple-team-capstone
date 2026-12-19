@@ -1,0 +1,35 @@
+﻿{
+  "empty_payload_rows": 0,
+  "exact_normalized_duplicate_rows_over_first": 0,
+  "fields": [
+    "payload",
+    "length",
+    "attack_type",
+    "label"
+  ],
+  "file": "payload_full.csv",
+  "malformed_rows": 0,
+  "max_payload_bytes": 1058,
+  "normalized_keys_with_conflicting_attack_types": 0,
+  "privacy_pattern_matches": {
+    "email_like": 1788
+  },
+  "privacy_scan_patterns": [
+    "email_like",
+    "bearer_like",
+    "aws_key_like",
+    "private_ipv4"
+  ],
+  "rows_by_attack_type": {
+    "cmdi": 89,
+    "norm": 19304,
+    "path-traversal": 290,
+    "sqli": 10852,
+    "xss": 532
+  },
+  "rows_by_binary_label": {
+    "anom": 11763,
+    "norm": 19304
+  },
+  "sha256": "a4e62ba13435ad3dd583c5790db2175629020fc41c56e1b26baa02a9ae45f03d"
+}

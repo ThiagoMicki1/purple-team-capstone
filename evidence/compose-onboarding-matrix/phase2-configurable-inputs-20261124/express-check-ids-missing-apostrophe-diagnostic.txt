@@ -1,0 +1,272 @@
+{
+  "app_id": "web-4772c894dc0e3d4c",
+  "app_image": null,
+  "app_image_expected_id": null,
+  "app_profile": "configured-inputs",
+  "app_source_revision": null,
+  "blocking_enabled": false,
+  "blocking_readiness": "not_assessed",
+  "catalog_response": null,
+  "ci": "workflow_installed",
+  "ci_checkout_verified": false,
+  "cleanup": {
+    "containers_remaining": [],
+    "expected_volumes": [
+      "purple-97066a4792d5_ids-state"
+    ],
+    "networks_remaining": [],
+    "passed": true,
+    "project": "purple-97066a4792d5",
+    "volumes_before_teardown": [
+      "purple-97066a4792d5_ids-state"
+    ],
+    "volumes_remaining": []
+  },
+  "compose_sha256": "4772c894dc0e3d4ca4cb6dffeec05afc774985c9d5d6660622787186a6cc7217",
+  "configured_input_probe": {
+    "cases": [
+      {
+        "case": "ordinary",
+        "correlation_id": "9e2663883f33407daad08cd8d9e471b1",
+        "http_status": 200
+      },
+      {
+        "case": "apostrophe",
+        "correlation_id": "a4aa8170f92445b9b1b7609d461a2aaa",
+        "http_status": 200
+      },
+      {
+        "case": "unicode",
+        "correlation_id": "b3ea24352eed45d0aff0c977e91fbdd7",
+        "http_status": 200
+      },
+      {
+        "case": "technical",
+        "correlation_id": "b8ce7b06921b42deb1b09c92f9d52716",
+        "http_status": 200
+      },
+      {
+        "case": "long",
+        "correlation_id": "3230b8ec7981481b84bab046149f5c08",
+        "http_status": 200
+      },
+      {
+        "case": "empty",
+        "correlation_id": "b9be53fdd5834bf78ca96193e658d89d",
+        "http_status": 200
+      },
+      {
+        "case": "missing",
+        "correlation_id": "4cf9d889e1cc4e3d9e164ac828ae5325",
+        "http_status": 200
+      },
+      {
+        "case": "repeated",
+        "correlation_id": "43f8ef064e7148389c4870634fdb8197",
+        "http_status": 200
+      },
+      {
+        "case": "unsupported_content_type",
+        "correlation_id": "6052353a000141668925fc2666a09d42",
+        "http_status": 200
+      },
+      {
+        "case": "client_metadata_ignored",
+        "correlation_id": "ee1b59dc47bc4ac08c43429a050ff61b",
+        "http_status": 200
+      },
+      {
+        "case": "out_of_scope_health",
+        "correlation_id": null,
+        "http_status": 200
+      }
+    ],
+    "profile_id": "form_search_sqli",
+    "raw_values_written": false,
+    "status": "PASS"
+  },
+  "coverage": {
+    "categories": {
+      "broken_access_control": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "credential_stuffing": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "csrf": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "os_command_injection": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "path_traversal": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "sqli": {
+        "check": null,
+        "enforcement": "monitor_only",
+        "missing_prerequisites": [
+          "payload-bearing signal",
+          "independent category-specific app check"
+        ],
+        "routes": [
+          "/lookup"
+        ],
+        "signal": null,
+        "status": "configured"
+      },
+      "ssrf": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "unsafe_deserialization": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "unsafe_file_uploads": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "xss": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      }
+    },
+    "input_profiles": {
+      "integration": "Signed app-side handoff over the private app-events bridge; client routing headers are ignored.",
+      "profiles": [
+        {
+          "detector": "sqli",
+          "field": "q",
+          "id": "form_search_sqli",
+          "input_type": "form",
+          "max_bytes": 2048,
+          "method": "POST",
+          "route": "/lookup"
+        }
+      ],
+      "schema_version": 1
+    },
+    "telemetry_redaction": "No raw values, query strings, bodies, credentials, cookies, or client addresses are logged or retained."
+  },
+  "defensive_checks": "not_provided",
+  "defensive_image": null,
+  "detector_image_id": "sha256:2fb90a1a09e28eeb4b5c3529b59f5ff2740089364aa83faf7a6c83a00c4e7f5d",
+  "detector_startup_identity": {
+    "config_sha256": "2d419fc706ba95933daadd3378e7be08d0c8a321328a2a04889c8466024dd28c",
+    "event": "configured_input_profiles_ready",
+    "model_version": "v1-17914f353edfc958",
+    "profiles": [
+      {
+        "detector": "sqli",
+        "field": "q",
+        "id": "form_search_sqli",
+        "input_type": "form",
+        "max_bytes": 2048,
+        "method": "POST",
+        "route": "/lookup"
+      }
+    ],
+    "raw_values_logged": false
+  },
+  "environment": "isolated-lab",
+  "error": "Configured apostrophe case did not produce one trusted IDS decision",
+  "expected_image_id": null,
+  "health": "/health",
+  "http_status": 200,
+  "image_id_verified": null,
+  "isolated_bridges": [
+    "app-events",
+    "edge",
+    "origin"
+  ],
+  "isolated_startup": true,
+  "live_status": "prelaunch",
+  "monitoring_mode": "offline_model",
+  "monitoring_readiness": "ready",
+  "passed": false,
+  "port": 3000,
+  "proxy_access": true,
+  "revision": "c273e89967d73f6b736f1f5af1c80f8ff917df41",
+  "running_image_id": "sha256:662c8c35e51726ac69f23a31387a5541ff402ad2713d01abf52afb4977cbfc90",
+  "runtime_images": {
+    "probe": {
+      "image_id": "sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177",
+      "reference": "purple-team/local/python-pinned:05a994d2344e"
+    },
+    "proxy": {
+      "image_id": "sha256:0dcc88822d45581e65ae329f8be769762bf628d3b2bb7d2a077d4aa5c98b30e3",
+      "reference": "purple-team/local/nginx-pinned:0dcc88822d45"
+    }
+  },
+  "service": "web",
+  "teardown": true
+}

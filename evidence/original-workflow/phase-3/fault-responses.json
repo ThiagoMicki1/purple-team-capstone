@@ -1,0 +1,32 @@
+{
+    "expected":  {
+                     "status":  200,
+                     "media_type":  "application/json",
+                     "nosniff":  true,
+                     "response_sha256":  "268b3eb22d63558ac8a22a8244ccc653d9f14845f361a4ac096176ecd3d49131"
+                 },
+    "unavailable":  {
+                        "status":  200,
+                        "media_type":  "application/json",
+                        "nosniff":  true,
+                        "response_sha256":  "268b3eb22d63558ac8a22a8244ccc653d9f14845f361a4ac096176ecd3d49131"
+                    },
+    "stop_start_recovery":  {
+                                "status":  200,
+                                "media_type":  "application/json",
+                                "nosniff":  true,
+                                "response_sha256":  "268b3eb22d63558ac8a22a8244ccc653d9f14845f361a4ac096176ecd3d49131"
+                            },
+    "timed_out":  {
+                      "status":  200,
+                      "media_type":  "application/json",
+                      "nosniff":  true,
+                      "response_sha256":  "268b3eb22d63558ac8a22a8244ccc653d9f14845f361a4ac096176ecd3d49131"
+                  },
+    "restart_recovery":  {
+                             "status":  200,
+                             "media_type":  "application/json",
+                             "nosniff":  true,
+                             "response_sha256":  "268b3eb22d63558ac8a22a8244ccc653d9f14845f361a4ac096176ecd3d49131"
+                         }
+}

@@ -1,0 +1,5 @@
+$ git diff --cached --name-only
+lab/Dockerfile.seed
+lab/compose.purple-team.yaml
+
+[exit_code=0]

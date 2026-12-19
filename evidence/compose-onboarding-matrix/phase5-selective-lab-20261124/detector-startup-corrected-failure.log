@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/protection/ids.py", line 20, in <module>
+    from runtime import APP_ID, ENVIRONMENT, RESPONSE, advance_incident, load_detector, save_json
+  File "/protection/runtime.py", line 8, in <module>
+    from offline_detector import Detector, sha256
+ModuleNotFoundError: No module named 'offline_detector'

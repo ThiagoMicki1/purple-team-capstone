@@ -1,0 +1,227 @@
+﻿[
+    {
+        "expected":  {
+                         "storefront":  200,
+                         "search":  200,
+                         "catalog":  200
+                     },
+        "actual":  {
+                       "storefront":  {
+                                          "status":  200,
+                                          "media_type":  "text/html",
+                                          "response_sha256":  "4e0acd50a58d0c1c80db4bc659acaac2b5a6b181b28e396d8939f2d762aa0e96"
+                                      },
+                       "catalog":  {
+                                       "status":  200,
+                                       "media_type":  "application/json",
+                                       "response_sha256":  "0c62330480b0ab0fe87bf2f90e912039fde62d8875a1c75cf706d3452335a94f"
+                                   },
+                       "search":  {
+                                      "status":  200,
+                                      "media_type":  "application/json",
+                                      "response_sha256":  "4d12340c201d2e65a62f0299c5c9e26569e3aead7eee746a3203b76ac323b053"
+                                  }
+                   },
+        "stage":  "baseline"
+    },
+    {
+        "expected":  "push retest rejected; gate active",
+        "actual":  {
+                       "retire_exit_code":  1,
+                       "revision_label":  "b27525b911b8bbf9f7b83131149197e2461d2964",
+                       "running_image_id":  "sha256:a25f1f4ece7c7ef149157c4ad91b6540b969b3badd7e9db8377fed7305f27bab",
+                       "http":  "baseline returned 200",
+                       "gate":  "gate",
+                       "rejection":  "docker.exe : The exact hosted image content is not running\r\nAt C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\original-workflow\\juice-shop-gate-phase-3\\phase3-gate-run.ps1:115 \r\nchar:16\r\n+ ...      $raw = \u0026 docker compose @compose exec -T detector python -B /pro ...\r\n+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n    + CategoryInfo          : NotSpecified: (The exact hoste... is not running:String) [], RemoteException\r\n    + FullyQualifiedErrorId : NativeCommandError",
+                       "expected_image_id":  "sha256:669c171a88c7954c364ff2e697f44479856762be25690b686a0f33cc2ab9ea44"
+                   },
+        "test":  "HTTP 200 with different image"
+    },
+    {
+        "expected":  {
+                         "storefront":  200,
+                         "search":  200,
+                         "catalog":  200
+                     },
+        "actual":  {
+                       "storefront":  {
+                                          "status":  200,
+                                          "media_type":  "text/html",
+                                          "response_sha256":  "1c40061dcfd594d53e03ed3d26c3d79c259cd351d0a02d0cdfd25d65aabb78d6"
+                                      },
+                       "catalog":  {
+                                       "status":  200,
+                                       "media_type":  "application/json",
+                                       "response_sha256":  "58de0fee18a466f6c56e3fd44aa24a2223ddec863de557eb00aae0bcd044af1a"
+                                   },
+                       "search":  {
+                                      "status":  200,
+                                      "media_type":  "application/json",
+                                      "response_sha256":  "5c7e1c2eced2fa120d82688db97bf21a0678bef3360c2a84c43a63681b321792"
+                                  }
+                   },
+        "stage":  "baseline"
+    },
+    {
+        "expected":  "rejected; both modes unchanged",
+        "actual":  {
+                       "after":  {
+                                     "JS-LOGIN-SQLI-001":  "gate",
+                                     "JS-SEARCH-XSS-001":  "gate"
+                                 },
+                       "before":  {
+                                      "JS-LOGIN-SQLI-001":  "gate",
+                                      "JS-SEARCH-XSS-001":  "gate"
+                                  },
+                       "reason":  "docker.exe : Retest is not from a successful push\r\nAt C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\original-workflow\\juice-shop-gate-phase-3\\phase3-gate-run.ps1:59 \r\nchar:16\r\n+ ...      $raw = \u0026 docker compose @compose exec -T detector python -B /pro ...\r\n+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n    + CategoryInfo          : NotSpecified: (Retest is not from a successful push:String) [], RemoteException\r\n    + FullyQualifiedErrorId : NativeCommandError",
+                       "exit_code":  1
+                   },
+        "test":  "reject retire pr"
+    },
+    {
+        "expected":  "rejected; both modes unchanged",
+        "actual":  {
+                       "after":  {
+                                     "JS-LOGIN-SQLI-001":  "gate",
+                                     "JS-SEARCH-XSS-001":  "gate"
+                                 },
+                       "before":  {
+                                      "JS-LOGIN-SQLI-001":  "gate",
+                                      "JS-SEARCH-XSS-001":  "gate"
+                                  },
+                       "reason":  "docker.exe : Retest is not from a successful push\r\nAt C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\original-workflow\\juice-shop-gate-phase-3\\phase3-gate-run.ps1:59 \r\nchar:16\r\n+ ...      $raw = \u0026 docker compose @compose exec -T detector python -B /pro ...\r\n+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n    + CategoryInfo          : NotSpecified: (Retest is not from a successful push:String) [], RemoteException\r\n    + FullyQualifiedErrorId : NativeCommandError",
+                       "exit_code":  1
+                   },
+        "test":  "reject retire failed"
+    },
+    {
+        "expected":  "rejected; both modes unchanged",
+        "actual":  {
+                       "after":  {
+                                     "JS-LOGIN-SQLI-001":  "gate",
+                                     "JS-SEARCH-XSS-001":  "gate"
+                                 },
+                       "before":  {
+                                      "JS-LOGIN-SQLI-001":  "gate",
+                                      "JS-SEARCH-XSS-001":  "gate"
+                                  },
+                       "reason":  "docker.exe : Retest is stale, untrusted, or for another revision\r\nAt C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\original-workflow\\juice-shop-gate-phase-3\\phase3-gate-run.ps1:59 \r\nchar:16\r\n+ ...      $raw = \u0026 docker compose @compose exec -T detector python -B /pro ...\r\n+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n    + CategoryInfo          : NotSpecified: (Retest is stale...nother revision:String) [], RemoteException\r\n    + FullyQualifiedErrorId : NativeCommandError",
+                       "exit_code":  1
+                   },
+        "test":  "reject retire stale"
+    },
+    {
+        "expected":  "rejected; both modes unchanged",
+        "actual":  {
+                       "after":  {
+                                     "JS-LOGIN-SQLI-001":  "gate",
+                                     "JS-SEARCH-XSS-001":  "gate"
+                                 },
+                       "before":  {
+                                      "JS-LOGIN-SQLI-001":  "gate",
+                                      "JS-SEARCH-XSS-001":  "gate"
+                                  },
+                       "reason":  "docker.exe : Retest is stale, untrusted, or for another revision\r\nAt C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\original-workflow\\juice-shop-gate-phase-3\\phase3-gate-run.ps1:59 \r\nchar:16\r\n+ ...      $raw = \u0026 docker compose @compose exec -T detector python -B /pro ...\r\n+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n    + CategoryInfo          : NotSpecified: (Retest is stale...nother revision:String) [], RemoteException\r\n    + FullyQualifiedErrorId : NativeCommandError",
+                       "exit_code":  1
+                   },
+        "test":  "reject retire wrong-revision"
+    },
+    {
+        "expected":  "trusted report accepted; gates remain active",
+        "actual":  {
+                       "image_config_sha256":  "sha256:669c171a88c7954c364ff2e697f44479856762be25690b686a0f33cc2ab9ea44",
+                       "gate":  {
+                                    "JS-LOGIN-SQLI-001":  "gate",
+                                    "JS-SEARCH-XSS-001":  "gate"
+                                },
+                       "checkout_sha":  "5960fe0d01019b794858f9d5af58c1f95ecfbf79"
+                   },
+        "test":  "verified exact hosted push before retirement"
+    },
+    {
+        "expected":  {
+                         "storefront":  200,
+                         "search":  403,
+                         "catalog":  403
+                     },
+        "actual":  {
+                       "storefront":  {
+                                          "status":  200,
+                                          "media_type":  "text/html",
+                                          "response_sha256":  "1c40061dcfd594d53e03ed3d26c3d79c259cd351d0a02d0cdfd25d65aabb78d6"
+                                      },
+                       "catalog":  {
+                                       "status":  403,
+                                       "media_type":  "text/html",
+                                       "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                   },
+                       "search":  {
+                                      "status":  403,
+                                      "media_type":  "text/html",
+                                      "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                  }
+                   },
+        "stage":  "both-gated"
+    },
+    {
+        "expected":  {
+                         "JS-LOGIN-SQLI-001":  "ids",
+                         "JS-SEARCH-XSS-001":  "gate"
+                     },
+        "actual":  {
+                       "JS-LOGIN-SQLI-001":  "ids",
+                       "JS-SEARCH-XSS-001":  "gate"
+                   },
+        "test":  "retire matching finding"
+    },
+    {
+        "expected":  {
+                         "storefront":  200,
+                         "search":  403,
+                         "catalog":  200
+                     },
+        "actual":  {
+                       "storefront":  {
+                                          "status":  200,
+                                          "media_type":  "text/html",
+                                          "response_sha256":  "1c40061dcfd594d53e03ed3d26c3d79c259cd351d0a02d0cdfd25d65aabb78d6"
+                                      },
+                       "catalog":  {
+                                       "status":  200,
+                                       "media_type":  "application/json",
+                                       "response_sha256":  "58de0fee18a466f6c56e3fd44aa24a2223ddec863de557eb00aae0bcd044af1a"
+                                   },
+                       "search":  {
+                                      "status":  403,
+                                      "media_type":  "text/html",
+                                      "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                  }
+                   },
+        "stage":  "sql-retired"
+    },
+    {
+        "expected":  {
+                         "storefront":  200,
+                         "search":  403,
+                         "catalog":  403
+                     },
+        "actual":  {
+                       "storefront":  {
+                                          "status":  200,
+                                          "media_type":  "text/html",
+                                          "response_sha256":  "4e0acd50a58d0c1c80db4bc659acaac2b5a6b181b28e396d8939f2d762aa0e96"
+                                      },
+                       "catalog":  {
+                                       "status":  403,
+                                       "media_type":  "text/html",
+                                       "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                   },
+                       "search":  {
+                                      "status":  403,
+                                      "media_type":  "text/html",
+                                      "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                  }
+                   },
+        "stage":  "rollback"
+    }
+]

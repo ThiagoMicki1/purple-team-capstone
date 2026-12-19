@@ -1,0 +1,7 @@
+{
+  "finding_id": "DVWA-XSS-001",
+  "source": "simulated",
+  "status": "open",
+  "source_revision": "fa3b212a3fdf5860651ca7708befd367ac90e5af",
+  "rule_version": "capstone-simulated-v1"
+}

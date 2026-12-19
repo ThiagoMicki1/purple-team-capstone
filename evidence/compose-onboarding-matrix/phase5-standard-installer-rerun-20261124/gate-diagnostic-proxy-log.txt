@@ -1,0 +1,27 @@
+purple-proxy-1  | /docker-entrypoint.sh: /docker-entrypoint.d/ is not empty, will attempt to perform configuration
+purple-proxy-1  | /docker-entrypoint.sh: Looking for shell scripts in /docker-entrypoint.d/
+purple-proxy-1  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/10-listen-on-ipv6-by-default.sh
+purple-proxy-1  | 10-listen-on-ipv6-by-default.sh: info: can not modify /etc/nginx/conf.d/default.conf (read-only file system?)
+purple-proxy-1  | /docker-entrypoint.sh: Sourcing /docker-entrypoint.d/15-local-resolvers.envsh
+purple-proxy-1  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/20-envsubst-on-templates.sh
+purple-proxy-1  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/30-tune-worker-processes.sh
+purple-proxy-1  | /docker-entrypoint.sh: Configuration complete; ready for start up
+purple-proxy-1  | 2026/11/25 05:07:24 [notice] 1#1: using the "epoll" event method
+purple-proxy-1  | 2026/11/25 05:07:24 [notice] 1#1: nginx/1.28.3
+purple-proxy-1  | 2026/11/25 05:07:24 [notice] 1#1: built by gcc 15.2.0 (Alpine 15.2.0) 
+purple-proxy-1  | 2026/11/25 05:07:24 [notice] 1#1: OS: Linux 6.6.87.2-microsoft-standard-WSL2
+purple-proxy-1  | 2026/11/25 05:07:24 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
+purple-proxy-1  | 2026/11/25 05:07:24 [notice] 1#1: start worker processes
+purple-proxy-1  | 2026/11/25 05:07:24 [notice] 1#1: start worker process 21
+purple-proxy-1  | 2026/11/25 05:07:24 [notice] 1#1: start worker process 22
+purple-proxy-1  | 2026/11/25 05:07:24 [notice] 1#1: start worker process 23
+purple-proxy-1  | 2026/11/25 05:07:24 [notice] 1#1: start worker process 24
+purple-proxy-1  | 2026/11/25 05:07:24 [notice] 1#1: start worker process 25
+purple-proxy-1  | 2026/11/25 05:07:24 [notice] 1#1: start worker process 26
+purple-proxy-1  | 2026/11/25 05:07:24 [notice] 1#1: start worker process 27
+purple-proxy-1  | 2026/11/25 05:07:24 [notice] 1#1: start worker process 28
+purple-proxy-1  | 2026/11/25 05:07:24 [notice] 1#1: start worker process 29
+purple-proxy-1  | 2026/11/25 05:07:24 [notice] 1#1: start worker process 30
+purple-proxy-1  | 2026/11/25 05:07:24 [notice] 1#1: start worker process 31
+purple-proxy-1  | 2026/11/25 05:07:24 [notice] 1#1: start worker process 32
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"8e4aa2cb30d5f6ef4a1b5d12931c7c61","uri":"/purple-fixtures/inventory","route":"/purple-fixtures/inventory","marker":"/gate-state/PT-SQLI-001.active","status":"200","upstream_status":"200"}

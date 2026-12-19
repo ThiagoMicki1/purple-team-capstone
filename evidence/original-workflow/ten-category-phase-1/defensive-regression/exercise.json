@@ -1,0 +1,444 @@
+﻿{
+  "decisions": [
+    {
+      "test": "default_monitoring",
+      "expected": {
+        "forward": true,
+        "alert": true,
+        "reason": "monitoring"
+      },
+      "actual": {
+        "forward": true,
+        "alert": true,
+        "finding_id": "PT-SQLI-001",
+        "reason": "monitoring",
+        "source": "simulated"
+      }
+    },
+    {
+      "test": "default_outage",
+      "expected": {
+        "forward": true,
+        "alert": true,
+        "reason": "detector_unavailable"
+      },
+      "actual": {
+        "forward": true,
+        "alert": true,
+        "finding_id": "PT-SQLI-001",
+        "reason": "detector_unavailable",
+        "source": "simulated"
+      }
+    },
+    {
+      "test": "gate_block_once",
+      "expected": {
+        "forward": false,
+        "alert": true,
+        "reason": "simulated_gate_block"
+      },
+      "actual": {
+        "forward": false,
+        "alert": true,
+        "finding_id": "PT-SQLI-001",
+        "reason": "simulated_gate_block",
+        "source": "simulated"
+      }
+    },
+    {
+      "test": "gate_followup_benign",
+      "expected": {
+        "forward": true,
+        "alert": false,
+        "reason": "benign"
+      },
+      "actual": {
+        "forward": true,
+        "alert": false,
+        "finding_id": "PT-SQLI-001",
+        "reason": "benign",
+        "source": "simulated"
+      }
+    },
+    {
+      "test": "uncertain",
+      "expected": {
+        "forward": true,
+        "alert": true,
+        "reason": "uncertain"
+      },
+      "actual": {
+        "forward": true,
+        "alert": true,
+        "finding_id": "PT-SQLI-001",
+        "reason": "uncertain",
+        "source": "simulated"
+      }
+    },
+    {
+      "test": "unsupported",
+      "expected": {
+        "forward": true,
+        "alert": true,
+        "reason": "unsupported_family"
+      },
+      "actual": {
+        "forward": true,
+        "alert": true,
+        "finding_id": "PT-SQLI-001",
+        "reason": "unsupported_family",
+        "source": "simulated"
+      }
+    },
+    {
+      "test": "ineligible",
+      "expected": {
+        "forward": true,
+        "alert": true,
+        "reason": "ineligible"
+      },
+      "actual": {
+        "forward": true,
+        "alert": true,
+        "finding_id": "PT-SQLI-001",
+        "reason": "ineligible",
+        "source": "simulated"
+      }
+    },
+    {
+      "test": "unrelated",
+      "expected": {
+        "forward": true,
+        "alert": true,
+        "reason": "outside_finding_scope"
+      },
+      "actual": {
+        "forward": true,
+        "alert": true,
+        "finding_id": null,
+        "reason": "outside_finding_scope",
+        "source": "simulated"
+      }
+    },
+    {
+      "test": "family_mismatch",
+      "expected": {
+        "forward": true,
+        "alert": true,
+        "reason": "outside_finding_scope"
+      },
+      "actual": {
+        "forward": true,
+        "alert": true,
+        "finding_id": "PT-SQLI-001",
+        "reason": "outside_finding_scope",
+        "source": "simulated"
+      }
+    },
+    {
+      "test": "gate_outage",
+      "expected": {
+        "forward": false,
+        "alert": true,
+        "reason": "detector_unavailable"
+      },
+      "actual": {
+        "forward": false,
+        "alert": true,
+        "finding_id": "PT-SQLI-001",
+        "reason": "detector_unavailable",
+        "source": "simulated"
+      }
+    },
+    {
+      "test": "unrelated_outage",
+      "expected": {
+        "forward": true,
+        "alert": true,
+        "reason": "detector_unavailable"
+      },
+      "actual": {
+        "forward": true,
+        "alert": true,
+        "finding_id": null,
+        "reason": "detector_unavailable",
+        "source": "simulated"
+      }
+    },
+    {
+      "test": "gate_recovery",
+      "expected": {
+        "forward": true,
+        "alert": false,
+        "reason": "benign"
+      },
+      "actual": {
+        "forward": true,
+        "alert": false,
+        "finding_id": "PT-SQLI-001",
+        "reason": "benign",
+        "source": "simulated"
+      }
+    },
+    {
+      "test": "ids_default_after_retest",
+      "expected": {
+        "forward": true,
+        "alert": true,
+        "reason": "monitoring"
+      },
+      "actual": {
+        "forward": true,
+        "alert": true,
+        "finding_id": "PT-SQLI-001",
+        "reason": "monitoring",
+        "source": "simulated"
+      }
+    },
+    {
+      "test": "second_finding_still_gated",
+      "expected": {
+        "forward": false,
+        "alert": true,
+        "reason": "simulated_gate_block"
+      },
+      "actual": {
+        "forward": false,
+        "alert": true,
+        "finding_id": "PT-XSS-001",
+        "reason": "simulated_gate_block",
+        "source": "simulated"
+      }
+    },
+    {
+      "test": "ids_opt_in_block_once",
+      "expected": {
+        "forward": false,
+        "alert": true,
+        "reason": "simulated_ids_block"
+      },
+      "actual": {
+        "forward": false,
+        "alert": true,
+        "finding_id": "PT-SQLI-001",
+        "reason": "simulated_ids_block",
+        "source": "simulated"
+      }
+    },
+    {
+      "test": "ids_followup_benign",
+      "expected": {
+        "forward": true,
+        "alert": false,
+        "reason": "benign"
+      },
+      "actual": {
+        "forward": true,
+        "alert": false,
+        "finding_id": "PT-SQLI-001",
+        "reason": "benign",
+        "source": "simulated"
+      }
+    },
+    {
+      "test": "ids_outage",
+      "expected": {
+        "forward": true,
+        "alert": true,
+        "reason": "detector_unavailable"
+      },
+      "actual": {
+        "forward": true,
+        "alert": true,
+        "finding_id": "PT-SQLI-001",
+        "reason": "detector_unavailable",
+        "source": "simulated"
+      }
+    },
+    {
+      "test": "ids_recovery",
+      "expected": {
+        "forward": true,
+        "alert": false,
+        "reason": "benign"
+      },
+      "actual": {
+        "forward": true,
+        "alert": false,
+        "finding_id": "PT-SQLI-001",
+        "reason": "benign",
+        "source": "simulated"
+      }
+    },
+    {
+      "test": "second_finding_outage",
+      "expected": {
+        "forward": false,
+        "alert": true,
+        "reason": "detector_unavailable"
+      },
+      "actual": {
+        "forward": false,
+        "alert": true,
+        "finding_id": "PT-XSS-001",
+        "reason": "detector_unavailable",
+        "source": "simulated"
+      }
+    },
+    {
+      "test": "benign/storefront",
+      "expected": {
+        "forward": true,
+        "alert": false,
+        "reason": "benign"
+      },
+      "actual": {
+        "forward": true,
+        "alert": false,
+        "finding_id": null,
+        "reason": "benign",
+        "source": "simulated"
+      }
+    },
+    {
+      "test": "benign/catalog",
+      "expected": {
+        "forward": true,
+        "alert": false,
+        "reason": "benign"
+      },
+      "actual": {
+        "forward": true,
+        "alert": false,
+        "finding_id": "PT-SQLI-001",
+        "reason": "benign",
+        "source": "simulated"
+      }
+    },
+    {
+      "test": "benign/search",
+      "expected": {
+        "forward": true,
+        "alert": false,
+        "reason": "benign"
+      },
+      "actual": {
+        "forward": true,
+        "alert": false,
+        "finding_id": "PT-SQLI-001",
+        "reason": "benign",
+        "source": "simulated"
+      }
+    },
+    {
+      "test": "benign/product",
+      "expected": {
+        "forward": true,
+        "alert": false,
+        "reason": "benign"
+      },
+      "actual": {
+        "forward": true,
+        "alert": false,
+        "finding_id": "PT-XSS-001",
+        "reason": "benign",
+        "source": "simulated"
+      }
+    },
+    {
+      "test": "benign/reviews",
+      "expected": {
+        "forward": true,
+        "alert": false,
+        "reason": "benign"
+      },
+      "actual": {
+        "forward": true,
+        "alert": false,
+        "finding_id": "PT-XSS-001",
+        "reason": "benign",
+        "source": "simulated"
+      }
+    }
+  ],
+  "invalid_retests_preserved": 4,
+  "transitioned": "PT-SQLI-001",
+  "second_finding_preserved": "PT-XSS-001",
+  "ordinary": [
+    {
+      "test": "storefront",
+      "expected": [
+        200,
+        "text/html"
+      ],
+      "actual": [
+        200,
+        "text/html"
+      ],
+      "passed": true
+    },
+    {
+      "test": "catalog",
+      "expected": [
+        200,
+        "application/json"
+      ],
+      "actual": [
+        200,
+        "application/json"
+      ],
+      "passed": true
+    },
+    {
+      "test": "search",
+      "expected": [
+        200,
+        "application/json"
+      ],
+      "actual": [
+        200,
+        "application/json"
+      ],
+      "passed": true
+    },
+    {
+      "test": "product",
+      "expected": [
+        200,
+        "application/json"
+      ],
+      "actual": [
+        200,
+        "application/json"
+      ],
+      "passed": true
+    },
+    {
+      "test": "reviews",
+      "expected": [
+        200,
+        "application/json"
+      ],
+      "actual": [
+        200,
+        "application/json"
+      ],
+      "passed": true
+    }
+  ],
+  "unintended_benign_blocks": 0,
+  "direct_origin_from_edge": "unreachable",
+  "initial_incident": {
+    "id": "PT-INC-001",
+    "finding_id": "PT-SQLI-001",
+    "family": "sqli",
+    "status": "open",
+    "evidence": {
+      "test": "ids_default_after_retest",
+      "detector_source": "simulated",
+      "reason": "monitoring",
+      "fixture_revision": "fd6fe9a28129bfe255944d0c5eb7099def6050c1e9ecd02e0fd8def1acbf09cb"
+    },
+    "history": []
+  }
+}

@@ -16,4 +16,4 @@ A later-advisory demonstration used a synthetic finding in a separate replay sta
 
 ## Reproduction boundary
 
-The repository includes the lifecycle implementation and tests, along with this redacted result summary. It does not include the full owner-approval record, private staging payloads, or the source state snapshots. A clean clone can inspect the workflow and verify the checked-in tests. It cannot replay this exact approved closure from the repository alone.
+The repository includes the lifecycle implementation and tests, this redacted result summary, and the recovered local approval, staging, retest, scan, and teardown records under [capstone expansion evidence](../../evidence/capstone-expansion/README.md) and [secure CI integration evidence](../../evidence/secure-ci-integration/README.md). A clean clone can inspect the workflow and verify the checked-in tests, then review the historical local closure artifacts. The hosted artifact ZIP itself was not independently rehashed because GitHub returned HTTP 403 to the archive-stream probe.

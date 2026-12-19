@@ -1,0 +1,4 @@
+Command: docker compose --project-name capstone-phase4-followup-d20d -f lab/compose.yaml -f lab/compose.ids.yaml -f lab/compose.phase4.yaml -f lab/compose.isolated.yaml -f lab/compose.checks.yaml run --rm --no-deps -T checks python -B /checks/phase4_checks.py ssrf
+ Container capstone-phase4-followup-d20d-checks-run-555c4eb47d63 Creating 
+ Container capstone-phase4-followup-d20d-checks-run-555c4eb47d63 Created 
+{"allowed_test_double_status": 302, "denied_host_status": 403, "profile_changed_after_allowed": true}

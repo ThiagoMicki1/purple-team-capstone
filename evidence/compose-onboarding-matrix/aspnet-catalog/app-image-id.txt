@@ -1,0 +1,4 @@
+$ docker image inspect --format {{.Id}} purple-team/local/aspnet-catalog:lab
+sha256:d8d512570f59dab509dbd3594acc2f4f989cbb7b8ded49a9ec5807143202a44a
+
+[exit_code=0]

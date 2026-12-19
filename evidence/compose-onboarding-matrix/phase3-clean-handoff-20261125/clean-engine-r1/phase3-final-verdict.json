@@ -1,0 +1,39 @@
+{
+  "failure": "run-exact-saved-package failed; see phase3-clean-engine-host-commands.json",
+  "host_cleanup": {
+    "container_removed": true,
+    "data_volume_removed": true,
+    "new_base_image_removed": true,
+    "passed": true,
+    "runner_image_removed": true,
+    "socket_volume_removed": true
+  },
+  "inner_engine_results": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\compose-onboarding-matrix\\phase3-clean-handoff-20261125\\clean-engine-r1\\phase3-clean-operator-results.json",
+  "package_checks": {
+    "clean_runner_tar": {
+      "bytes": 133678592,
+      "matches_manifest": true,
+      "path": "C:\\Users\\Thiago Micki\\School\\Purple Team Artifacts\\purple-team-phase3-input-discovery-20261125-r1\\clean-runner.tar",
+      "sha256": "2340d996da819c51df295fb6081044a3f4920a41a5f3834a6ad6075580675f63"
+    },
+    "fixture": {
+      "bytes": 41,
+      "matches_manifest": true,
+      "path": "C:\\Users\\Thiago Micki\\School\\Purple Team Artifacts\\purple-team-phase3-input-discovery-20261125-r1\\approved-sqli-fixture.json",
+      "sha256": "121f22f1fcc3a900b13f3ef18927f04362856094729901eafc7429fd3aebfdfc"
+    },
+    "images_tar": {
+      "bytes": 1409837568,
+      "matches_manifest": true,
+      "path": "C:\\Users\\Thiago Micki\\School\\Purple Team Artifacts\\purple-team-phase3-input-discovery-20261125-r1\\images.tar",
+      "sha256": "c45cf3fafece7c680030490e249d91b27f99cdf2c0b24f1fd79b7d084244e75f"
+    },
+    "installer_source_zip": {
+      "bytes": 89243,
+      "matches_manifest": true,
+      "path": "C:\\Users\\Thiago Micki\\School\\Purple Team Artifacts\\purple-team-phase3-input-discovery-20261125-r1\\installer-source.zip",
+      "sha256": "7aacfcaf62696b2b307ec15adc11669e1a82e7f1aced32a6f5577e76050d8b67"
+    }
+  },
+  "verdict": "FAIL"
+}

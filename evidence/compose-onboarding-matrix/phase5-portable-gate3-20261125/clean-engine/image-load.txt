@@ -1,0 +1,10 @@
+Loaded image: purple-team/offline-ids:v1-17914f353edfc958
+Loaded image: purple-team/offline-ids:juice-shop-sqli-xss-v1-20261124-gate3
+Loaded image: purple-team/offline-ids:sqli-profile-router-v2-20261124
+Loaded image: purple-team/juice-shop-phase5-sqli-parameterized-search:ab63d9bf0122
+Loaded image: purple-team/vampi-sqli-safe:f16052dce83f
+Loaded image: purple-team/local/wordpress-catalog:phase5-sqli-json-profile-20261122
+Loaded image: purple-team/local/wordpress-seed:lab
+Loaded image: mariadb:11.8.5
+Loaded image: purple-team/local/nginx-pinned:0dcc88822d45
+Loaded image: purple-team/local/python-pinned:05a994d2344e

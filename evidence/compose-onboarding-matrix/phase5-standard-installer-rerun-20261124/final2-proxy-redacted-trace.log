@@ -1,0 +1,58 @@
+purple-proxy-1  | /docker-entrypoint.sh: /docker-entrypoint.d/ is not empty, will attempt to perform configuration
+purple-proxy-1  | /docker-entrypoint.sh: Looking for shell scripts in /docker-entrypoint.d/
+purple-proxy-1  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/10-listen-on-ipv6-by-default.sh
+purple-proxy-1  | 10-listen-on-ipv6-by-default.sh: info: can not modify /etc/nginx/conf.d/default.conf (read-only file system?)
+purple-proxy-1  | /docker-entrypoint.sh: Sourcing /docker-entrypoint.d/15-local-resolvers.envsh
+purple-proxy-1  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/20-envsubst-on-templates.sh
+purple-proxy-1  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/30-tune-worker-processes.sh
+purple-proxy-1  | /docker-entrypoint.sh: Configuration complete; ready for start up
+purple-proxy-1  | 2026/11/25 05:11:49 [notice] 1#1: using the "epoll" event method
+purple-proxy-1  | 2026/11/25 05:11:49 [notice] 1#1: nginx/1.28.3
+purple-proxy-1  | 2026/11/25 05:11:49 [notice] 1#1: built by gcc 15.2.0 (Alpine 15.2.0) 
+purple-proxy-1  | 2026/11/25 05:11:49 [notice] 1#1: OS: Linux 6.6.87.2-microsoft-standard-WSL2
+purple-proxy-1  | 2026/11/25 05:11:49 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
+purple-proxy-1  | 2026/11/25 05:11:49 [notice] 1#1: start worker processes
+purple-proxy-1  | 2026/11/25 05:11:49 [notice] 1#1: start worker process 21
+purple-proxy-1  | 2026/11/25 05:11:49 [notice] 1#1: start worker process 22
+purple-proxy-1  | 2026/11/25 05:11:49 [notice] 1#1: start worker process 23
+purple-proxy-1  | 2026/11/25 05:11:49 [notice] 1#1: start worker process 24
+purple-proxy-1  | 2026/11/25 05:11:49 [notice] 1#1: start worker process 25
+purple-proxy-1  | 2026/11/25 05:11:49 [notice] 1#1: start worker process 26
+purple-proxy-1  | 2026/11/25 05:11:49 [notice] 1#1: start worker process 27
+purple-proxy-1  | 2026/11/25 05:11:49 [notice] 1#1: start worker process 28
+purple-proxy-1  | 2026/11/25 05:11:49 [notice] 1#1: start worker process 29
+purple-proxy-1  | 2026/11/25 05:11:49 [notice] 1#1: start worker process 30
+purple-proxy-1  | 2026/11/25 05:11:49 [notice] 1#1: start worker process 31
+purple-proxy-1  | 2026/11/25 05:11:49 [notice] 1#1: start worker process 32
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"8510190a3ae518f4f5b73caccf85cbcc","uri":"/purple-fixtures/inventory","route":"/purple-fixtures/inventory","marker":"/gate-state/PT-SQLI-001.active","status":"403","upstream_status":""}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"7208413bae8dac5967883bdbcd5aebe0","uri":"/purple-fixtures/inventory","route":"/purple-fixtures/inventory","marker":"/gate-state/PT-SQLI-001.active","status":"200","upstream_status":"200"}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"513e9775a698549b67027f01f11ebca7","uri":"/purple-fixtures/inventory","route":"/purple-fixtures/inventory","marker":"/gate-state/PT-SQLI-001.active","status":"200","upstream_status":"200"}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"219cf96b6999d69f8247d205d5684d89","uri":"/purple-fixtures/inventory","route":"/purple-fixtures/inventory","marker":"/gate-state/PT-SQLI-001.active","status":"200","upstream_status":"200"}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"b381f86d6af5037ce5040eede48948db","uri":"/purple-fixtures/inventory","route":"/purple-fixtures/inventory","marker":"/gate-state/PT-SQLI-001.active","status":"200","upstream_status":"200"}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"e83176593b71d8791f163a599243da43","uri":"/purple-fixtures/inventory","route":"/purple-fixtures/inventory","marker":"/gate-state/PT-SQLI-001.active","status":"200","upstream_status":"200"}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"d1aefb898bdc7bcd9aad3a6d59ac64a6","uri":"/purple-fixtures/inventory/path/Notebook","route":"/purple-fixtures/inventory","marker":"/gate-state/PT-SQLI-001.active","status":"200","upstream_status":"200"}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"4c227b492ab83d115edc5c7ee4861b4c","uri":"/purple-fixtures/inventory/path/café","route":"/purple-fixtures/inventory","marker":"/gate-state/PT-SQLI-001.active","status":"200","upstream_status":"200"}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"3ace60ba5b70840c218aa25c84bd35c2","uri":"/purple-fixtures/inventory/path/","route":"/purple-fixtures/inventory","marker":"/gate-state/PT-SQLI-001.active","status":"200","upstream_status":"200"}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"faa07064341ce8af4fd9860493a4dfc7","uri":"/purple-fixtures/inventory/wordpress","route":"/purple-fixtures/inventory","marker":"/gate-state/PT-SQLI-001.active","status":"200","upstream_status":"200"}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"083a621ea264b95b1db566e727a1b08f","uri":"/purple-fixtures/inventory/wordpress","route":"/purple-fixtures/inventory","marker":"/gate-state/PT-SQLI-001.active","status":"200","upstream_status":"200"}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"09693d956c1430402ad8f4a553be0770","uri":"/purple-fixtures/inventory/wordpress","route":"/purple-fixtures/inventory","marker":"/gate-state/PT-SQLI-001.active","status":"200","upstream_status":"200"}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"178e01643091660510ae5aa11bae0f3f","uri":"/purple-fixtures/inventory/unsupported/value","route":"/purple-fixtures/inventory","marker":"/gate-state/PT-SQLI-001.active","status":"200","upstream_status":"200"}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"451e86faab320eb1e4aca7ed40dff46f","uri":"/purple-fixtures/inventory","route":"/purple-fixtures/inventory","marker":"/gate-state/PT-SQLI-001.active","status":"200","upstream_status":"200"}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"266f31a221bb8ee2efdbb84c0cb284fe","uri":"/purple-fixtures/unscoped","route":"","marker":"","status":"200","upstream_status":"200"}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"d39ae4c3332b04d144710de2762ea062","uri":"/rest/products/search","route":"/rest/products/search","marker":"","status":"200","upstream_status":"200"}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"fbb55fce4a4de35b9ab9201a3129db52","uri":"/purple-fixtures/inventory","route":"/purple-fixtures/inventory","marker":"/gate-state/PT-SQLI-001.active","status":"200","upstream_status":"200"}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"92913a27368a993a557b946ceb3fd763","uri":"/purple-fixtures/inventory","route":"/purple-fixtures/inventory","marker":"/gate-state/PT-SQLI-001.active","status":"200","upstream_status":"200"}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"2d863a2fee826f1df1e1b03174d76392","uri":"/purple-fixtures/inventory","route":"/purple-fixtures/inventory","marker":"/gate-state/PT-SQLI-001.active","status":"200","upstream_status":"200"}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"1a7fe69af361786552553dff57c6f394","uri":"/purple-fixtures/inventory","route":"/purple-fixtures/inventory","marker":"/gate-state/PT-SQLI-001.active","status":"200","upstream_status":"200"}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"59c0743b990534d24cb24ffd761efec0","uri":"/purple-fixtures/inventory","route":"/purple-fixtures/inventory","marker":"/gate-state/PT-SQLI-001.active","status":"200","upstream_status":"200"}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"7d42ea27444b6c01dc481f3d0688e6c0","uri":"/purple-fixtures/inventory","route":"/purple-fixtures/inventory","marker":"/gate-state/PT-SQLI-001.active","status":"200","upstream_status":"200"}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"ecbd37bdb3264352dfeb26fa2f7fc1e4","uri":"/purple-fixtures/inventory/path/Notebook","route":"/purple-fixtures/inventory","marker":"/gate-state/PT-SQLI-001.active","status":"200","upstream_status":"200"}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"63562c1c75320cee796413c32d3c5e73","uri":"/purple-fixtures/inventory/path/café","route":"/purple-fixtures/inventory","marker":"/gate-state/PT-SQLI-001.active","status":"200","upstream_status":"200"}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"08096d07efd2026dffef3872b31ad618","uri":"/purple-fixtures/inventory/path/","route":"/purple-fixtures/inventory","marker":"/gate-state/PT-SQLI-001.active","status":"200","upstream_status":"200"}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"a8ee00385e03395a9d2d820e61be8644","uri":"/purple-fixtures/inventory/wordpress","route":"/purple-fixtures/inventory","marker":"/gate-state/PT-SQLI-001.active","status":"200","upstream_status":"200"}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"3c0bcd7542acb86ca4d40c18374c2f8e","uri":"/purple-fixtures/inventory/wordpress","route":"/purple-fixtures/inventory","marker":"/gate-state/PT-SQLI-001.active","status":"200","upstream_status":"200"}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"260b1da40acc0b736e69c31d28916969","uri":"/purple-fixtures/inventory/wordpress","route":"/purple-fixtures/inventory","marker":"/gate-state/PT-SQLI-001.active","status":"200","upstream_status":"200"}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"be8da182b4723ddd86788157a2dd135a","uri":"/purple-fixtures/inventory/unsupported/value","route":"/purple-fixtures/inventory","marker":"/gate-state/PT-SQLI-001.active","status":"200","upstream_status":"200"}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"ca7fa9ebccc14cab29bbf3f93a77a746","uri":"/purple-fixtures/inventory","route":"/purple-fixtures/inventory","marker":"/gate-state/PT-SQLI-001.active","status":"200","upstream_status":"200"}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"42eb51bfcc7e7f117364a61dd4dcb17c","uri":"/purple-fixtures/unscoped","route":"","marker":"","status":"200","upstream_status":"200"}
+purple-proxy-1  | {"event":"phase5_proxy_trace","request_id":"b2451c24e254727170d2e1f1c9129727","uri":"/rest/products/search","route":"/rest/products/search","marker":"","status":"200","upstream_status":"200"}

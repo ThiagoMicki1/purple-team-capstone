@@ -1,0 +1,15 @@
+App: django; tested checkout 52250d042dd1070bec6db6e24bebcd67a7a5e6b4
+Command: python -B <installer> inspect --compose compose.yaml --status <owner status> [--defensive-service defensive]
+{
+  "candidates": [
+    "web"
+  ],
+  "defensive_service": null,
+  "health": "/healthz",
+  "live_status": "unknown",
+  "next_action": "Review the isolated result. Confirm status before any live action.",
+  "port": 8000,
+  "service": "web"
+}
+Command (twice): python -B <installer> install --compose compose.yaml --status <owner status> --confirm-lab-inputs [--defensive-service defensive]
+Installed 6 managed files; reinstall added 0 and preserved all hashes and source Compose.

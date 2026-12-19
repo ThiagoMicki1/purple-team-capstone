@@ -1,0 +1,28 @@
+{
+  "schema_version": "source-remediation-application/v1",
+  "approved": true,
+  "proposal_revision": "80a1b339145c24e8f495e9e41173e75d07accee3",
+  "proposal_diff_sha256": "939362f2ec1172207e48049ab66996bd9ea5dd15009f89461a9fcea8a11c3d93",
+  "paths": [
+    "tests/compose-onboarding/express/Dockerfile",
+    "tests/compose-onboarding/express/package.json",
+    "tests/compose-onboarding/express/package-lock.json"
+  ],
+  "workspace_patch_applied": true,
+  "patched_file_sha256": {
+    "Dockerfile": "ce64a4297b7e9aab6032d60297b244940374b5ce6394c66d225564d0ea81be48",
+    "package.json": "ce05f01206862f986487457b9bfd80b08b97813f4893dc921b9f800e0743ba18",
+    "package-lock.json": "9663d07b5b52ffbc0f3e5482de88fc86e834639355fe7b63a45e02fdd239bcc6"
+  },
+  "unchanged_route_and_config_sha256": {
+    "app.mjs": "5b8fdeb8fcb7579423f13a9f637dd189b1614f7e1c4ecb5b286e3891bd40aee3",
+    "health.test.mjs": "64cf4d77f94b2c420ceb8ad8d42c642e8655a1a90e221f01a39e42989f7ea943",
+    "compose.yaml": "5780fc8e716621be947b38e22bda6cd8ce374eacc48e41375513ad4c395a122b",
+    "discovery-routes.json": "25c6acb3af33ae1dda484443d19e36ed67aadc97b9c8483ddb6bed5b94e8eec1"
+  },
+  "express_version": "5.3.0",
+  "base_image": "node:22.23.4-alpine3.24@sha256:947e5454e08bfe0b8ddda604915ad76275276c774f47da90d0137252c793a778",
+  "temporary_artifact": "not yet built",
+  "staging": "not performed",
+  "holdout_access": "none"
+}

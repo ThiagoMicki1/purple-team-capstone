@@ -1,0 +1,44 @@
+[
+  {
+    "score": 0.8851886545276458,
+    "model_fingerprint": "86664e7f60734b0d4e4bb1084ad9b7c8242bacc68c995f684febb399c3bedff5",
+    "source": "offline_model",
+    "request_id": "e0fcea44c08f302791bb2cc8f0569701",
+    "disposition": "blocked",
+    "finding_id": "PT-XSS-001",
+    "classification": [
+      "xss"
+    ],
+    "threshold": 0.7574261506846934,
+    "model_version": "p5-xss-decoded-q-char-v1-20261124",
+    "reason": "offline_model_gate_block"
+  },
+  {
+    "score": 0.8851886545276458,
+    "model_fingerprint": "86664e7f60734b0d4e4bb1084ad9b7c8242bacc68c995f684febb399c3bedff5",
+    "source": "offline_model",
+    "request_id": "8afa9d95808d5f6fb33ed1f538f8f44d",
+    "disposition": "forwarded",
+    "finding_id": "PT-XSS-001",
+    "classification": [
+      "xss"
+    ],
+    "threshold": 0.7574261506846934,
+    "model_version": "p5-xss-decoded-q-char-v1-20261124",
+    "reason": "offline_model_monitoring"
+  },
+  {
+    "score": 0.8851886545276458,
+    "model_fingerprint": "86664e7f60734b0d4e4bb1084ad9b7c8242bacc68c995f684febb399c3bedff5",
+    "source": "offline_model",
+    "request_id": "8230992698c4f7e9e605d799f9e3a728",
+    "disposition": "forwarded",
+    "finding_id": "PT-XSS-001",
+    "classification": [
+      "xss"
+    ],
+    "threshold": 0.7574261506846934,
+    "model_version": "p5-xss-decoded-q-char-v1-20261124",
+    "reason": "offline_model_monitoring"
+  }
+]

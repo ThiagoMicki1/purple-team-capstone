@@ -1,0 +1,1 @@
+Both invalid-upload route denials produced trusted, revision-bound IDS events.

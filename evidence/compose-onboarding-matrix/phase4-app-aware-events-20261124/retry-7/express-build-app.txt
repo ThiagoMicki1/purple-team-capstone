@@ -1,0 +1,39 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.phase2
+#1 transferring dockerfile: 150B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/purple-onboarding-express:local
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/3] FROM docker.io/library/purple-onboarding-express:local@sha256:4e60ec2ddc7851b62bffb4382f4819162035fc981af76c3eac7da58b7eb5cb36
+#4 resolve docker.io/library/purple-onboarding-express:local@sha256:4e60ec2ddc7851b62bffb4382f4819162035fc981af76c3eac7da58b7eb5cb36 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 4.91kB done
+#5 DONE 0.0s
+
+#6 [2/3] WORKDIR /app
+#6 CACHED
+
+#7 [3/3] COPY app.mjs health.test.mjs ./
+#7 CACHED
+
+#8 exporting to image
+#8 exporting layers done
+#8 exporting manifest sha256:facd0f9aa40953d61129ae219c047d1dd28df613274061d693806317c7f82de0 done
+#8 exporting config sha256:c750c6e2cb2235c8f1f40673d7b163fb02125dbf4654d1f5af170694a2e84a4d done
+#8 exporting attestation manifest sha256:32392561e29a0cb7e19b71aabd9d540d8dd97557a521d4fe26f6267104a4a7ef 0.0s done
+#8 exporting manifest list sha256:21f3572a129bdb6ef07bc99e9ed635292bb321faf093393be0e7dd30f44717eb
+#8 exporting manifest list sha256:21f3572a129bdb6ef07bc99e9ed635292bb321faf093393be0e7dd30f44717eb 0.0s done
+#8 naming to docker.io/purple-team/phase4-express:d8694b48b464 done
+#8 unpacking to docker.io/purple-team/phase4-express:d8694b48b464 0.0s done
+#8 DONE 0.1s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/k3cx33ep4sb0y2nm9kqntvsqs

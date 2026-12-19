@@ -1,0 +1,14 @@
+{
+    "command":  "docker compose down --volumes --remove-orphans",
+    "project":  "juice-shop-phase3-20261118",
+    "containers_remaining":  [
+
+                             ],
+    "networks_remaining":  [
+
+                           ],
+    "volumes_remaining":  [
+
+                          ],
+    "successful":  true
+}

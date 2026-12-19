@@ -1,0 +1,1 @@
+Application verifier rejects missing nosniff and a response timeout. Timeout detail is omitted.

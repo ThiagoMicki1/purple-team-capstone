@@ -1,0 +1,7 @@
+{
+    "source_revision":  "36870cbbdfe7864698e1adf644c7bf772f67ebb7",
+    "image_source_label":  "36870cb",
+    "pinned_image":  "docker.io/bkimminich/juice-shop@sha256:547bd3fef4a6d7e25e131da68f454e6dc4a59d281f8793df6853e6796c9bbf58",
+    "running_image_id":  "sha256:547bd3fef4a6d7e25e131da68f454e6dc4a59d281f8793df6853e6796c9bbf58",
+    "matches_inspected_image":  true
+}

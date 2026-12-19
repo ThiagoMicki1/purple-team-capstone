@@ -1,0 +1,9 @@
+{
+  "exit_code": 0,
+  "started_utc": "2026-12-04T19:10:23.7104417+00:00",
+  "finished_utc": "2026-12-04T19:10:37.0128823+00:00",
+  "elapsed_seconds": 13.302,
+  "scanner": "Grype 0.121.3",
+  "database": "v6.1.10",
+  "scope": "stored approved Express deployment SBOM, same deployment and image"
+}

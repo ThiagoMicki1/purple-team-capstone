@@ -1,0 +1,1077 @@
+--- /dev/null
++++ b/.github/workflows/security-ci.yml
+@@ -0,0 +1,118 @@
++name: Security CI
++# purple-team-secure-ci: v1
++
++on:
++  push:
++  pull_request:
++
++permissions:
++  contents: read
++
++jobs:
++  unit:
++    runs-on: ubuntu-24.04
++    timeout-minutes: 20
++    permissions:
++      contents: read
++    steps:
++      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
++        with:
++          persist-credentials: false
++      - name: Run the existing isolated fixture test
++        env:
++          PULL_REQUEST_HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
++        run: python3 ci/security_ci.py unit --output "$RUNNER_TEMP/unit.json"
++      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
++        if: always()
++        with:
++          name: security-ci-unit-${{ github.sha }}
++          path: ${{ runner.temp }}/unit.json
++          if-no-files-found: error
++          retention-days: 14
++
++  semgrep:
++    runs-on: ubuntu-24.04
++    timeout-minutes: 15
++    permissions:
++      contents: read
++    steps:
++      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
++        with:
++          persist-credentials: false
++      - name: Install pinned Semgrep
++        run: python3 -m pip install --disable-pip-version-check semgrep==1.173.0
++      - name: Scan with reviewed local rules
++        env:
++          PULL_REQUEST_HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
++        run: python3 ci/security_ci.py semgrep --output "$RUNNER_TEMP/semgrep.json"
++      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
++        if: always()
++        with:
++          name: security-ci-semgrep-${{ github.sha }}
++          path: ${{ runner.temp }}/semgrep.json
++          if-no-files-found: error
++          retention-days: 14
++
++  secrets:
++    runs-on: ubuntu-24.04
++    timeout-minutes: 15
++    permissions:
++      contents: read
++    steps:
++      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
++        with:
++          persist-credentials: false
++      - name: Install pinned detect-secrets
++        run: python3 -m pip install --disable-pip-version-check detect-secrets==1.5.49
++      - name: Scan and write a redacted report
++        env:
++          PULL_REQUEST_HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
++        run: python3 ci/security_ci.py secrets --output "$RUNNER_TEMP/secrets.json"
++      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
++        if: always()
++        with:
++          name: security-ci-secrets-${{ github.sha }}
++          path: ${{ runner.temp }}/secrets.json
++          if-no-files-found: error
++          retention-days: 14
++
++  compose:
++    runs-on: ubuntu-24.04
++    timeout-minutes: 10
++    permissions:
++      contents: read
++    steps:
++      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
++        with:
++          persist-credentials: false
++      - name: Validate isolated Compose configuration
++        env:
++          PULL_REQUEST_HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
++        run: python3 ci/security_ci.py compose --output "$RUNNER_TEMP/compose.json"
++      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
++        if: always()
++        with:
++          name: security-ci-compose-${{ github.sha }}
++          path: ${{ runner.temp }}/compose.json
++          if-no-files-found: error
++          retention-days: 14
++
++  required:
++    name: required
++    needs: [unit, semgrep, secrets, compose]
++    if: always()
++    runs-on: ubuntu-24.04
++    timeout-minutes: 2
++    permissions: {}
++    env:
++      UNIT_RESULT: ${{ needs.unit.result }}
++      SEMGREP_RESULT: ${{ needs.semgrep.result }}
++      SECRETS_RESULT: ${{ needs.secrets.result }}
++      COMPOSE_RESULT: ${{ needs.compose.result }}
++    steps:
++      - name: Reject missing, skipped, canceled, or failed required checks
++        run: |
++          test "$UNIT_RESULT" = success
++          test "$SEMGREP_RESULT" = success
++          test "$SECRETS_RESULT" = success
++          test "$COMPOSE_RESULT" = success
+--- /dev/null
++++ b/.github/workflows/security-release.yml
+@@ -0,0 +1,36 @@
++name: Trusted release evidence
++# purple-team-secure-release: v1
++
++on:
++  push:
++    branches: [main]
++
++permissions:
++  contents: read
++
++jobs:
++  release:
++    runs-on: ubuntu-24.04
++    timeout-minutes: 60
++    permissions:
++      contents: read
++    steps:
++      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
++        with:
++          persist-credentials: false
++      - name: Install pinned source scanners
++        run: python3 -m pip install --disable-pip-version-check semgrep==1.173.0 detect-secrets==1.5.49
++      - name: Install checksum-verified Syft and Grype
++        run: python3 ci/secure_release.py install-tools --bin-dir "$RUNNER_TEMP/secure-tools"
++      - name: Build once, test, generate CycloneDX, and scan the OCI artifact
++        env:
++          SYFT_BIN: ${{ runner.temp }}/secure-tools/syft
++          GRYPE_BIN: ${{ runner.temp }}/secure-tools/grype
++        run: python3 ci/secure_release.py run --revision "$GITHUB_SHA" --output "$RUNNER_TEMP/secure-release"
++      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
++        if: always()
++        with:
++          name: secure-release-${{ github.sha }}
++          path: ${{ runner.temp }}/secure-release/
++          if-no-files-found: error
++          retention-days: 30
+--- /dev/null
++++ b/ci/compose.ci.yaml
+@@ -0,0 +1,3 @@
++services:
++  defensive:
++    network_mode: none
+--- /dev/null
++++ b/ci/secure_release.py
+@@ -0,0 +1,538 @@
++"""Build, scan, approve, and run one immutable local release artifact."""
++
++from __future__ import annotations
++
++import argparse
++import hashlib
++import json
++import os
++import platform
++import re
++import shutil
++import subprocess
++import sys
++import tarfile
++import tempfile
++import urllib.request
++import zipfile
++from datetime import datetime, timezone
++from pathlib import Path
++
++import security_ci
++
++
++ROOT = Path(__file__).resolve().parents[1]
++
++
++def sha256_file(path: Path) -> str:
++    digest = hashlib.sha256()
++    with path.open("rb") as source:
++        for chunk in iter(lambda: source.read(1024 * 1024), b""):
++            digest.update(chunk)
++    return digest.hexdigest()
++
++
++def canonical_digest(value: dict) -> str:
++    payload = {key: item for key, item in value.items() if key != "release_digest"}
++    encoded = json.dumps(payload, sort_keys=True, separators=(",", ":")).encode()
++    return hashlib.sha256(encoded).hexdigest()
++
++
++def image_matches_scanned_manifest(image_digest: str, scanned_image: dict) -> bool:
++    return image_digest == scanned_image.get("manifest_digest")
++
++
++def write_json(path: Path, value: dict) -> None:
++    path.parent.mkdir(parents=True, exist_ok=True)
++    path.write_text(json.dumps(value, indent=2, sort_keys=True) + "\n", encoding="utf-8")
++
++
++def read_policy() -> dict:
++    value = json.loads((ROOT / "ci" / "security-policy.json").read_text(encoding="utf-8"))
++    if value.get("schema_version") != "secure-ci-policy/v1":
++        raise ValueError("unsupported security policy")
++    return value
++
++
++def command(argv: list[str], *, timeout: int = 900, cwd: Path = ROOT) -> subprocess.CompletedProcess:
++    try:
++        return subprocess.run(argv, cwd=cwd, capture_output=True, text=True, encoding="utf-8",
++                              errors="replace", timeout=timeout, check=False)
++    except (OSError, subprocess.TimeoutExpired) as error:
++        raise RuntimeError(f"required tool unavailable or timed out: {argv[0]}") from error
++
++
++def require_tool_version(executable: str, expected: str) -> str:
++    result = command([executable, "version"], timeout=30)
++    if result.returncode:
++        result = command([executable, "--version"], timeout=30)
++    text = (result.stdout + "\n" + result.stderr).strip()
++    match = re.search(r"(?<![0-9])v?([0-9]+\.[0-9]+\.[0-9]+)(?![0-9])", text)
++    actual = match.group(1) if match else "unavailable"
++    if result.returncode or actual != expected:
++        raise RuntimeError(f"{executable} version mismatch: expected {expected}, observed {actual}")
++    return actual
++
++
++def tool_platform() -> str:
++    system = platform.system().lower()
++    machine = platform.machine().lower()
++    if machine in ("amd64", "x86_64"):
++        arch = "amd64"
++    elif machine in ("arm64", "aarch64"):
++        arch = "arm64"
++    else:
++        raise ValueError("only amd64 and arm64 release tools are supported")
++    if system not in ("linux", "windows"):
++        raise ValueError("only Linux and Windows release tool downloads are supported")
++    return f"{system}-{arch}"
++
++
++def install_tools(bin_dir: Path) -> dict:
++    policy = read_policy()
++    asset_platform = tool_platform()
++    assets = policy["release_tools"][asset_platform]
++    bin_dir.mkdir(parents=True, exist_ok=True)
++    installed = {}
++    for name in ("syft", "grype"):
++        spec = assets[name]
++        suffix = ".exe" if asset_platform.startswith("windows-") else ""
++        destination = bin_dir / f"{name}{suffix}"
++        if not destination.is_file():
++            with tempfile.TemporaryDirectory(prefix="secure-ci-tool-") as temporary:
++                archive = Path(temporary) / spec["filename"]
++                urllib.request.urlretrieve(spec["url"], archive)
++                if sha256_file(archive) != spec["sha256"]:
++                    raise RuntimeError(f"official {name} archive checksum mismatch")
++                if archive.suffix == ".zip":
++                    with zipfile.ZipFile(archive) as package:
++                        matches = [item for item in package.namelist()
++                                   if Path(item).name == f"{name}{suffix}"]
++                        if len(matches) != 1:
++                            raise RuntimeError(f"official {name} archive layout is invalid")
++                        with package.open(matches[0]) as source, destination.open("wb") as target:
++                            shutil.copyfileobj(source, target)
++                else:
++                    with tarfile.open(archive, "r:gz") as package:
++                        matches = [item for item in package.getmembers()
++                                   if Path(item.name).name == name and item.isfile()]
++                        if len(matches) != 1:
++                            raise RuntimeError(f"official {name} archive layout is invalid")
++                        source = package.extractfile(matches[0])
++                        if source is None:
++                            raise RuntimeError(f"official {name} binary is missing")
++                        with source, destination.open("wb") as target:
++                            shutil.copyfileobj(source, target)
++                    destination.chmod(0o755)
++        installed[name] = str(destination)
++        require_tool_version(str(destination), policy["tool_versions"][name])
++    return {"platform": asset_platform, "tools": installed,
++            "versions": policy["tool_versions"]}
++
++
++def archive_identity(path: Path) -> dict:
++    try:
++        with tarfile.open(path, "r:*") as package:
++            index_member = package.getmember("index.json")
++            index_stream = package.extractfile(index_member)
++            if index_stream is None:
++                raise ValueError("OCI index is unreadable")
++            index = json.load(index_stream)
++            manifests = index.get("manifests", [])
++            if len(manifests) != 1:
++                raise ValueError("OCI archive must contain exactly one platform manifest")
++            manifest_digest = manifests[0]["digest"]
++            algorithm, value = manifest_digest.split(":", 1)
++            if algorithm != "sha256":
++                raise ValueError("OCI manifest must use SHA-256")
++            manifest_member = package.getmember(f"blobs/sha256/{value}")
++            manifest_stream = package.extractfile(manifest_member)
++            if manifest_stream is None:
++                raise ValueError("OCI manifest is unreadable")
++            manifest_bytes = manifest_stream.read()
++            if hashlib.sha256(manifest_bytes).hexdigest() != value:
++                raise ValueError("OCI manifest digest mismatch")
++            manifest = json.loads(manifest_bytes)
++            config_digest = manifest["config"]["digest"]
++            if not re.fullmatch(r"sha256:[0-9a-f]{64}", config_digest):
++                raise ValueError("OCI image config digest is invalid")
++            config_member = package.getmember(f"blobs/sha256/{config_digest.split(':', 1)[1]}")
++            config_stream = package.extractfile(config_member)
++            if config_stream is None:
++                raise ValueError("OCI image config is unreadable")
++            with config_stream:
++                if hashlib.sha256(config_stream.read()).hexdigest() != config_digest.split(":", 1)[1]:
++                    raise ValueError("OCI image config digest mismatch")
++            return {"manifest_digest": manifest_digest, "config_digest": config_digest,
++                    "archive_sha256": sha256_file(path), "media_type": manifest.get("mediaType")}
++    except (OSError, KeyError, json.JSONDecodeError, tarfile.TarError) as error:
++        raise ValueError("release artifact is not a valid OCI image archive") from error
++
++
++def db_built_at(scan: dict, status: dict) -> tuple[str | None, str | None, int | None]:
++    scan = scan if isinstance(scan, dict) else {}
++    status = status if isinstance(status, dict) else {}
++    db = (scan.get("descriptor") or {}).get("db") or {}
++    db = db if isinstance(db, dict) else {}
++    scan_status = db.get("status") if isinstance(db.get("status"), dict) else {}
++    status_db = status.get("status") if isinstance(status.get("status"), dict) else status
++    sources = (db, scan_status, status_db)
++    field = lambda name: next((source.get(name) for source in sources if source.get(name) is not None), None)
++    built = field("built") or field("builtAt")
++    version = field("version")
++    schema_value = field("schemaVersion")
++    schema = None
++    if isinstance(schema_value, str):
++        match = re.fullmatch(r"v?(\d+)(?:\.\d+\.\d+)?", schema_value)
++        if match:
++            schema = int(match.group(1))
++            if "." in schema_value:
++                version = version or (schema_value if schema_value.startswith("v") else f"v{schema_value}")
++    elif isinstance(schema_value, int) and not isinstance(schema_value, bool):
++        schema = schema_value
++    if not built:
++        return None, version, schema
++    try:
++        parsed = datetime.fromisoformat(str(built).replace("Z", "+00:00"))
++    except ValueError:
++        return None, version, schema
++    if parsed.tzinfo is None:
++        parsed = parsed.replace(tzinfo=timezone.utc)
++    return parsed.astimezone(timezone.utc).isoformat(), version, schema
++
++
++def db_status_valid(status: dict) -> bool:
++    return isinstance(status, dict) and status.get("valid") is True
++
++
++def evaluate_release(*, scan: dict, db_built: str | None, now: datetime,
++                     max_db_age_hours: int, evidence_ok: bool, artifact_ok: bool,
++                     test_ok: bool, source_checks_ok: bool) -> tuple[str, list[str], dict[str, int]]:
++    severities = {"Critical": 0, "High": 0, "Medium": 0, "Low": 0, "Negligible": 0, "Unknown": 0}
++    for match in scan.get("matches", []):
++        severity = ((match.get("vulnerability") or {}).get("severity") or "Unknown").title()
++        severities[severity if severity in severities else "Unknown"] += 1
++    reasons = []
++    if not evidence_ok:
++        reasons.append("required SBOM or scan evidence is missing or invalid")
++    if not artifact_ok:
++        reasons.append("scanned artifact identity does not match the release artifact")
++    if not source_checks_ok:
++        reasons.append("a required source or Compose check failed")
++    if not test_ok:
++        reasons.append("the image test failed")
++    if db_built is None:
++        reasons.append("advisory database build time is unavailable")
++    else:
++        built = datetime.fromisoformat(db_built.replace("Z", "+00:00"))
++        age_hours = (now.astimezone(timezone.utc) - built.astimezone(timezone.utc)).total_seconds() / 3600
++        if age_hours < 0 or age_hours > max_db_age_hours:
++            reasons.append("advisory database is outside the freshness window")
++    if severities["Critical"] or severities["High"]:
++        reasons.append("blocking Critical or High advisory found")
++    if severities["Unknown"]:
++        reasons.append("advisory severity is unknown")
++    return ("eligible" if not reasons else "held"), reasons, severities
++
++
++def git_revision() -> str:
++    result = command(["git", "rev-parse", "HEAD"], timeout=30)
++    if result.returncode:
++        raise RuntimeError("release must run inside a Git checkout")
++    return result.stdout.strip()
++
++
++def clean_checkout() -> bool:
++    result = command(["git", "status", "--porcelain=v1", "--untracked-files=all"], timeout=30)
++    return result.returncode == 0 and not result.stdout.strip()
++
++
++def release_run(output: Path, expected_revision: str | None = None) -> dict:
++    policy = read_policy()
++    if output.exists() and any(output.iterdir()):
++        raise ValueError("release output directory must be new or empty")
++    output.mkdir(parents=True, exist_ok=True)
++    revision = git_revision()
++    if expected_revision and revision != expected_revision:
++        raise RuntimeError("checked out revision does not match the requested release revision")
++    if not clean_checkout():
++        raise RuntimeError("trusted release requires a clean checkout")
++
++    source_reports = {}
++    for name, function in (("semgrep", security_ci.semgrep_report),
++                           ("secrets", security_ci.secrets_report),
++                           ("compose", security_ci.compose_report)):
++        report = function(policy)
++        source_reports[name] = report
++        write_json(output / f"{name}.json", report)
++    source_checks_ok = all(item["result"] == "passed" for item in source_reports.values())
++
++    revision_tag = f"release-{revision[:12]}"
++    image_tag = f"purple-onboarding-express:{revision_tag}"
++    archive = output / "candidate.oci.tar"
++    build = command(["docker", "buildx", "build", "--platform", "linux/amd64", "--provenance=false",
++                     "--sbom=false", "--file", policy["dockerfile"], "--tag", image_tag,
++                     "--output", f"type=oci,dest={archive.as_posix()}", policy["build_context"]], timeout=1800)
++    build_ok = build.returncode == 0 and archive.is_file()
++    identity = archive_identity(archive) if build_ok else None
++
++    syft_path = os.environ.get("SYFT_BIN", "syft")
++    grype_path = os.environ.get("GRYPE_BIN", "grype")
++    syft_version = require_tool_version(syft_path, policy["tool_versions"]["syft"])
++    grype_version = require_tool_version(grype_path, policy["tool_versions"]["grype"])
++    sbom = output / "candidate.cdx.json"
++    scan_path = output / "grype.json"
++    db_status_path = output / "grype-db-status.json"
++    if build_ok:
++        sbom_result = command([syft_path, f"oci-archive:{archive.as_posix()}",
++                               "--output", f"cyclonedx-json={sbom.as_posix()}"], timeout=900)
++        sbom_ok = sbom_result.returncode == 0 and sbom.is_file()
++        if sbom_ok:
++            try:
++                sbom_payload = json.loads(sbom.read_text(encoding="utf-8"))
++                sbom_ok = isinstance(sbom_payload, dict) and sbom_payload.get("bomFormat") == "CycloneDX"
++            except (OSError, json.JSONDecodeError):
++                sbom_ok = False
++    else:
++        sbom_ok = False
++    if sbom_ok:
++        scan_result = command([grype_path, f"sbom:{sbom.as_posix()}", "--output", "json"], timeout=1800)
++        scan_ok = scan_result.returncode == 0
++        if scan_ok:
++            try:
++                scan = json.loads(scan_result.stdout)
++                scan_ok = isinstance(scan, dict) and isinstance(scan.get("matches"), list)
++            except json.JSONDecodeError:
++                scan_ok = False
++                scan = {}
++            if scan_ok:
++                scan_path.write_text(scan_result.stdout, encoding="utf-8")
++            else:
++                scan = {}
++        else:
++            scan = {}
++    else:
++        scan_ok = False
++        scan = {}
++    db_status_result = command([grype_path, "db", "status", "--output", "json"], timeout=60)
++    db_status_ok = db_status_result.returncode == 0
++    if db_status_ok:
++        try:
++            db_status = json.loads(db_status_result.stdout)
++        except json.JSONDecodeError:
++            db_status = {}
++            db_status_ok = False
++        db_status_ok = db_status_ok and isinstance(db_status, dict)
++        if db_status_ok:
++            db_status_path.write_text(db_status_result.stdout, encoding="utf-8")
++    else:
++        db_status = {}
++    db_built, db_version, db_schema = db_built_at(scan, db_status)
++
++    loaded = command(["docker", "load", "--input", str(archive)], timeout=600) if build_ok else None
++    image_id = identity["manifest_digest"] if identity else None
++    inspected = command(["docker", "image", "inspect", "--format", "{{.Id}}", image_tag], timeout=60) if loaded and loaded.returncode == 0 else None
++    loaded_identity_ok = bool(inspected and inspected.returncode == 0
++                              and image_matches_scanned_manifest(inspected.stdout.strip(), identity))
++    image_test = command(["docker", "run", "--rm", "--network", "none", "--entrypoint", "node",
++                          image_id, "--test", f"/app/{policy['test_file']}"], timeout=300) if loaded_identity_ok else None
++    test_ok = bool(image_test and image_test.returncode == 0)
++
++    db_metadata_ok = bool(db_status_ok and db_status_valid(db_status) and db_built and db_version and db_schema is not None)
++    evidence_ok = bool(sbom_ok and scan_ok and db_metadata_ok and identity)
++    artifact_ok = bool(identity and loaded_identity_ok and sbom_ok)
++    scan_time = datetime.now(timezone.utc)
++    decision, reasons, severities = evaluate_release(
++        scan=scan, db_built=db_built, now=scan_time,
++        max_db_age_hours=policy["max_grype_db_age_hours"], evidence_ok=evidence_ok,
++        artifact_ok=artifact_ok, test_ok=test_ok, source_checks_ok=source_checks_ok and build_ok)
++    release = {
++        "schema_version": "secure-ci-release/v1",
++        "repository_id": policy["repository_id"],
++        "source_revision": revision,
++        "created_at_utc": scan_time.isoformat(),
++        "policy_version": policy["policy_version"],
++        "policy_sha256": hashlib.sha256((ROOT / "ci" / "security-policy.json").read_bytes()).hexdigest(),
++        "checks": {**{name: item["result"] for name, item in source_reports.items()},
++                   "build": "passed" if build_ok else "failed",
++                   "image_test": "passed" if test_ok else "failed"},
++        "tools": {"syft": syft_version, "grype": grype_version},
++        "advisory_database": {"valid": db_status_valid(db_status), "built_at_utc": db_built, "version": db_version,
++                               "schema": db_schema, "max_age_hours": policy["max_grype_db_age_hours"]},
++        "image": ({"reference": image_tag, "platform": "linux/amd64", **identity} if identity else None),
++        "evidence": {
++            "sbom": {"path": sbom.name if sbom_ok else None,
++                     "sha256": sha256_file(sbom) if sbom_ok else None,
++                     "format": "CycloneDX JSON"},
++            "grype_scan": {"path": scan_path.name if scan_ok else None,
++                           "sha256": sha256_file(scan_path) if scan_ok else None},
++            "database_status": {"path": db_status_path.name if db_status_ok else None,
++                                 "sha256": sha256_file(db_status_path) if db_status_ok else None},
++        },
++        "severity_counts": severities,
++        "decision": decision,
++        "hold_reasons": reasons,
++    }
++    release["release_digest"] = canonical_digest(release)
++    write_json(output / "release-record.json", release)
++    return {"release_record": release, "decision": decision, "output": str(output)}
++
++
++def validate_approval(release: dict, approval: dict, *, allow_simulation: bool = False) -> None:
++    if release.get("schema_version") != "secure-ci-release/v1" or release.get("decision") != "eligible":
++        raise ValueError("only an eligible release can be approved")
++    if release.get("release_digest") != canonical_digest(release):
++        raise ValueError("release record digest is invalid")
++    if approval.get("schema_version") != "secure-ci-promotion-approval/v1":
++        raise ValueError("promotion approval schema is invalid")
++    if approval.get("decision") != "approve":
++        raise ValueError("promotion requires an affirmative owner approval")
++    if approval.get("release_digest") != release["release_digest"]:
++        raise ValueError("approval does not match the release record")
++    if approval.get("image_manifest_digest") != release["image"]["manifest_digest"]:
++        raise ValueError("approval does not match the scanned image digest")
++    if approval.get("repository_id") != release["repository_id"] or approval.get("source_revision") != release["source_revision"]:
++        raise ValueError("approval target or source revision does not match the release")
++    if not approval.get("approved_by") or not approval.get("approved_at_utc"):
++        raise ValueError("approval identity and time are required")
++    if approval.get("simulation") is True and not allow_simulation:
++        raise ValueError("simulated approval is accepted only by an explicitly disposable check")
++
++
++def stage_compose(release: dict, archive: Path, output: Path) -> Path:
++    image = release["image"]
++    if sha256_file(archive) != image["archive_sha256"]:
++        raise ValueError("OCI archive digest changed after scanning")
++    if archive_identity(archive)["manifest_digest"] != image["manifest_digest"]:
++        raise ValueError("OCI manifest digest changed after scanning")
++    policy = read_policy()
++    compose_path = output / "staging.compose.yaml"
++    compose = f'''services:
++  app:
++    image: {image["reference"]}
++    platform: linux/amd64
++    networks: [staging]
++    healthcheck:
++      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/health').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"]
++      interval: 2s
++      timeout: 2s
++      retries: 20
++  defensive:
++    image: {image["reference"]}
++    platform: linux/amd64
++    command: ["node", "--test", "/app/{policy["test_file"]}"]
++    network_mode: none
++networks:
++  staging:
++    internal: true
++'''
++    compose_path.write_text(compose, encoding="utf-8", newline="\n")
++    return compose_path
++
++
++def stage(record_path: Path, approval_path: Path, output: Path, *, allow_simulation: bool = False) -> dict:
++    release = json.loads(record_path.read_text(encoding="utf-8"))
++    approval = json.loads(approval_path.read_text(encoding="utf-8"))
++    validate_approval(release, approval, allow_simulation=allow_simulation)
++    archive = record_path.parent / "candidate.oci.tar"
++    if sha256_file(archive) != release["image"]["archive_sha256"]:
++        raise ValueError("scanned OCI archive is missing or changed")
++    loaded = command(["docker", "load", "--input", str(archive)], timeout=600)
++    if loaded.returncode:
++        raise RuntimeError("Docker could not load the approved OCI archive")
++    inspect = command(["docker", "image", "inspect", "--format", "{{.Id}}", release["image"]["reference"]], timeout=60)
++    if inspect.returncode or not image_matches_scanned_manifest(inspect.stdout.strip(), release["image"]):
++        raise RuntimeError("loaded image config digest does not match the scanned manifest")
++    output.mkdir(parents=True, exist_ok=True)
++    compose_file = stage_compose(release, archive, output)
++    project = "secure-staging"
++    config_check = command(["docker", "compose", "-p", project, "-f", str(compose_file), "config", "--quiet"], timeout=60)
++    if config_check.returncode:
++        raise RuntimeError("isolated staging Compose configuration is invalid")
++    ps = command(["docker", "compose", "-p", project, "-f", str(compose_file), "ps", "-q"], timeout=60)
++    if ps.returncode or ps.stdout.strip():
++        raise RuntimeError("isolated staging project is already in use")
++    up = command(["docker", "compose", "-p", project, "-f", str(compose_file), "up", "-d", "--wait", "app"], timeout=300)
++    if up.returncode:
++        command(["docker", "compose", "-p", project, "-f", str(compose_file), "down", "--volumes", "--remove-orphans"], timeout=120)
++        raise RuntimeError("isolated staging service did not become healthy; Compose project was rolled back")
++    container = command(["docker", "compose", "-p", project, "-f", str(compose_file), "ps", "-q", "app"], timeout=60)
++    container_id = container.stdout.strip()
++    running_id = command(["docker", "container", "inspect", "--format", "{{.Image}}", container_id], timeout=60)
++    health = command(["docker", "compose", "-p", project, "-f", str(compose_file), "exec", "-T", "app", "node", "-e",
++                      "fetch('http://127.0.0.1:3000/health').then(async r => { if (!r.ok || !(await r.json()).ready) process.exit(1); }).catch(() => process.exit(1))"], timeout=60)
++    defensive = command(["docker", "compose", "-p", project, "-f", str(compose_file), "run", "--rm", "-T", "--no-deps", "defensive"], timeout=300)
++    if (running_id.returncode or not image_matches_scanned_manifest(running_id.stdout.strip(), release["image"])
++            or health.returncode or defensive.returncode):
++        command(["docker", "compose", "-p", project, "-f", str(compose_file), "down", "--volumes", "--remove-orphans"], timeout=120)
++        raise RuntimeError("staging verification failed; isolated Compose project was rolled back")
++    result = {"schema_version": "secure-ci-staging/v1", "repository_id": release["repository_id"],
++              "source_revision": release["source_revision"], "release_digest": release["release_digest"],
++              "image_manifest_digest": release["image"]["manifest_digest"],
++              "expected_image_manifest_digest": release["image"]["manifest_digest"],
++              "running_image_manifest_digest": running_id.stdout.strip(),
++              "health_check": "passed", "defensive_test": "passed", "project": project,
++              "compose_sha256": sha256_file(compose_file), "state": "running"}
++    write_json(output / "staging-record.json", result)
++    return result
++
++
++def rollback(staging_record_path: Path, output: Path) -> dict:
++    record = json.loads(staging_record_path.read_text(encoding="utf-8"))
++    if record.get("schema_version") != "secure-ci-staging/v1" or record.get("state") != "running":
++        raise ValueError("no active recorded staging release")
++    compose_file = output / "staging.compose.yaml"
++    if not compose_file.is_file() or sha256_file(compose_file) != record.get("compose_sha256"):
++        raise ValueError("staging Compose file changed; no rollback was performed")
++    container = command(["docker", "compose", "-p", record["project"], "-f", str(compose_file), "ps", "-q", "app"], timeout=60)
++    running_id = command(["docker", "container", "inspect", "--format", "{{.Image}}", container.stdout.strip()], timeout=60) if container.stdout.strip() else None
++    if not running_id or running_id.returncode or running_id.stdout.strip() != record.get("running_image_manifest_digest"):
++        raise ValueError("staging image changed; no rollback was performed")
++    result = command(["docker", "compose", "-p", record["project"], "-f", str(compose_file),
++                      "down", "--volumes", "--remove-orphans"], timeout=120)
++    if result.returncode:
++        raise RuntimeError("staging rollback failed")
++    remaining = command(["docker", "compose", "-p", record["project"], "-f", str(compose_file), "ps", "-q"], timeout=60)
++    if remaining.returncode or remaining.stdout.strip():
++        raise RuntimeError("staging rollback left containers running")
++    result_record = {"schema_version": "secure-ci-rollback/v1", "release_digest": record["release_digest"],
++                     "image_manifest_digest": record["image_manifest_digest"],
++                     "result": "clean_teardown", "remaining_containers": 0}
++    write_json(output / "rollback-record.json", result_record)
++    return result_record
++
++
++def main() -> int:
++    parser = argparse.ArgumentParser(description=__doc__)
++    actions = parser.add_subparsers(dest="action", required=True)
++    install = actions.add_parser("install-tools")
++    install.add_argument("--bin-dir", type=Path, required=True)
++    release = actions.add_parser("run")
++    release.add_argument("--output", type=Path, required=True)
++    release.add_argument("--revision")
++    promote = actions.add_parser("stage")
++    promote.add_argument("--record", type=Path, required=True)
++    promote.add_argument("--approval", type=Path, required=True)
++    promote.add_argument("--output", type=Path, required=True)
++    rollback_cmd = actions.add_parser("rollback")
++    rollback_cmd.add_argument("--record", type=Path, required=True)
++    rollback_cmd.add_argument("--output", type=Path, required=True)
++    args = parser.parse_args()
++    try:
++        if args.action == "install-tools":
++            result = install_tools(args.bin_dir)
++        elif args.action == "run":
++            result = release_run(args.output, args.revision)
++        elif args.action == "stage":
++            result = stage(args.record, args.approval, args.output)
++        else:
++            result = rollback(args.record, args.output)
++        print(json.dumps(result, sort_keys=True))
++        return 0 if result.get("decision", result.get("state", "ok")) != "held" else 1
++    except (OSError, ValueError, RuntimeError, KeyError, TypeError, json.JSONDecodeError) as error:
++        print(json.dumps({"result": "failed", "reason": str(error)}, sort_keys=True))
++        return 1
++
++
++if __name__ == "__main__":
++    sys.exit(main())
+--- /dev/null
++++ b/ci/security-policy.json
+@@ -0,0 +1,78 @@
++{
++  "app_profile": "express-compose",
++  "blocking_grype_severities": [
++    "Critical",
++    "High",
++    "Unknown"
++  ],
++  "build_context": ".",
++  "compose_files": [
++    "compose.yaml",
++    "ci/compose.ci.yaml"
++  ],
++  "dockerfile": "Dockerfile",
++  "max_grype_db_age_hours": 168,
++  "policy_version": "secure-ci/v1",
++  "promotion": {
++    "approval_binds": [
++      "repository_id",
++      "source_revision",
++      "release_digest",
++      "image.manifest_digest"
++    ],
++    "approval_required": true,
++    "published_ports": false,
++    "rollback": "clean Compose teardown when no prior approved image exists",
++    "staging_network_internal": true
++  },
++  "release_branch": "main",
++  "release_tools": {
++    "linux-amd64": {
++      "grype": {
++        "filename": "grype_0.121.3_linux_amd64.tar.gz",
++        "sha256": "e9da18cc1429e786722e32161288103600efffd8e483c90761f90485bd1bec85",
++        "url": "https://github.com/anchore/grype/releases/download/v0.121.3/grype_0.121.3_linux_amd64.tar.gz"
++      },
++      "syft": {
++        "filename": "syft_1.57.2_linux_amd64.tar.gz",
++        "sha256": "ad92bd3ec1b94a3df01d4d0aec199afa9c42b72e86da436ff5f837914d32706b",
++        "url": "https://github.com/anchore/syft/releases/download/v1.57.2/syft_1.57.2_linux_amd64.tar.gz"
++      }
++    },
++    "linux-arm64": {
++      "grype": {
++        "filename": "grype_0.121.3_linux_arm64.tar.gz",
++        "sha256": "b7815598d48da78bfd16f5b98ef28e1bb09c03d34fc8c3e350f99b6ccb3c7cba",
++        "url": "https://github.com/anchore/grype/releases/download/v0.121.3/grype_0.121.3_linux_arm64.tar.gz"
++      },
++      "syft": {
++        "filename": "syft_1.57.2_linux_arm64.tar.gz",
++        "sha256": "8efe605309c98798e1ee0cffdcf8c05ca26819b4cd44c0b03650f1e963e9bdb6",
++        "url": "https://github.com/anchore/syft/releases/download/v1.57.2/syft_1.57.2_linux_arm64.tar.gz"
++      }
++    },
++    "windows-amd64": {
++      "grype": {
++        "filename": "grype_0.121.3_windows_amd64.zip",
++        "sha256": "3007a5afea25c60030a49d6c24d4e5abb6c94c0dbeed7ea303eb26df8e900c18",
++        "url": "https://github.com/anchore/grype/releases/download/v0.121.3/grype_0.121.3_windows_amd64.zip"
++      },
++      "syft": {
++        "filename": "syft_1.57.2_windows_amd64.zip",
++        "sha256": "0a10e03ffd124c304fd7e7491262dba2e5f68eb12378b106d7525146675b2e3a",
++        "url": "https://github.com/anchore/syft/releases/download/v1.57.2/syft_1.57.2_windows_amd64.zip"
++      }
++    }
++  },
++  "repository_id": "local:capstone-secure-ci-demo-20261204-02",
++  "schema_version": "secure-ci-policy/v1",
++  "semgrep_config": "ci/semgrep.yml",
++  "test_file": "health.test.mjs",
++  "test_service": "defensive",
++  "tool_versions": {
++    "detect-secrets": "1.5.49",
++    "grype": "0.121.3",
++    "semgrep": "1.173.0",
++    "syft": "1.57.2"
++  }
++}
+--- /dev/null
++++ b/ci/security_ci.py
+@@ -0,0 +1,264 @@
++"""Run the self-contained, unprivileged checks installed by secure CI onboarding."""
++
++from __future__ import annotations
++
++import argparse
++import hashlib
++import json
++import os
++import subprocess
++import sys
++import uuid
++from datetime import datetime, timezone
++from pathlib import Path
++
++
++ROOT = Path(__file__).resolve().parents[1]
++POLICY_PATH = ROOT / "ci" / "security-policy.json"
++REQUIRED_JOBS = ("unit", "semgrep", "secrets", "compose")
++
++
++def sha256_bytes(value: bytes) -> str:
++    return hashlib.sha256(value).hexdigest()
++
++
++def read_policy() -> dict:
++    try:
++        value = json.loads(POLICY_PATH.read_text(encoding="utf-8"))
++    except (OSError, json.JSONDecodeError) as error:
++        raise ValueError("security policy is missing or invalid") from error
++    if value.get("schema_version") != "secure-ci-policy/v1":
++        raise ValueError("unsupported security policy")
++    return value
++
++
++def context(policy: dict) -> dict:
++    revision = os.environ.get("GITHUB_SHA", "")
++    if not revision:
++        result = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT,
++                                capture_output=True, text=True, check=False)
++        revision = result.stdout.strip() if result.returncode == 0 else "unavailable"
++    head = os.environ.get("PULL_REQUEST_HEAD_SHA", "") or revision
++    return {
++        "revision": revision,
++        "pull_request_head": head,
++        "policy_sha256": sha256_bytes(POLICY_PATH.read_bytes()),
++        "checked_at_utc": datetime.now(timezone.utc).isoformat(),
++    }
++
++
++def write_report(path: Path, report: dict) -> None:
++    path.parent.mkdir(parents=True, exist_ok=True)
++    path.write_text(json.dumps(report, indent=2, sort_keys=True) + "\n", encoding="utf-8")
++
++
++def run(argv: list[str], *, timeout: int = 900) -> subprocess.CompletedProcess:
++    try:
++        return subprocess.run(argv, cwd=ROOT, capture_output=True, text=True,
++                              encoding="utf-8", errors="replace", timeout=timeout,
++                              check=False)
++    except (OSError, subprocess.TimeoutExpired) as error:
++        raise RuntimeError(f"required tool unavailable or timed out: {argv[0]}") from error
++
++
++def version(tool: str) -> str:
++    try:
++        result = run([tool, "--version"], timeout=30)
++    except RuntimeError:
++        return "unavailable"
++    return result.stdout.strip().splitlines()[0] if result.returncode == 0 and result.stdout.strip() else "unavailable"
++
++
++def compose_issues(config: dict, policy: dict) -> list[dict]:
++    issues: list[dict] = []
++    services = config.get("services")
++    if not isinstance(services, dict) or not services:
++        return [{"check": "services", "reason": "no services"}]
++    if policy["test_service"] not in services:
++        issues.append({"check": "test_service", "reason": "configured service missing"})
++    for name, service in services.items():
++        if service.get("privileged") is True:
++            issues.append({"check": "privileged", "service": name})
++        if service.get("network_mode") == "host":
++            issues.append({"check": "host_network", "service": name})
++        if service.get("ports"):
++            issues.append({"check": "published_port", "service": name})
++        for volume in service.get("volumes", []):
++            if isinstance(volume, dict) and volume.get("type") == "bind":
++                issues.append({"check": "host_bind_mount", "service": name})
++    for name, network in (config.get("networks") or {}).items():
++        if network.get("external") is True:
++            issues.append({"check": "external_network", "network": name})
++    return issues
++
++
++def redact_semgrep_payload(payload: dict) -> tuple[list[dict], int]:
++    findings = []
++    for item in payload.get("results", []):
++        extra = item.get("extra", {})
++        severity = str(extra.get("severity", "WARNING")).upper()
++        findings.append({
++            "rule_id": item.get("check_id", "unknown"),
++            "path": item.get("path", "unknown"),
++            "line": (item.get("start") or {}).get("line"),
++            "severity": severity,
++            "disposition": "blocking" if severity == "ERROR" else "candidate",
++        })
++    return findings, len(payload.get("errors", []))
++
++
++def redact_secret_payload(payload: dict) -> list[dict]:
++    results = payload.get("results")
++    if not isinstance(results, dict):
++        raise ValueError("secret scanner schema is invalid")
++    return [{"path": path, "type": row.get("type", "unknown"), "line": row.get("line_number")}
++            for path, rows in results.items() for row in rows]
++
++
++def separate_reviewed_secret_candidates(candidates: list[dict], policy: dict,
++                                        root: Path = ROOT) -> tuple[list[dict], list[dict]]:
++    release_tools = policy.get("release_tools", {})
++    checksums = {spec.get("sha256") for platforms in release_tools.values() if isinstance(platforms, dict)
++                 for spec in platforms.values() if isinstance(spec, dict)} if isinstance(release_tools, dict) else set()
++    blocked, reviewed = [], []
++    for candidate in candidates:
++        path = str(candidate.get("path", "")).replace("\\", "/")
++        line_number = candidate.get("line")
++        candidate_type = candidate.get("type")
++        if path != "ci/security-policy.json":
++            blocked.append(candidate)
++            continue
++        if not isinstance(line_number, int) or isinstance(line_number, bool) or line_number < 1:
++            blocked.append(candidate)
++            continue
++        try:
++            lines = (root / path).read_text(encoding="utf-8").splitlines()
++            line = lines[line_number - 1].strip()
++        except (OSError, IndexError):
++            blocked.append(candidate)
++            continue
++        checksum_prefix = '"sha256": "'
++        checksum_value = (line[len(checksum_prefix):-2] if line.endswith('\",') else
++                          line[len(checksum_prefix):-1] if line.startswith(checksum_prefix) and line.endswith('"') else "")
++        known_release_checksum = (
++            path == "ci/security-policy.json"
++            and candidate_type == "Hex High Entropy String"
++            and line.startswith(checksum_prefix)
++            and checksum_value in checksums
++        )
++        (reviewed if known_release_checksum else blocked).append(candidate)
++    return blocked, reviewed
++
++
++def compose_report(policy: dict) -> dict:
++    compose_version = run(["docker", "compose", "version", "--short"], timeout=30)
++    args = ["docker", "compose"]
++    for compose_file in policy["compose_files"]:
++        args.extend(["-f", compose_file])
++    args.extend(["config", "--format", "json"])
++    result = run(args, timeout=120)
++    base = {"check": "compose", "tool": "docker compose",
++            "tool_version": compose_version.stdout.strip() if compose_version.returncode == 0 else "unavailable",
++            **context(policy)}
++    if result.returncode != 0:
++        return {**base, "result": "failed", "reason": "Compose configuration could not be rendered"}
++    try:
++        config = json.loads(result.stdout)
++    except json.JSONDecodeError:
++        return {**base, "result": "failed", "reason": "Compose returned malformed configuration"}
++    issues = compose_issues(config, policy)
++    return {**base, "result": "passed" if not issues else "failed", "issues": issues}
++
++
++def semgrep_report(policy: dict) -> dict:
++    raw = run(["semgrep", "scan", "--config", policy["semgrep_config"], "--json", "--quiet", "."], timeout=900)
++    base = {"check": "semgrep", "tool": "semgrep", "tool_version": version("semgrep"), **context(policy)}
++    if raw.returncode != 0:
++        return {**base, "result": "failed", "reason": "Semgrep did not complete"}
++    try:
++        payload = json.loads(raw.stdout)
++    except json.JSONDecodeError:
++        return {**base, "result": "failed", "reason": "Semgrep returned malformed output"}
++    findings, parse_errors = redact_semgrep_payload(payload)
++    blocked = any(row["disposition"] == "blocking" for row in findings) or parse_errors > 0
++    return {**base, "result": "failed" if blocked else "passed", "findings": findings,
++            "parse_error_count": parse_errors,
++            "redaction": {"source_lines": False, "source_snippets": False}}
++
++
++def secrets_report(policy: dict) -> dict:
++    raw = run(["detect-secrets", "scan", "--all-files"], timeout=900)
++    base = {"check": "secrets", "tool": "detect-secrets", "tool_version": version("detect-secrets"), **context(policy)}
++    if raw.returncode != 0:
++        return {**base, "result": "failed", "reason": "secret scanner did not complete"}
++    try:
++        payload = json.loads(raw.stdout)
++    except json.JSONDecodeError:
++        return {**base, "result": "failed", "reason": "secret scanner returned malformed output"}
++    try:
++        candidates = redact_secret_payload(payload)
++    except ValueError:
++        return {**base, "result": "failed", "reason": "secret scanner schema is invalid"}
++    candidates, reviewed = separate_reviewed_secret_candidates(candidates, policy)
++    return {**base, "result": "failed" if candidates else "passed", "candidates": candidates,
++            "reviewed_nonsecret_candidates": reviewed,
++            "redaction": {"secret_values": False, "secret_hashes": False}}
++
++
++def unit_report(policy: dict) -> dict:
++    image = f"purple-secure-ci/check:{uuid.uuid4().hex[:12]}"
++    docker_version = run(["docker", "version", "--format", "{{.Client.Version}}/{{.Server.Version}}"], timeout=30)
++    dockerfile = policy["dockerfile"]
++    build = run(["docker", "build", "--pull", "--platform", "linux/amd64", "--file", dockerfile,
++                 "--tag", image, policy["build_context"]], timeout=1800)
++    if build.returncode != 0:
++        return {"check": "unit", "result": "failed", "reason": "fixture image build failed",
++                "docker_version": docker_version.stdout.strip() if docker_version.returncode == 0 else "unavailable",
++                "image_removed": True, **context(policy)}
++    test = run(["docker", "run", "--rm", "--network", "none", "--entrypoint", "node", image,
++                "--test", f"/app/{policy['test_file']}"], timeout=300)
++    removal = run(["docker", "image", "rm", image], timeout=120)
++    return {"check": "unit", "result": "passed" if test.returncode == 0 and removal.returncode == 0 else "failed",
++            "docker_version": docker_version.stdout.strip() if docker_version.returncode == 0 else "unavailable",
++            "image_removed": removal.returncode == 0,
++            "test_result": "passed" if test.returncode == 0 else "failed", **context(policy)}
++
++
++def aggregate(results: dict[str, str]) -> dict:
++    missing = sorted(set(REQUIRED_JOBS) - results.keys())
++    extra = sorted(results.keys() - set(REQUIRED_JOBS))
++    failed = {name: results.get(name) for name in REQUIRED_JOBS if results.get(name) != "success"}
++    if missing or extra or failed:
++        raise ValueError(json.dumps({"missing": missing, "extra": extra, "not_success": failed}, sort_keys=True))
++    return {"result": "passed", "required_jobs": {name: "success" for name in REQUIRED_JOBS}}
++
++
++def main() -> int:
++    parser = argparse.ArgumentParser(description=__doc__)
++    actions = parser.add_subparsers(dest="action", required=True)
++    for action in ("unit", "semgrep", "secrets", "compose"):
++        sub = actions.add_parser(action)
++        sub.add_argument("--output", type=Path, required=True)
++    gate = actions.add_parser("aggregate")
++    for name in REQUIRED_JOBS:
++        gate.add_argument(f"--{name}", required=True)
++    args = parser.parse_args()
++    try:
++        policy = read_policy()
++        if args.action == "aggregate":
++            report = aggregate({name: getattr(args, name) for name in REQUIRED_JOBS})
++            print(json.dumps(report, sort_keys=True))
++            return 0
++        report = {"unit": unit_report, "semgrep": semgrep_report,
++                  "secrets": secrets_report, "compose": compose_report}[args.action](policy)
++        write_report(args.output, report)
++        print(json.dumps({"check": args.action, "result": report["result"],
++                          "report": str(args.output)}, sort_keys=True))
++        return 0 if report["result"] == "passed" else 1
++    except (OSError, ValueError, RuntimeError, KeyError, TypeError) as error:
++        print(json.dumps({"result": "failed", "reason": str(error)}, sort_keys=True))
++        return 1
++
++
++if __name__ == "__main__":
++    sys.exit(main())
+--- /dev/null
++++ b/ci/semgrep.yml
+@@ -0,0 +1,19 @@
++rules:
++  - id: untrusted-input-to-eval
++    languages: [javascript, typescript]
++    message: Untrusted input must not be evaluated as code.
++    severity: ERROR
++    patterns:
++      - pattern-either:
++          - pattern: eval($INPUT)
++          - pattern: new Function(..., $INPUT, ...)
++  - id: shell-command-construction
++    languages: [javascript, typescript]
++    message: Do not pass request-derived values to a shell command.
++    severity: ERROR
++    patterns:
++      - pattern-either:
++          - pattern: exec($COMMAND, ...)
++          - pattern: execSync($COMMAND, ...)
++          - pattern: $CHILD_PROCESS.exec($COMMAND, ...)
++          - pattern: $CHILD_PROCESS.execSync($COMMAND, ...)

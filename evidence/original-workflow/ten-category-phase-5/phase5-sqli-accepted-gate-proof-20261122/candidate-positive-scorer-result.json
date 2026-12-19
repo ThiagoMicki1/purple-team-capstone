@@ -1,0 +1,8 @@
+{
+  "correlation_id": "0f16b173576a4b72a729d43c007cef3d",
+  "destination": "isolated IDS scorer only; not Juice Shop",
+  "fixture_bytes": 26,
+  "fixture_sha256": "824a362b55d17e550c2f0b2c7e503861b45c9296fa805d97d1ab9a0ae546988d",
+  "status": "PASS",
+  "target_bytes": 52
+}

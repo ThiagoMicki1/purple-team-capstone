@@ -1,0 +1,21 @@
+secrets	Scan and write a redacted report	﻿2026-12-04T07:23:12.8097202Z ##[group]Run python3 ci/security_ci.py secrets --output "$RUNNER_TEMP/secrets.json"
+secrets	Scan and write a redacted report	2026-12-04T07:23:12.8097886Z ^[[36;1mpython3 ci/security_ci.py secrets --output "$RUNNER_TEMP/secrets.json"^[[0m
+secrets	Scan and write a redacted report	2026-12-04T07:23:12.8142245Z shell: /usr/bin/bash -e {0}
+secrets	Scan and write a redacted report	2026-12-04T07:23:12.8142527Z env:
+secrets	Scan and write a redacted report	2026-12-04T07:23:12.8142814Z   PULL_REQUEST_HEAD_SHA: e6490594eacce932d4d99aed719ccd6879af68be
+secrets	Scan and write a redacted report	2026-12-04T07:23:12.8143171Z ##[endgroup]
+secrets	Scan and write a redacted report	2026-12-04T07:23:13.7541119Z {"check": "secrets", "report": "/home/runner/work/_temp/secrets.json", "result": "failed"}
+secrets	Scan and write a redacted report	2026-12-04T07:23:13.7605996Z ##[error]Process completed with exit code 1.
+required	Reject missing, skipped, canceled, or failed required checks	﻿2026-12-04T07:23:39.0951821Z ##[group]Run test "$UNIT_RESULT" = success
+required	Reject missing, skipped, canceled, or failed required checks	2026-12-04T07:23:39.0952685Z ^[[36;1mtest "$UNIT_RESULT" = success^[[0m
+required	Reject missing, skipped, canceled, or failed required checks	2026-12-04T07:23:39.0953475Z ^[[36;1mtest "$SEMGREP_RESULT" = success^[[0m
+required	Reject missing, skipped, canceled, or failed required checks	2026-12-04T07:23:39.0954108Z ^[[36;1mtest "$SECRETS_RESULT" = success^[[0m
+required	Reject missing, skipped, canceled, or failed required checks	2026-12-04T07:23:39.0955077Z ^[[36;1mtest "$COMPOSE_RESULT" = success^[[0m
+required	Reject missing, skipped, canceled, or failed required checks	2026-12-04T07:23:39.1504955Z shell: /usr/bin/bash -e {0}
+required	Reject missing, skipped, canceled, or failed required checks	2026-12-04T07:23:39.1505681Z env:
+required	Reject missing, skipped, canceled, or failed required checks	2026-12-04T07:23:39.1506067Z   UNIT_RESULT: success
+required	Reject missing, skipped, canceled, or failed required checks	2026-12-04T07:23:39.1506471Z   SEMGREP_RESULT: success
+required	Reject missing, skipped, canceled, or failed required checks	2026-12-04T07:23:39.1506886Z   SECRETS_RESULT: failure
+required	Reject missing, skipped, canceled, or failed required checks	2026-12-04T07:23:39.1507303Z   COMPOSE_RESULT: success
+required	Reject missing, skipped, canceled, or failed required checks	2026-12-04T07:23:39.1507719Z ##[endgroup]
+required	Reject missing, skipped, canceled, or failed required checks	2026-12-04T07:23:39.1678773Z ##[error]Process completed with exit code 1.

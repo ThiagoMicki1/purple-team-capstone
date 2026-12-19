@@ -1,0 +1,13 @@
+{
+    "compose_down_exit_code":  0,
+    "passed":  true,
+    "remaining_networks":  [
+
+                           ],
+    "remaining_containers":  [
+
+                             ],
+    "remaining_volumes":  [
+
+                          ]
+}

@@ -1,0 +1,26 @@
+{
+  "result": "passed",
+  "ci_triggers": [
+    "push",
+    "pull_request"
+  ],
+  "pr_jobs": [
+    "compose",
+    "required",
+    "secrets",
+    "semgrep",
+    "unit"
+  ],
+  "required_needs": [
+    "unit",
+    "semgrep",
+    "secrets",
+    "compose"
+  ],
+  "pinned_action_count": 10,
+  "release_triggers": [
+    "push"
+  ],
+  "hosted_actions_run": false,
+  "target_revision": "e99b258c2b12f0198fadd0397fb07e6faaf2cdfd"
+}

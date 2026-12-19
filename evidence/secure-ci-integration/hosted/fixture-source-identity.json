@@ -1,0 +1,78 @@
+{
+  "all_normalized_text_match": true,
+  "dockerignore_present_in_checkout": false,
+  "files": [
+    {
+      "local_git_blob_sha1": "fb4803db8bbb19eb3795db5ace11759a21408260",
+      "normalized_sha256": "59c1c0e27349df8f1d8aa98be16c80698a09f48a0b184453fedc9b1060a606f8",
+      "normalized_text_match": true,
+      "path": "Dockerfile",
+      "raw_bytes_match": false,
+      "remote_git_blob_sha1": "da0cd4194c40938c997beca876df55af3f9c8bf8"
+    },
+    {
+      "local_git_blob_sha1": "ceb828c831db0481233431b37b341833b5c646a3",
+      "normalized_sha256": "c29305bb0cb7e8f0e5caa2291a186fa88cc7ec9fdcba8634897f75c33856ef54",
+      "normalized_text_match": true,
+      "path": "Dockerfile.phase2",
+      "raw_bytes_match": true,
+      "remote_git_blob_sha1": "ceb828c831db0481233431b37b341833b5c646a3"
+    },
+    {
+      "local_git_blob_sha1": "d28bbf0d9949daf9bad0886bcb94982a07f81b87",
+      "normalized_sha256": "ce05f01206862f986487457b9bfd80b08b97813f4893dc921b9f800e0743ba18",
+      "normalized_text_match": true,
+      "path": "package.json",
+      "raw_bytes_match": true,
+      "remote_git_blob_sha1": "d28bbf0d9949daf9bad0886bcb94982a07f81b87"
+    },
+    {
+      "local_git_blob_sha1": "1ed82934ea185c232897b8500d9a8033a00bdb5a",
+      "normalized_sha256": "9663d07b5b52ffbc0f3e5482de88fc86e834639355fe7b63a45e02fdd239bcc6",
+      "normalized_text_match": true,
+      "path": "package-lock.json",
+      "raw_bytes_match": true,
+      "remote_git_blob_sha1": "1ed82934ea185c232897b8500d9a8033a00bdb5a"
+    },
+    {
+      "local_git_blob_sha1": "053642baa44471a70d8d97980458abe5fd9618ed",
+      "normalized_sha256": "5b8fdeb8fcb7579423f13a9f637dd189b1614f7e1c4ecb5b286e3891bd40aee3",
+      "normalized_text_match": true,
+      "path": "app.mjs",
+      "raw_bytes_match": true,
+      "remote_git_blob_sha1": "053642baa44471a70d8d97980458abe5fd9618ed"
+    },
+    {
+      "local_git_blob_sha1": "01ba3960b50f1f6c9a186a0afabb45621f099da9",
+      "normalized_sha256": "64cf4d77f94b2c420ceb8ad8d42c642e8655a1a90e221f01a39e42989f7ea943",
+      "normalized_text_match": true,
+      "path": "health.test.mjs",
+      "raw_bytes_match": true,
+      "remote_git_blob_sha1": "01ba3960b50f1f6c9a186a0afabb45621f099da9"
+    },
+    {
+      "local_git_blob_sha1": "a5ded9d5b89892ca9b0ca60cc2413dcd00ce45d9",
+      "normalized_sha256": "5780fc8e716621be947b38e22bda6cd8ce374eacc48e41375513ad4c395a122b",
+      "normalized_text_match": true,
+      "path": "compose.yaml",
+      "raw_bytes_match": true,
+      "remote_git_blob_sha1": "a5ded9d5b89892ca9b0ca60cc2413dcd00ce45d9"
+    },
+    {
+      "local_git_blob_sha1": "9ad25a7fb566e93836bab7e48d0bbd9da562750c",
+      "normalized_sha256": "25c6acb3af33ae1dda484443d19e36ed67aadc97b9c8483ddb6bed5b94e8eec1",
+      "normalized_text_match": true,
+      "path": "discovery-routes.json",
+      "raw_bytes_match": true,
+      "remote_git_blob_sha1": "9ad25a7fb566e93836bab7e48d0bbd9da562750c"
+    }
+  ],
+  "hosted_repository": "ThiagoMicki1/capstone-secure-ci-integration-20261204",
+  "hosted_revision": "cd61626b35f8e2cc76b132954da53496f9746a06",
+  "local_fixture": "tests/compose-onboarding/express",
+  "method": "compare tracked hosted Git blobs and local fixture bytes; normalize CRLF/LF only before text comparison",
+  "raw_byte_differences": [
+    "Dockerfile"
+  ],
+  "schema_version": "secure-ci-fixture-source-identity/v1"
+}

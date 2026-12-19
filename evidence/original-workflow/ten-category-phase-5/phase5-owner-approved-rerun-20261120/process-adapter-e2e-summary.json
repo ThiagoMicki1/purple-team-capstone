@@ -1,0 +1,15 @@
+{
+    "detector_image_id":  "sha256:b5a81766af6706b735dfae40c8f377c8c9e031aa28b3ba03032fd4962822c420",
+    "detector_image_tag":  "purple-team/offline-ids-phase5-observe:e96c73b86ba0",
+    "runner_image_id":  "sha256:e0537cf92a25197c96456f4c6ffee0579889ed3ac67de670fd10dd544dffce83",
+    "reference_source_revision":  "c6151d255367b0bb03ad03f1603ff5eb55372575",
+    "network_internal":  true,
+    "detector_host_published_ports":  0,
+    "ordinary_process_invocations":  1,
+    "denial_process_invocations":  0,
+    "trusted_event_finding_id":  "PT-OS-COMMAND-INJECTION-001",
+    "trusted_event_source":  "trusted_app_event",
+    "trusted_event_reason":  "application_policy_denied",
+    "trusted_event_outcome":  "app_denied",
+    "verdict":  "PASS"
+}

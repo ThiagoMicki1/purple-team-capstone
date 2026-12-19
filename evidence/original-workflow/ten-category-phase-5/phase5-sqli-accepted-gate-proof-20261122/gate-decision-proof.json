@@ -1,0 +1,90 @@
+{
+  "benign_app_handoff": {
+    "app_image_id": "sha256:e17045a4da7f5aea32e13d3671440e4f9ed966a27b6566273913e213ba0203b2",
+    "app_revision": "57ffbd0982e2f8d7583bccbbe690446b1d2c911c",
+    "benign_sqli_alerts": 0,
+    "decoded_nonempty_handoffs_matched": 7,
+    "empty_or_missing_no_score_cases": 2,
+    "http_200_cases": 9,
+    "status": "PASS"
+  },
+  "frozen": {
+    "contract_sha256": "82a450fde161f3f86dbda103eb0839ef75fafea1dcd99084b6d29fc0e0a1b0f3",
+    "model_fingerprint": "b6a234a6bab4b2b10c99a1f814a91e92e014c594eec6a2d24bece5c497421804",
+    "model_sha256": "e8f8e610ae56f9d9169b1a8bff582ec9c22bf27738e0659408a3716839d76f76",
+    "profile": "juice_shop_query",
+    "router_sha256": "96153eb4570091d8ca8de05e0c721dc35770ecdd91ecafd6e16f9e2d895beac5",
+    "selected_model": "B",
+    "threshold_A": 0.20708153611682614,
+    "threshold_B": 0.35786529154200997,
+    "vectorizer_sha256": "daf8b2330557e9ca4feb28a340417626bc4c9394f0b4474891ec28c7fce184cb"
+  },
+  "ids": {
+    "alert": true,
+    "app_image_id": "sha256:e17045a4da7f5aea32e13d3671440e4f9ed966a27b6566273913e213ba0203b2",
+    "app_revision": "57ffbd0982e2f8d7583bccbbe690446b1d2c911c",
+    "correlation_id": "0f16b173576a4b72a729d43c007cef3d",
+    "disposition": "monitor_only",
+    "event": "detector_alert",
+    "ids_image_id": "sha256:e0537cf92a25197c96456f4c6ffee0579889ed3ac67de670fd10dd544dffce83",
+    "incident_id": "2e2f4ec3763e4afaa3b8c20d5d14af79",
+    "latest_isolated_rerun": {
+      "correlation_id": "0652c532c29a4d14949f3fd9ed9da92c",
+      "incident_id": "18cb94b7bcfc42a691421ea6001387d7",
+      "redacted": true,
+      "same_fixture_sha256": true,
+      "status": "PASS"
+    },
+    "model_score": 0.882592759733467,
+    "redacted": true,
+    "source": "signed_app_input",
+    "status": "PASS",
+    "threshold": 0.35786529154200997
+  },
+  "limits": [
+    "The IDS incident is the previously successful exact-artifact monitor-only run; its positive fixture stayed offline.",
+    "The disposable gate harness passes the same score, threshold, and derived positive flag into the existing lab decision helper using a test-only source label.",
+    "The IDS event intentionally omits the numeric score; the redacted scorer comparison carries it and shares a correlation ID with the incident.",
+    "The normal offline_model source remains monitor-only; this does not enable shared gate enforcement or production blocking.",
+    "The benign below-threshold score is forwarded with the existing helper's uncertain alert classification."
+  ],
+  "recorder_gate": {
+    "benign_model_decision": {
+      "alert": true,
+      "forward": true,
+      "http_status": 200,
+      "positive": false,
+      "reason": "uncertain",
+      "recorder_calls": 1,
+      "route": "inventory",
+      "score": 0.12591545115247463,
+      "threshold": 0.35786529154200997
+    },
+    "cleanup_verified": true,
+    "compose_cleanup_verified": true,
+    "out_of_scope_positive_decision": {
+      "alert": true,
+      "forward": true,
+      "http_status": 200,
+      "reason": "outside_finding_scope",
+      "recorder_paths": 1,
+      "route": "other",
+      "score": 0.882592759733467,
+      "threshold": 0.35786529154200997
+    },
+    "positive_model_decision": {
+      "alert": true,
+      "forward": false,
+      "http_status": 403,
+      "model_fingerprint": "b6a234a6bab4b2b10c99a1f814a91e92e014c594eec6a2d24bece5c497421804",
+      "reason": "simulated_gate_block",
+      "recorder_calls": 0,
+      "route": "inventory",
+      "score": 0.882592759733467,
+      "threshold": 0.35786529154200997
+    },
+    "transport": "127.0.0.1 only; ephemeral ports"
+  },
+  "scope": "SQLi only; local loopback ephemeral gate adapter and disposable recorder",
+  "status": "PASS"
+}

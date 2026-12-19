@@ -1,0 +1,34 @@
+{
+  "check": "new release evidence cross-check",
+  "checks": {
+    "archive_config": true,
+    "archive_hash": true,
+    "archive_manifest": true,
+    "checkout_clean": true,
+    "database_status_hash": true,
+    "database_valid_fresh": true,
+    "eligible": true,
+    "grype_scan_hash": true,
+    "loaded_image_matches_manifest": true,
+    "local_ci_same_revision": true,
+    "pinned_tools": false,
+    "policy_hash": true,
+    "release_digest": true,
+    "required_gate": true,
+    "sbom_hash": true,
+    "source_revision": true
+  },
+  "grype_database_age_hours": 19.83,
+  "manifest_digest": "sha256:1b4588eae5c69b277561340922a8771ef44a2fbb28c463ffc421498912271d3f",
+  "release_digest": "fb03c67cfc4853629d25fe4cbb32fa920950d329ff04c86c18cbc979bcb0ee6a",
+  "result": "failed",
+  "severity_counts": {
+    "Critical": 0,
+    "High": 0,
+    "Low": 0,
+    "Medium": 3,
+    "Negligible": 0,
+    "Unknown": 0
+  },
+  "source_revision": "edeaac2a4f124785b325ca8f30e48883d2763ed0"
+}

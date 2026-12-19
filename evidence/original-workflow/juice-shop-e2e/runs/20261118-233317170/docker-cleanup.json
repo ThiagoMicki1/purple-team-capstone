@@ -1,0 +1,29 @@
+{
+  "cache_preserved": true,
+  "original_cache_tag": "purple-team/juice-shop:5960fe0d01019b794858f9d5af58c1f95ecfbf79",
+  "original_engine_image_id_after": "sha256:38dfc586129a950429ca01f04951bd6f923fb2cb0f15fcbf2e899adb0512dc60",
+  "original_engine_image_id_before": "sha256:38dfc586129a950429ca01f04951bd6f923fb2cb0f15fcbf2e899adb0512dc60",
+  "passed": true,
+  "proof_resources_remaining": {
+    "containers": [],
+    "networks": [],
+    "volumes": []
+  },
+  "proof_tags_removed": [
+    {
+      "engine_image_id": "sha256:38dfc586129a950429ca01f04951bd6f923fb2cb0f15fcbf2e899adb0512dc60",
+      "result": "Untagged: purple-team/juice-shop:before-e2e-25860\nUntagged: moby-dangling@sha256:38dfc586129a950429ca01f04951bd6f923fb2cb0f15fcbf2e899adb0512dc60",
+      "tag": "purple-team/juice-shop:before-e2e-25860"
+    },
+    {
+      "engine_image_id": "sha256:38dfc586129a950429ca01f04951bd6f923fb2cb0f15fcbf2e899adb0512dc60",
+      "result": "Untagged: purple-team/juice-shop:e2e-hosted-5960fe0d01019b794858f9d5af58c1f95ecfbf79",
+      "tag": "purple-team/juice-shop:e2e-hosted-5960fe0d01019b794858f9d5af58c1f95ecfbf79"
+    },
+    {
+      "engine_image_id": "sha256:38dfc586129a950429ca01f04951bd6f923fb2cb0f15fcbf2e899adb0512dc60",
+      "result": "Untagged: purple-team/juice-shop:local-cache-before-e2e-5960fe0d01019b794858f9d5af58c1f95ecfbf79",
+      "tag": "purple-team/juice-shop:local-cache-before-e2e-5960fe0d01019b794858f9d5af58c1f95ecfbf79"
+    }
+  ]
+}

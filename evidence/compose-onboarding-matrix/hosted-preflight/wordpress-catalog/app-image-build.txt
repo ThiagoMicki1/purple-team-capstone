@@ -1,0 +1,41 @@
+$ docker build --label org.opencontainers.image.revision=a0c519be4159b9f0e2e29b2b7826ea8ae3d9273d --tag purple-team/onboarded-app:a0c519be4159b9f0e2e29b2b7826ea8ae3d9273d .
+
+[stderr]
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 155B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/wordpress:7.1.5-php8.3-apache
+#2 DONE 0.3s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 64B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 456B done
+#4 DONE 0.0s
+
+#5 [1/2] FROM docker.io/library/wordpress:7.1.5-php8.3-apache@sha256:5ae5182618e8f8015f40d24a2aec4d53352bb2c7234c1b66707250edacaf44e2
+#5 resolve docker.io/library/wordpress:7.1.5-php8.3-apache@sha256:5ae5182618e8f8015f40d24a2aec4d53352bb2c7234c1b66707250edacaf44e2 0.0s done
+#5 DONE 0.0s
+
+#6 [2/2] COPY health-plugin.php /usr/src/wordpress/wp-content/mu-plugins/catalog-health.php
+#6 CACHED
+
+#7 exporting to image
+#7 exporting layers done
+#7 exporting manifest sha256:d00c3d18b455789b9cb29e6d99cbf31f1e9b6058d6e7483c5893d49072f4cd7c 0.0s done
+#7 exporting config sha256:bc789ed7d22ea5e7b1d29eef4c8470cc8af8fb01e61d5cf74efc4c100d322229 0.0s done
+#7 exporting attestation manifest sha256:edb35f149b599f410ec145b78aef7121b18e0f3e32c523013a683506e0db46bc 0.0s done
+#7 exporting manifest list sha256:04b49043a5cc733ef08e785f8f20eeaf5dac568e04371cd4336b0710986f280b
+#7 exporting manifest list sha256:04b49043a5cc733ef08e785f8f20eeaf5dac568e04371cd4336b0710986f280b 0.0s done
+#7 naming to docker.io/purple-team/onboarded-app:a0c519be4159b9f0e2e29b2b7826ea8ae3d9273d done
+#7 unpacking to docker.io/purple-team/onboarded-app:a0c519be4159b9f0e2e29b2b7826ea8ae3d9273d 0.0s done
+#7 DONE 0.1s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/a0bvja9u116yya999dtczc0ul
+
+[exit_code=0]

@@ -1,0 +1,8 @@
+{
+  "command": "docker ps/volume ls/network ls filtered to purple-; inspect TEMP purple-phase2-onboarding-*",
+  "containers_remaining": [],
+  "volumes_remaining": [],
+  "networks_remaining": [],
+  "phase2_scratch_directories_remaining": [],
+  "passed": true
+}

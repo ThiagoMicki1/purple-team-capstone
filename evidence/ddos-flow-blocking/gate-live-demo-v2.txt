@@ -1,0 +1,17 @@
+Owner-approved isolated gate run; one inert positive validation summary; no flood or replay.
+ Container capstone-ddos-flow-lab-monitor-run-a0f1db2fe2fe Creating 
+ Container capstone-ddos-flow-lab-monitor-run-a0f1db2fe2fe Created 
+{"decision": "alert", "disposition": "monitor_only", "http_status": 200, "incident_action": "incident_updated", "input_values_serialized": false, "model_version": "pt-ddos-flow-logreg-synthetic-v1", "score": 0.99998932, "threshold": 0.95946843334675}
+{"approval_id": "DDOS-GATE-APPROVAL-2026-12-05-02", "config_sha256": "42e03292f8401e11983b1f3a8df16f4638e76780dd371b29e30789e733722c5f", "expiry_seconds": 600, "method": "GET", "mode": "active", "model_sha256": "d94492337b3247cfb8ebdee9ba32a6ffbf0e12ffdcd3cbf8aeaaecd27a1372cb", "route": "/ddos-recorder/targeted", "service_id": "capstone-ddos-recorder", "threshold": 0.95946843334675}
+{"after_controls": {"below_threshold": 3, "control": 4, "targeted": 4}, "after_rejected_target": {"below_threshold": 2, "control": 3, "targeted": 4}, "before": {"below_threshold": 2, "control": 3, "targeted": 4}, "below_threshold": {"body": {"recorded": true, "route": "below_threshold"}, "status": 200}, "control": {"body": {"recorded": true, "route": "control"}, "status": 200}, "targeted_rejection": {"body": {"forwarded": false, "reason": "frozen_alert"}, "status": 403}}
+capstone-ddos-flow-lab-monitor-1
+{"after": {"below_threshold": 3, "control": 5, "targeted": 5}, "before": {"below_threshold": 3, "control": 4, "targeted": 4}, "control": {"body": {"recorded": true, "route": "control"}, "status": 200}, "gate": "active", "monitor": "stopped", "targeted": {"body": {"recorded": true, "route": "targeted"}, "status": 200}}
+capstone-ddos-flow-lab-monitor-1
+running healthy
+{"approval_id": "DDOS-GATE-APPROVAL-2026-12-05-02", "mode": "monitor", "retired": true}
+{"approval_id": "DDOS-GATE-APPROVAL-2026-12-05-02", "mode": "retired", "retired_at": "2026-12-05T06:22:18.830372+00:00"}
+ Container capstone-ddos-flow-lab-monitor-run-6466b460c852 Creating 
+ Container capstone-ddos-flow-lab-monitor-run-6466b460c852 Created 
+{"decision": "alert", "disposition": "monitor_only", "http_status": 200, "incident_action": "incident_updated", "input_values_serialized": false, "model_version": "pt-ddos-flow-logreg-synthetic-v1", "score": 0.99998932, "threshold": 0.95946843334675}
+{"body": {"recorded": true, "route": "targeted"}, "forwarded": true, "mode": "retired", "target_status": 200}
+snapshot {"targeted":6,"control":5,"below_threshold":3}

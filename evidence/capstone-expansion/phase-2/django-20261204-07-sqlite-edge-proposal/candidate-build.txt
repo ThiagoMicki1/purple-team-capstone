@@ -1,0 +1,85 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 393B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-alpine3.24@sha256:a61cbd76a882645de7f91423329fe43a67eed60d7da24f9e5331414bb3618b20
+#2 DONE 0.4s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/5] FROM docker.io/library/python:3.12-alpine3.24@sha256:a61cbd76a882645de7f91423329fe43a67eed60d7da24f9e5331414bb3618b20
+#4 resolve docker.io/library/python:3.12-alpine3.24@sha256:a61cbd76a882645de7f91423329fe43a67eed60d7da24f9e5331414bb3618b20 0.0s done
+#4 CACHED
+
+#5 [internal] load build context
+#5 transferring context: 5.46kB done
+#5 DONE 0.0s
+
+#6 [2/5] RUN apk upgrade --no-cache && apk add --no-cache --repository=https://dl-cdn.alpinelinux.org/alpine/edge/main sqlite-libs=3.54.1-r0
+#6 0.947 Preupgrading:
+#6 0.948 (1/2) Upgrading libapk (3.0.9-r0 -> 3.0.11-r0)
+#6 0.969 (2/2) Upgrading apk-tools (3.0.9-r0 -> 3.0.11-r0)
+#6 1.058 Executing busybox-1.37.0-r31.trigger
+#6 1.108 Continuing with the main upgrade transaction:
+#6 1.617 (1/8) Upgrading libcrypto3 (3.5.9-r0 -> 3.5.10-r0)
+#6 1.779 (2/8) Upgrading libffi (3.5.2-r1 -> 3.8.2-r0)
+#6 1.859 (3/8) Upgrading libssl3 (3.5.9-r0 -> 3.5.10-r0)
+#6 1.902 (4/8) Upgrading krb5-libs (1.22.2-r1 -> 1.22.3-r0)
+#6 1.978 (5/8) Upgrading zlib (1.3.2-r1 -> 1.4-r0)
+#6 2.014 (6/8) Upgrading busybox (1.37.0-r31 -> 1.37.0-r32)
+#6 2.065   Executing busybox-1.37.0-r32.post-upgrade
+#6 2.092 (7/8) Upgrading ssl_client (1.37.0-r31 -> 1.37.0-r32)
+#6 2.113 (8/8) Upgrading busybox-binsh (1.37.0-r31 -> 1.37.0-r32)
+#6 2.123 Executing busybox-1.37.0-r32.trigger
+#6 2.127 Executing ca-certificates-20261020-r0.trigger
+#6 2.187 OK: 13.5 MiB in 38 packages
+#6 2.859 (1/1) Upgrading sqlite-libs (3.53.4-r0 -> 3.54.1-r0)
+#6 2.946 OK: 13.5 MiB in 38 packages
+#6 DONE 3.0s
+
+#7 [3/5] WORKDIR /app
+#7 DONE 0.0s
+
+#8 [4/5] RUN pip install --no-cache-dir Django==5.2.20 psycopg2-binary==2.9.10
+#8 2.402 Collecting Django==5.2.20
+#8 2.524   Downloading django-5.2.20-py3-none-any.whl.metadata (4.1 kB)
+#8 2.621 Collecting psycopg2-binary==2.9.10
+#8 2.638   Downloading psycopg2_binary-2.9.10-cp312-cp312-musllinux_1_2_x86_64.whl.metadata (4.9 kB)
+#8 2.673 Collecting asgiref>=3.8.1 (from Django==5.2.20)
+#8 2.686   Downloading asgiref-3.13.0-py3-none-any.whl.metadata (12 kB)
+#8 2.718 Collecting sqlparse>=0.3.1 (from Django==5.2.20)
+#8 2.729   Downloading sqlparse-0.6.1-py3-none-any.whl.metadata (6.9 kB)
+#8 2.742 Downloading django-5.2.20-py3-none-any.whl (8.3 MB)
+#8 3.458    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.3/8.3 MB 12.4 MB/s eta 0:00:00
+#8 3.481 Downloading psycopg2_binary-2.9.10-cp312-cp312-musllinux_1_2_x86_64.whl (3.0 MB)
+#8 3.717    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 12.7 MB/s eta 0:00:00
+#8 3.771 Downloading asgiref-3.13.0-py3-none-any.whl (27 kB)
+#8 3.980 Downloading sqlparse-0.6.1-py3-none-any.whl (51 kB)
+#8 4.061 Installing collected packages: sqlparse, psycopg2-binary, asgiref, Django
+#8 6.673 Successfully installed Django-5.2.20 asgiref-3.13.0 psycopg2-binary-2.9.10 sqlparse-0.6.1
+#8 6.673 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#8 6.790 
+#8 6.790 [notice] A new release of pip is available: 25.0.1 -> 26.3
+#8 6.790 [notice] To update, run: pip install --upgrade pip
+#8 DONE 7.0s
+
+#9 [5/5] COPY app.py ./
+#9 DONE 0.1s
+
+#10 exporting to image
+#10 exporting layers
+#10 exporting layers 1.7s done
+#10 exporting manifest sha256:d04c4b077bf47e5808575365c76637b532609be3b60c30f9f551814a58a6de2b 0.0s done
+#10 exporting config sha256:01b33f73dbc5a7fb7166de2f551f3ed6126aa41751e45925fe76063aa5d90f6f 0.0s done
+#10 exporting attestation manifest sha256:5b299ddb8afcdef08be7fd763426da644a07e3dfbfa54f7014b21c9d789b8476 0.0s done
+#10 exporting manifest list sha256:935c01a0db8e6babcea4f71ec69eec98c9f7072cab10044cc010243c29c31885 0.0s done
+#10 naming to docker.io/library/capstone-django-sqlite-edge-candidate:20261204-01 done
+#10 unpacking to docker.io/library/capstone-django-sqlite-edge-candidate:20261204-01
+#10 unpacking to docker.io/library/capstone-django-sqlite-edge-candidate:20261204-01 1.6s done
+#10 DONE 3.3s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/xyudsrgemv7zjwv0nkkz1j9gj

@@ -1,0 +1,26 @@
+{
+  "phase": "phase-2",
+  "result": "passed_for_disposable_fixture",
+  "expected": "exact proposal approval required; install is narrow, repeat is idempotent, stale/conflict reject, rollback is safe",
+  "observed": "synthetic approval matched target/base/digest/scope; preview listed 7 files; install added 7; reapply added 0; rollback removed only 7 managed files",
+  "approval_record": "owner-approval.simulated.json; simulation=true",
+  "proposal_digest": "39fcf7b1107d754320ad2f36e0f3ba024a341b1eb44457d7e7bd7f258514ee0e",
+  "installed_files": [
+    ".github/workflows/security-ci.yml",
+    ".github/workflows/security-release.yml",
+    "ci/compose.ci.yaml",
+    "ci/secure_release.py",
+    "ci/security-policy.json",
+    "ci/security_ci.py",
+    "ci/semgrep.yml"
+  ],
+  "rollback_unit_cases": "stale proposal, wrong owner scope, conflicts, partial-write recovery, changed-file refusal, unrelated workflow/file preservation passed",
+  "clean_checkout": {
+    "path": "C:\\Users\\THIAGO~1\\AppData\\Local\\Temp\\secure-ci-express-d10c7af8e3ea4074ad1e6cb52d37c744-clean",
+    "revision": "0cf4629da2112499acae381908e4aefbccf0a73c",
+    "matches_install_commit": true,
+    "worktree_clean": true
+  },
+  "hosted_install_or_actions": "not run; no named remote authorized",
+  "tests": "16 passed"
+}

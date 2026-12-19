@@ -1,0 +1,19 @@
+{"event":"frozen_sqli_router_ready","router_version":"profile-router-sqli-v2","router_sha256":"96153eb4570091d8ca8de05e0c721dc35770ecdd91ecafd6e16f9e2d895beac5","router_code_sha256":"e6230660fbd881cac4030f559356556e811630c71ce387de10ef3e0150973d6a","selected_model_by_profile":{"juice_shop_query":"B","vampi_username_path":"A","wordpress_json_title":"B"},"models":{"A":{"version":"v1-17914f353edfc958","model_sha256":"05a49b0bf0c70fa289b976010aa61b1c9ddf0902eb485c852f37dd229f5c2828","vectorizer_sha256":"bd9ec5824b779b263e4b6ac17891ef64e9b43a86063abc1c04a8fffe145180cd","threshold":0.20708153611682614},"B":{"version":"sqli-superviz26-char-superviz26-v1-dev","fingerprint":"b6a234a6bab4b2b10c99a1f814a91e92e014c594eec6a2d24bece5c497421804","model_sha256":"e8f8e610ae56f9d9169b1a8bff582ec9c22bf27738e0659408a3716839d76f76","vectorizer_sha256":"daf8b2330557e9ca4feb28a340417626bc4c9394f0b4474891ec28c7fce184cb","contract_sha256":"82a450fde161f3f86dbda103eb0839ef75fafea1dcd99084b6d29fc0e0a1b0f3","threshold":0.35786529154200997}},"raw_values_logged":false}
+Traceback (most recent call last):
+  File "/protection/ids.py", line 424, in <module>
+    main(sys.argv[1], sys.argv[2:])
+  File "/protection/ids.py", line 406, in main
+    server.gate = import_module("gate") if command in (
+                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/protection/gate.py", line 11, in <module>
+    from checks import finding_state
+ModuleNotFoundError: No module named 'checks'

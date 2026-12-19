@@ -1,0 +1,1 @@
+PASS: workflow YAML parsed; checks and assessment jobs present; revision-bound report artifact configured.

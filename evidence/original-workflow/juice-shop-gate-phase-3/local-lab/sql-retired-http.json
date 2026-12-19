@@ -1,0 +1,25 @@
+﻿{
+    "stage":  "sql-retired",
+    "expected_statuses":  [
+                              200,
+                              200,
+                              403
+                          ],
+    "actual":  {
+                   "storefront":  {
+                                      "status":  200,
+                                      "media_type":  "text/html",
+                                      "response_sha256":  "1c40061dcfd594d53e03ed3d26c3d79c259cd351d0a02d0cdfd25d65aabb78d6"
+                                  },
+                   "catalog":  {
+                                   "status":  200,
+                                   "media_type":  "application/json",
+                                   "response_sha256":  "6f8c1d67599f18c584e17adb42479d0a26ecdb85949016668240c945a66b7c67"
+                               },
+                   "search":  {
+                                  "status":  403,
+                                  "media_type":  "text/html",
+                                  "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                              }
+               }
+}

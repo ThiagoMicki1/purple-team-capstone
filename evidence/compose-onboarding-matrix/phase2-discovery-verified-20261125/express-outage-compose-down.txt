@@ -1,0 +1,27 @@
+docker :  Container phase2-express-f6af577e-purple-proxy-1 Stopping 
+At C:\Users\Thiago Micki\School\Capstone\evidence\compose-onboarding-matrix\phase2-discovery-verified-20261125\run_phas
+e2_discovery_verified.ps1:207 char:17
++                 docker @composeArgs down --volumes --remove-orphans
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Container phas...oxy-1 Stopping :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Container phase2-express-f6af577e-purple-proxy-1 Stopped 
+ Container phase2-express-f6af577e-purple-proxy-1 Removing 
+ Container phase2-express-f6af577e-purple-proxy-1 Removed 
+ Container phase2-express-f6af577e-detector-1 Stopping 
+ Container phase2-express-f6af577e-web-1 Stopping 
+ Container phase2-express-f6af577e-detector-1 Stopped 
+ Container phase2-express-f6af577e-detector-1 Removing 
+ Container phase2-express-f6af577e-detector-1 Removed 
+ Container phase2-express-f6af577e-web-1 Stopped 
+ Container phase2-express-f6af577e-web-1 Removing 
+ Container phase2-express-f6af577e-web-1 Removed 
+ Network phase2-express-f6af577e_edge Removing 
+ Network phase2-express-f6af577e_origin Removing 
+ Volume phase2-express-f6af577e_ids-state Removing 
+ Network phase2-express-f6af577e_app-events Removing 
+ Volume phase2-express-f6af577e_ids-state Removed 
+ Network phase2-express-f6af577e_origin Removed 
+ Network phase2-express-f6af577e_edge Removed 
+ Network phase2-express-f6af577e_app-events Removed 

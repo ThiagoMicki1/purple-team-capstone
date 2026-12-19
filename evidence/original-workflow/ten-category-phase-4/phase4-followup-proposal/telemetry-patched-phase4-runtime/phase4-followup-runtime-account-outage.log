@@ -1,0 +1,4 @@
+Command: docker compose --project-name capstone-phase4-followup-1f98d24 -f lab/compose.yaml -f lab/compose.ids.yaml -f lab/compose.phase4.yaml -f lab/compose.isolated.yaml -f lab/compose.checks.yaml run --rm --no-deps -T checks python -B /checks/phase4_checks.py login-account
+ Container capstone-phase4-followup-1f98d24-checks-run-f089b10907fd Creating 
+ Container capstone-phase4-followup-1f98d24-checks-run-f089b10907fd Created 
+{"account_failures": 10, "failed_statuses": [401], "limited_status": 429, "other_account_status": 401, "passed": true, "response_redacted": true}

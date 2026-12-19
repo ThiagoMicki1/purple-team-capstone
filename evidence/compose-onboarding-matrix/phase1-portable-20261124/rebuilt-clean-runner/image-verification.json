@@ -1,0 +1,70 @@
+{
+  "recorded_utc": "2026-11-24T22:26:18.291892+00:00",
+  "bundle_archive_sha256": "08761653cebce29514881a584ba29115a2d6f22838bfaf520b4949e9ee493b11",
+  "engine_server": "29.10.0 overlayfs",
+  "loaded_image_count": 10,
+  "expected_count": 10,
+  "images": [
+    {
+      "reference": "purple-team/offline-ids:v1-17914f353edfc958",
+      "expected_image_id": "sha256:444d5a13e9713bb8885cd6933d6b8c8e03ec23154bcb7da201999d5798093b29",
+      "actual_image_id": "sha256:444d5a13e9713bb8885cd6933d6b8c8e03ec23154bcb7da201999d5798093b29",
+      "matches": true
+    },
+    {
+      "reference": "purple-team/offline-ids:juice-shop-sqli-xss-v1-20261124",
+      "expected_image_id": "sha256:b5819ce4e768312593904bfd8ee970f5eea69344f03a7b48c56e37a8c3be3866",
+      "actual_image_id": "sha256:b5819ce4e768312593904bfd8ee970f5eea69344f03a7b48c56e37a8c3be3866",
+      "matches": true
+    },
+    {
+      "reference": "purple-team/offline-ids:sqli-profile-router-v2-20261124",
+      "expected_image_id": "sha256:731c3da16331e201f3d72c6a13685fb181376640c0ed4897a665d97edb9d51de",
+      "actual_image_id": "sha256:731c3da16331e201f3d72c6a13685fb181376640c0ed4897a665d97edb9d51de",
+      "matches": true
+    },
+    {
+      "reference": "purple-team/juice-shop-phase5-sqli-parameterized-search:ab63d9bf0122",
+      "expected_image_id": "sha256:bc25927bf367e5163c87efc8c2f90b8c952f0f1d9b1dfe42c58f7809539bb70c",
+      "actual_image_id": "sha256:bc25927bf367e5163c87efc8c2f90b8c952f0f1d9b1dfe42c58f7809539bb70c",
+      "matches": true
+    },
+    {
+      "reference": "purple-team/vampi-sqli-safe:f16052dce83f",
+      "expected_image_id": "sha256:02969bf9de186e73b80c882e716440c14039b8f8558b1c4834ab32c9605e6873",
+      "actual_image_id": "sha256:02969bf9de186e73b80c882e716440c14039b8f8558b1c4834ab32c9605e6873",
+      "matches": true
+    },
+    {
+      "reference": "purple-team/local/wordpress-catalog:phase5-sqli-json-profile-20261122",
+      "expected_image_id": "sha256:86c6c5f08956d3cfef88c638e1f52d3fb8c8e3062c352f8cc4876437d6595246",
+      "actual_image_id": "sha256:86c6c5f08956d3cfef88c638e1f52d3fb8c8e3062c352f8cc4876437d6595246",
+      "matches": true
+    },
+    {
+      "reference": "purple-team/local/wordpress-seed:lab",
+      "expected_image_id": "sha256:b1af92432bf5c5a306996ea27a9b22d35879e12690f976a3e69331249a18bd15",
+      "actual_image_id": "sha256:b1af92432bf5c5a306996ea27a9b22d35879e12690f976a3e69331249a18bd15",
+      "matches": true
+    },
+    {
+      "reference": "mariadb:11.8.5",
+      "expected_image_id": "sha256:345fa26d595e8c7fe298e0c4098ed400356f502458769c8902229b3437d6da2b",
+      "actual_image_id": "sha256:345fa26d595e8c7fe298e0c4098ed400356f502458769c8902229b3437d6da2b",
+      "matches": true
+    },
+    {
+      "reference": "purple-team/local/nginx-pinned:0dcc88822d45",
+      "expected_image_id": "sha256:0dcc88822d45581e65ae329f8be769762bf628d3b2bb7d2a077d4aa5c98b30e3",
+      "actual_image_id": "sha256:0dcc88822d45581e65ae329f8be769762bf628d3b2bb7d2a077d4aa5c98b30e3",
+      "matches": true
+    },
+    {
+      "reference": "purple-team/local/python-pinned:05a994d2344e",
+      "expected_image_id": "sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177",
+      "actual_image_id": "sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177",
+      "matches": true
+    }
+  ],
+  "passed": true
+}

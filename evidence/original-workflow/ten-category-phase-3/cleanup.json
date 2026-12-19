@@ -1,0 +1,12 @@
+﻿{
+    "project":  "capstone-ten-category-p3-45b5bec",
+    "containers_remaining":  0,
+    "networks_remaining":  0,
+    "volumes_remaining":  0,
+    "temporary_signing_files_remaining":  0,
+    "local_images_retained":  [
+                                "sha256:bf7879da1826be844bbbe44619709177e45f5a314680ecfc952a91f2d63343ac",
+                                "sha256:e154de2493ff6d6a95743b225be17abd83dcf43fd653e18ddfe4bf501fe7f7f3"
+                            ],
+    "passed":  true
+}

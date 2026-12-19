@@ -1,0 +1,52 @@
+{
+  "actual_frozen_config_sha256": "42e03292f8401e11983b1f3a8df16f4638e76780dd371b29e30789e733722c5f",
+  "approval_id": "DDOS-GATE-APPROVAL-2026-12-05-02",
+  "approved_config_sha256": "42e03292f8401e11983b1f3a8df16f4638e76780dd371b29e30789e733722c5f",
+  "freeze_note": "Original frozen.json and final-results.json were not modified. The post-evaluation proxy/operator/test hashes intentionally differ from the original whole-source hash manifest. Model bytes, cutoff, IDS scorer, and flow feature code are unchanged.",
+  "frozen_manifest_config_sha256": "42e03292f8401e11983b1f3a8df16f4638e76780dd371b29e30789e733722c5f",
+  "live_gate_verification_record": "gate-live-verification-v2.json",
+  "model": {
+    "cutoff": 0.95946843334675,
+    "sha256": "d94492337b3247cfb8ebdee9ba32a6ffbf0e12ffdcd3cbf8aeaaecd27a1372cb",
+    "version": "pt-ddos-flow-logreg-synthetic-v1"
+  },
+  "monitor_image_id": "sha256:caa559d08e8d0ab038bb6765db61217c440e779d806920cd4c0310dd89bcfdfe",
+  "original_frozen_source_sha256": {
+    "lab/ddos_flow/gate_operator.py": "8207c3008a28079e82d2aee1efeaa43127ab6086dc311bbcf7df177ee1880835",
+    "lab/ddos_flow/proxy.py": "088e5edaf9fadfa1a374c1110c7ad3d6b1007848239caeec836531d17e2892cd",
+    "lab/protection/ddos_flow.py": "402d8d87980ac65df44f8afaccd93d93a4bd53c8510540ed75bedf203e728285",
+    "lab/protection/ids.py": "8f065ff89a5b5fcf8ed16171cd3645d765eb062955377faaf1ec8ffcf3b97c59",
+    "tests/test_ddos_flow.py": "494c1b7421b06cbaba734be51bd5fa7c989d2cc54302a92af02eb007b11234f4"
+  },
+  "preserved_evaluation_records": {
+    "attempt_02_final_result_sha256": "17e5fd1544d254479a753df967e671499740959618ec2df331c46c7486492e82",
+    "attempt_02_freeze_manifest_sha256": "1e73c7693aa42ce80976e63102267f4303385b2071b5fadd8375cf93f4dcf83d",
+    "configuration_sha256_matches_frozen": true,
+    "first_final_result_sha256": "c3d0934356572dd1c256e512392e2446193516a2dfd010a4c33c32eeb6aa8117",
+    "model_gate_pass_recorded": true,
+    "model_sha256_matches_frozen": true
+  },
+  "purpose": "post-evaluation gate configuration-integrity hardening; not a new model evaluation",
+  "rate_rule_cutoff_unchanged": 922.165,
+  "recorded_utc": "2026-12-05T06:16:29.968622+00:00",
+  "runtime_checks": {
+    "active_block_demo": "passed under owner-approved ID02; retired and torn down",
+    "approved_gate_outcome": "target 403 before recorder; controls 200; outage and retirement fail open; clean teardown",
+    "container_proxy_source_hashes_match_workspace": true,
+    "focused_regressions": "11 passed",
+    "gate_status": "monitor",
+    "monitor_demo": "frozen alert; duplicate suppressed; benign no-alert; target/control/below-threshold forwarded",
+    "monitor_health": "healthy",
+    "py_compile": "passed"
+  },
+  "runtime_source_sha256": {
+    "lab/ddos_flow/compose.yaml": "73cef2ba3e31a771d69e117574a765e338904338903d711eded6283124a76366",
+    "lab/ddos_flow/gate_operator.py": "0473bbc157b7489b0600365ca6b62110c988dde443374643dea6dea9afc56485",
+    "lab/ddos_flow/proxy.py": "b960b7f04fe13e957079adb369e4b9839d07c86300a688ec1394883d99a4f03c",
+    "lab/protection/ddos_flow.py": "402d8d87980ac65df44f8afaccd93d93a4bd53c8510540ed75bedf203e728285",
+    "lab/protection/ids.py": "8f065ff89a5b5fcf8ed16171cd3645d765eb062955377faaf1ec8ffcf3b97c59",
+    "lab/protection/input_profiles.py": "bb4b064ba63103162d309c212e0e6514852be07e9ee60dbe2f4408bc44e002c4",
+    "lab/protection/runtime.py": "bdf9c860f0802f5bd40dcc6006b77759c372c5a3761e0c76d5a29c592822827c",
+    "tests/test_ddos_flow.py": "2c08edf8114460f14a01bf2bf2c1ca410dc5bb54bb7be4036ed44536ad823cbc"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "app_port": 8000,
+  "app_profile": "django-compose",
+  "app_service": "web",
+  "blocking_grype_severities": [
+    "Critical",
+    "High",
+    "Unknown"
+  ],
+  "build_context": ".",
+  "compose_files": [
+    "compose.yaml"
+  ],
+  "compose_test_service": "web",
+  "dockerfile": "Dockerfile",
+  "health_path": "/healthz",
+  "max_grype_db_age_hours": 168,
+  "policy_version": "secure-ci/v1",
+  "promotion": {
+    "approval_binds": [
+      "repository_id",
+      "source_revision",
+      "release_digest",
+      "image.manifest_digest"
+    ],
+    "approval_required": true,
+    "published_ports": false,
+    "rollback": "clean Compose teardown when no prior approved image exists",
+    "staging_network_internal": true
+  },
+  "release_branch": "main",
+  "release_tools": {
+    "linux-amd64": {
+      "grype": {
+        "filename": "grype_0.121.3_linux_amd64.tar.gz",
+        "sha256": "e9da18cc1429e786722e32161288103600efffd8e483c90761f90485bd1bec85",
+        "url": "https://github.com/anchore/grype/releases/download/v0.121.3/grype_0.121.3_linux_amd64.tar.gz"
+      },
+      "syft": {
+        "filename": "syft_1.57.2_linux_amd64.tar.gz",
+        "sha256": "ad92bd3ec1b94a3df01d4d0aec199afa9c42b72e86da436ff5f837914d32706b",
+        "url": "https://github.com/anchore/syft/releases/download/v1.57.2/syft_1.57.2_linux_amd64.tar.gz"
+      }
+    },
+    "linux-arm64": {
+      "grype": {
+        "filename": "grype_0.121.3_linux_arm64.tar.gz",
+        "sha256": "b7815598d48da78bfd16f5b98ef28e1bb09c03d34fc8c3e350f99b6ccb3c7cba",
+        "url": "https://github.com/anchore/grype/releases/download/v0.121.3/grype_0.121.3_linux_arm64.tar.gz"
+      },
+      "syft": {
+        "filename": "syft_1.57.2_linux_arm64.tar.gz",
+        "sha256": "8efe605309c98798e1ee0cffdcf8c05ca26819b4cd44c0b03650f1e963e9bdb6",
+        "url": "https://github.com/anchore/syft/releases/download/v1.57.2/syft_1.57.2_linux_arm64.tar.gz"
+      }
+    },
+    "windows-amd64": {
+      "grype": {
+        "filename": "grype_0.121.3_windows_amd64.zip",
+        "sha256": "3007a5afea25c60030a49d6c24d4e5abb6c94c0dbeed7ea303eb26df8e900c18",
+        "url": "https://github.com/anchore/grype/releases/download/v0.121.3/grype_0.121.3_windows_amd64.zip"
+      },
+      "syft": {
+        "filename": "syft_1.57.2_windows_amd64.zip",
+        "sha256": "0a10e03ffd124c304fd7e7491262dba2e5f68eb12378b106d7525146675b2e3a",
+        "url": "https://github.com/anchore/syft/releases/download/v1.57.2/syft_1.57.2_windows_amd64.zip"
+      }
+    }
+  },
+  "repository_id": "local:capstone-secure-ci-django-django-20261204-02",
+  "reviewed_fixture_files": [
+    {
+      "path": "app.py",
+      "sha256": "cc97fc64f8568ff55e0179cd6fe2a6303bfc3e552ad371164daa721ed8fa2109"
+    },
+    {
+      "path": "compose.yaml",
+      "sha256": "05785443de586e413b97e9e7dfd266788f57fb937b2d92254a6fb27ceb5a6393"
+    },
+    {
+      "path": "ci/django_defensive_test.py",
+      "sha256": "38e6ac64fba63a2a72fc44a5a814c4f10c8c9dd4f1c9e3e8df317fad679bc6c8"
+    }
+  ],
+  "schema_version": "secure-ci-policy/v1",
+  "semgrep_config": "ci/semgrep.yml",
+  "test_file": "ci/django_defensive_test.py",
+  "test_mode": "django-client",
+  "test_service": "defensive",
+  "tool_versions": {
+    "detect-secrets": "1.5.0",
+    "grype": "0.121.3",
+    "semgrep": "1.173.0",
+    "syft": "1.57.2"
+  }
+}

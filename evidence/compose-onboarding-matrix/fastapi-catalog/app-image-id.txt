@@ -1,0 +1,4 @@
+$ docker image inspect --format {{.Id}} purple-team/local/fastapi-catalog:lab
+sha256:f5fe0d53ecabcc0b69c537fb90160d05daf672fd4bd4a77f53313a246c1eae78
+
+[exit_code=0]

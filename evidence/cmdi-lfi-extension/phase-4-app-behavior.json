@@ -1,0 +1,123 @@
+{
+  "app": {
+    "image": "sha256:547bd3fef4a6d7e25e131da68f454e6dc4a59d281f8793df6853e6796c9bbf58",
+    "source_revision": "36870cbbdfe7864698e1adf644c7bf772f67ebb7"
+  },
+  "app_proxy": "http://127.0.0.1:8080; pinned app origin has no host-published port",
+  "capture_rows": 120,
+  "capture_sha256": "37040150cf16c0da9f263cc309f717a0a06794bb85b6cad11d88484f22fc3a0e",
+  "eligible_profile": {
+    "fields": [
+      "method",
+      "target",
+      "body"
+    ],
+    "scored_requests": 120,
+    "zero_flags_required": true
+  },
+  "evaluation_set": "benign-only ordinary pinned-app capture",
+  "family_scores": {
+    "os_command_injection": {
+      "eligible_benign_denominator": 120,
+      "flagged": 0,
+      "max_score": 0.00040856210656338665,
+      "mean_score": 0.00030080899938604637
+    },
+    "path_traversal": {
+      "eligible_benign_denominator": 120,
+      "flagged": 0,
+      "max_score": 0.0013301914154320894,
+      "mean_score": 0.0009999735566479878
+    }
+  },
+  "flows": {
+    "catalog": {
+      "flagged": {
+        "os_command_injection": 0,
+        "path_traversal": 0
+      },
+      "max_score": {
+        "os_command_injection": 0.000300975745843853,
+        "path_traversal": 0.0011288578732607602
+      },
+      "requests": 24
+    },
+    "product_detail": {
+      "flagged": {
+        "os_command_injection": 0,
+        "path_traversal": 0
+      },
+      "max_score": {
+        "os_command_injection": 0.00040856210656338665,
+        "path_traversal": 0.0013301914154320894
+      },
+      "requests": 24
+    },
+    "product_reviews": {
+      "flagged": {
+        "os_command_injection": 0,
+        "path_traversal": 0
+      },
+      "max_score": {
+        "os_command_injection": 0.0003476593241535352,
+        "path_traversal": 0.0013254412447376554
+      },
+      "requests": 24
+    },
+    "search": {
+      "flagged": {
+        "os_command_injection": 0,
+        "path_traversal": 0
+      },
+      "max_score": {
+        "os_command_injection": 0.00032936642360261635,
+        "path_traversal": 0.001108380890452938
+      },
+      "requests": 24
+    },
+    "storefront": {
+      "flagged": {
+        "os_command_injection": 0,
+        "path_traversal": 0
+      },
+      "max_score": {
+        "os_command_injection": 0.00022205031641997624,
+        "path_traversal": 0.0003409791185363997
+      },
+      "requests": 24
+    }
+  },
+  "gate_activation": "not performed; separate authorization required",
+  "inference_latency_ms": {
+    "calls": 120,
+    "p50": 0.3735,
+    "p95": 0.44784
+  },
+  "model_version": "cmdi-lfi-v2-b85d4c2e277d6ec3",
+  "ordinary_auth_basket_control": {
+    "basket_status": 401,
+    "login_status": 200,
+    "passed": false,
+    "register_status": 201,
+    "synthetic_credentials_recorded": false,
+    "whoami_status": 200
+  },
+  "ordinary_flows_passed": false,
+  "ordinary_gate_controls_passed": false,
+  "ordinary_use_session_groups": 25,
+  "positive_app_metrics": "unmeasured; this suite contains only benign app traffic",
+  "profile_capture_session_groups": 24,
+  "schema_version": 1,
+  "semantic_flows": {
+    "basket_inspection": 0,
+    "browsing": 48,
+    "product_detail_or_reviews": 48,
+    "search": 24,
+    "sign_in": 1
+  },
+  "thresholds": {
+    "os_command_injection": 0.09768416422695433,
+    "path_traversal": 0.2867923014352786
+  },
+  "zero_model_flags": true
+}

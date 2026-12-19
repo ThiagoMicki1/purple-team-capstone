@@ -1,0 +1,4 @@
+$ docker image inspect --format {{.Id}} purple-team/onboarded-app:dcdeb02496e293916f980dfd1ccd0b170cd894d7
+sha256:c5c7bd4233039538e067500d5a018704f6a86b9bc98e409ae8f0f2f3ef24bce0
+
+[exit_code=0]

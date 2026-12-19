@@ -1,0 +1,356 @@
+[
+  {
+    "acknowledge": {
+      "evidence": {
+        "classification": [
+          "sqli"
+        ],
+        "disposition": "forwarded",
+        "event": "detector_alert",
+        "finding_id": "JS-LOGIN-SQLI-001",
+        "model_version": "v1-17914f353edfc958",
+        "reason": "eligible",
+        "route": "/api/Products",
+        "source": "controlled_lab"
+      },
+      "history": [
+        {
+          "action": "acknowledge",
+          "note": "Operator accepted the alert."
+        }
+      ],
+      "id": "2d1f49fa23d84eafb0fa422588ca14ef",
+      "status": "acknowledged"
+    },
+    "close": {
+      "evidence": {
+        "classification": [
+          "sqli"
+        ],
+        "disposition": "forwarded",
+        "event": "detector_alert",
+        "finding_id": "JS-LOGIN-SQLI-001",
+        "model_version": "v1-17914f353edfc958",
+        "reason": "eligible",
+        "route": "/api/Products",
+        "source": "controlled_lab"
+      },
+      "history": [
+        {
+          "action": "acknowledge",
+          "note": "Operator accepted the alert."
+        },
+        {
+          "action": "investigate",
+          "note": "Reviewed the redacted incident evidence."
+        },
+        {
+          "action": "document",
+          "note": "Recorded the investigation in the lab."
+        },
+        {
+          "action": "close",
+          "note": "Closed the lab incident."
+        }
+      ],
+      "id": "2d1f49fa23d84eafb0fa422588ca14ef",
+      "status": "closed"
+    },
+    "disposition": "forwarded",
+    "document": {
+      "evidence": {
+        "classification": [
+          "sqli"
+        ],
+        "disposition": "forwarded",
+        "event": "detector_alert",
+        "finding_id": "JS-LOGIN-SQLI-001",
+        "model_version": "v1-17914f353edfc958",
+        "reason": "eligible",
+        "route": "/api/Products",
+        "source": "controlled_lab"
+      },
+      "history": [
+        {
+          "action": "acknowledge",
+          "note": "Operator accepted the alert."
+        },
+        {
+          "action": "investigate",
+          "note": "Reviewed the redacted incident evidence."
+        },
+        {
+          "action": "document",
+          "note": "Recorded the investigation in the lab."
+        }
+      ],
+      "id": "2d1f49fa23d84eafb0fa422588ca14ef",
+      "status": "documented"
+    },
+    "finding_id": "JS-LOGIN-SQLI-001",
+    "id": "2d1f49fa23d84eafb0fa422588ca14ef",
+    "investigate": {
+      "evidence": {
+        "classification": [
+          "sqli"
+        ],
+        "disposition": "forwarded",
+        "event": "detector_alert",
+        "finding_id": "JS-LOGIN-SQLI-001",
+        "model_version": "v1-17914f353edfc958",
+        "reason": "eligible",
+        "route": "/api/Products",
+        "source": "controlled_lab"
+      },
+      "history": [
+        {
+          "action": "acknowledge",
+          "note": "Operator accepted the alert."
+        },
+        {
+          "action": "investigate",
+          "note": "Reviewed the redacted incident evidence."
+        }
+      ],
+      "id": "2d1f49fa23d84eafb0fa422588ca14ef",
+      "status": "investigated"
+    },
+    "source": "controlled_lab"
+  },
+  {
+    "acknowledge": {
+      "evidence": {
+        "classification": [
+          "xss"
+        ],
+        "disposition": "blocked",
+        "event": "detector_alert",
+        "finding_id": "JS-SEARCH-XSS-001",
+        "model_version": "v1-17914f353edfc958",
+        "reason": "simulated_gate_block",
+        "route": "/rest/products/search",
+        "source": "controlled_lab"
+      },
+      "history": [
+        {
+          "action": "acknowledge",
+          "note": "Operator accepted the alert."
+        }
+      ],
+      "id": "86d01481bb954485b7c3a98b62313f48",
+      "status": "acknowledged"
+    },
+    "close": {
+      "evidence": {
+        "classification": [
+          "xss"
+        ],
+        "disposition": "blocked",
+        "event": "detector_alert",
+        "finding_id": "JS-SEARCH-XSS-001",
+        "model_version": "v1-17914f353edfc958",
+        "reason": "simulated_gate_block",
+        "route": "/rest/products/search",
+        "source": "controlled_lab"
+      },
+      "history": [
+        {
+          "action": "acknowledge",
+          "note": "Operator accepted the alert."
+        },
+        {
+          "action": "investigate",
+          "note": "Reviewed the redacted incident evidence."
+        },
+        {
+          "action": "document",
+          "note": "Recorded the investigation in the lab."
+        },
+        {
+          "action": "close",
+          "note": "Closed the lab incident."
+        }
+      ],
+      "id": "86d01481bb954485b7c3a98b62313f48",
+      "status": "closed"
+    },
+    "disposition": "blocked",
+    "document": {
+      "evidence": {
+        "classification": [
+          "xss"
+        ],
+        "disposition": "blocked",
+        "event": "detector_alert",
+        "finding_id": "JS-SEARCH-XSS-001",
+        "model_version": "v1-17914f353edfc958",
+        "reason": "simulated_gate_block",
+        "route": "/rest/products/search",
+        "source": "controlled_lab"
+      },
+      "history": [
+        {
+          "action": "acknowledge",
+          "note": "Operator accepted the alert."
+        },
+        {
+          "action": "investigate",
+          "note": "Reviewed the redacted incident evidence."
+        },
+        {
+          "action": "document",
+          "note": "Recorded the investigation in the lab."
+        }
+      ],
+      "id": "86d01481bb954485b7c3a98b62313f48",
+      "status": "documented"
+    },
+    "finding_id": "JS-SEARCH-XSS-001",
+    "id": "86d01481bb954485b7c3a98b62313f48",
+    "investigate": {
+      "evidence": {
+        "classification": [
+          "xss"
+        ],
+        "disposition": "blocked",
+        "event": "detector_alert",
+        "finding_id": "JS-SEARCH-XSS-001",
+        "model_version": "v1-17914f353edfc958",
+        "reason": "simulated_gate_block",
+        "route": "/rest/products/search",
+        "source": "controlled_lab"
+      },
+      "history": [
+        {
+          "action": "acknowledge",
+          "note": "Operator accepted the alert."
+        },
+        {
+          "action": "investigate",
+          "note": "Reviewed the redacted incident evidence."
+        }
+      ],
+      "id": "86d01481bb954485b7c3a98b62313f48",
+      "status": "investigated"
+    },
+    "source": "controlled_lab"
+  },
+  {
+    "acknowledge": {
+      "evidence": {
+        "classification": [
+          "sqli"
+        ],
+        "disposition": "blocked",
+        "event": "detector_alert",
+        "finding_id": "JS-LOGIN-SQLI-001",
+        "model_version": "v1-17914f353edfc958",
+        "reason": "simulated_gate_block",
+        "route": "/api/Products",
+        "source": "controlled_lab"
+      },
+      "history": [
+        {
+          "action": "acknowledge",
+          "note": "Operator accepted the alert."
+        }
+      ],
+      "id": "bf6cef01208b43afb997744d1979ec69",
+      "status": "acknowledged"
+    },
+    "close": {
+      "evidence": {
+        "classification": [
+          "sqli"
+        ],
+        "disposition": "blocked",
+        "event": "detector_alert",
+        "finding_id": "JS-LOGIN-SQLI-001",
+        "model_version": "v1-17914f353edfc958",
+        "reason": "simulated_gate_block",
+        "route": "/api/Products",
+        "source": "controlled_lab"
+      },
+      "history": [
+        {
+          "action": "acknowledge",
+          "note": "Operator accepted the alert."
+        },
+        {
+          "action": "investigate",
+          "note": "Reviewed the redacted incident evidence."
+        },
+        {
+          "action": "document",
+          "note": "Recorded the investigation in the lab."
+        },
+        {
+          "action": "close",
+          "note": "Closed the lab incident."
+        }
+      ],
+      "id": "bf6cef01208b43afb997744d1979ec69",
+      "status": "closed"
+    },
+    "disposition": "blocked",
+    "document": {
+      "evidence": {
+        "classification": [
+          "sqli"
+        ],
+        "disposition": "blocked",
+        "event": "detector_alert",
+        "finding_id": "JS-LOGIN-SQLI-001",
+        "model_version": "v1-17914f353edfc958",
+        "reason": "simulated_gate_block",
+        "route": "/api/Products",
+        "source": "controlled_lab"
+      },
+      "history": [
+        {
+          "action": "acknowledge",
+          "note": "Operator accepted the alert."
+        },
+        {
+          "action": "investigate",
+          "note": "Reviewed the redacted incident evidence."
+        },
+        {
+          "action": "document",
+          "note": "Recorded the investigation in the lab."
+        }
+      ],
+      "id": "bf6cef01208b43afb997744d1979ec69",
+      "status": "documented"
+    },
+    "finding_id": "JS-LOGIN-SQLI-001",
+    "id": "bf6cef01208b43afb997744d1979ec69",
+    "investigate": {
+      "evidence": {
+        "classification": [
+          "sqli"
+        ],
+        "disposition": "blocked",
+        "event": "detector_alert",
+        "finding_id": "JS-LOGIN-SQLI-001",
+        "model_version": "v1-17914f353edfc958",
+        "reason": "simulated_gate_block",
+        "route": "/api/Products",
+        "source": "controlled_lab"
+      },
+      "history": [
+        {
+          "action": "acknowledge",
+          "note": "Operator accepted the alert."
+        },
+        {
+          "action": "investigate",
+          "note": "Reviewed the redacted incident evidence."
+        }
+      ],
+      "id": "bf6cef01208b43afb997744d1979ec69",
+      "status": "investigated"
+    },
+    "source": "controlled_lab"
+  }
+]

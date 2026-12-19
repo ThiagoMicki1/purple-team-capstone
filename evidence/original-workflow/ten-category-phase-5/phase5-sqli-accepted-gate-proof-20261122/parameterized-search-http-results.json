@@ -1,0 +1,88 @@
+{
+  "cases": [
+    {
+      "app_value_chars_after_limit": 8,
+      "case": "plain",
+      "http_status": 200,
+      "input_chars_sent": 8,
+      "json_response": true,
+      "response_bytes": 30,
+      "value_forwarded_by_app": true
+    },
+    {
+      "app_value_chars_after_limit": 7,
+      "case": "apostrophe",
+      "http_status": 200,
+      "input_chars_sent": 7,
+      "json_response": true,
+      "response_bytes": 30,
+      "value_forwarded_by_app": true
+    },
+    {
+      "app_value_chars_after_limit": 8,
+      "case": "escaped_apostrophe",
+      "http_status": 200,
+      "input_chars_sent": 8,
+      "json_response": true,
+      "response_bytes": 30,
+      "value_forwarded_by_app": true
+    },
+    {
+      "app_value_chars_after_limit": 4,
+      "case": "unicode",
+      "http_status": 200,
+      "input_chars_sent": 4,
+      "json_response": true,
+      "response_bytes": 30,
+      "value_forwarded_by_app": true
+    },
+    {
+      "app_value_chars_after_limit": 12,
+      "case": "cpp_technical",
+      "http_status": 200,
+      "input_chars_sent": 12,
+      "json_response": true,
+      "response_bytes": 30,
+      "value_forwarded_by_app": true
+    },
+    {
+      "app_value_chars_after_limit": 12,
+      "case": "http_technical",
+      "http_status": 200,
+      "input_chars_sent": 12,
+      "json_response": true,
+      "response_bytes": 30,
+      "value_forwarded_by_app": true
+    },
+    {
+      "app_value_chars_after_limit": 200,
+      "case": "truncated_q",
+      "http_status": 200,
+      "input_chars_sent": 204,
+      "json_response": true,
+      "response_bytes": 30,
+      "value_forwarded_by_app": true
+    },
+    {
+      "app_value_chars_after_limit": 0,
+      "case": "empty_q",
+      "http_status": 200,
+      "input_chars_sent": 0,
+      "json_response": true,
+      "response_bytes": 13644,
+      "value_forwarded_by_app": false
+    },
+    {
+      "app_value_chars_after_limit": null,
+      "case": "missing_q",
+      "http_status": 200,
+      "input_chars_sent": null,
+      "json_response": true,
+      "response_bytes": 13644,
+      "value_forwarded_by_app": false
+    }
+  ],
+  "image_id": "sha256:e17045a4da7f5aea32e13d3671440e4f9ed966a27b6566273913e213ba0203b2",
+  "source_revision": "57ffbd0982e2f8d7583bccbbe690446b1d2c911c",
+  "status": "PASS"
+}

@@ -1,0 +1,98 @@
+{
+    "status":  "PASS",
+    "scope":  "SQLi-only; isolated local staging; IDS monitor-only",
+    "source_revision":  "57ffbd0982e2f8d7583bccbbe690446b1d2c911c",
+    "app_image":  "purple-team/juice-shop-phase5-sqli-xss:57ffbd0982e2f8d7583bccbbe690446b1d2c911c",
+    "app_image_id":  "sha256:f34f94e810c61d6b96330832101795174c038093123617c49aae81be3a208daf",
+    "detector_image":  "purple-team/offline-ids-phase5-score-input:244fafd667a43063be9a981ea3bfb7aa1a973a68",
+    "detector_image_id":  "sha256:e0537cf92a25197c96456f4c6ffee0579889ed3ac67de670fd10dd544dffce83",
+    "comparison_receiver_sha256":  "5024a831be993fe149765f0e6c063b2e459bbc974845d2c9345174e55af76ce9",
+    "candidate_fingerprint":  "0f846003ef78f75fdf808ecbc5bf7f8c3c3065e51ca7526ddcb4dfe6e7d895a6",
+    "old_threshold":  0.20708153611682614,
+    "input_only_threshold":  0.56927072548059021,
+    "legacy_mirror":  "GET /score receives route only; old model sees GET + route + empty body there",
+    "signed_input":  "Juice Shop decoded criteria is encoded into one q target, HMAC signed; old sees GET+target+empty body; input-only sees decoded q value",
+    "route_only_events":  6,
+    "signed_input_events":  4,
+    "new_model_no_score_cases":  2,
+    "false_alerts_on_benign_requests":  {
+                                            "old_frozen":  0,
+                                            "input_only":  0,
+                                            "either":  0
+                                        },
+    "unique_alert_counts":  {
+                                "old_only":  0,
+                                "new_only":  0,
+                                "both":  0
+                            },
+    "raw_search_values_in_ids_log":  false,
+    "cases":  [
+                  {
+                      "case":  "plain",
+                      "http_status":  200,
+                      "response_bytes":  30,
+                      "old_alert":  false,
+                      "input_only_scored":  true,
+                      "input_only_alert":  false,
+                      "either_alert":  false,
+                      "overlap":  "neither",
+                      "decoded_handoff_matches_expected":  true
+                  },
+                  {
+                      "case":  "apostrophe",
+                      "http_status":  500,
+                      "response_bytes":  982,
+                      "old_alert":  false,
+                      "input_only_scored":  true,
+                      "input_only_alert":  false,
+                      "either_alert":  false,
+                      "overlap":  "neither",
+                      "decoded_handoff_matches_expected":  true
+                  },
+                  {
+                      "case":  "escaped_apostrophe",
+                      "http_status":  200,
+                      "response_bytes":  30,
+                      "old_alert":  false,
+                      "input_only_scored":  true,
+                      "input_only_alert":  false,
+                      "either_alert":  false,
+                      "overlap":  "neither",
+                      "decoded_handoff_matches_expected":  true
+                  },
+                  {
+                      "case":  "unicode",
+                      "http_status":  200,
+                      "response_bytes":  30,
+                      "old_alert":  false,
+                      "input_only_scored":  true,
+                      "input_only_alert":  false,
+                      "either_alert":  false,
+                      "overlap":  "neither",
+                      "decoded_handoff_matches_expected":  true
+                  },
+                  {
+                      "case":  "empty_q",
+                      "http_status":  200,
+                      "response_bytes":  13644,
+                      "old_alert":  false,
+                      "input_only_scored":  false,
+                      "input_only_alert":  null,
+                      "either_alert":  false,
+                      "overlap":  "neither",
+                      "decoded_handoff_matches_expected":  false
+                  },
+                  {
+                      "case":  "missing_q",
+                      "http_status":  200,
+                      "response_bytes":  13644,
+                      "old_alert":  false,
+                      "input_only_scored":  false,
+                      "input_only_alert":  null,
+                      "either_alert":  false,
+                      "overlap":  "neither",
+                      "decoded_handoff_matches_expected":  false
+                  }
+              ],
+    "cleanup_verified":  true
+}

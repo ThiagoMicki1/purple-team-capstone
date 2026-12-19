@@ -1,0 +1,94 @@
+{
+  "candidate": "pt-login-rate-logreg-v3-synthetic",
+  "cutoff": 0.8574210422508087,
+  "false_alert_budget": 0.01,
+  "fixed_rule": {
+    "confusion": {
+      "fn": 96,
+      "fp": 0,
+      "tn": 1035,
+      "tp": 0
+    },
+    "false_alert_groups": 0,
+    "false_alert_rate_per_benign_group": 0.0,
+    "false_alert_rate_per_benign_window": 0.0,
+    "missed_positive_events": 96,
+    "positive_group_recall": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "support": {
+      "benign_events": 1035,
+      "benign_groups": 286,
+      "positive_events": 96,
+      "positive_groups": 96,
+      "scored_events": 1131
+    },
+    "time_to_first_alert_seconds": {
+      "detected_groups": 0,
+      "median": null,
+      "p95": null
+    },
+    "uncertainty": {
+      "false_alert_rate_95_ci": [
+        0.0,
+        0.0
+      ],
+      "method": "account-group bootstrap",
+      "recall_95_ci": [
+        0.0,
+        0.0
+      ],
+      "replicates": 1000
+    }
+  },
+  "model": {
+    "confusion": {
+      "fn": 24,
+      "fp": 8,
+      "tn": 1027,
+      "tp": 72
+    },
+    "false_alert_groups": 1,
+    "false_alert_rate_per_benign_group": 0.0034965034965034965,
+    "false_alert_rate_per_benign_window": 0.007729468599033816,
+    "missed_positive_events": 24,
+    "positive_group_recall": 0.75,
+    "precision": 0.9,
+    "recall": 0.75,
+    "support": {
+      "benign_events": 1035,
+      "benign_groups": 286,
+      "positive_events": 96,
+      "positive_groups": 96,
+      "scored_events": 1131
+    },
+    "time_to_first_alert_seconds": {
+      "detected_groups": 72,
+      "median": 0.0,
+      "p95": 0.0
+    },
+    "uncertainty": {
+      "false_alert_rate_95_ci": [
+        0.0028489352730339448,
+        0.012863069921931963
+      ],
+      "method": "account-group bootstrap",
+      "recall_95_ci": [
+        0.6595744680851063,
+        0.8383838383838383
+      ],
+      "replicates": 1000
+    }
+  },
+  "model_sha256": "2ee49c27c5c4b20d05201cd999297749684da60846f11fada5635b08bd75eaf1",
+  "support_pass": true,
+  "training_converged": true,
+  "warm_latency": {
+    "measured_events": 131,
+    "p50_ms": 0.2725,
+    "p95_ms": 0.3228,
+    "scope": "warm per-event feature projection plus predict_proba; validation stream",
+    "target_ms": 20.0,
+    "warmup_events": 1000
+  }
+}

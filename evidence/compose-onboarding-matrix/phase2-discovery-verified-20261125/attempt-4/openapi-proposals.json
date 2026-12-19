@@ -1,0 +1,162 @@
+{
+  "active_configuration_changed": false,
+  "ambiguities": [
+    {
+      "fields": [
+        "q",
+        "title"
+      ],
+      "method": "POST",
+      "reason": "multiple fields or input types share a method and route; current schema allows one profile per route",
+      "route": "/search"
+    }
+  ],
+  "excluded_fields": [
+    {
+      "discovery_source": "openapi:#/paths/~1private/post/requestBody/content/application~1json/schema/properties/note",
+      "field": "note",
+      "input_type": "json",
+      "method": "POST",
+      "reason": "sensitive or credential-like field",
+      "route": "/private"
+    },
+    {
+      "discovery_source": "openapi:#/paths/~1search/post/parameters/4",
+      "field": "session",
+      "input_type": "cookie",
+      "method": "POST",
+      "reason": "headers and cookies are outside the approved input scope",
+      "route": "/search"
+    },
+    {
+      "discovery_source": "openapi:#/paths/~1search/post/parameters/3",
+      "field": "Authorization",
+      "input_type": "header",
+      "method": "POST",
+      "reason": "headers and cookies are outside the approved input scope",
+      "route": "/search"
+    },
+    {
+      "discovery_source": "openapi:#/paths/~1search/post/requestBody/content/application~1json/schema/properties/credentials",
+      "field": "credentials",
+      "input_type": "json",
+      "method": "POST",
+      "reason": "sensitive or credential-like field",
+      "route": "/search"
+    },
+    {
+      "discovery_source": "openapi:#/paths/~1search/post/parameters/2",
+      "field": "email",
+      "input_type": "query",
+      "method": "POST",
+      "reason": "sensitive or credential-like field",
+      "route": "/search"
+    }
+  ],
+  "installable_as_monitoring_config": false,
+  "profiles": [
+    {
+      "approval_required": true,
+      "approval_status": "pending",
+      "coverage_gaps": [
+        "app-to-scorer value parity is not tested by static discovery",
+        "runtime decoding, repeated or missing fields, content type, and length limits are unverified"
+      ],
+      "detector_compatibility": "unverified",
+      "discovery_source": "openapi:#/paths/~1items~1{item_id}/parameters/0",
+      "field": "item_id",
+      "input_type": "path",
+      "method": "GET",
+      "route": "/items/{item_id}"
+    },
+    {
+      "approval_required": true,
+      "approval_status": "pending",
+      "coverage_gaps": [
+        "app-to-scorer value parity is not tested by static discovery",
+        "runtime decoding, repeated or missing fields, content type, and length limits are unverified",
+        "multiple fields or input types share a method and route; current schema allows one profile per route"
+      ],
+      "detector_compatibility": "unverified",
+      "discovery_source": "openapi:#/paths/~1search/post/requestBody/content/application~1json/schema/properties/title",
+      "field": "title",
+      "input_type": "json",
+      "method": "POST",
+      "route": "/search"
+    },
+    {
+      "approval_required": true,
+      "approval_status": "pending",
+      "coverage_gaps": [
+        "app-to-scorer value parity is not tested by static discovery",
+        "runtime decoding, repeated or missing fields, content type, and length limits are unverified",
+        "multiple fields or input types share a method and route; current schema allows one profile per route"
+      ],
+      "detector_compatibility": "unverified",
+      "discovery_source": "openapi:#/paths/~1search/post/parameters/0",
+      "field": "q",
+      "input_type": "query",
+      "method": "POST",
+      "route": "/search"
+    },
+    {
+      "approval_required": true,
+      "approval_status": "pending",
+      "coverage_gaps": [
+        "app-to-scorer value parity is not tested by static discovery",
+        "runtime decoding, repeated or missing fields, content type, and length limits are unverified"
+      ],
+      "detector_compatibility": "unverified",
+      "discovery_source": "openapi:#/paths/~1submit/post/requestBody/content/application~1x-www-form-urlencoded/schema/properties/sku",
+      "field": "sku",
+      "input_type": "form",
+      "method": "POST",
+      "route": "/submit"
+    }
+  ],
+  "proposal_only": true,
+  "report_version": 1,
+  "route_scope": [
+    "/items/{item_id}",
+    "/private",
+    "/search",
+    "/submit"
+  ],
+  "sample_values_stored": false,
+  "source": {
+    "kind": "openapi",
+    "path": "openapi-v3.yaml",
+    "sha256": "edb45c633c5990ad976ff2150e647ce50ccbdf233bbaefe9cd5e9d249636334f"
+  },
+  "traffic_sent": false,
+  "unmatched_route_scope": [],
+  "unsupported_shapes": [
+    {
+      "context": "POST /search parameter",
+      "reason": "unresolved or non-local reference"
+    },
+    {
+      "discovery_source": "openapi:#/paths/~1search/post/requestBody",
+      "input_type": "multipart/form-data",
+      "method": "POST",
+      "reason": "requestBody media type is not supported by the current profile schema",
+      "route": "/search"
+    },
+    {
+      "discovery_source": "openapi:#/paths/~1search/post/requestBody/content/application~1json/schema/properties/nested",
+      "field": "nested",
+      "input_type": "json",
+      "method": "POST",
+      "reason": "nested or repeated request-body fields are unsupported",
+      "route": "/search"
+    },
+    {
+      "discovery_source": "openapi:#/paths/~1search/post/parameters/1",
+      "field": "tags",
+      "input_type": "query",
+      "method": "POST",
+      "reason": "array query parameters may repeat and cannot be scored as one field",
+      "route": "/search"
+    }
+  ]
+}

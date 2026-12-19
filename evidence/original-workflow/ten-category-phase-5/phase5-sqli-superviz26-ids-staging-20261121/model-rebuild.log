@@ -1,0 +1,19 @@
+Command: python -B evidence\original-workflow\ten-category-phase-5\phase5-sqli-superviz26-ids-staging-20261121\rebuild_candidate.py
+Started: 2026-11-21T16:06:41.3902895-05:00
+audited_rows=1000000
+audited_rows=2000000
+audited_rows=3000000
+prepared_rows=1000000
+prepared_rows=2000000
+prepared_rows=3000000
+Traceback (most recent call last):
+  File "C:\Users\Thiago Micki\School\Capstone\evidence\original-workflow\ten-category-phase-5\phase5-sqli-superviz26-ids-staging-20261121\rebuild_candidate.py", line 523, in <module>
+    with threadpool_limits(limits=1):run()
+                                     ^^^^^
+  File "C:\Users\Thiago Micki\School\Capstone\evidence\original-workflow\ten-category-phase-5\phase5-sqli-superviz26-ids-staging-20261121\rebuild_candidate.py", line 321, in run
+    conn.close();db.unlink(missing_ok=True)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\pathlib.py", line 1342, in unlink
+    os.unlink(self)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\THIAGO~1\\AppData\\Local\\Temp\\capstone-superviz26-audit-20261121.sqlite'
+Exit code: 1

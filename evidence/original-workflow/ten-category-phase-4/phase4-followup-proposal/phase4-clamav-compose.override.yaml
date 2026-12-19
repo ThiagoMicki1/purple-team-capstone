@@ -1,0 +1,13 @@
+services:
+  app:
+    environment:
+      NODE_ENV: production
+      CLAMAV_HOST: clamav
+  checks:
+    networks: [edge, app-events]
+    environment:
+      PURPLE_TEAM_APP_IMAGE_ID: ${PURPLE_TEAM_APP_IMAGE_ID:?set the Phase 4 app image ID}
+  clamav:
+    image: clamav/clamav@sha256:e852c9a5cb14d39edb1b6ceb0eb7cd1dc220daa0418ac0261087c55d22c00a55
+    platform: linux/amd64
+    networks: [app-events]

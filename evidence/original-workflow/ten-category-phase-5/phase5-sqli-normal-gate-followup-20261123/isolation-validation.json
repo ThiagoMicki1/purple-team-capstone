@@ -1,0 +1,22 @@
+{
+  "all_compose_networks_internal": true,
+  "all_service_ports_unpublished": true,
+  "compose_yaml_sha256": "ed1ef8df8814f377753deffd25ab47a7cbcaa875a420b1e93c45148cf7cbe58a",
+  "networks": {
+    "edge": {
+      "driver": "bridge",
+      "internal": true
+    },
+    "origin": {
+      "driver": "bridge",
+      "internal": true
+    }
+  },
+  "service_ports": {
+    "app": [],
+    "checks": [],
+    "detector": [],
+    "fixture-release": [],
+    "proxy": []
+  }
+}

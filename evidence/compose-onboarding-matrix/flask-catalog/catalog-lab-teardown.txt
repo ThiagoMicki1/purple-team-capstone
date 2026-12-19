@@ -1,0 +1,17 @@
+$ docker compose --env-file .purple-team/lab.env --project-name pt-matrix-flask-catalog --file .purple-team/compose.json down --volumes --remove-orphans
+
+[stderr]
+ Container pt-matrix-flask-catalog-purple-proxy-1 Stopping 
+ Container pt-matrix-flask-catalog-purple-proxy-1 Stopped 
+ Container pt-matrix-flask-catalog-purple-proxy-1 Removing 
+ Container pt-matrix-flask-catalog-purple-proxy-1 Removed 
+ Container pt-matrix-flask-catalog-web-1 Stopping 
+ Container pt-matrix-flask-catalog-web-1 Stopped 
+ Container pt-matrix-flask-catalog-web-1 Removing 
+ Container pt-matrix-flask-catalog-web-1 Removed 
+ Network pt-matrix-flask-catalog_origin Removing 
+ Network pt-matrix-flask-catalog_edge Removing 
+ Network pt-matrix-flask-catalog_origin Removed 
+ Network pt-matrix-flask-catalog_edge Removed 
+
+[exit_code=0]

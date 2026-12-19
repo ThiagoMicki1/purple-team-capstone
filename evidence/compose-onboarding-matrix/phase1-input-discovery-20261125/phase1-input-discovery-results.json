@@ -1,0 +1,358 @@
+{
+  "artifacts": {
+    "evidence/compose-onboarding-matrix/phase1-input-discovery-20261125/run_phase1_input_discovery.py": "8a2e3a860b529a6ec273fae035ea6ff1a63f0df3f17567e2632e85a2c7e51a9b",
+    "lab/protection/input_profiles.py": "bb4b064ba63103162d309c212e0e6514852be07e9ee60dbe2f4408bc44e002c4",
+    "scripts/input_discovery.py": "4d7940111b84437370818ffbc40f9fee844c816a0f86fbfca514553aa5216cad",
+    "scripts/onboard_compose.py": "47370b3ac655a7156c83524424868b8dbd059ec7bc7d11ff5cab3c7ffec1d44b",
+    "tests/compose-onboarding/django/app.py": "cc97fc64f8568ff55e0179cd6fe2a6303bfc3e552ad371164daa721ed8fa2109",
+    "tests/compose-onboarding/django/discovery-routes.json": "25c6acb3af33ae1dda484443d19e36ed67aadc97b9c8483ddb6bed5b94e8eec1",
+    "tests/compose-onboarding/express/app.mjs": "5b8fdeb8fcb7579423f13a9f637dd189b1614f7e1c4ecb5b286e3891bd40aee3",
+    "tests/compose-onboarding/express/discovery-routes.json": "25c6acb3af33ae1dda484443d19e36ed67aadc97b9c8483ddb6bed5b94e8eec1",
+    "tests/compose-onboarding/shared/form-search-profiles.json": "e0a8730c87e97612ab928b7c8b40236068134aaa1947199ceed05f5a88877ebb",
+    "tests/fixtures/input-discovery/openapi-v3.yaml": "edb45c633c5990ad976ff2150e647ce50ccbdf233bbaefe9cd5e9d249636334f",
+    "tests/test_input_discovery.py": "9360c6bffc0811101527b4fc0e8939f0f0db927c7af531fd672571102030052d"
+  },
+  "commands": [
+    [
+      "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      "C:\\Users\\Thiago Micki\\School\\Capstone\\scripts\\onboard_compose.py",
+      "discover-inputs",
+      "--project-root",
+      "C:\\Users\\Thiago Micki\\School\\Capstone\\tests\\compose-onboarding\\express",
+      "--routes-manifest",
+      "discovery-routes.json"
+    ],
+    [
+      "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      "C:\\Users\\Thiago Micki\\School\\Capstone\\scripts\\onboard_compose.py",
+      "discover-inputs",
+      "--project-root",
+      "C:\\Users\\Thiago Micki\\School\\Capstone\\tests\\compose-onboarding\\express",
+      "--routes-manifest",
+      "discovery-routes.json"
+    ],
+    [
+      "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      "C:\\Users\\Thiago Micki\\School\\Capstone\\scripts\\onboard_compose.py",
+      "discover-inputs",
+      "--project-root",
+      "C:\\Users\\Thiago Micki\\School\\Capstone\\tests\\compose-onboarding\\django",
+      "--routes-manifest",
+      "discovery-routes.json"
+    ],
+    [
+      "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      "C:\\Users\\Thiago Micki\\School\\Capstone\\scripts\\onboard_compose.py",
+      "discover-inputs",
+      "--project-root",
+      "C:\\Users\\Thiago Micki\\School\\Capstone\\tests\\compose-onboarding\\django",
+      "--routes-manifest",
+      "discovery-routes.json"
+    ],
+    [
+      "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      "C:\\Users\\Thiago Micki\\School\\Capstone\\scripts\\onboard_compose.py",
+      "discover-inputs",
+      "--project-root",
+      "C:\\Users\\Thiago Micki\\School\\Capstone\\tests\\fixtures\\input-discovery",
+      "--openapi",
+      "openapi-v3.yaml",
+      "--route-scope",
+      "/items/{item_id}",
+      "--route-scope",
+      "/search",
+      "--route-scope",
+      "/submit",
+      "--route-scope",
+      "/private"
+    ],
+    [
+      "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_input_discovery.py",
+      "-v"
+    ],
+    [
+      "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_onboard_compose.py",
+      "-v"
+    ]
+  ],
+  "frameworks": {
+    "django": {
+      "active_configuration_after": false,
+      "active_configuration_before": false,
+      "actual_profiles": [
+        {
+          "approval_required": true,
+          "approval_status": "pending",
+          "coverage_gaps": [
+            "app-to-scorer value parity is not tested by static discovery",
+            "runtime decoding, repeated or missing fields, content type, and length limits are unverified"
+          ],
+          "detector_compatibility": "unverified",
+          "discovery_source": "route_manifest:routes/0/fields/0",
+          "field": "q",
+          "input_type": "form",
+          "method": "POST",
+          "route": "/lookup"
+        }
+      ],
+      "command": [
+        "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\scripts\\onboard_compose.py",
+        "discover-inputs",
+        "--project-root",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\tests\\compose-onboarding\\django",
+        "--routes-manifest",
+        "discovery-routes.json"
+      ],
+      "deterministic_repeated_output": true,
+      "expected_profiles": [
+        {
+          "field": "q",
+          "input_type": "form",
+          "method": "POST",
+          "route": "/lookup"
+        }
+      ],
+      "report_sha256": "2a3a82b96bc4ac7f130c433d3f66967ccbf6d8a8275ff3dec82ea72a22546834",
+      "source_hashes_after": {
+        "app.py": "cc97fc64f8568ff55e0179cd6fe2a6303bfc3e552ad371164daa721ed8fa2109",
+        "discovery-routes.json": "25c6acb3af33ae1dda484443d19e36ed67aadc97b9c8483ddb6bed5b94e8eec1"
+      },
+      "source_hashes_before": {
+        "app.py": "cc97fc64f8568ff55e0179cd6fe2a6303bfc3e552ad371164daa721ed8fa2109",
+        "discovery-routes.json": "25c6acb3af33ae1dda484443d19e36ed67aadc97b9c8483ddb6bed5b94e8eec1"
+      },
+      "source_hashes_before_and_after_match": true
+    },
+    "express": {
+      "active_configuration_after": false,
+      "active_configuration_before": false,
+      "actual_profiles": [
+        {
+          "approval_required": true,
+          "approval_status": "pending",
+          "coverage_gaps": [
+            "app-to-scorer value parity is not tested by static discovery",
+            "runtime decoding, repeated or missing fields, content type, and length limits are unverified"
+          ],
+          "detector_compatibility": "unverified",
+          "discovery_source": "route_manifest:routes/0/fields/0",
+          "field": "q",
+          "input_type": "form",
+          "method": "POST",
+          "route": "/lookup"
+        }
+      ],
+      "command": [
+        "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\scripts\\onboard_compose.py",
+        "discover-inputs",
+        "--project-root",
+        "C:\\Users\\Thiago Micki\\School\\Capstone\\tests\\compose-onboarding\\express",
+        "--routes-manifest",
+        "discovery-routes.json"
+      ],
+      "deterministic_repeated_output": true,
+      "expected_profiles": [
+        {
+          "field": "q",
+          "input_type": "form",
+          "method": "POST",
+          "route": "/lookup"
+        }
+      ],
+      "report_sha256": "2a3a82b96bc4ac7f130c433d3f66967ccbf6d8a8275ff3dec82ea72a22546834",
+      "source_hashes_after": {
+        "../shared/form-search-profiles.json": "e0a8730c87e97612ab928b7c8b40236068134aaa1947199ceed05f5a88877ebb",
+        "app.mjs": "5b8fdeb8fcb7579423f13a9f637dd189b1614f7e1c4ecb5b286e3891bd40aee3",
+        "discovery-routes.json": "25c6acb3af33ae1dda484443d19e36ed67aadc97b9c8483ddb6bed5b94e8eec1"
+      },
+      "source_hashes_before": {
+        "../shared/form-search-profiles.json": "e0a8730c87e97612ab928b7c8b40236068134aaa1947199ceed05f5a88877ebb",
+        "app.mjs": "5b8fdeb8fcb7579423f13a9f637dd189b1614f7e1c4ecb5b286e3891bd40aee3",
+        "discovery-routes.json": "25c6acb3af33ae1dda484443d19e36ed67aadc97b9c8483ddb6bed5b94e8eec1"
+      },
+      "source_hashes_before_and_after_match": true
+    }
+  },
+  "frozen_runtime_artifacts_unchanged": {
+    "juice_shop_combined_detector_image_id": "sha256:0a780ec24886b1d1184c0b9705e7566b05cc2ed74c53116db1d5e9b6e3a28528",
+    "models_thresholds_and_routes_changed": false,
+    "sqli_profile_router_sha256": "96153eb4570091d8ca8de05e0c721dc35770ecdd91ecafd6e16f9e2d895beac5",
+    "vampi_wordpress_sqli_detector_image_id": "sha256:731c3da16331e201f3d72c6a13685fb181376640c0ed4897a665d97edb9d51de"
+  },
+  "limits": [
+    "Static OpenAPI and reviewed-manifest discovery only; no app requests or Docker operations.",
+    "Every profile remains unapproved and detector compatibility remains unverified.",
+    "Runtime decoding, field multiplicity, content type, size cap, and app-to-scorer parity require Phase 2.",
+    "The current shared runtime profile schema allows one field per method and route; collisions are reported."
+  ],
+  "openapi": {
+    "actual_profiles": [
+      {
+        "approval_required": true,
+        "approval_status": "pending",
+        "coverage_gaps": [
+          "app-to-scorer value parity is not tested by static discovery",
+          "runtime decoding, repeated or missing fields, content type, and length limits are unverified"
+        ],
+        "detector_compatibility": "unverified",
+        "discovery_source": "openapi:#/paths/~1items~1{item_id}/parameters/0",
+        "field": "item_id",
+        "input_type": "path",
+        "method": "GET",
+        "route": "/items/{item_id}"
+      },
+      {
+        "approval_required": true,
+        "approval_status": "pending",
+        "coverage_gaps": [
+          "app-to-scorer value parity is not tested by static discovery",
+          "runtime decoding, repeated or missing fields, content type, and length limits are unverified",
+          "multiple fields or input types share a method and route; current schema allows one profile per route"
+        ],
+        "detector_compatibility": "unverified",
+        "discovery_source": "openapi:#/paths/~1search/post/requestBody/content/application~1json/schema/properties/title",
+        "field": "title",
+        "input_type": "json",
+        "method": "POST",
+        "route": "/search"
+      },
+      {
+        "approval_required": true,
+        "approval_status": "pending",
+        "coverage_gaps": [
+          "app-to-scorer value parity is not tested by static discovery",
+          "runtime decoding, repeated or missing fields, content type, and length limits are unverified",
+          "multiple fields or input types share a method and route; current schema allows one profile per route"
+        ],
+        "detector_compatibility": "unverified",
+        "discovery_source": "openapi:#/paths/~1search/post/parameters/0",
+        "field": "q",
+        "input_type": "query",
+        "method": "POST",
+        "route": "/search"
+      },
+      {
+        "approval_required": true,
+        "approval_status": "pending",
+        "coverage_gaps": [
+          "app-to-scorer value parity is not tested by static discovery",
+          "runtime decoding, repeated or missing fields, content type, and length limits are unverified"
+        ],
+        "detector_compatibility": "unverified",
+        "discovery_source": "openapi:#/paths/~1submit/post/requestBody/content/application~1x-www-form-urlencoded/schema/properties/sku",
+        "field": "sku",
+        "input_type": "form",
+        "method": "POST",
+        "route": "/submit"
+      }
+    ],
+    "ambiguities": [
+      {
+        "fields": [
+          "q",
+          "title"
+        ],
+        "method": "POST",
+        "reason": "multiple fields or input types share a method and route; current schema allows one profile per route",
+        "route": "/search"
+      }
+    ],
+    "command": [
+      "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      "C:\\Users\\Thiago Micki\\School\\Capstone\\scripts\\onboard_compose.py",
+      "discover-inputs",
+      "--project-root",
+      "C:\\Users\\Thiago Micki\\School\\Capstone\\tests\\fixtures\\input-discovery",
+      "--openapi",
+      "openapi-v3.yaml",
+      "--route-scope",
+      "/items/{item_id}",
+      "--route-scope",
+      "/search",
+      "--route-scope",
+      "/submit",
+      "--route-scope",
+      "/private"
+    ],
+    "excluded_field_count": 5,
+    "report_sha256": "185d053319ba487dbd246fb01f58b630cf562014e1cddf5cabbac928139fddaa",
+    "unmatched_route_scope": [],
+    "unsupported_shape_count": 4
+  },
+  "phase": 1,
+  "previously_verified_runtime_profiles": {
+    "django": {
+      "image_id": "sha256:8108906fd06f1a57bd1a3f03aa854a2a717b0aca1ddcb8f264773757a89f8ee3",
+      "revision": "db7314d4b5d931b5d8d99687ee9935cd56e141d1"
+    },
+    "evidence": "evidence/compose-onboarding-matrix/phase2-configurable-inputs-20261124/phase2-configurable-inputs-report.md",
+    "express": {
+      "image_id": "sha256:bb0ee15dd7a7318cf0d17770320cca978a8ff14f8d2b7792216e01568e8b80f3",
+      "revision": "d9c716144dea9151fd86bb06d6e7941a9f57ddad"
+    },
+    "reused_for_this_phase": "framework identities only; Phase 1 executed static discovery, not runtime requests"
+  },
+  "regressions": [
+    {
+      "command": [
+        "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_input_discovery.py",
+        "-v"
+      ],
+      "output_file": "test_input_discovery-output.txt",
+      "returncode": 0
+    },
+    {
+      "command": [
+        "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_onboard_compose.py",
+        "-v"
+      ],
+      "output_file": "test_onboard_compose-output.txt",
+      "returncode": 0
+    }
+  ],
+  "scope": "read-only static input discovery; no detector activation",
+  "tested_git_head": "585a853dff45c21475fa375bf0bd27b6026ac834",
+  "verdict": "PASS"
+}

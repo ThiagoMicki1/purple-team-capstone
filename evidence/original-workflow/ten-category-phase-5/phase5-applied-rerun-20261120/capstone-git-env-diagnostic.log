@@ -1,0 +1,145 @@
+GIT_INIT_DIAGNOSTIC 'C:\\Users\\THIAGO~1\\AppData\\Local\\Temp\\tmp16qbe594' 128 b'' b'error: missing config value GIT_CONFIG_VALUE_0\nfatal: unable to parse command-line config\n'
+GIT_INIT_DIAGNOSTIC 'C:\\Users\\THIAGO~1\\AppData\\Local\\Temp\\tmpdy0zsncl' 128 b'' b'error: missing config value GIT_CONFIG_VALUE_0\nfatal: unable to parse command-line config\n'
+GIT_INIT_DIAGNOSTIC 'C:\\Users\\THIAGO~1\\AppData\\Local\\Temp\\tmpkwnz1qnj' 128 b'' b'error: missing config value GIT_CONFIG_VALUE_0\nfatal: unable to parse command-line config\n'
+GIT_INIT_DIAGNOSTIC 'C:\\Users\\THIAGO~1\\AppData\\Local\\Temp\\tmpxcuoivd3' 128 b'' b'error: missing config value GIT_CONFIG_VALUE_0\nfatal: unable to parse command-line config\n'
+GIT_INIT_DIAGNOSTIC 'C:\\Users\\THIAGO~1\\AppData\\Local\\Temp\\tmpe6ytjfbc' 128 b'' b'error: missing config value GIT_CONFIG_VALUE_0\nfatal: unable to parse command-line config\n'
+GIT_INIT_DIAGNOSTIC 'C:\\Users\\THIAGO~1\\AppData\\Local\\Temp\\tmpzbxcmwfa' 128 b'' b'error: missing config value GIT_CONFIG_VALUE_0\nfatal: unable to parse command-line config\n'
+GIT_INIT_DIAGNOSTIC 'C:\\Users\\THIAGO~1\\AppData\\Local\\Temp\\tmp8do1qf_7' 128 b'' b'error: missing config value GIT_CONFIG_VALUE_0\nfatal: unable to parse command-line config\n'
+GIT_INIT_DIAGNOSTIC 'C:\\Users\\THIAGO~1\\AppData\\Local\\Temp\\tmpq31lj6ps' 128 b'' b'error: missing config value GIT_CONFIG_VALUE_0\nfatal: unable to parse command-line config\n'
+GIT_INIT_DIAGNOSTIC 'C:\\Users\\THIAGO~1\\AppData\\Local\\Temp\\tmpkhwyc4hg' 128 b'' b'error: missing config value GIT_CONFIG_VALUE_0\nfatal: unable to parse command-line config\n'
+GIT_INIT_DIAGNOSTIC 'C:\\Users\\THIAGO~1\\AppData\\Local\\Temp\\tmpieol2gq1' 128 b'' b'error: missing config value GIT_CONFIG_VALUE_0\nfatal: unable to parse command-line config\n'
+...EEEEEEEEEE..............
+======================================================================
+ERROR: test_catalog_route_and_expected_content_are_validated (test_onboard_compose.OnboardingTest.test_catalog_route_and_expected_content_are_validated)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\p5s20261120\capstone-run\tests\test_onboard_compose.py", line 25, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\p5s20261120\capstone-run\phase5-git-diagnostic-full.py", line 5, in traced_run
+    return original_run(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_coverage_manifest_shows_configured_and_unsupported_categories (test_onboard_compose.OnboardingTest.test_coverage_manifest_shows_configured_and_unsupported_categories)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\p5s20261120\capstone-run\tests\test_onboard_compose.py", line 25, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\p5s20261120\capstone-run\phase5-git-diagnostic-full.py", line 5, in traced_run
+    return original_run(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_discover_existing_local_health_command (test_onboard_compose.OnboardingTest.test_discover_existing_local_health_command)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\p5s20261120\capstone-run\tests\test_onboard_compose.py", line 25, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\p5s20261120\capstone-run\phase5-git-diagnostic-full.py", line 5, in traced_run
+    return original_run(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_generated_workflow_builds_checked_out_app_and_optional_seed_before_the_lab_check (test_onboard_compose.OnboardingTest.test_generated_workflow_builds_checked_out_app_and_optional_seed_before_the_lab_check)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\p5s20261120\capstone-run\tests\test_onboard_compose.py", line 25, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\p5s20261120\capstone-run\phase5-git-diagnostic-full.py", line 5, in traced_run
+    return original_run(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_ids_overlay_is_opt_in_and_reinstall_is_unchanged (test_onboard_compose.OnboardingTest.test_ids_overlay_is_opt_in_and_reinstall_is_unchanged)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\p5s20261120\capstone-run\tests\test_onboard_compose.py", line 25, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\p5s20261120\capstone-run\phase5-git-diagnostic-full.py", line 5, in traced_run
+    return original_run(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_ids_routes_are_fixed_and_alert_route_is_allowlisted (test_onboard_compose.OnboardingTest.test_ids_routes_are_fixed_and_alert_route_is_allowlisted)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\p5s20261120\capstone-run\tests\test_onboard_compose.py", line 25, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\p5s20261120\capstone-run\phase5-git-diagnostic-full.py", line 5, in traced_run
+    return original_run(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_inspect_returns_scoped_coverage_before_install (test_onboard_compose.OnboardingTest.test_inspect_returns_scoped_coverage_before_install)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\p5s20261120\capstone-run\tests\test_onboard_compose.py", line 25, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\p5s20261120\capstone-run\phase5-git-diagnostic-full.py", line 5, in traced_run
+    return original_run(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_reject_unsafe_inputs_before_writes_or_startup (test_onboard_compose.OnboardingTest.test_reject_unsafe_inputs_before_writes_or_startup)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\p5s20261120\capstone-run\tests\test_onboard_compose.py", line 25, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\p5s20261120\capstone-run\phase5-git-diagnostic-full.py", line 5, in traced_run
+    return original_run(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_tampered_resolved_input_is_rejected (test_onboard_compose.OnboardingTest.test_tampered_resolved_input_is_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\p5s20261120\capstone-run\tests\test_onboard_compose.py", line 25, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\p5s20261120\capstone-run\phase5-git-diagnostic-full.py", line 5, in traced_run
+    return original_run(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+======================================================================
+ERROR: test_wrong_running_image_fails_after_http_200_and_tears_down (test_onboard_compose.OnboardingTest.test_wrong_running_image_fails_after_http_200_and_tears_down)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\p5s20261120\capstone-run\tests\test_onboard_compose.py", line 25, in setUp
+    subprocess.run(["git", "init", "-q"], check=True, capture_output=True)
+  File "C:\p5s20261120\capstone-run\phase5-git-diagnostic-full.py", line 5, in traced_run
+    return original_run(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Thiago Micki\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'init', '-q']' returned non-zero exit status 128.
+
+----------------------------------------------------------------------
+Ran 27 tests in 9.457s
+
+FAILED (errors=10)

@@ -1,0 +1,11 @@
+test_signed_observation_records_forwarded_safe_process_input (test_phase5_process_observation.PaperlessObservationTest.test_signed_observation_records_forwarded_safe_process_input) ... ok
+test_unknown_observation_policy_is_rejected_even_with_null_fields (test_phase5_process_observation.PaperlessObservationTest.test_unknown_observation_policy_is_rejected_even_with_null_fields) ... ok
+test_signed_sql_input_scores_the_detector_contract_without_retaining_target (test_phase5_scored_inputs.Phase5ScoredInputTest.test_signed_sql_input_scores_the_detector_contract_without_retaining_target) ... ok
+test_signed_xss_input_uses_the_browser_signal_profile_and_monitor_only (test_phase5_scored_inputs.Phase5ScoredInputTest.test_signed_xss_input_uses_the_browser_signal_profile_and_monitor_only) ... ok
+test_unsigned_wrong_route_duplicate_or_oversized_input_is_rejected (test_phase5_scored_inputs.Phase5ScoredInputTest.test_unsigned_wrong_route_duplicate_or_oversized_input_is_rejected) ... ok
+test_xss_flag_creates_a_scoped_redacted_incident (test_phase5_scored_inputs.Phase5ScoredInputTest.test_xss_flag_creates_a_scoped_redacted_incident) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 4.033s
+
+OK

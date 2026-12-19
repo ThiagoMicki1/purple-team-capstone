@@ -1,0 +1,10 @@
+{
+  "check": "candidate release evidence cross-check",
+  "expected": "release scanner versions match the Syft and Grype pins",
+  "observed": "all checks passed except the verifier's pinned_tools boolean",
+  "diagnosis": "the first verifier compared the release's two scanner versions with all four policy tool versions, including Semgrep and detect-secrets; the release record intentionally includes only its SBOM and vulnerability scanners",
+  "next_action": "compared the release's Syft and Grype versions to their corresponding policy entries and reran the full evidence cross-check",
+  "initial_result": "candidate-release-fixed-verification.json",
+  "resolution_evidence": "candidate-release-fixed-verification-2.json",
+  "result": "resolved"
+}

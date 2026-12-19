@@ -1,0 +1,179 @@
+{
+  "schema_version": "capstone-expansion-demo-evidence/v2",
+  "generated_at_utc": "2026-12-05T02:29:08Z",
+  "overall_status": "package verification passed; Phase 3 comparison 24/24 complete; Phase 5 remains held and unmeasured after metadata-only review found no fresh eligible cohort",
+  "phase3_comparison": {
+    "protocol": "docs/capstone-expansion-protocol.md",
+    "planned_full_cells": 24,
+    "complete_cells": 24,
+    "partial_cells": 0,
+    "unrun_full_trials": 0,
+    "counts_as_complete": "four clean-release runtime trials, eight expected pre-Compose negative gate decisions, and twelve full Compose defensive/retest trials with observed outcomes matching protocol",
+    "completed_cells": [
+      "Express integrated clean release",
+      "Express manual clean release",
+      "Django integrated clean release",
+      "Django manual clean release",
+      "Express integrated stale approval pre-Compose gate",
+      "Express integrated wrong image pre-Compose gate",
+      "Express manual stale approval pre-Compose gate",
+      "Express manual wrong image pre-Compose gate",
+      "Django integrated stale approval pre-Compose gate",
+      "Django integrated wrong image pre-Compose gate",
+      "Django manual stale approval pre-Compose gate",
+      "Django manual wrong image pre-Compose gate",
+      "Express integrated failed defensive test",
+      "Express manual failed defensive test",
+      "Django integrated failed defensive test",
+      "Django manual failed defensive test",
+      "Express integrated missing retest",
+      "Express manual missing retest",
+      "Django integrated missing retest",
+      "Django manual missing retest",
+      "Express integrated passing retest",
+      "Express manual passing retest",
+      "Django integrated passing retest",
+      "Django manual passing retest"
+    ],
+    "unrun_cells": [],
+    "negative_gate_detail": {
+      "cells": 8,
+      "inputs": "deliberately invalid synthetic approval-control records; not owner approvals",
+      "observed": "expected rejection before Compose; no stage output; finding-state hashes unchanged; zero project resources",
+      "evidence": "evidence/capstone-expansion/phase-3/method-negative-gate-cells-20261204"
+    },
+    "supplemental_controls": {
+      "mocked_failed_defensive": "separate mocked control; full Compose failed-defensive cells also passed",
+      "missing_retest": "four per-method/app Compose cells held before scan and preserved open state",
+      "passing_retest": "four per-method/app Compose cells passed; Express real advisory in clone and Django synthetic comparison finding only",
+      "real_express_finding_closure": "passed independently on approved replacement; real state separate from comparison clones"
+    },
+    "owner_approval_binding": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/owner-approval-binding.json",
+    "trial_verification": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/matrix-verification.json",
+    "runner_correction": "evidence/capstone-expansion/phase-3/remaining-trials-20261204/trial-runner-correction.json"
+  },
+  "express_local": {
+    "run_id": "exp-express-20261204-01",
+    "source_revision": "cd8e42b5a3d223b840c7806900db909af0150493",
+    "release_digest": "da8200ab53af1ce26ba5484f29f4b1588605c86fbec6d3209ead00b54091cc8a",
+    "manifest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+    "decision": "eligible",
+    "five_local_ci_checks": "passed",
+    "paired_clean_cells": {
+      "integrated": {
+        "result": "passed",
+        "seconds": 9.413,
+        "boundary": "stage entry after approval and preflight",
+        "operator_actions": 3
+      },
+      "manual": {
+        "result": "passed",
+        "seconds": 47.091,
+        "boundary": "evidence review",
+        "operator_actions": 8
+      },
+      "timing_comparable": false
+    },
+    "evidence": "evidence/capstone-expansion/phase-3/express-clean-release-20261204-01/summary.json"
+  },
+  "django_local": {
+    "initial_run": "django-20261204-02",
+    "initial_decision": "held by Grype",
+    "patch_sha256": "434de99bb1e5903e735dbe28ee007b65f4ecd368e405b94129d74876c228d115",
+    "patched_run": "django-20261204-09",
+    "source_revision": "f34a82c0caa9d6a7afe732d2a48b7a6ee27fd24e",
+    "release_digest": "f9968399fa4f14f157b3d076648932076d0348bc7d6cf012e9c5ca661141e4b9",
+    "manifest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+    "all_five_ci_checks": "passed",
+    "release_decision": "eligible",
+    "integrated": {
+      "result": "passed",
+      "stage_entry_to_verified_seconds": 12.037,
+      "actions": 1,
+      "evidence": "evidence/capstone-expansion/phase-2/django-20261204-09/staging-run-01/lifecycle-summary.json"
+    },
+    "manual": {
+      "result": "passed",
+      "review_to_verified_seconds": 125.668,
+      "comparable_stage_entry_to_verified_seconds": 113.495,
+      "actions": 10,
+      "evidence": "evidence/capstone-expansion/phase-2/django-20261204-09/manual-stage-run-01/lifecycle-summary.json"
+    },
+    "hosted_actions": "not run"
+  },
+  "monitor": {
+    "real_finding_id": "DEP-c06e147b6f64f7b72639",
+    "advisory": "CVE-2025-60876",
+    "original_scans": 3,
+    "scan_ids": [
+      "5ca3fe44268241908c1e791de2d920f7",
+      "f80df7ad9f384959a7f7abb2573d3301",
+      "fbdbd657fd7b4d0f98b2bbdc6c14af46"
+    ],
+    "deduplicated_observations": 3,
+    "real_status": "closed",
+    "replacement_release_digest": "77c9fa96769d87f8279a61e9d723a48be641c5eaa12eebd84d65778dcfaf0269",
+    "replacement_manifest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+    "replacement_grype": "0 matches; valid Grype 0.121.3 DB v6.1.10",
+    "pt_bac_001": "passed",
+    "retest_sha256": "4eb8f60ae143980a16fecfa9ddea7a23f54921e54acd8f2045aaea1e1bb2f930",
+    "closure_reverification": "idempotent; real state unchanged",
+    "synthetic_replay": {
+      "id": "DEP-79fec4961aa72f2bf9aa",
+      "advisory": "CAPSTONE-SYNTHETIC-20261204-01",
+      "source": "redacted_replay",
+      "status": "open",
+      "observations": 2,
+      "corrected_seconds": 0.14,
+      "separate_state": true,
+      "real_advisory_or_grype_detection": false
+    },
+    "package_verification": "evidence/capstone-expansion/phase-4/monitor-package-verification-final-20261204.json"
+  },
+  "hosted_express": {
+    "run_id": 47405576696,
+    "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47405576696",
+    "result": "successful hosted trusted release; eligible artifact",
+    "source_revision": "90d6df55638552bf9d3cae1285c9ffe36149aaf6",
+    "artifact_id": 15880276998,
+    "artifact_payload_files_verified": 9,
+    "artifact_zip_digest": "sha256:d329adb639a1382c2b62a751f36f639e72c61c6f56e6c59b4fe28b8e721fab34",
+    "zip_rehashed_locally": false,
+    "zip_note": "GitHub API digest retained; direct archive-stream probe returned HTTP 403. All nine extracted payload hashes and OCI archive/SBOM hashes were verified.",
+    "staging_performed": false,
+    "verification": "evidence/capstone-expansion/phase-6/hosted-express-release-47405576696/verification.json"
+  },
+  "regression_log": {
+    "path": "evidence/capstone-expansion/phase-6/regression-tests-final-20261204-03.txt",
+    "command": "python -B -m unittest tests.test_secure_ci_onboard tests.test_secure_ci_policy tests.test_sbom_monitor",
+    "tests": 44,
+    "result": "passed",
+    "sha256": "514f769b678155bbdfb99f4779360db35d6b59ad8b57a4ba6260060ab57bd383"
+  },
+  "submission_summary": "docs/capstone-expansion-submission-summary.md",
+  "results_table": "evidence/capstone-expansion/results-table.md",
+  "operator_guide": "docs/capstone-expansion-runbook.md",
+  "demo_record": "evidence/capstone-expansion/demo.md",
+  "evidence_index": "evidence/capstone-expansion/README.md",
+  "data_readiness": {
+    "result": "held/unmeasured; no candidate passes all eligibility gates",
+    "qualifying_fresh_source_exists": false,
+    "qualifying_unexposed_evaluation_cohort_exists": false,
+    "rules_baseline_frozen_and_scored": false,
+    "candidate_archives_downloaded_or_rows_parsed": false,
+    "exact_cohort_release_requested": false,
+    "sources_evidence": "evidence/capstone-expansion/phase-5-data-readiness.json",
+    "status_evidence": "evidence/capstone-expansion/phase-5-data-readiness.md",
+    "preserved_prior_verdict": "evidence/capstone-expansion/phase-5-data-readiness-before-20261204-review.md"
+  },
+  "holdout_access": {
+    "holdout_read": false,
+    "staging_directory_enumerated": false,
+    "raw_source_read": false,
+    "private_audit_or_split_artifacts_read": false,
+    "candidate_archives_or_rows_accessed": false
+  },
+  "expansion_complete": false,
+  "package_verification": "evidence/capstone-expansion/phase-6-package-verification.json",
+  "package_verification_status": "passed; see evidence/capstone-expansion/phase-6-package-verification.json"
+}

@@ -1,0 +1,12 @@
+{
+  "source_patch_commit": "45b5becc2a9b0ace8d55e8cdb7bcf26586e4d214",
+  "source_checkout_clean": true,
+  "source_git_show_check": "passed",
+  "capstone_unit_tests": {"command": "python -B -m unittest discover -s tests -v", "passed": 21},
+  "capstone_git_diff_check": "passed",
+  "modified_text_whitespace_check": "passed",
+  "phase3_json_evidence_files_parsed": 19,
+  "phase3_jsonl_lines_parsed": 3,
+  "compose_project_resources_after_cleanup": {"containers": 0, "networks": 0, "volumes": 0},
+  "temporary_signing_files_remaining": 0
+}

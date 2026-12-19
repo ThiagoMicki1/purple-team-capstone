@@ -1,0 +1,11 @@
+{
+  "check": "local required aggregate gate",
+  "command": "python -B ci/security_ci.py aggregate --unit <unit-report-path> --semgrep <semgrep-report-path> --secrets <secrets-report-path> --compose <compose-report-path>",
+  "expected": "all four required job outcomes are accepted as success",
+  "observed": "aggregate returned failed and treated each report path string as a job outcome",
+  "diagnosis": "the aggregate CLI takes GitHub-style job result values, not report file paths; the four individual report files each contain result=passed",
+  "evidence": "local-ci-stagefix/*.json",
+  "next_action": "invoked aggregate with the four job statuses set to success",
+  "resolution_evidence": "local-ci-stagefix/required.json",
+  "result": "resolved by corrected invocation"
+}

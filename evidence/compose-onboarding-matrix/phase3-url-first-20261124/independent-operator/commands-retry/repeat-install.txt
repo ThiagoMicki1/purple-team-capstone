@@ -1,0 +1,192 @@
+{
+  "app_id": "web-731ba56eba3f7067",
+  "app_url": "http://web:3000",
+  "candidates": [
+    "web"
+  ],
+  "catalog_contains": [
+    "Ordinary reference result"
+  ],
+  "catalog_route": "/search",
+  "compose_sha256": "731ba56eba3f70676eb9e0daef8ff9258f02a220aaa7b0ec2324103631dfc529",
+  "coverage": {
+    "categories": {
+      "broken_access_control": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "credential_stuffing": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "csrf": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "os_command_injection": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "path_traversal": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "sqli": {
+        "check": null,
+        "enforcement": "monitor_only",
+        "missing_prerequisites": [
+          "payload-bearing signal",
+          "independent category-specific app check"
+        ],
+        "routes": [
+          "/search",
+          "/health"
+        ],
+        "signal": null,
+        "status": "configured"
+      },
+      "ssrf": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "unsafe_deserialization": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "unsafe_file_uploads": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "xss": {
+        "check": null,
+        "enforcement": "monitor_only",
+        "missing_prerequisites": [
+          "payload-bearing signal",
+          "independent category-specific app check"
+        ],
+        "routes": [
+          "/search",
+          "/health"
+        ],
+        "signal": "GET fixed path only; query and body omitted",
+        "status": "configured"
+      }
+    },
+    "per_route": [
+      {
+        "alert_basis": "route string only; not a user-input detection claim",
+        "can_alert": [
+          "sqli",
+          "xss"
+        ],
+        "input": "fixed route only",
+        "inspectable": [
+          "method",
+          "path"
+        ],
+        "method": "GET",
+        "mode": "monitor_only",
+        "needs_app_integration": [
+          "approved decoded query, path, form, JSON, or socket value"
+        ],
+        "route": "/search"
+      },
+      {
+        "alert_basis": "route string only; not a user-input detection claim",
+        "can_alert": [
+          "sqli",
+          "xss"
+        ],
+        "input": "fixed route only",
+        "inspectable": [
+          "method",
+          "path"
+        ],
+        "method": "GET",
+        "mode": "monitor_only",
+        "needs_app_integration": [
+          "approved decoded query, path, form, JSON, or socket value"
+        ],
+        "route": "/health"
+      }
+    ],
+    "telemetry_redaction": "No raw values, query strings, bodies, credentials, cookies, or client addresses are logged or retained."
+  },
+  "defensive_service": null,
+  "environment": "isolated-lab",
+  "files_added": 0,
+  "health": "/health",
+  "ids": {
+    "profile": null,
+    "routes": [
+      "/search",
+      "/health"
+    ],
+    "test_route": "/health"
+  },
+  "live_status": "prelaunch",
+  "next_action": "Review the isolated result. Confirm launch before any live action.",
+  "ownership_verification": {
+    "path": "/.well-known/purple-team/verify.txt",
+    "token_bytes": 48,
+    "token_sha256": "146603d278df7d11a2cf59f0c1ad3bdb0c605c14094210724eafc32ddd4da318"
+  },
+  "port": 3000,
+  "service": "web"
+}

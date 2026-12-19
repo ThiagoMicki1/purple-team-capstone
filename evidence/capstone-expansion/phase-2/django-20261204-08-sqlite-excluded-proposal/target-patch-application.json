@@ -1,0 +1,17 @@
+{
+  "schema_version": "capstone-django-target-patch-application/v1",
+  "status": "applied_exact_approved_result",
+  "target_path": "tests/compose-onboarding/django/Dockerfile",
+  "approval_request_path": "target-patch-approval-request.pending.json",
+  "original_target_sha256": "9b2c8c456486ac3e08cfcb660f747d2f5d77ed2be0601ee70b1f9251e4004525",
+  "patch_sha256": "434de99bb1e5903e735dbe28ee007b65f4ecd368e405b94129d74876c228d115",
+  "approved_proposed_sha256": "7a4186f9856c70dc64d519d1493263d94d3e4a268af6caa3fe46997dfc139be5",
+  "resulting_target_sha256": "7a4186f9856c70dc64d519d1493263d94d3e4a268af6caa3fe46997dfc139be5",
+  "initial_git_apply_check": "passed with --ignore-whitespace after strict path/context checks diagnosed CRLF/LF mismatch",
+  "final_byte_verification": "target bytes exactly equal Dockerfile.proposed; proposal SHA-256 matches approved result",
+  "files_changed_by_patch": [
+    "tests/compose-onboarding/django/Dockerfile"
+  ],
+  "staging_performed": false,
+  "applied_utc": "2026-12-04T19:53:05.578506+00:00"
+}

@@ -1,0 +1,1054 @@
+﻿{
+    "status":  "PASS",
+    "run_id":  "71c8cb3cf03e4976b72c3e972fd638cf",
+    "app_url":  "http://web:3000",
+    "image":  "purple-team/url-first-doc-check:71c8cb3cf03e4976b72c3e972fd638cf",
+    "app_image_id":  "sha256:8e31f5048da6149bca4a53809989e16a110bbf56a35d6bd97c710e7328fc8889",
+    "app_server_sha256":  "9d2cab3af5a7f9e23b0f0ac7d531b275654bc9a5b25cb741f97426746059a1c1",
+    "app_dockerfile_sha256":  "b227865f3c0a1d0ccaea893aa64ce410400622d8f6bb0cea7d904ca31cea57dc",
+    "app_compose_revision":  "6a3c1154844d860a78495f2e99388bed4b646e16",
+    "inspect":  {
+                    "app_id":  "web-9997a3b714871f99",
+                    "app_url":  "http://web:3000",
+                    "candidates":  [
+                                       "web"
+                                   ],
+                    "catalog_contains":  [
+                                             "Ordinary reference result"
+                                         ],
+                    "catalog_route":  "/search",
+                    "compose_sha256":  "9997a3b714871f99a36576c73f69a2dcd12d1b20fa505e00f2c52a5ad9d5564a",
+                    "coverage":  {
+                                     "categories":  {
+                                                        "broken_access_control":  {
+                                                                                      "check":  null,
+                                                                                      "enforcement":  "unsupported",
+                                                                                      "missing_prerequisites":  [
+                                                                                                                    "trusted category signal",
+                                                                                                                    "defensive app check"
+                                                                                                                ],
+                                                                                      "routes":  [
+
+                                                                                                 ],
+                                                                                      "signal":  null,
+                                                                                      "status":  "unsupported"
+                                                                                  },
+                                                        "credential_stuffing":  {
+                                                                                    "check":  null,
+                                                                                    "enforcement":  "unsupported",
+                                                                                    "missing_prerequisites":  [
+                                                                                                                  "trusted category signal",
+                                                                                                                  "defensive app check"
+                                                                                                              ],
+                                                                                    "routes":  [
+
+                                                                                               ],
+                                                                                    "signal":  null,
+                                                                                    "status":  "unsupported"
+                                                                                },
+                                                        "csrf":  {
+                                                                     "check":  null,
+                                                                     "enforcement":  "unsupported",
+                                                                     "missing_prerequisites":  [
+                                                                                                   "trusted category signal",
+                                                                                                   "defensive app check"
+                                                                                               ],
+                                                                     "routes":  [
+
+                                                                                ],
+                                                                     "signal":  null,
+                                                                     "status":  "unsupported"
+                                                                 },
+                                                        "os_command_injection":  {
+                                                                                     "check":  null,
+                                                                                     "enforcement":  "unsupported",
+                                                                                     "missing_prerequisites":  [
+                                                                                                                   "trusted category signal",
+                                                                                                                   "defensive app check"
+                                                                                                               ],
+                                                                                     "routes":  [
+
+                                                                                                ],
+                                                                                     "signal":  null,
+                                                                                     "status":  "unsupported"
+                                                                                 },
+                                                        "path_traversal":  {
+                                                                               "check":  null,
+                                                                               "enforcement":  "unsupported",
+                                                                               "missing_prerequisites":  [
+                                                                                                             "trusted category signal",
+                                                                                                             "defensive app check"
+                                                                                                         ],
+                                                                               "routes":  [
+
+                                                                                          ],
+                                                                               "signal":  null,
+                                                                               "status":  "unsupported"
+                                                                           },
+                                                        "sqli":  {
+                                                                     "check":  null,
+                                                                     "enforcement":  "monitor_only",
+                                                                     "missing_prerequisites":  [
+                                                                                                   "payload-bearing signal",
+                                                                                                   "independent category-specific app check"
+                                                                                               ],
+                                                                     "routes":  [
+                                                                                    "/search",
+                                                                                    "/health"
+                                                                                ],
+                                                                     "signal":  null,
+                                                                     "status":  "configured"
+                                                                 },
+                                                        "ssrf":  {
+                                                                     "check":  null,
+                                                                     "enforcement":  "unsupported",
+                                                                     "missing_prerequisites":  [
+                                                                                                   "trusted category signal",
+                                                                                                   "defensive app check"
+                                                                                               ],
+                                                                     "routes":  [
+
+                                                                                ],
+                                                                     "signal":  null,
+                                                                     "status":  "unsupported"
+                                                                 },
+                                                        "unsafe_deserialization":  {
+                                                                                       "check":  null,
+                                                                                       "enforcement":  "unsupported",
+                                                                                       "missing_prerequisites":  [
+                                                                                                                     "trusted category signal",
+                                                                                                                     "defensive app check"
+                                                                                                                 ],
+                                                                                       "routes":  [
+
+                                                                                                  ],
+                                                                                       "signal":  null,
+                                                                                       "status":  "unsupported"
+                                                                                   },
+                                                        "unsafe_file_uploads":  {
+                                                                                    "check":  null,
+                                                                                    "enforcement":  "unsupported",
+                                                                                    "missing_prerequisites":  [
+                                                                                                                  "trusted category signal",
+                                                                                                                  "defensive app check"
+                                                                                                              ],
+                                                                                    "routes":  [
+
+                                                                                               ],
+                                                                                    "signal":  null,
+                                                                                    "status":  "unsupported"
+                                                                                },
+                                                        "xss":  {
+                                                                    "check":  null,
+                                                                    "enforcement":  "monitor_only",
+                                                                    "missing_prerequisites":  [
+                                                                                                  "payload-bearing signal",
+                                                                                                  "independent category-specific app check"
+                                                                                              ],
+                                                                    "routes":  [
+                                                                                   "/search",
+                                                                                   "/health"
+                                                                               ],
+                                                                    "signal":  "GET fixed path only; query and body omitted",
+                                                                    "status":  "configured"
+                                                                }
+                                                    },
+                                     "per_route":  [
+                                                       {
+                                                           "alert_basis":  "route string only; not a user-input detection claim",
+                                                           "can_alert":  [
+                                                                             "sqli",
+                                                                             "xss"
+                                                                         ],
+                                                           "input":  "fixed route only",
+                                                           "inspectable":  [
+                                                                               "method",
+                                                                               "path"
+                                                                           ],
+                                                           "method":  "GET",
+                                                           "mode":  "monitor_only",
+                                                           "needs_app_integration":  [
+                                                                                         "approved decoded query, path, form, JSON, or socket value"
+                                                                                     ],
+                                                           "route":  "/search"
+                                                       },
+                                                       {
+                                                           "alert_basis":  "route string only; not a user-input detection claim",
+                                                           "can_alert":  [
+                                                                             "sqli",
+                                                                             "xss"
+                                                                         ],
+                                                           "input":  "fixed route only",
+                                                           "inspectable":  [
+                                                                               "method",
+                                                                               "path"
+                                                                           ],
+                                                           "method":  "GET",
+                                                           "mode":  "monitor_only",
+                                                           "needs_app_integration":  [
+                                                                                         "approved decoded query, path, form, JSON, or socket value"
+                                                                                     ],
+                                                           "route":  "/health"
+                                                       }
+                                                   ],
+                                     "telemetry_redaction":  "No raw values, query strings, bodies, credentials, cookies, or client addresses are logged or retained."
+                                 },
+                    "defensive_service":  null,
+                    "environment":  "isolated-lab",
+                    "health":  "/health",
+                    "ids":  {
+                                "profile":  null,
+                                "routes":  [
+                                               "/search",
+                                               "/health"
+                                           ],
+                                "test_route":  "/health"
+                            },
+                    "live_status":  "prelaunch",
+                    "next_action":  "Review the isolated result. Confirm launch before any live action.",
+                    "ownership_verification":  {
+                                                   "path":  "/.well-known/purple-team/verify.txt",
+                                                   "token_bytes":  48,
+                                                   "token_sha256":  "84c7695d3d65aeab7d224499e9f18827978531cf91940b4049d619004b0fce62"
+                                               },
+                    "port":  3000,
+                    "service":  "web"
+                },
+    "install_first":  {
+                          "app_id":  "web-9997a3b714871f99",
+                          "app_url":  "http://web:3000",
+                          "candidates":  [
+                                             "web"
+                                         ],
+                          "catalog_contains":  [
+                                                   "Ordinary reference result"
+                                               ],
+                          "catalog_route":  "/search",
+                          "compose_sha256":  "9997a3b714871f99a36576c73f69a2dcd12d1b20fa505e00f2c52a5ad9d5564a",
+                          "coverage":  {
+                                           "categories":  {
+                                                              "broken_access_control":  {
+                                                                                            "check":  null,
+                                                                                            "enforcement":  "unsupported",
+                                                                                            "missing_prerequisites":  [
+                                                                                                                          "trusted category signal",
+                                                                                                                          "defensive app check"
+                                                                                                                      ],
+                                                                                            "routes":  [
+
+                                                                                                       ],
+                                                                                            "signal":  null,
+                                                                                            "status":  "unsupported"
+                                                                                        },
+                                                              "credential_stuffing":  {
+                                                                                          "check":  null,
+                                                                                          "enforcement":  "unsupported",
+                                                                                          "missing_prerequisites":  [
+                                                                                                                        "trusted category signal",
+                                                                                                                        "defensive app check"
+                                                                                                                    ],
+                                                                                          "routes":  [
+
+                                                                                                     ],
+                                                                                          "signal":  null,
+                                                                                          "status":  "unsupported"
+                                                                                      },
+                                                              "csrf":  {
+                                                                           "check":  null,
+                                                                           "enforcement":  "unsupported",
+                                                                           "missing_prerequisites":  [
+                                                                                                         "trusted category signal",
+                                                                                                         "defensive app check"
+                                                                                                     ],
+                                                                           "routes":  [
+
+                                                                                      ],
+                                                                           "signal":  null,
+                                                                           "status":  "unsupported"
+                                                                       },
+                                                              "os_command_injection":  {
+                                                                                           "check":  null,
+                                                                                           "enforcement":  "unsupported",
+                                                                                           "missing_prerequisites":  [
+                                                                                                                         "trusted category signal",
+                                                                                                                         "defensive app check"
+                                                                                                                     ],
+                                                                                           "routes":  [
+
+                                                                                                      ],
+                                                                                           "signal":  null,
+                                                                                           "status":  "unsupported"
+                                                                                       },
+                                                              "path_traversal":  {
+                                                                                     "check":  null,
+                                                                                     "enforcement":  "unsupported",
+                                                                                     "missing_prerequisites":  [
+                                                                                                                   "trusted category signal",
+                                                                                                                   "defensive app check"
+                                                                                                               ],
+                                                                                     "routes":  [
+
+                                                                                                ],
+                                                                                     "signal":  null,
+                                                                                     "status":  "unsupported"
+                                                                                 },
+                                                              "sqli":  {
+                                                                           "check":  null,
+                                                                           "enforcement":  "monitor_only",
+                                                                           "missing_prerequisites":  [
+                                                                                                         "payload-bearing signal",
+                                                                                                         "independent category-specific app check"
+                                                                                                     ],
+                                                                           "routes":  [
+                                                                                          "/search",
+                                                                                          "/health"
+                                                                                      ],
+                                                                           "signal":  null,
+                                                                           "status":  "configured"
+                                                                       },
+                                                              "ssrf":  {
+                                                                           "check":  null,
+                                                                           "enforcement":  "unsupported",
+                                                                           "missing_prerequisites":  [
+                                                                                                         "trusted category signal",
+                                                                                                         "defensive app check"
+                                                                                                     ],
+                                                                           "routes":  [
+
+                                                                                      ],
+                                                                           "signal":  null,
+                                                                           "status":  "unsupported"
+                                                                       },
+                                                              "unsafe_deserialization":  {
+                                                                                             "check":  null,
+                                                                                             "enforcement":  "unsupported",
+                                                                                             "missing_prerequisites":  [
+                                                                                                                           "trusted category signal",
+                                                                                                                           "defensive app check"
+                                                                                                                       ],
+                                                                                             "routes":  [
+
+                                                                                                        ],
+                                                                                             "signal":  null,
+                                                                                             "status":  "unsupported"
+                                                                                         },
+                                                              "unsafe_file_uploads":  {
+                                                                                          "check":  null,
+                                                                                          "enforcement":  "unsupported",
+                                                                                          "missing_prerequisites":  [
+                                                                                                                        "trusted category signal",
+                                                                                                                        "defensive app check"
+                                                                                                                    ],
+                                                                                          "routes":  [
+
+                                                                                                     ],
+                                                                                          "signal":  null,
+                                                                                          "status":  "unsupported"
+                                                                                      },
+                                                              "xss":  {
+                                                                          "check":  null,
+                                                                          "enforcement":  "monitor_only",
+                                                                          "missing_prerequisites":  [
+                                                                                                        "payload-bearing signal",
+                                                                                                        "independent category-specific app check"
+                                                                                                    ],
+                                                                          "routes":  [
+                                                                                         "/search",
+                                                                                         "/health"
+                                                                                     ],
+                                                                          "signal":  "GET fixed path only; query and body omitted",
+                                                                          "status":  "configured"
+                                                                      }
+                                                          },
+                                           "per_route":  [
+                                                             {
+                                                                 "alert_basis":  "route string only; not a user-input detection claim",
+                                                                 "can_alert":  [
+                                                                                   "sqli",
+                                                                                   "xss"
+                                                                               ],
+                                                                 "input":  "fixed route only",
+                                                                 "inspectable":  [
+                                                                                     "method",
+                                                                                     "path"
+                                                                                 ],
+                                                                 "method":  "GET",
+                                                                 "mode":  "monitor_only",
+                                                                 "needs_app_integration":  [
+                                                                                               "approved decoded query, path, form, JSON, or socket value"
+                                                                                           ],
+                                                                 "route":  "/search"
+                                                             },
+                                                             {
+                                                                 "alert_basis":  "route string only; not a user-input detection claim",
+                                                                 "can_alert":  [
+                                                                                   "sqli",
+                                                                                   "xss"
+                                                                               ],
+                                                                 "input":  "fixed route only",
+                                                                 "inspectable":  [
+                                                                                     "method",
+                                                                                     "path"
+                                                                                 ],
+                                                                 "method":  "GET",
+                                                                 "mode":  "monitor_only",
+                                                                 "needs_app_integration":  [
+                                                                                               "approved decoded query, path, form, JSON, or socket value"
+                                                                                           ],
+                                                                 "route":  "/health"
+                                                             }
+                                                         ],
+                                           "telemetry_redaction":  "No raw values, query strings, bodies, credentials, cookies, or client addresses are logged or retained."
+                                       },
+                          "defensive_service":  null,
+                          "environment":  "isolated-lab",
+                          "files_added":  11,
+                          "health":  "/health",
+                          "ids":  {
+                                      "profile":  null,
+                                      "routes":  [
+                                                     "/search",
+                                                     "/health"
+                                                 ],
+                                      "test_route":  "/health"
+                                  },
+                          "live_status":  "prelaunch",
+                          "next_action":  "Review the isolated result. Confirm launch before any live action.",
+                          "ownership_verification":  {
+                                                         "path":  "/.well-known/purple-team/verify.txt",
+                                                         "token_bytes":  48,
+                                                         "token_sha256":  "84c7695d3d65aeab7d224499e9f18827978531cf91940b4049d619004b0fce62"
+                                                     },
+                          "port":  3000,
+                          "service":  "web"
+                      },
+    "install_repeat":  {
+                           "app_id":  "web-9997a3b714871f99",
+                           "app_url":  "http://web:3000",
+                           "candidates":  [
+                                              "web"
+                                          ],
+                           "catalog_contains":  [
+                                                    "Ordinary reference result"
+                                                ],
+                           "catalog_route":  "/search",
+                           "compose_sha256":  "9997a3b714871f99a36576c73f69a2dcd12d1b20fa505e00f2c52a5ad9d5564a",
+                           "coverage":  {
+                                            "categories":  {
+                                                               "broken_access_control":  {
+                                                                                             "check":  null,
+                                                                                             "enforcement":  "unsupported",
+                                                                                             "missing_prerequisites":  [
+                                                                                                                           "trusted category signal",
+                                                                                                                           "defensive app check"
+                                                                                                                       ],
+                                                                                             "routes":  [
+
+                                                                                                        ],
+                                                                                             "signal":  null,
+                                                                                             "status":  "unsupported"
+                                                                                         },
+                                                               "credential_stuffing":  {
+                                                                                           "check":  null,
+                                                                                           "enforcement":  "unsupported",
+                                                                                           "missing_prerequisites":  [
+                                                                                                                         "trusted category signal",
+                                                                                                                         "defensive app check"
+                                                                                                                     ],
+                                                                                           "routes":  [
+
+                                                                                                      ],
+                                                                                           "signal":  null,
+                                                                                           "status":  "unsupported"
+                                                                                       },
+                                                               "csrf":  {
+                                                                            "check":  null,
+                                                                            "enforcement":  "unsupported",
+                                                                            "missing_prerequisites":  [
+                                                                                                          "trusted category signal",
+                                                                                                          "defensive app check"
+                                                                                                      ],
+                                                                            "routes":  [
+
+                                                                                       ],
+                                                                            "signal":  null,
+                                                                            "status":  "unsupported"
+                                                                        },
+                                                               "os_command_injection":  {
+                                                                                            "check":  null,
+                                                                                            "enforcement":  "unsupported",
+                                                                                            "missing_prerequisites":  [
+                                                                                                                          "trusted category signal",
+                                                                                                                          "defensive app check"
+                                                                                                                      ],
+                                                                                            "routes":  [
+
+                                                                                                       ],
+                                                                                            "signal":  null,
+                                                                                            "status":  "unsupported"
+                                                                                        },
+                                                               "path_traversal":  {
+                                                                                      "check":  null,
+                                                                                      "enforcement":  "unsupported",
+                                                                                      "missing_prerequisites":  [
+                                                                                                                    "trusted category signal",
+                                                                                                                    "defensive app check"
+                                                                                                                ],
+                                                                                      "routes":  [
+
+                                                                                                 ],
+                                                                                      "signal":  null,
+                                                                                      "status":  "unsupported"
+                                                                                  },
+                                                               "sqli":  {
+                                                                            "check":  null,
+                                                                            "enforcement":  "monitor_only",
+                                                                            "missing_prerequisites":  [
+                                                                                                          "payload-bearing signal",
+                                                                                                          "independent category-specific app check"
+                                                                                                      ],
+                                                                            "routes":  [
+                                                                                           "/search",
+                                                                                           "/health"
+                                                                                       ],
+                                                                            "signal":  null,
+                                                                            "status":  "configured"
+                                                                        },
+                                                               "ssrf":  {
+                                                                            "check":  null,
+                                                                            "enforcement":  "unsupported",
+                                                                            "missing_prerequisites":  [
+                                                                                                          "trusted category signal",
+                                                                                                          "defensive app check"
+                                                                                                      ],
+                                                                            "routes":  [
+
+                                                                                       ],
+                                                                            "signal":  null,
+                                                                            "status":  "unsupported"
+                                                                        },
+                                                               "unsafe_deserialization":  {
+                                                                                              "check":  null,
+                                                                                              "enforcement":  "unsupported",
+                                                                                              "missing_prerequisites":  [
+                                                                                                                            "trusted category signal",
+                                                                                                                            "defensive app check"
+                                                                                                                        ],
+                                                                                              "routes":  [
+
+                                                                                                         ],
+                                                                                              "signal":  null,
+                                                                                              "status":  "unsupported"
+                                                                                          },
+                                                               "unsafe_file_uploads":  {
+                                                                                           "check":  null,
+                                                                                           "enforcement":  "unsupported",
+                                                                                           "missing_prerequisites":  [
+                                                                                                                         "trusted category signal",
+                                                                                                                         "defensive app check"
+                                                                                                                     ],
+                                                                                           "routes":  [
+
+                                                                                                      ],
+                                                                                           "signal":  null,
+                                                                                           "status":  "unsupported"
+                                                                                       },
+                                                               "xss":  {
+                                                                           "check":  null,
+                                                                           "enforcement":  "monitor_only",
+                                                                           "missing_prerequisites":  [
+                                                                                                         "payload-bearing signal",
+                                                                                                         "independent category-specific app check"
+                                                                                                     ],
+                                                                           "routes":  [
+                                                                                          "/search",
+                                                                                          "/health"
+                                                                                      ],
+                                                                           "signal":  "GET fixed path only; query and body omitted",
+                                                                           "status":  "configured"
+                                                                       }
+                                                           },
+                                            "per_route":  [
+                                                              {
+                                                                  "alert_basis":  "route string only; not a user-input detection claim",
+                                                                  "can_alert":  [
+                                                                                    "sqli",
+                                                                                    "xss"
+                                                                                ],
+                                                                  "input":  "fixed route only",
+                                                                  "inspectable":  [
+                                                                                      "method",
+                                                                                      "path"
+                                                                                  ],
+                                                                  "method":  "GET",
+                                                                  "mode":  "monitor_only",
+                                                                  "needs_app_integration":  [
+                                                                                                "approved decoded query, path, form, JSON, or socket value"
+                                                                                            ],
+                                                                  "route":  "/search"
+                                                              },
+                                                              {
+                                                                  "alert_basis":  "route string only; not a user-input detection claim",
+                                                                  "can_alert":  [
+                                                                                    "sqli",
+                                                                                    "xss"
+                                                                                ],
+                                                                  "input":  "fixed route only",
+                                                                  "inspectable":  [
+                                                                                      "method",
+                                                                                      "path"
+                                                                                  ],
+                                                                  "method":  "GET",
+                                                                  "mode":  "monitor_only",
+                                                                  "needs_app_integration":  [
+                                                                                                "approved decoded query, path, form, JSON, or socket value"
+                                                                                            ],
+                                                                  "route":  "/health"
+                                                              }
+                                                          ],
+                                            "telemetry_redaction":  "No raw values, query strings, bodies, credentials, cookies, or client addresses are logged or retained."
+                                        },
+                           "defensive_service":  null,
+                           "environment":  "isolated-lab",
+                           "files_added":  0,
+                           "health":  "/health",
+                           "ids":  {
+                                       "profile":  null,
+                                       "routes":  [
+                                                      "/search",
+                                                      "/health"
+                                                  ],
+                                       "test_route":  "/health"
+                                   },
+                           "live_status":  "prelaunch",
+                           "next_action":  "Review the isolated result. Confirm launch before any live action.",
+                           "ownership_verification":  {
+                                                          "path":  "/.well-known/purple-team/verify.txt",
+                                                          "token_bytes":  48,
+                                                          "token_sha256":  "84c7695d3d65aeab7d224499e9f18827978531cf91940b4049d619004b0fce62"
+                                                      },
+                           "port":  3000,
+                           "service":  "web"
+                       },
+    "check":  {
+                  "app_id":  "web-9997a3b714871f99",
+                  "app_image":  null,
+                  "app_image_expected_id":  null,
+                  "app_profile":  null,
+                  "app_source_revision":  null,
+                  "app_url":  "http://web:3000",
+                  "blocking_enabled":  false,
+                  "blocking_readiness":  "not_assessed",
+                  "catalog_response":  {
+                                           "expected_contains":  [
+                                                                     "Ordinary reference result"
+                                                                 ],
+                                           "http_status":  200,
+                                           "matched_contains":  [
+                                                                    "Ordinary reference result"
+                                                                ],
+                                           "passed":  true,
+                                           "response_sha256":  "eb8b094ca4f2e9017bdcae4e08a00b0133cd89452f947eec7f68e31dd9117f19",
+                                           "route":  "/search"
+                                       },
+                  "ci":  "workflow_installed",
+                  "ci_checkout_verified":  false,
+                  "cleanup":  {
+                                  "containers_remaining":  [
+
+                                                           ],
+                                  "expected_volumes":  [
+                                                           "purple-6db0a04e656b_ids-state"
+                                                       ],
+                                  "networks_remaining":  [
+
+                                                         ],
+                                  "passed":  true,
+                                  "project":  "purple-6db0a04e656b",
+                                  "volumes_before_teardown":  [
+                                                                  "purple-6db0a04e656b_ids-state"
+                                                              ],
+                                  "volumes_remaining":  [
+
+                                                        ]
+                              },
+                  "compose_sha256":  "9997a3b714871f99a36576c73f69a2dcd12d1b20fa505e00f2c52a5ad9d5564a",
+                  "coverage":  {
+                                   "categories":  {
+                                                      "broken_access_control":  {
+                                                                                    "check":  null,
+                                                                                    "enforcement":  "unsupported",
+                                                                                    "missing_prerequisites":  [
+                                                                                                                  "trusted category signal",
+                                                                                                                  "defensive app check"
+                                                                                                              ],
+                                                                                    "routes":  [
+
+                                                                                               ],
+                                                                                    "signal":  null,
+                                                                                    "status":  "unsupported"
+                                                                                },
+                                                      "credential_stuffing":  {
+                                                                                  "check":  null,
+                                                                                  "enforcement":  "unsupported",
+                                                                                  "missing_prerequisites":  [
+                                                                                                                "trusted category signal",
+                                                                                                                "defensive app check"
+                                                                                                            ],
+                                                                                  "routes":  [
+
+                                                                                             ],
+                                                                                  "signal":  null,
+                                                                                  "status":  "unsupported"
+                                                                              },
+                                                      "csrf":  {
+                                                                   "check":  null,
+                                                                   "enforcement":  "unsupported",
+                                                                   "missing_prerequisites":  [
+                                                                                                 "trusted category signal",
+                                                                                                 "defensive app check"
+                                                                                             ],
+                                                                   "routes":  [
+
+                                                                              ],
+                                                                   "signal":  null,
+                                                                   "status":  "unsupported"
+                                                               },
+                                                      "os_command_injection":  {
+                                                                                   "check":  null,
+                                                                                   "enforcement":  "unsupported",
+                                                                                   "missing_prerequisites":  [
+                                                                                                                 "trusted category signal",
+                                                                                                                 "defensive app check"
+                                                                                                             ],
+                                                                                   "routes":  [
+
+                                                                                              ],
+                                                                                   "signal":  null,
+                                                                                   "status":  "unsupported"
+                                                                               },
+                                                      "path_traversal":  {
+                                                                             "check":  null,
+                                                                             "enforcement":  "unsupported",
+                                                                             "missing_prerequisites":  [
+                                                                                                           "trusted category signal",
+                                                                                                           "defensive app check"
+                                                                                                       ],
+                                                                             "routes":  [
+
+                                                                                        ],
+                                                                             "signal":  null,
+                                                                             "status":  "unsupported"
+                                                                         },
+                                                      "sqli":  {
+                                                                   "check":  null,
+                                                                   "enforcement":  "monitor_only",
+                                                                   "missing_prerequisites":  [
+                                                                                                 "payload-bearing signal",
+                                                                                                 "independent category-specific app check"
+                                                                                             ],
+                                                                   "routes":  [
+                                                                                  "/search",
+                                                                                  "/health"
+                                                                              ],
+                                                                   "signal":  null,
+                                                                   "status":  "configured"
+                                                               },
+                                                      "ssrf":  {
+                                                                   "check":  null,
+                                                                   "enforcement":  "unsupported",
+                                                                   "missing_prerequisites":  [
+                                                                                                 "trusted category signal",
+                                                                                                 "defensive app check"
+                                                                                             ],
+                                                                   "routes":  [
+
+                                                                              ],
+                                                                   "signal":  null,
+                                                                   "status":  "unsupported"
+                                                               },
+                                                      "unsafe_deserialization":  {
+                                                                                     "check":  null,
+                                                                                     "enforcement":  "unsupported",
+                                                                                     "missing_prerequisites":  [
+                                                                                                                   "trusted category signal",
+                                                                                                                   "defensive app check"
+                                                                                                               ],
+                                                                                     "routes":  [
+
+                                                                                                ],
+                                                                                     "signal":  null,
+                                                                                     "status":  "unsupported"
+                                                                                 },
+                                                      "unsafe_file_uploads":  {
+                                                                                  "check":  null,
+                                                                                  "enforcement":  "unsupported",
+                                                                                  "missing_prerequisites":  [
+                                                                                                                "trusted category signal",
+                                                                                                                "defensive app check"
+                                                                                                            ],
+                                                                                  "routes":  [
+
+                                                                                             ],
+                                                                                  "signal":  null,
+                                                                                  "status":  "unsupported"
+                                                                              },
+                                                      "xss":  {
+                                                                  "check":  null,
+                                                                  "enforcement":  "monitor_only",
+                                                                  "missing_prerequisites":  [
+                                                                                                "payload-bearing signal",
+                                                                                                "independent category-specific app check"
+                                                                                            ],
+                                                                  "routes":  [
+                                                                                 "/search",
+                                                                                 "/health"
+                                                                             ],
+                                                                  "signal":  "GET fixed path only; query and body omitted",
+                                                                  "status":  "configured"
+                                                              }
+                                                  },
+                                   "per_route":  [
+                                                     {
+                                                         "alert_basis":  "route string only; not a user-input detection claim",
+                                                         "can_alert":  [
+                                                                           "sqli",
+                                                                           "xss"
+                                                                       ],
+                                                         "input":  "fixed route only",
+                                                         "inspectable":  [
+                                                                             "method",
+                                                                             "path"
+                                                                         ],
+                                                         "method":  "GET",
+                                                         "mode":  "monitor_only",
+                                                         "needs_app_integration":  [
+                                                                                       "approved decoded query, path, form, JSON, or socket value"
+                                                                                   ],
+                                                         "route":  "/search"
+                                                     },
+                                                     {
+                                                         "alert_basis":  "route string only; not a user-input detection claim",
+                                                         "can_alert":  [
+                                                                           "sqli",
+                                                                           "xss"
+                                                                       ],
+                                                         "input":  "fixed route only",
+                                                         "inspectable":  [
+                                                                             "method",
+                                                                             "path"
+                                                                         ],
+                                                         "method":  "GET",
+                                                         "mode":  "monitor_only",
+                                                         "needs_app_integration":  [
+                                                                                       "approved decoded query, path, form, JSON, or socket value"
+                                                                                   ],
+                                                         "route":  "/health"
+                                                     }
+                                                 ],
+                                   "telemetry_redaction":  "No raw values, query strings, bodies, credentials, cookies, or client addresses are logged or retained."
+                               },
+                  "defensive_checks":  "not_provided",
+                  "defensive_image":  null,
+                  "detector_image_id":  "sha256:444d5a13e9713bb8885cd6933d6b8c8e03ec23154bcb7da201999d5798093b29",
+                  "environment":  "isolated-lab",
+                  "expected_image_id":  null,
+                  "health":  "/health",
+                  "http_status":  200,
+                  "ids_incident":  {
+                                       "app_id":  "web-9997a3b714871f99",
+                                       "categories":  [
+                                                          "sqli"
+                                                      ],
+                                       "classification":  [
+                                                              "sqli"
+                                                          ],
+                                       "disposition":  "monitor_only",
+                                       "enforcement_outcome":  "monitor_only",
+                                       "environment":  "isolated-lab",
+                                       "event":  "detector_alert",
+                                       "finding_id":  null,
+                                       "model_version":  "v1-17914f353edfc958",
+                                       "route":  "/health",
+                                       "rule_version":  null,
+                                       "source":  "inert_test"
+                                   },
+                  "ids_incidents_after_recovery":  [
+                                                       {
+                                                           "evidence":  {
+                                                                            "app_id":  "web-9997a3b714871f99",
+                                                                            "categories":  [
+                                                                                               "sqli"
+                                                                                           ],
+                                                                            "classification":  [
+                                                                                                   "sqli"
+                                                                                               ],
+                                                                            "disposition":  "monitor_only",
+                                                                            "enforcement_outcome":  "monitor_only",
+                                                                            "environment":  "isolated-lab",
+                                                                            "event":  "detector_alert",
+                                                                            "finding_id":  null,
+                                                                            "model_version":  "v1-17914f353edfc958",
+                                                                            "route":  "/health",
+                                                                            "rule_version":  null,
+                                                                            "source":  "inert_test"
+                                                                        },
+                                                           "history":  [
+
+                                                                       ],
+                                                           "id":  "b986d4c22c9d45809025ec136b509b85",
+                                                           "status":  "open"
+                                                       }
+                                                   ],
+                  "ids_outage":  {
+                                     "health_alert":  {
+                                                          "app_id":  "web-9997a3b714871f99",
+                                                          "categories":  [
+
+                                                                         ],
+                                                          "classification":  [
+
+                                                                             ],
+                                                          "disposition":  "forwarded",
+                                                          "enforcement_outcome":  "forwarded",
+                                                          "environment":  "isolated-lab",
+                                                          "event":  "monitoring_health_alert",
+                                                          "finding_id":  null,
+                                                          "model_version":  null,
+                                                          "reason":  "unavailable",
+                                                          "route":  "/health",
+                                                          "rule_version":  null
+                                                      },
+                                     "http_status":  200
+                                 },
+                  "ids_recovery":  {
+                                       "http_status":  200,
+                                       "new_outage_alerts":  0,
+                                       "readiness":  "ready"
+                                   },
+                  "ids_test_http_status":  200,
+                  "image_id_verified":  null,
+                  "isolated_bridges":  [
+                                           "edge",
+                                           "origin"
+                                       ],
+                  "isolated_startup":  true,
+                  "live_status":  "prelaunch",
+                  "monitoring_mode":  "controlled_inert_test",
+                  "monitoring_readiness":  "ready",
+                  "owner_verification":  {
+                                             "expected_sha256":  "84c7695d3d65aeab7d224499e9f18827978531cf91940b4049d619004b0fce62",
+                                             "http_status":  200,
+                                             "matched":  true,
+                                             "passed":  true,
+                                             "response_bytes":  48,
+                                             "response_sha256":  "84c7695d3d65aeab7d224499e9f18827978531cf91940b4049d619004b0fce62",
+                                             "route":  "/.well-known/purple-team/verify.txt"
+                                         },
+                  "passed":  true,
+                  "port":  3000,
+                  "proxy_access":  true,
+                  "revision":  "6a3c1154844d860a78495f2e99388bed4b646e16",
+                  "running_image_id":  "sha256:8e31f5048da6149bca4a53809989e16a110bbf56a35d6bd97c710e7328fc8889",
+                  "runtime_images":  {
+                                         "probe":  {
+                                                       "image_id":  "sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177",
+                                                       "reference":  "purple-team/local/python-pinned:05a994d2344e"
+                                                   },
+                                         "proxy":  {
+                                                       "image_id":  "sha256:0dcc88822d45581e65ae329f8be769762bf628d3b2bb7d2a077d4aa5c98b30e3",
+                                                       "reference":  "purple-team/local/nginx-pinned:0dcc88822d45"
+                                                   }
+                                     },
+                  "service":  "web",
+                  "teardown":  true
+              },
+    "git_status_before_rollback":  "?? .github/\r\n?? .purple-team-owner-token\r\n?? .purple-team/",
+    "rollback":  {
+                     "removed":  [
+                                     ".github/workflows/purple-team-compose.yml",
+                                     ".purple-team/compose.ids-test.json",
+                                     ".purple-team/compose.ids.json",
+                                     ".purple-team/compose.json",
+                                     ".purple-team/input_profiles.py",
+                                     ".purple-team/install-record.json",
+                                     ".purple-team/lab.env",
+                                     ".purple-team/nginx.conf",
+                                     ".purple-team/nginx.ids.conf",
+                                     ".purple-team/onboard.py",
+                                     ".purple-team/onboarding.json"
+                                 ],
+                     "retained_preexisting":  [
+
+                                              ]
+                 },
+    "git_status_after_rollback":  "",
+    "cleanup":  {
+                    "temp_checkout_and_token_removed":  true,
+                    "test_image_removed":  true,
+                    "compose_cleanup_passed":  true,
+                    "passed":  true
+                },
+    "commands":  [
+                     {
+                         "name":  "docker-build-app",
+                         "exit_code":  0
+                     },
+                     {
+                         "name":  "app-image-id",
+                         "exit_code":  0
+                     },
+                     {
+                         "name":  "git-init",
+                         "exit_code":  0
+                     },
+                     {
+                         "name":  "git-add-compose",
+                         "exit_code":  0
+                     },
+                     {
+                         "name":  "git-commit-compose",
+                         "exit_code":  0
+                     },
+                     {
+                         "name":  "git-revision",
+                         "exit_code":  0
+                     },
+                     {
+                         "name":  "inspect",
+                         "exit_code":  0
+                     },
+                     {
+                         "name":  "install-first",
+                         "exit_code":  0
+                     },
+                     {
+                         "name":  "install-repeat",
+                         "exit_code":  0
+                     },
+                     {
+                         "name":  "documented-check",
+                         "exit_code":  0
+                     },
+                     {
+                         "name":  "git-status-before-rollback",
+                         "exit_code":  0
+                     },
+                     {
+                         "name":  "rollback",
+                         "exit_code":  0
+                     },
+                     {
+                         "name":  "git-status-after-rollback",
+                         "exit_code":  0
+                     },
+                     {
+                         "name":  "remove-test-image",
+                         "exit_code":  0
+                     },
+                     {
+                         "name":  "verify-test-image-removed",
+                         "exit_code":  1
+                     }
+                 ]
+}

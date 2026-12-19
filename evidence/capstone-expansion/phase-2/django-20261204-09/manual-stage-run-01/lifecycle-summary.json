@@ -1,0 +1,33 @@
+{
+  "schema_version": "capstone-django-manual-clean-release-lifecycle/v1",
+  "result": "passed",
+  "project": "capstone-django-manual-20261204-01",
+  "approval_request": "../manual-stage-approval-request.pending.json",
+  "approval_request_sha256": "1d1b1d0cffd4c96a6d6c70873911f2e2ec35a677875f3e791e3f0f0eef168032",
+  "owner_approval": "owner-approval.json",
+  "release_identity": "pre-stage-verification.json",
+  "release_record_sha256": "f5f32812ca6594e39cadeb3936bed2cc1ab82d0615f87b89fa5287d84245dc92",
+  "archive_sha256": "fd8fb0a4165ffbd6fc698af14df70f00f0ce57fa7b9094c17561107b2585d9a7",
+  "release_digest": "f9968399fa4f14f157b3d076648932076d0348bc7d6cf012e9c5ca661141e4b9",
+  "manifest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "checks": {
+    "pre_stage": "passed",
+    "running_image": "running-image-verification.json",
+    "db_backed_health": "health-check.json",
+    "compose_defensive": "defensive-test.json",
+    "independent_pt_bac_001": "pt-bac-001-retest.json",
+    "teardown": "teardown-verification.json"
+  },
+  "timing": "timing.json",
+  "operator_actions": 10,
+  "attempt_diagnostics": [
+    "pt-bac-001-retest-attempt-01.json",
+    "pt-bac-001-retest-attempt-02.json",
+    "pt-bac-001-retest-attempt-03.json",
+    "defensive-test-attempt-01.json"
+  ],
+  "approved_scope": "one isolated local Compose project with no published ports, internal app/database network, exact image only, and full teardown",
+  "no_registry_push": true,
+  "no_github_actions": true,
+  "no_runtime_gate": true
+}

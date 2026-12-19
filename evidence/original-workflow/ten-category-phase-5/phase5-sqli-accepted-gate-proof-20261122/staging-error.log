@@ -1,0 +1,7 @@
+Exception: C:\Users\Thiago Micki\School\Capstone\evidence\original-workflow\ten-category-phase-5\phase5-sqli-accepted-gate-proof-20261122\run_superviz26_ids_staging.ps1:265
+Line |
+ 265 |      throw 'Logged candidate-positive event does not match the tested  …
+     |      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Logged candidate-positive event does not match the tested model decision
+
+

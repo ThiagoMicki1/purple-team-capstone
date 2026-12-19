@@ -1,0 +1,43 @@
+$ docker compose --env-file .purple-team/lab.env --project-name pt-matrix-wordpress-catalog --file .purple-team/compose.json up --detach --no-build purple-proxy
+
+[stderr]
+ Network pt-matrix-wordpress-catalog_origin Creating 
+ Volume pt-matrix-wordpress-catalog_wordpress-files Creating 
+ Volume pt-matrix-wordpress-catalog_wordpress-db Creating 
+ Volume pt-matrix-wordpress-catalog_wordpress-files Creating 
+ Network pt-matrix-wordpress-catalog_edge Creating 
+ Network pt-matrix-wordpress-catalog_origin Creating 
+ Volume pt-matrix-wordpress-catalog_wordpress-db Creating 
+ Network pt-matrix-wordpress-catalog_edge Creating 
+ Volume pt-matrix-wordpress-catalog_wordpress-files Created 
+ Volume pt-matrix-wordpress-catalog_wordpress-files Created 
+ Volume pt-matrix-wordpress-catalog_wordpress-db Created 
+ Volume pt-matrix-wordpress-catalog_wordpress-db Created 
+ Network pt-matrix-wordpress-catalog_origin Created 
+ Network pt-matrix-wordpress-catalog_origin Created 
+ Container pt-matrix-wordpress-catalog-db-1 Creating 
+ Network pt-matrix-wordpress-catalog_edge Created 
+ Network pt-matrix-wordpress-catalog_edge Created 
+ Container pt-matrix-wordpress-catalog-db-1 Created 
+ Container pt-matrix-wordpress-catalog-seed-1 Creating 
+ Container pt-matrix-wordpress-catalog-seed-1 Created 
+ Container pt-matrix-wordpress-catalog-web-1 Creating 
+ Container pt-matrix-wordpress-catalog-web-1 Created 
+ Container pt-matrix-wordpress-catalog-purple-proxy-1 Creating 
+ Container pt-matrix-wordpress-catalog-purple-proxy-1 Created 
+ Container pt-matrix-wordpress-catalog-db-1 Starting 
+ Container pt-matrix-wordpress-catalog-db-1 Started 
+ Container pt-matrix-wordpress-catalog-db-1 Waiting 
+ Container pt-matrix-wordpress-catalog-db-1 Healthy 
+ Container pt-matrix-wordpress-catalog-seed-1 Starting 
+ Container pt-matrix-wordpress-catalog-seed-1 Started 
+ Container pt-matrix-wordpress-catalog-db-1 Waiting 
+ Container pt-matrix-wordpress-catalog-seed-1 Waiting 
+ Container pt-matrix-wordpress-catalog-db-1 Healthy 
+ Container pt-matrix-wordpress-catalog-seed-1 Exited 
+ Container pt-matrix-wordpress-catalog-web-1 Starting 
+ Container pt-matrix-wordpress-catalog-web-1 Started 
+ Container pt-matrix-wordpress-catalog-purple-proxy-1 Starting 
+ Container pt-matrix-wordpress-catalog-purple-proxy-1 Started 
+
+[exit_code=0]

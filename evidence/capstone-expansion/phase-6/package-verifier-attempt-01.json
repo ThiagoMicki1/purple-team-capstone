@@ -1,0 +1,11 @@
+{
+  "schema_version": "capstone-package-verifier-attempt/v1",
+  "status": "failed_and_diagnosed",
+  "started_by": "inline package-link and identity verifier",
+  "exit_code": 1,
+  "diagnosis": "Verifier assumed both method retest records use running_app_image_id. The integrated record does; the manual record names the same identity running_image_manifest_digest. The verifier stopped before writing a pass record.",
+  "corrective_action": "Read each method record using its documented field name and compare the resulting identity to the approved manifest.",
+  "apps_or_containers_started": false,
+  "staging_or_target_files_changed": false,
+  "recorded_utc": "2026-12-04T19:39:37.340408+00:00"
+}

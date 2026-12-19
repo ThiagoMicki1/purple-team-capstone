@@ -1,0 +1,44 @@
+{
+  "result": "passed",
+  "release_digest": "d5585cbe83b3463e6b7c9ddce1d7d23cc3f7ab600e7f69b23b5ded7502e775d7",
+  "source_revision": "e99b258c2b12f0198fadd0397fb07e6faaf2cdfd",
+  "scanned_manifest_digest": "sha256:1b4588eae5c69b277561340922a8771ef44a2fbb28c463ffc421498912271d3f",
+  "loaded_image_digest": "sha256:1b4588eae5c69b277561340922a8771ef44a2fbb28c463ffc421498912271d3f",
+  "database": {
+    "built_at_utc": "2026-12-03T06:27:31+00:00",
+    "max_age_hours": 168,
+    "schema": 6,
+    "valid": true,
+    "version": "v6.1.10"
+  },
+  "database_age_hours": 16.32,
+  "severity_counts": {
+    "Critical": 0,
+    "High": 0,
+    "Low": 0,
+    "Medium": 3,
+    "Negligible": 0,
+    "Unknown": 0
+  },
+  "checks": {
+    "release_digest_valid": true,
+    "source_revision_frozen": true,
+    "policy_hash_frozen": true,
+    "oci_archive_hash_matches": true,
+    "oci_manifest_matches_scan_record": true,
+    "oci_config_matches_manifest": true,
+    "sbom_hash_matches": true,
+    "grype_hash_matches": true,
+    "database_status_hash_matches": true,
+    "database_valid": true,
+    "database_version_and_schema_recorded": true,
+    "loaded_image_matches_scanned_manifest": true,
+    "advisory_database_fresh": true,
+    "all_build_and_image_checks_passed": true,
+    "decision_eligible": true,
+    "blocking_severity_counts_zero": true
+  },
+  "staging_started": false,
+  "owner_approval": "pending",
+  "hosted_actions_run": false
+}

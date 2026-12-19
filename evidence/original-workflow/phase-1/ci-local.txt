@@ -1,0 +1,8 @@
+Engine linux 29.7.2
+Docker Compose version v5.4.0
+Workflow triggers: push, pull_request. Contents read; no credential persistence or secrets references; cleanup always.
+Command: docker compose --env-file onboarding.env -p purple-team -f compose.yaml -f compose.checks.yaml -f compose.isolated.yaml run --rm -T checks
+Passed: 2 fixtures, 5 ordinary routes, 14 retest assertions. Wall time 10.46 sec. Revision 36870cbbdfe7864698e1adf644c7bf772f67ebb7.
+Running services: app, proxy
+Command: docker compose --env-file onboarding.env -p purple-team -f compose.yaml -f compose.checks.yaml -f compose.isolated.yaml down --volumes
+Teardown: zero project containers, networks, or volumes.

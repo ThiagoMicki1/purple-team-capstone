@@ -1,0 +1,97 @@
+﻿{
+    "total_count":  1,
+    "jobs":  [
+                 {
+                     "id":  135291079530,
+                     "run_id":  44443859870,
+                     "workflow_name":  "Purple Team Compose",
+                     "head_branch":  "ci/juice-shop-phase1-hosted",
+                     "run_url":  "https://api.github.com/repos/ThiagoMicki1/juice-shop-purple-team/actions/runs/44443859870",
+                     "run_attempt":  1,
+                     "node_id":  "CR_kwDOVzjzFM8AAAAff_oLag",
+                     "head_sha":  "5960fe0d01019b794858f9d5af58c1f95ecfbf79",
+                     "url":  "https://api.github.com/repos/ThiagoMicki1/juice-shop-purple-team/actions/jobs/135291079530",
+                     "html_url":  "https://github.com/ThiagoMicki1/juice-shop-purple-team/actions/runs/44443859870/job/135291079530",
+                     "status":  "completed",
+                     "conclusion":  "success",
+                     "created_at":  "2026-11-19T02:22:42Z",
+                     "started_at":  "2026-11-19T02:22:44Z",
+                     "completed_at":  "2026-11-19T02:28:39Z",
+                     "name":  "lab",
+                     "steps":  [
+                                   {
+                                       "name":  "Set up job",
+                                       "status":  "completed",
+                                       "conclusion":  "success",
+                                       "number":  1,
+                                       "started_at":  "2026-11-19T02:22:45Z",
+                                       "completed_at":  "2026-11-19T02:22:46Z"
+                                   },
+                                   {
+                                       "name":  "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+                                       "status":  "completed",
+                                       "conclusion":  "success",
+                                       "number":  2,
+                                       "started_at":  "2026-11-19T02:22:46Z",
+                                       "completed_at":  "2026-11-19T02:22:48Z"
+                                   },
+                                   {
+                                       "name":  "Run python3 -m venv \"${RUNNER_TEMP}/purple-team-venv\"",
+                                       "status":  "completed",
+                                       "conclusion":  "success",
+                                       "number":  3,
+                                       "started_at":  "2026-11-19T02:22:48Z",
+                                       "completed_at":  "2026-11-19T02:22:53Z"
+                                   },
+                                   {
+                                       "name":  "Build the checked-out app image",
+                                       "status":  "completed",
+                                       "conclusion":  "success",
+                                       "number":  4,
+                                       "started_at":  "2026-11-19T02:22:53Z",
+                                       "completed_at":  "2026-11-19T02:28:27Z"
+                                   },
+                                   {
+                                       "name":  "Run report=\"$RUNNER_TEMP/purple-team.json\"",
+                                       "status":  "completed",
+                                       "conclusion":  "success",
+                                       "number":  5,
+                                       "started_at":  "2026-11-19T02:28:27Z",
+                                       "completed_at":  "2026-11-19T02:28:36Z"
+                                   },
+                                   {
+                                       "name":  "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+                                       "status":  "completed",
+                                       "conclusion":  "success",
+                                       "number":  6,
+                                       "started_at":  "2026-11-19T02:28:36Z",
+                                       "completed_at":  "2026-11-19T02:28:37Z"
+                                   },
+                                   {
+                                       "name":  "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+                                       "status":  "completed",
+                                       "conclusion":  "success",
+                                       "number":  12,
+                                       "started_at":  "2026-11-19T02:28:37Z",
+                                       "completed_at":  "2026-11-19T02:28:37Z"
+                                   },
+                                   {
+                                       "name":  "Complete job",
+                                       "status":  "completed",
+                                       "conclusion":  "success",
+                                       "number":  13,
+                                       "started_at":  "2026-11-19T02:28:37Z",
+                                       "completed_at":  "2026-11-19T02:28:38Z"
+                                   }
+                               ],
+                     "check_run_url":  "https://api.github.com/repos/ThiagoMicki1/juice-shop-purple-team/check-runs/135291079530",
+                     "labels":  [
+                                    "ubuntu-24.04"
+                                ],
+                     "runner_id":  1000000906,
+                     "runner_name":  "GitHub Actions 1000000906",
+                     "runner_group_id":  0,
+                     "runner_group_name":  "GitHub Actions"
+                 }
+             ]
+}

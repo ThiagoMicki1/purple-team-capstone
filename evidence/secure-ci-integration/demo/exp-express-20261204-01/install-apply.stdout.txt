@@ -1,0 +1,1 @@
+{"files_added": 7, "files_reused": 0, "proposal_digest": "8e196e6e37db46a5b80d084fcc0206966a14d7d5749dbe373911704ee0ccb5dc", "record": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\secure-ci-integration\\demo\\exp-express-20261204-01\\install-record.json", "result": "installed", "simulation": true}

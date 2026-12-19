@@ -1,0 +1,42 @@
+App: express; tested checkout 167faefd6141cecfe6e5b03839effb6b7ad49cba
+Command: python -B <installer> inspect --compose compose.yaml --status <owner status> [--defensive-service defensive]
+{
+  "candidates": [
+    "web"
+  ],
+  "defensive_service": "defensive",
+  "health": "/health",
+  "live_status": "prelaunch",
+  "next_action": "Review the isolated result. Confirm launch before any live action.",
+  "port": 3000,
+  "service": "web"
+}
+Command (twice): python -B <installer> install --compose compose.yaml --status <owner status> --confirm-lab-inputs [--defensive-service defensive]
+Installed 6 managed files; reinstall added 0 and preserved all hashes and source Compose.
+Generated workflow parsed: push, pull_request, read-only contents, shared check command.
+Command: python -B .purple-team/onboard.py check (set GITHUB_ACTIONS=true and GITHUB_SHA to the local tested commit)
+{
+  "blocking_readiness": "not_assessed",
+  "ci": "workflow_installed",
+  "ci_checkout_verified": true,
+  "compose_sha256": "dd62be60b27d77f77586ed8a3aa46dfb22ea91a43b4030d05c9f7b3d095f9096",
+  "defensive_checks": "passed",
+  "health": "/health",
+  "http_status": 200,
+  "isolated_bridges": [
+    "origin",
+    "edge"
+  ],
+  "isolated_startup": true,
+  "live_status": "prelaunch",
+  "monitoring_readiness": "not_assessed",
+  "passed": true,
+  "port": 3000,
+  "proxy_access": true,
+  "revision": "167faefd6141cecfe6e5b03839effb6b7ad49cba",
+  "running_image_id": "sha256:4e60ec2ddc7851b62bffb4382f4819162035fc981af76c3eac7da58b7eb5cb36",
+  "service": "web",
+  "teardown": true
+}
+
+Check wall time: 9.6 s

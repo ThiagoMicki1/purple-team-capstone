@@ -1,0 +1,13 @@
+{
+  "schema_version": "express-approved-replacement-teardown-verification/v1",
+  "started_at_utc": "2026-12-04T20:07:57.4831157Z",
+  "teardown_ms": 4194,
+  "project": "secure-staging",
+  "rollback_exit_code": 0,
+  "rollback_output": "{\"image_manifest_digest\": \"sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78\", \"release_digest\": \"77c9fa96769d87f8279a61e9d723a48be641c5eaa12eebd84d65778dcfaf0269\", \"remaining_containers\": 0, \"result\": \"clean_teardown\", \"schema_version\": \"secure-ci-rollback/v1\"}",
+  "compose_containers": 0,
+  "project_containers": 0,
+  "project_networks": 0,
+  "project_volumes": 0,
+  "result": "passed"
+}

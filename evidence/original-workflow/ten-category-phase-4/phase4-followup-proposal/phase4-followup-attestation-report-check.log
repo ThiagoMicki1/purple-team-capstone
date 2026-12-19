@@ -1,0 +1,4 @@
+Command: ConvertFrom-Json saved incident attestation; enumerate property names; assert all five IDs, trust flags, and disabled gate.
+Expected: pass for five findings and gate disabled.
+Actual: 
+PASS: five expected findings, all trusted/revision-bound/redacted; gate_enabled=false

@@ -1,0 +1,1 @@
+PASS: all nine benign searches returned JSON 200, decoded and truncated input handoff matched, thresholds stayed fixed, no raw input logged, and staging was cleaned.

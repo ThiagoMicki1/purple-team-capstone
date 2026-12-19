@@ -1,0 +1,83 @@
+{
+  "approved_development_exact_overlap_counts": {
+    "malicious": 1194,
+    "normal": 49
+  },
+  "approved_development_exports": {
+    "read_only": true,
+    "train_sha256": "34ecdde8fc9153419e1414377bce6408f0c124b7433feba8d317c5c14acdc88b",
+    "validation_sha256": "94b734e18cf9dd608cf9defbc117f5180e369bbcb57ba5e097383c68fc565bfc"
+  },
+  "by_label": {
+    "malicious": {
+      "groups_at_least_20": 15,
+      "largest_template_group": 112,
+      "rows": 38307,
+      "template_groups": 21703
+    },
+    "normal": {
+      "groups_at_least_20": 13,
+      "largest_template_group": 1002,
+      "rows": 25865,
+      "template_groups": 18169
+    }
+  },
+  "columns": [
+    "Query",
+    "Type Attack",
+    "query_length",
+    "word_count",
+    "special_char_count",
+    "digit_count",
+    "contains_select",
+    "contains_union",
+    "contains_insert",
+    "contains_update",
+    "contains_delete",
+    "contains_where",
+    "contains_and",
+    "contains_or",
+    "keyword_ratio",
+    "contains_double_dash",
+    "contains_comment",
+    "contains_semicolon",
+    "contains_single_quote",
+    "contains_double_quote",
+    "contains_equals",
+    "contains_sleep",
+    "max_word_length",
+    "min_word_length",
+    "uppercase_count",
+    "special_char_ratio",
+    "Query_Entropy",
+    "Query_Digit_Ratio"
+  ],
+  "duplicate_audit": {
+    "exact_cross_label_keys": 3,
+    "exact_duplicate_rows": 2086,
+    "exact_unique_inputs": 62086,
+    "near_template_cross_label_groups": 7,
+    "near_template_groups": 39865,
+    "rows_collapsed_by_template": 24307
+  },
+  "holdouts_opened": false,
+  "juice_shop_sqli_profile_projection": {
+    "mapping": "GET /rest/products/search?q=<percent-encoded Query>, empty body; audit only",
+    "target_over_2048_bytes": 4,
+    "target_under_2048_bytes": 64168
+  },
+  "labels": {
+    "malicious": 38307,
+    "normal": 25865
+  },
+  "privacy_screen_counts": {
+    "email_like": 792,
+    "jwt_like": 0,
+    "long_digit_run": 1856
+  },
+  "raw_values_written_or_printed": false,
+  "rows": 64172,
+  "source": "Mendeley Data 10.17632/sx84kj3xfz.1, file Normal &Malicious SQLi.csv",
+  "source_sha256": "0cbe84d443ae3c9b0cbf364c796ab255a72b7ca7137688e79c9a751be092bb95",
+  "training_or_final_scoring_performed": false
+}

@@ -1,0 +1,13 @@
+
+
+  purpleTeamEvents
+    √ logs one redacted delivery alert and a recovery after the detector returns
+
+  purpleTeamScoring
+    √ sends a bounded, signed input profile without changing the request path
+    √ alerts on score-input outage and recovery without logging input
+    √ does not transmit a target beyond the detector contract bound
+
+
+  4 passing (29ms)
+

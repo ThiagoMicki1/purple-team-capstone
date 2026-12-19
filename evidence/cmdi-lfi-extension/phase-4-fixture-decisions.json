@@ -1,0 +1,56 @@
+{
+  "decisions": {
+    "benign": {
+      "expected_family": "benign",
+      "flags": {
+        "os_command_injection": false,
+        "path_traversal": false
+      },
+      "input_sha256": "0001c299f5715f97c3cf9e6d435d3c78d0840c1bbec14f41c14855da77615056",
+      "scores": {
+        "os_command_injection": 0.0027181538276121386,
+        "path_traversal": 0.0027236186162771154
+      },
+      "thresholds": {
+        "os_command_injection": 0.09768416422695433,
+        "path_traversal": 0.2867923014352786
+      }
+    },
+    "os_command_injection": {
+      "expected_family": "os_command_injection",
+      "flags": {
+        "os_command_injection": true,
+        "path_traversal": false
+      },
+      "input_sha256": "0735c7eb2447efa0025679c100002e259e2dd2c26b54e644303a02a3a9766f16",
+      "scores": {
+        "os_command_injection": 0.4315982374905969,
+        "path_traversal": 0.02510198083831524
+      },
+      "thresholds": {
+        "os_command_injection": 0.09768416422695433,
+        "path_traversal": 0.2867923014352786
+      }
+    },
+    "path_traversal": {
+      "expected_family": "path_traversal",
+      "flags": {
+        "os_command_injection": false,
+        "path_traversal": true
+      },
+      "input_sha256": "007f3b439a97722c23a5b18edf98816d4365a77910507b048c6405b6e829f765",
+      "scores": {
+        "os_command_injection": 0.00012190651678727929,
+        "path_traversal": 0.9999786462396152
+      },
+      "thresholds": {
+        "os_command_injection": 0.09768416422695433,
+        "path_traversal": 0.2867923014352786
+      }
+    }
+  },
+  "model_version": "cmdi-lfi-v2-b85d4c2e277d6ec3",
+  "private_fixture_file_sha256": "bd723c02ff91c3108e3305b6a35ce7a2413716c1efe5f701e44301d16fe1c49f",
+  "selection_sha256": "1adedfe116e4c51246ee0a89f60be04b71aa6a73182f998c2d6b16a009bb8ea6",
+  "source": "predeclared validation fixtures; not public-test observations"
+}

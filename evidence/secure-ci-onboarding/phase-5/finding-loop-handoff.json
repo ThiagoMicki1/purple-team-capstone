@@ -1,0 +1,16 @@
+{
+  "schema_version": "secure-ci-finding-handoff/v1",
+  "status": "prepared_pending_staging",
+  "repository_id": "local:secure-ci-approved-express-2cv2_o04",
+  "source_revision": "edeaac2a4f124785b325ca8f30e48883d2763ed0",
+  "release_digest": "fb03c67cfc4853629d25fe4cbb32fa920950d329ff04c86c18cbc979bcb0ee6a",
+  "image_manifest_digest": "sha256:1b4588eae5c69b277561340922a8771ef44a2fbb28c463ffc421498912271d3f",
+  "local_ci": "passed",
+  "release_decision": "eligible",
+  "staging_preflight": "passed",
+  "staging_runtime": "pending_owner_approval_for_exact_candidate",
+  "finding_specific_retest": "not_performed",
+  "finding_id": null,
+  "gate_retirement": "not_attempted",
+  "note": "CI and staging evidence are inputs only. Existing finding state remains unchanged until its own authorized, finding-specific retest verifies the running revision/image."
+}

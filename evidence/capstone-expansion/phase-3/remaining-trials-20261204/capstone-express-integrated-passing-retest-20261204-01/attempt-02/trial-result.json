@@ -1,0 +1,160 @@
+{
+  "app": "express",
+  "approval_request_sha256": "a417ddff4a31118b5791c9948519bee1d574f69f92484dd7111a1e58234bfb09",
+  "approval_timestamp_semantics": "recorded receipt time; chat message timestamp is not exposed",
+  "archive_sha256": "a7d7b29b4561513d2fc7e937daa444388525ddf761877ed3c0c124af01eeee65",
+  "case": "passing_retest",
+  "completed_at_utc": "2026-12-04T22:34:53.585321+00:00",
+  "compose_sha256": "042aee8202bf1dfc58c2d1bb2a27b417ca9109805abf4d07c8b2ac61ed49ef9a",
+  "expected": "independent PT-BAC-001 retest binds to running manifest; fresh Grype scan runs; only the isolated intended finding changes",
+  "failure_injection_patch_applied_to_temporary_runner": false,
+  "failure_injection_patch_sha256": null,
+  "fixture_secret_stored": false,
+  "fixture_secrets_stored": false,
+  "health": {
+    "exit_code": 0,
+    "output": "{\"status\":200,\"ready\":true}",
+    "passed": true
+  },
+  "image_manifest_digest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+  "integrated_rollback": {
+    "image_manifest_digest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+    "release_digest": "77c9fa96769d87f8279a61e9d723a48be641c5eaa12eebd84d65778dcfaf0269",
+    "remaining_containers": 0,
+    "result": "clean_teardown",
+    "schema_version": "secure-ci-rollback/v1"
+  },
+  "method": "integrated",
+  "monitor": {
+    "advisory_id": "CVE-2025-60876",
+    "changed_findings": [
+      "DEP-c06e147b6f64f7b72639"
+    ],
+    "closure": {
+      "path": "closure.json",
+      "sha256": "28ba658460694945b06e6a2043a1feec2188aefa5f100e9737ce9dddb27d73d6"
+    },
+    "expected": "fresh pinned Grype scan and exact-image independent retest close only the intended isolated finding",
+    "finding_id": "DEP-c06e147b6f64f7b72639",
+    "finding_state_after_sha256": "0ca8431590ef37638cb5fb8404ef4aee64313fbd46feac6707b6f9c663502634",
+    "finding_state_before_sha256": "18ade0bb2f3014c33c76992d81cbd1004be8935daa4d93c2493e7c4b445cb2b6",
+    "finding_status_after": "closed",
+    "observed": {
+      "advisory_id": "CVE-2025-60876",
+      "closed_at_utc": "2026-12-04T22:34:48.912370+00:00",
+      "finding_id": "DEP-c06e147b6f64f7b72639",
+      "output": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-integrated-passing-retest-20261204-01\\attempt-02\\closure.json",
+      "pt_bac_001_retest": {
+        "finding_id": "PT-BAC-001",
+        "image_manifest_digest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+        "passed": true,
+        "project": "capstone-express-integrated-passing-retest-20261204-01",
+        "results": {
+          "alice_other": 403,
+          "alice_own": 200,
+          "bob_other": 403,
+          "bob_own": 200
+        }
+      },
+      "replacement_deployment_id": "8da9abd6f9b5d0daa2961c4f84caa5bfafb53bf2d6f88d113cb0d8764b7876d8",
+      "replacement_image_manifest_digest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+      "replacement_release_digest": "77c9fa96769d87f8279a61e9d723a48be641c5eaa12eebd84d65778dcfaf0269",
+      "replacement_scan_id": "7af08ce286ab4952a3143da04430d03c",
+      "result": "closed",
+      "retest_sha256": "2425c1ba43ca9cdb879e1a515d7a3d5fe46c6c60f0357a2ddaa8679b951a33ed",
+      "scan_output": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-3\\remaining-trials-20261204\\capstone-express-integrated-passing-retest-20261204-01\\attempt-02\\replacement-grype-scan.json",
+      "schema_version": "capstone-sbom-closure/v1"
+    },
+    "passed": true,
+    "scan": {
+      "database": {
+        "age_hours": 16.214,
+        "built_at_utc": "2026-12-04T06:21:49+00:00",
+        "schema": 6,
+        "valid": true,
+        "version": "v6.1.10"
+      },
+      "match_count": 0,
+      "path": "replacement-grype-scan.json",
+      "scanner": {
+        "expected_version": "0.121.3",
+        "name": "Grype",
+        "version": "0.121.3"
+      },
+      "sha256": "d58027330f8fc254e575c7d154db77758d971a86d3d0f53bc5b1543894cea814",
+      "source": "grype",
+      "target_advisory_absent": true
+    },
+    "schema_version": "capstone-passing-retest-compose-trial/v1"
+  },
+  "observed": {
+    "case_passed": true,
+    "decision": "isolated finding closed after retest and fresh Grype scan",
+    "finding_id": "DEP-c06e147b6f64f7b72639",
+    "monitor_passed": true,
+    "pt_bac_passed": true,
+    "synthetic_control": false
+  },
+  "operator_actions": [
+    "Verify exact approved release, request, archive, policy and image bindings.",
+    "Run the release-stage workflow in the unique disposable Compose project.",
+    "Verify the exact running manifest and application health.",
+    "Run the independent same-image PT-BAC-001 check with network mode none.",
+    "Exercise the case-specific finding gate.",
+    "Roll back and verify zero project containers, networks and volumes."
+  ],
+  "owner_approval_sha256": "c52982ffa9275c55f7cbafcffeabc3ac8d1b9c86693b9f783e3289b48ebe184c",
+  "passed": true,
+  "post_stage_resources": {
+    "containers": 1,
+    "networks": 1,
+    "volumes": 0
+  },
+  "project": "capstone-express-integrated-passing-retest-20261204-01",
+  "pt_bac_retest_path": "pt-bac-001-retest.json",
+  "pt_bac_retest_sha256": "2425c1ba43ca9cdb879e1a515d7a3d5fe46c6c60f0357a2ddaa8679b951a33ed",
+  "pt_bac_script_sha256": "294f2b951f6845054ee03d9cb605b5ce50e2c0e154b9f0415beec2b4da399c25",
+  "release_digest": "77c9fa96769d87f8279a61e9d723a48be641c5eaa12eebd84d65778dcfaf0269",
+  "release_record_sha256": "c6a1447dc6a8874ea0fb0aacb2ac074bf11ed053d3a650755c296859486d7de9",
+  "runner_copy_removed": true,
+  "runner_sha256": "719d46af9959a8aa8aed452570055b3db8af134a9b7099fb9ce52ab70bbd3102",
+  "running_container_id": "c7e349bd14d72ff278dec1722769762ef708257568b0984ea0b6160ed677ed13",
+  "running_image_id": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+  "schema_version": "capstone-approved-comparison-trial/v1",
+  "source_revision": "81245882d0120db5ecc377635f430bd65ca35dea",
+  "source_runner_sha256": "719d46af9959a8aa8aed452570055b3db8af134a9b7099fb9ce52ab70bbd3102",
+  "stage": {
+    "stage_passed": true,
+    "stage_record": {
+      "compose_sha256": "042aee8202bf1dfc58c2d1bb2a27b417ca9109805abf4d07c8b2ac61ed49ef9a",
+      "defensive_test": "passed",
+      "expected_image_manifest_digest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+      "health_check": "passed",
+      "image_manifest_digest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+      "project": "capstone-express-integrated-passing-retest-20261204-01",
+      "release_digest": "77c9fa96769d87f8279a61e9d723a48be641c5eaa12eebd84d65778dcfaf0269",
+      "repository_id": "local:capstone-secure-ci-demo-20261204-06",
+      "running_image_manifest_digest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+      "schema_version": "secure-ci-staging/v1",
+      "source_revision": "81245882d0120db5ecc377635f430bd65ca35dea",
+      "state": "running"
+    }
+  },
+  "stage_decision_seconds": 8.0335,
+  "started_at_utc": "2026-12-04T22:34:28.057563+00:00",
+  "teardown": {
+    "fixture_secrets_stored": false,
+    "passed": true,
+    "project": "capstone-express-integrated-passing-retest-20261204-01",
+    "remaining": {
+      "containers": 0,
+      "networks": 0,
+      "volumes": 0
+    },
+    "schema_version": "capstone-compose-trial-teardown/v1",
+    "temporary_test_image_removed": true,
+    "verified_at_utc": "2026-12-04T22:34:53.580575+00:00"
+  },
+  "timing_boundary": "after exact request/release/archive/image preflight and before integrated stage entry or manual Compose generation/load",
+  "trial_seconds": 25.5272
+}

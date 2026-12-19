@@ -1,0 +1,44 @@
+Juice Shop Purple Team Phase 2
+==============================
+
+App checkout: C:\Users\Thiago Micki\School\Juice Shop Purple Team
+Capstone checkout: C:\Users\Thiago Micki\School\Capstone
+Base app revision: cd62d99b6e7502126d145a02b72b4d154e6b3bf3
+Approved fix commit: 9df9ee38fbd97ac6fb8bbfda9f13388d9a5abff4 (local main; not pushed)
+
+Before fixes, with the two defensive assertions added:
+
+  npx mocha -r ts-node/register -r source-map-support/register test/server/loginQuerySpec.ts
+    exit 1; expected assertion failed because email was in SQL text, not a bind parameter.
+
+  npx --yes --package node@22.12.0 -- node ./node_modules/@angular/cli/bin/ng.js test --watch=false --source-map=false --browsers=ChromeHeadless --include=src/app/search-result/search-result.component.spec.ts
+    exit 1; 24/25 passed. The inert <em> text became an element and bypassSecurityTrustHtml was called.
+
+After fixes:
+
+  npx mocha -r ts-node/register -r source-map-support/register test/server/loginQuerySpec.ts
+    exit 0; 1 passing. Test double captured named bind placeholders and a separate bind object; response remained 401.
+
+  npx --yes --package node@22.12.0 -- node ./node_modules/@angular/cli/bin/ng.js test --watch=false --source-map=false --browsers=ChromeHeadless --include=src/app/search-result/search-result.component.spec.ts
+    exit 0; 25/25 passed. The inert formatted string remained text, with no em node and no query sanitizer bypass.
+
+  npm run build:server
+    exit 0.
+
+Built the image from a clean detached worktree at the approved source commit. The Dockerfile's unmodified default build command failed at SBOM XML serialization (`No XmlStringifier available`). Retrying with the existing Dockerfile build argument succeeded:
+
+  docker build --build-arg VCS_REF=9df9ee38fbd97ac6fb8bbfda9f13388d9a5abff4 --build-arg CYCLONEDX_NPM_VERSION=6.0.1 --tag juice-shop-purple-team:phase2-9df9ee38 C:\Users\Thiago Micki\AppData\Local\Temp\juice-shop-pt-9df9ee38
+
+Image ID: sha256:6fa80d5d31a3802d0182371ed6daac407555159577c29d23986dc623ca90472d
+Image revision label: 9df9ee38fbd97ac6fb8bbfda9f13388d9a5abff4
+
+For the local check, committed a temporary `compose-phase2.yaml` in a disposable worktree (harness commit f69abf1a5941a686e3a6ffd4c3aba7903a2870ef). It changes only the lab image reference; the app's normal compose.yaml is unchanged. Then ran:
+
+  python -B C:\Users\Thiago Micki\School\Capstone\scripts\onboard_compose.py inspect --compose compose-phase2.yaml --status prelaunch
+  python -B C:\Users\Thiago Micki\School\Capstone\scripts\onboard_compose.py install --compose compose-phase2.yaml --status prelaunch --confirm-lab-inputs
+  $env:PURPLE_TEAM_EXPECTED_IMAGE_ID = 'sha256:6fa80d5d31a3802d0182371ed6daac407555159577c29d23986dc623ca90472d'
+  python -B .purple-team/onboard.py check
+
+Actual check: exit 0; isolated_startup=true; image_id_verified=true; expected_image_id equals running_image_id; HTTP 200 through proxy; teardown=true. No detector decisions were run; `blocking_readiness` is `not_assessed`.
+
+No source exploit payloads, live probes, GitHub Actions, pushes, or Phase 3 detector decisions were run. Capstone holdouts and staging data were not accessed.

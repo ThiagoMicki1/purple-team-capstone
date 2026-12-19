@@ -1,0 +1,8 @@
+{
+  "schema_version": "capstone-expansion-focused-regression/v1",
+  "command": "python -B -m unittest -v tests.test_secure_ci_onboard.SecureCIOnboardingTests.test_django_fixture_proposal_round_trips_only_its_approved_ci_files",
+  "exit_code": 0,
+  "completed_utc": "2026-12-04T19:20:26.1935852+00:00",
+  "output": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-6\\django-app-profile-regression.txt",
+  "regression": "Django generated app_profile is django-compose"
+}

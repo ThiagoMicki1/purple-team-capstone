@@ -1,0 +1,2 @@
+ Container pt-p4-django-d8694b48-detector-1 Stopping 
+ Container pt-p4-django-d8694b48-detector-1 Stopped 

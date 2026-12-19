@@ -1,0 +1,59 @@
+{
+  "advisory_database": {
+    "built_at_utc": null,
+    "max_age_hours": 168,
+    "schema": null,
+    "valid": false,
+    "version": null
+  },
+  "checks": {
+    "build": "failed",
+    "compose": "passed",
+    "image_test": "failed",
+    "secrets": "passed",
+    "semgrep": "passed"
+  },
+  "created_at_utc": "2026-12-04T09:05:07.374177+00:00",
+  "decision": "held",
+  "evidence": {
+    "database_status": {
+      "path": null,
+      "sha256": null
+    },
+    "grype_scan": {
+      "path": null,
+      "sha256": null
+    },
+    "sbom": {
+      "format": "CycloneDX JSON",
+      "path": null,
+      "sha256": null
+    }
+  },
+  "hold_reasons": [
+    "required SBOM or scan evidence is missing or invalid",
+    "scanned artifact identity does not match the release artifact",
+    "a required source or Compose check failed",
+    "the image test failed",
+    "advisory database build time is unavailable"
+  ],
+  "image": null,
+  "policy_sha256": "004e64298fb6bf5447c2876781ede1bdde9620dde031b65cb16ef6b67e2bb820",
+  "policy_version": "secure-ci/v1",
+  "release_digest": "3e54907f39978812d95a7719ce639e4831e5b4ffaf22284a810039a88be20525",
+  "repository_id": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204.git",
+  "schema_version": "secure-ci-release/v1",
+  "severity_counts": {
+    "Critical": 0,
+    "High": 0,
+    "Low": 0,
+    "Medium": 0,
+    "Negligible": 0,
+    "Unknown": 0
+  },
+  "source_revision": "90e822d690ad82c8b08590652ef9dd1f9457f524",
+  "tools": {
+    "grype": "0.121.3",
+    "syft": "1.57.2"
+  }
+}

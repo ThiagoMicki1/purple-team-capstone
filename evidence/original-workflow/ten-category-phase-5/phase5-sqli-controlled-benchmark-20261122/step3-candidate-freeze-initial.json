@@ -1,0 +1,61 @@
+{
+  "A": {
+    "model_sha256": "05a49b0bf0c70fa289b976010aa61b1c9ddf0902eb485c852f37dd229f5c2828",
+    "threshold": 0.20708153611682614,
+    "vectorizer_sha256": "bd9ec5824b779b263e4b6ac17891ef64e9b43a86063abc1c04a8fffe145180cd",
+    "version": "v1-17914f353edfc958"
+  },
+  "B": {
+    "fingerprint": "b6a234a6bab4b2b10c99a1f814a91e92e014c594eec6a2d24bece5c497421804",
+    "model_sha256": "e8f8e610ae56f9d9169b1a8bff582ec9c22bf27738e0659408a3716839d76f76",
+    "threshold": 0.35786529154200997,
+    "vectorizer_sha256": "daf8b2330557e9ca4feb28a340417626bc4c9394f0b4474891ec28c7fce184cb",
+    "version": "sqli-superviz26-char-superviz26-v1-dev"
+  },
+  "C": {
+    "calibration_selection": {
+      "calibration_constraints_met": false,
+      "calibration_fn": 4609,
+      "calibration_fp": 38,
+      "calibration_fpr_cap": 0.01,
+      "calibration_tn": 3778,
+      "calibration_tp": 34,
+      "qualifying_group_recall_minimum": 0.8,
+      "threshold": 4.7299590371456866
+    },
+    "rule": "max(A_score/A_threshold,B_score/B_threshold) >= threshold; both fixed underlying models; no-value fallback A",
+    "threshold": 4.7299590371456866
+  },
+  "D": {
+    "artifact_contract_sha256": "e3508993828539b743973e5d798e8aef16714f1fb6eceebec33c7fbd834a160a",
+    "calibration_selection": {
+      "calibration_constraints_met": true,
+      "calibration_fn": 1,
+      "calibration_fp": 37,
+      "calibration_fpr_cap": 0.01,
+      "calibration_tn": 3779,
+      "calibration_tp": 4642,
+      "qualifying_group_recall_minimum": 0.8,
+      "threshold": 0.21497360907139404
+    },
+    "threshold": 0.21497360907139404
+  },
+  "artifact_sha256": {
+    "context-vectorizer.joblib": "074858174df654c37f96491a565efbc345ed896d687af0744a7444b3e1f21c73",
+    "model.joblib": "a4b7e8714132d4d1619b16b82def8a36dc1fa114f7477474c62db81e889ca08e",
+    "value-vectorizer.joblib": "3cf21c1fe3c42eb949b6c5725d112a0c6f4465ca2ca5517e6517f67294741c6d"
+  },
+  "candidate": "D_context_value",
+  "contract_sha256": "e3508993828539b743973e5d798e8aef16714f1fb6eceebec33c7fbd834a160a",
+  "final_counts": {
+    "benign": 100,
+    "sqli": 120
+  },
+  "final_manifest_sha256": "a10a3ce3dec85983477149c191b1cf30f628f9abbee7c9612e35b9023d00680d",
+  "final_metrics_opened": false,
+  "fingerprint_sha256": "e3508993828539b743973e5d798e8aef16714f1fb6eceebec33c7fbd834a160a",
+  "model_version": "pt-sqli-context-value-dev-ae4486d4a3c8",
+  "original_capstone_holdouts_opened": false,
+  "private_split_artifacts_opened": false,
+  "status": "FROZEN_BEFORE_FINAL_METRICS_OPENED"
+}

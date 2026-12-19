@@ -1,0 +1,46 @@
+{
+  "frozen_at": "2026-11-22",
+  "status": "FROZEN_BEFORE_PUBLIC_EVALUATION_ROWS_OPENED",
+  "category": "SQL injection",
+  "primary_candidate": "old_frozen",
+  "secondary_comparison": "superviz26_value_candidate",
+  "training_or_tuning_authorized": false,
+  "old_frozen": {
+    "version": "v1-17914f353edfc958",
+    "model_sha256": "05a49b0bf0c70fa289b976010aa61b1c9ddf0902eb485c852f37dd229f5c2828",
+    "vectorizer_sha256": "bd9ec5824b779b263e4b6ac17891ef64e9b43a86063abc1c04a8fffe145180cd",
+    "threshold": 0.20708153611682614,
+    "preprocessing": {
+      "fields": ["method", "target", "body"],
+      "utf8_byte_limits": {"method": 32, "target": 2048, "body": 8192}
+    }
+  },
+  "superviz26_value_candidate": {
+    "version": "sqli-superviz26-char-superviz26-v1-dev",
+    "fingerprint": "b6a234a6bab4b2b10c99a1f814a91e92e014c594eec6a2d24bece5c497421804",
+    "model_sha256": "e8f8e610ae56f9d9169b1a8bff582ec9c22bf27738e0659408a3716839d76f76",
+    "vectorizer_sha256": "daf8b2330557e9ca4feb28a340417626bc4c9394f0b4474891ec28c7fce184cb",
+    "threshold": 0.35786529154200997,
+    "preprocessing": {
+      "field": "one app-approved decoded user value",
+      "exclude_parameter_route_and_app_names_from_features": true,
+      "utf8_byte_limit": 2048,
+      "app_extraction_and_truncation": "must be verified per held-out app before scoring"
+    }
+  },
+  "acceptance_limits": {
+    "positive_detections_minimum": 114,
+    "positive_count": 120,
+    "benign_false_alerts_maximum": 1,
+    "benign_count": 100,
+    "positive_group_minimum_size": 20,
+    "positive_group_recall_minimum": 0.8
+  },
+  "evaluation_rules": [
+    "Use the exact same eligible rows for both candidates, each with its frozen input contract.",
+    "Treat missing usable input as a positive miss and count no-score rows separately.",
+    "Do not tune thresholds, preprocessing, model artifacts, or candidate choice on the evaluation data.",
+    "Do not open original capstone holdouts or private split artifacts.",
+    "Do not evaluate any source that lacks a whole-app holdout, credible app-attributed labels, matching input mapping, and required independent class counts."
+  ]
+}

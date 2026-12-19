@@ -1,0 +1,1 @@
+PowerShell Set-Content quoting rejected the JSON-array CMD text before a Dockerfile was written; no build started.

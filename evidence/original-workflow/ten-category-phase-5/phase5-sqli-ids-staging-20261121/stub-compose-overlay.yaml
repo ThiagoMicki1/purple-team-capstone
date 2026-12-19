@@ -1,0 +1,13 @@
+services:
+  app:
+    environment:
+      PURPLE_TEAM_EVENT_SECRET: ""
+  detector:
+    command: ["serve-inert"]
+    environment:
+      PURPLE_TEAM_APP_EVENT_SECRET: ""
+      PURPLE_TEAM_IDS_INERT_ROUTE: /rest/products/search
+  checks:
+    volumes:
+      - ../evidence/original-workflow/ten-category-phase-5/phase5-sqli-ids-staging-20261121/inert_positive_probe.py:/tmp/phase5_sqli_inert_probe.py:ro
+    command: ["python", "-B", "/tmp/phase5_sqli_inert_probe.py"]

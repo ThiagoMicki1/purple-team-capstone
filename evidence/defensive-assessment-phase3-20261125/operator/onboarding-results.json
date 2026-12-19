@@ -1,0 +1,160 @@
+{
+  "schema": "purple-team-cold-start-onboarding/v1",
+  "run_date": "2026-11-25",
+  "profile": {
+    "id": "form_search_sqli",
+    "method": "POST",
+    "route": "/lookup",
+    "field": "q",
+    "input_type": "form",
+    "detector": "sqli",
+    "max_bytes": 2048,
+    "config_sha256": "2d419fc706ba95933daadd3378e7be08d0c8a321328a2a04889c8466024dd28c",
+    "blocking_enabled": false,
+    "raw_values_in_telemetry": false
+  },
+  "runtime_images": {
+    "detector": {
+      "reference": "purple-team/offline-ids:configured-input-profiles-v1-20261124",
+      "id": "sha256:35b69258112f35dfc0afa2d0a4126c74cdf95b96ac0b5a9ba4aaa9f6d6a13472"
+    },
+    "proxy": {
+      "reference": "purple-team/local/nginx-pinned:0dcc88822d45",
+      "id": "sha256:0dcc88822d45581e65ae329f8be769762bf628d3b2bb7d2a077d4aa5c98b30e3"
+    },
+    "probe": {
+      "reference": "purple-team/local/python-pinned:05a994d2344e",
+      "id": "sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177"
+    }
+  },
+  "apps": {
+    "express": {
+      "checkout_revision": "5fae6cbb13e0a79e47741a652a243d8fd33021c9",
+      "compose_sha256": "5780fc8e716621be947b38e22bda6cd8ce374eacc48e41375513ad4c395a122b",
+      "local_compose_image_id": "sha256:4e60ec2ddc7851b62bffb4382f4819162035fc981af76c3eac7da58b7eb5cb36",
+      "profile_image": "purple-onboarding-express:phase2-assessment-reviewed-20261125",
+      "profile_image_id": "sha256:b198262b406b1613ac60b6d8e0e518dd39f437521f8648e5414951ec2bdc90b1",
+      "inspect": "PASS",
+      "install_added": 12,
+      "repeat_install_added": 0,
+      "ordinary_check": {
+        "result": "PASS",
+        "http_status": 200,
+        "image": "local tag"
+      },
+      "initial_ids_check": {
+        "result": "FAIL",
+        "image": "local tag",
+        "profile_cases": 11,
+        "all_profile_http_status": 404,
+        "health_http_status": 200,
+        "blocking_enabled": false,
+        "compose_cleanup": "PASS"
+      },
+      "pinned_ids_check": {
+        "result": "PASS",
+        "profile_image_id": "sha256:b198262b406b1613ac60b6d8e0e518dd39f437521f8648e5414951ec2bdc90b1",
+        "profile_cases": 11,
+        "profile_http_status": 200,
+        "scorer_status": 204,
+        "out_of_scope_health_http_status": 200,
+        "decisions": 11,
+        "no_score_cases": [
+          "empty",
+          "missing",
+          "repeated",
+          "unsupported_content_type"
+        ],
+        "benign_alert_cases": [
+          "ordinary",
+          "apostrophe",
+          "technical",
+          "client_metadata_ignored"
+        ],
+        "raw_values_in_telemetry": false,
+        "blocking_enabled": false,
+        "compose_cleanup": "PASS"
+      },
+      "rollback": {
+        "result": "PASS",
+        "removed_files": 12,
+        "retained_preexisting": 0,
+        "managed_files_remaining": 0
+      }
+    },
+    "django": {
+      "checkout_revision": "bcc81dcd52a7bd69c0ba5de0ccfa1409cb8b316a",
+      "compose_sha256": "05785443de586e413b97e9e7dfd266788f57fb937b2d92254a6fb27ceb5a6393",
+      "local_compose_image_id": "sha256:c8b0b62a2a3af799e70b16e856c6837ee8995f5e5f6b13b9a14fa3c6f8ba2b22",
+      "profile_image": "purple-onboarding-django:assessment-reviewed-20261125",
+      "profile_image_id": "sha256:a5626236433f698bf01604a3e0bf2dc69e3b9e2b0a9e54785c777ccbb32624e4",
+      "inspect": "PASS",
+      "install_added": 12,
+      "repeat_install_added": 0,
+      "ordinary_check": {
+        "result": "PASS",
+        "http_status": 200,
+        "image": "local tag"
+      },
+      "initial_ids_check": {
+        "result": "FAIL",
+        "image": "local tag",
+        "profile_cases": 11,
+        "all_profile_http_status": 404,
+        "health_http_status": 200,
+        "blocking_enabled": false,
+        "compose_cleanup": "PASS"
+      },
+      "pinned_ids_check": {
+        "result": "PASS",
+        "profile_image_id": "sha256:a5626236433f698bf01604a3e0bf2dc69e3b9e2b0a9e54785c777ccbb32624e4",
+        "profile_cases": 11,
+        "profile_http_status": 200,
+        "scorer_status": 204,
+        "out_of_scope_health_http_status": 200,
+        "decisions": 11,
+        "no_score_cases": [
+          "empty",
+          "missing",
+          "repeated",
+          "unsupported_content_type"
+        ],
+        "benign_alert_cases": [
+          "ordinary",
+          "apostrophe",
+          "technical",
+          "client_metadata_ignored"
+        ],
+        "raw_values_in_telemetry": false,
+        "blocking_enabled": false,
+        "compose_cleanup": "PASS"
+      },
+      "rollback": {
+        "result": "PASS",
+        "removed_files": 12,
+        "retained_preexisting": 0,
+        "managed_files_remaining": 0
+      },
+      "intermediate_retry_image": {
+        "reference": "purple-onboarding-django:phase2-input-profiles-20261124",
+        "id": "sha256:8108906fd06f1a57bd1a3f03aa854a2a717b0aca1ddcb8f264773757a89f8ee3",
+        "result": "PASS; later superseded by the current assessment pin"
+      }
+    }
+  },
+  "discovery": {
+    "proposal_status": "PASS; proposal-only until explicit approval",
+    "proposal_sha256": "2a3a82b96bc4ac7f130c433d3f66967ccbf6d8a8275ff3dec82ea72a22546834",
+    "approved_config_sha256": "2d419fc706ba95933daadd3378e7be08d0c8a321328a2a04889c8466024dd28c",
+    "sample_values_stored": false
+  },
+  "cleanup": {
+    "each_check_reported_no_containers_networks_or_volumes": true,
+    "rollback_removed_managed_files": true,
+    "test_images_from_assessment_removed": true,
+    "remaining_work": false,
+    "scratch_tree_removed": true,
+    "assessment_temp_images_removed": true,
+    "verification_file": "cleanup-verification.json"
+  }
+}

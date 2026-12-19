@@ -1,0 +1,51 @@
+{
+  "image_id": "sha256:3803eb4243bf43ea4455147017d49ce78e7233996fa5978e7cc30cf871abd735",
+  "probe": {
+    "passed": true,
+    "results": [
+      {
+        "attempts": 1,
+        "check": "health",
+        "http_status": 200,
+        "passed": true,
+        "path": "/wp-json/catalog/v1/health"
+      },
+      {
+        "attempts": 1,
+        "check": "wp-post",
+        "http_status": 200,
+        "passed": true,
+        "path": "/wp-json/wp/v2/posts?slug=purple-team-sample"
+      }
+    ]
+  },
+  "project": "pt-matrix-wordpress-catalog",
+  "resources_after_teardown": {
+    "containers": [],
+    "networks": [],
+    "volumes": []
+  },
+  "resources_before_teardown": {
+    "containers": [
+      "2f5df27f2824",
+      "00d9ded4c26d",
+      "6740d8e93dd1",
+      "a961afe21e27"
+    ],
+    "networks": [
+      "c0c0dac6c36e",
+      "27f024d02cd6"
+    ],
+    "volumes": [
+      "pt-matrix-wordpress-catalog_wordpress-db",
+      "pt-matrix-wordpress-catalog_wordpress-files"
+    ]
+  },
+  "revision": "f582a134ca79ddf9c49c37f05bdf7f2f3a7b0472",
+  "teardown": true,
+  "wordpress_two_volumes_removed": true,
+  "wordpress_volumes_before_teardown": [
+    "pt-matrix-wordpress-catalog_wordpress-db",
+    "pt-matrix-wordpress-catalog_wordpress-files"
+  ]
+}

@@ -1,0 +1,8 @@
+git : warning: in the working copy of 'compose.yaml', LF will be replaced by CRLF the next time Git touches it
+At C:\Users\Thiago 
+Micki\School\Capstone\evidence\compose-onboarding-matrix\phase3-url-first-20261124\run_url_first_lab.ps1:71 char:45
++ ...    [void](Save-Command 'git-add-compose' { git add -- compose.yaml })
++                                                ~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (warning: in the... Git touches it:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

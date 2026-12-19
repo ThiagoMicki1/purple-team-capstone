@@ -1,0 +1,13 @@
+{
+  "schema_version": "capstone-django-target-patch-owner-approval/v1",
+  "decision": "approve",
+  "approved_by": "Owner via explicit approval in Codex conversation",
+  "approval_recorded_at_utc": "2026-12-04T20:13:37.1536816Z",
+  "request_path": "target-patch-approval-request.pending.json",
+  "request_sha256": "f27722fb7f19cdc4012ad063de6bfaf389f24414ca14727e44477ddec51629a6",
+  "target_path": "tests/compose-onboarding/django/Dockerfile",
+  "patch_path": "target-dockerfile-proposal.patch",
+  "patch_sha256": "434de99bb1e5903e735dbe28ee007b65f4ecd368e405b94129d74876c228d115",
+  "proposed_sha256": "7a4186f9856c70dc64d519d1493263d94d3e4a268af6caa3fe46997dfc139be5",
+  "scope": "Apply the exact one-file patch; rebuild from updated target source in a disposable checkout; rerun CI and SBOM. No Django staging."
+}

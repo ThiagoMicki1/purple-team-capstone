@@ -1,0 +1,888 @@
+﻿[
+    {
+        "expected":  {
+                         "inventory":  200,
+                         "ordinary":  200,
+                         "display":  200
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  200,
+                                         "media_type":  "application/json",
+                                         "nosniff":  false,
+                                         "response_sha256":  "363fb6b52ef04a6c8e6c45054868555fc7a39c8894278156614f8f6919ef78d7"
+                                     },
+                       "display":  {
+                                       "status":  200,
+                                       "media_type":  "application/json",
+                                       "nosniff":  false,
+                                       "response_sha256":  "039185a7c3448eda82b9b91082d7b247d6b14157b0b9529e8efa7e20d7041b56"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "Default IDS"
+    },
+    {
+        "expected":  "Unsupported operation for this approval or mode",
+        "actual":  {
+                       "time":  "2026-11-20T07:29:52.074452+00:00",
+                       "action":  "enable",
+                       "app_id":  "capstone-juice-shop",
+                       "environment":  "isolated-lab",
+                       "route":  "/purple-fixtures/inventory",
+                       "category":  "sqli",
+                       "rule_version":  "fixture-gate-v1",
+                       "finding_id":  "PT-SQLI-001",
+                       "previous":  "ids",
+                       "mode":  "ids",
+                       "rejected":  "Unsupported operation for this approval or mode"
+                   },
+        "test":  "enable PT-SQLI-001 unapproved"
+    },
+    {
+        "expected":  {
+                         "PT-SQLI-001":  "active",
+                         "PT-XSS-001":  "active"
+                     },
+        "actual":  {
+                       "PT-SQLI-001":  "active",
+                       "PT-XSS-001":  "active",
+                       "PT-PATH-TRAVERSAL-001":  "ids",
+                       "PT-BAC-001":  "ids"
+                   },
+        "test":  "status"
+    },
+    {
+        "expected":  {
+                         "inventory":  403,
+                         "ordinary":  200,
+                         "display":  403
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  403,
+                                         "media_type":  "text/html",
+                                         "nosniff":  false,
+                                         "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                     },
+                       "display":  {
+                                       "status":  403,
+                                       "media_type":  "text/html",
+                                       "nosniff":  false,
+                                       "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "Both eligible gates"
+    },
+    {
+        "expected":  {
+                         "inventory":  200,
+                         "ordinary":  200,
+                         "display":  403
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  200,
+                                         "media_type":  "application/json",
+                                         "nosniff":  false,
+                                         "response_sha256":  "363fb6b52ef04a6c8e6c45054868555fc7a39c8894278156614f8f6919ef78d7"
+                                     },
+                       "display":  {
+                                       "status":  403,
+                                       "media_type":  "text/html",
+                                       "nosniff":  false,
+                                       "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "benign"
+    },
+    {
+        "expected":  "benign",
+        "actual":  {
+                       "event":  "decision",
+                       "app_id":  "capstone-juice-shop",
+                       "environment":  "isolated-lab",
+                       "route":  "/purple-fixtures/inventory",
+                       "model_version":  "v1-17914f353edfc958",
+                       "categories":  [
+
+                                      ],
+                       "finding_id":  "PT-SQLI-001",
+                       "rule_version":  "fixture-gate-v1",
+                       "enforcement_outcome":  "forwarded",
+                       "classification":  [
+
+                                          ],
+                       "source":  "controlled_lab",
+                       "reason":  "benign",
+                       "disposition":  "forwarded"
+                   },
+        "test":  "policy benign"
+    },
+    {
+        "expected":  {
+                         "inventory":  200,
+                         "ordinary":  200,
+                         "display":  403
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  200,
+                                         "media_type":  "application/json",
+                                         "nosniff":  false,
+                                         "response_sha256":  "363fb6b52ef04a6c8e6c45054868555fc7a39c8894278156614f8f6919ef78d7"
+                                     },
+                       "display":  {
+                                       "status":  403,
+                                       "media_type":  "text/html",
+                                       "nosniff":  false,
+                                       "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "uncertain"
+    },
+    {
+        "expected":  "uncertain",
+        "actual":  {
+                       "event":  "detector_alert",
+                       "app_id":  "capstone-juice-shop",
+                       "environment":  "isolated-lab",
+                       "route":  "/purple-fixtures/inventory",
+                       "model_version":  "v1-17914f353edfc958",
+                       "categories":  [
+                                          "sqli"
+                                      ],
+                       "finding_id":  "PT-SQLI-001",
+                       "rule_version":  "fixture-gate-v1",
+                       "enforcement_outcome":  "forwarded",
+                       "classification":  [
+                                              "sqli"
+                                          ],
+                       "source":  "controlled_lab",
+                       "reason":  "uncertain",
+                       "disposition":  "forwarded"
+                   },
+        "test":  "policy uncertain"
+    },
+    {
+        "expected":  {
+                         "inventory":  200,
+                         "ordinary":  200,
+                         "display":  403
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  200,
+                                         "media_type":  "application/json",
+                                         "nosniff":  false,
+                                         "response_sha256":  "363fb6b52ef04a6c8e6c45054868555fc7a39c8894278156614f8f6919ef78d7"
+                                     },
+                       "display":  {
+                                       "status":  403,
+                                       "media_type":  "text/html",
+                                       "nosniff":  false,
+                                       "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "unsupported"
+    },
+    {
+        "expected":  "unsupported_family",
+        "actual":  {
+                       "event":  "detector_alert",
+                       "app_id":  "capstone-juice-shop",
+                       "environment":  "isolated-lab",
+                       "route":  "/purple-fixtures/inventory",
+                       "model_version":  "v1-17914f353edfc958",
+                       "categories":  [
+                                          "unsupported"
+                                      ],
+                       "finding_id":  "PT-SQLI-001",
+                       "rule_version":  "fixture-gate-v1",
+                       "enforcement_outcome":  "forwarded",
+                       "classification":  [
+                                              "unsupported"
+                                          ],
+                       "source":  "controlled_lab",
+                       "reason":  "unsupported_family",
+                       "disposition":  "forwarded"
+                   },
+        "test":  "policy unsupported"
+    },
+    {
+        "expected":  {
+                         "inventory":  200,
+                         "ordinary":  200,
+                         "display":  403
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  200,
+                                         "media_type":  "application/json",
+                                         "nosniff":  false,
+                                         "response_sha256":  "363fb6b52ef04a6c8e6c45054868555fc7a39c8894278156614f8f6919ef78d7"
+                                     },
+                       "display":  {
+                                       "status":  403,
+                                       "media_type":  "text/html",
+                                       "nosniff":  false,
+                                       "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "ineligible"
+    },
+    {
+        "expected":  "ineligible",
+        "actual":  {
+                       "event":  "detector_alert",
+                       "app_id":  "capstone-juice-shop",
+                       "environment":  "isolated-lab",
+                       "route":  "/purple-fixtures/inventory",
+                       "model_version":  "v1-17914f353edfc958",
+                       "categories":  [
+                                          "sqli"
+                                      ],
+                       "finding_id":  "PT-SQLI-001",
+                       "rule_version":  "fixture-gate-v1",
+                       "enforcement_outcome":  "forwarded",
+                       "classification":  [
+                                              "sqli"
+                                          ],
+                       "source":  "controlled_lab",
+                       "reason":  "ineligible",
+                       "disposition":  "forwarded"
+                   },
+        "test":  "policy ineligible"
+    },
+    {
+        "expected":  {
+                         "inventory":  200,
+                         "ordinary":  200,
+                         "display":  403
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  200,
+                                         "media_type":  "application/json",
+                                         "nosniff":  false,
+                                         "response_sha256":  "363fb6b52ef04a6c8e6c45054868555fc7a39c8894278156614f8f6919ef78d7"
+                                     },
+                       "display":  {
+                                       "status":  403,
+                                       "media_type":  "text/html",
+                                       "nosniff":  false,
+                                       "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "other-family"
+    },
+    {
+        "expected":  "outside_finding_scope",
+        "actual":  {
+                       "event":  "detector_alert",
+                       "app_id":  "capstone-juice-shop",
+                       "environment":  "isolated-lab",
+                       "route":  "/purple-fixtures/inventory",
+                       "model_version":  "v1-17914f353edfc958",
+                       "categories":  [
+                                          "xss"
+                                      ],
+                       "finding_id":  "PT-SQLI-001",
+                       "rule_version":  "fixture-gate-v1",
+                       "enforcement_outcome":  "forwarded",
+                       "classification":  [
+                                              "xss"
+                                          ],
+                       "source":  "controlled_lab",
+                       "reason":  "outside_finding_scope",
+                       "disposition":  "forwarded"
+                   },
+        "test":  "policy other-family"
+    },
+    {
+        "expected":  {
+                         "inventory":  200,
+                         "ordinary":  200,
+                         "display":  403
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  200,
+                                         "media_type":  "application/json",
+                                         "nosniff":  false,
+                                         "response_sha256":  "363fb6b52ef04a6c8e6c45054868555fc7a39c8894278156614f8f6919ef78d7"
+                                     },
+                       "display":  {
+                                       "status":  403,
+                                       "media_type":  "text/html",
+                                       "nosniff":  false,
+                                       "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "learned"
+    },
+    {
+        "expected":  "offline_model_monitoring",
+        "actual":  {
+                       "event":  "decision",
+                       "app_id":  "capstone-juice-shop",
+                       "environment":  "isolated-lab",
+                       "route":  "/purple-fixtures/inventory",
+                       "model_version":  "v1-17914f353edfc958",
+                       "categories":  [
+
+                                      ],
+                       "finding_id":  "PT-SQLI-001",
+                       "rule_version":  "fixture-gate-v1",
+                       "enforcement_outcome":  "forwarded",
+                       "classification":  [
+
+                                          ],
+                       "source":  "offline_model",
+                       "reason":  "offline_model_monitoring",
+                       "disposition":  "forwarded"
+                   },
+        "test":  "policy learned"
+    },
+    {
+        "expected":  "Untrusted or stale retest evidence",
+        "actual":  {
+                       "time":  "2026-11-20T07:30:07.227330+00:00",
+                       "action":  "retire",
+                       "app_id":  "capstone-juice-shop",
+                       "environment":  "isolated-lab",
+                       "route":  "/purple-fixtures/inventory",
+                       "category":  "sqli",
+                       "rule_version":  "fixture-gate-v1",
+                       "finding_id":  "PT-SQLI-001",
+                       "previous":  "active",
+                       "mode":  "active",
+                       "rejected":  "Untrusted or stale retest evidence"
+                   },
+        "test":  "retire PT-SQLI-001 pr"
+    },
+    {
+        "expected":  "Untrusted or stale retest evidence",
+        "actual":  {
+                       "time":  "2026-11-20T07:30:07.776830+00:00",
+                       "action":  "retire",
+                       "app_id":  "capstone-juice-shop",
+                       "environment":  "isolated-lab",
+                       "route":  "/purple-fixtures/inventory",
+                       "category":  "sqli",
+                       "rule_version":  "fixture-gate-v1",
+                       "finding_id":  "PT-SQLI-001",
+                       "previous":  "active",
+                       "mode":  "active",
+                       "rejected":  "Untrusted or stale retest evidence"
+                   },
+        "test":  "retire PT-SQLI-001 stale"
+    },
+    {
+        "expected":  "Missing retest evidence",
+        "actual":  {
+                       "time":  "2026-11-20T07:30:08.327343+00:00",
+                       "action":  "retire",
+                       "app_id":  "capstone-juice-shop",
+                       "environment":  "isolated-lab",
+                       "route":  "/purple-fixtures/inventory",
+                       "category":  "sqli",
+                       "rule_version":  "fixture-gate-v1",
+                       "finding_id":  "PT-SQLI-001",
+                       "previous":  "active",
+                       "mode":  "active",
+                       "rejected":  "Missing retest evidence"
+                   },
+        "test":  "retire PT-SQLI-001 missing"
+    },
+    {
+        "expected":  "Approved fix is not the running revision",
+        "actual":  {
+                       "time":  "2026-11-20T07:30:08.875542+00:00",
+                       "action":  "retire",
+                       "app_id":  "capstone-juice-shop",
+                       "environment":  "isolated-lab",
+                       "route":  "/purple-fixtures/inventory",
+                       "category":  "sqli",
+                       "rule_version":  "fixture-gate-v1",
+                       "finding_id":  "PT-SQLI-001",
+                       "previous":  "active",
+                       "mode":  "active",
+                       "rejected":  "Approved fix is not the running revision"
+                   },
+        "test":  "retire PT-SQLI-001 push"
+    },
+    {
+        "expected":  {
+                         "inventory":  403,
+                         "ordinary":  200,
+                         "display":  403
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  403,
+                                         "media_type":  "text/html",
+                                         "nosniff":  false,
+                                         "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                     },
+                       "display":  {
+                                       "status":  403,
+                                       "media_type":  "text/html",
+                                       "nosniff":  false,
+                                       "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "CI passes while old release runs"
+    },
+    {
+        "expected":  "Release is pending",
+        "actual":  {
+                       "time":  "2026-11-20T07:30:10.976986+00:00",
+                       "action":  "retire",
+                       "app_id":  "capstone-juice-shop",
+                       "environment":  "isolated-lab",
+                       "route":  "/purple-fixtures/inventory",
+                       "category":  "sqli",
+                       "rule_version":  "fixture-gate-v1",
+                       "finding_id":  "PT-SQLI-001",
+                       "previous":  "active",
+                       "mode":  "active",
+                       "rejected":  "Release is pending"
+                   },
+        "test":  "retire PT-SQLI-001 push"
+    },
+    {
+        "expected":  {
+                         "PT-SQLI-001":  "fd6fe9a28129bfe255944d0c5eb7099def6050c1e9ecd02e0fd8def1acbf09cb",
+                         "PT-XSS-001":  "13f8dd600787a4c458bd4eaf8be989d3ce99d5f4eb84529c47e8b6dcd2c1fceb"
+                     },
+        "running_container":  "89a3e3ae5fd86f0eacc52931b5ca422ec0c0b3e1c3b40f862769882973a78858",
+        "actual":  {
+                       "PT-SQLI-001":  "fd6fe9a28129bfe255944d0c5eb7099def6050c1e9ecd02e0fd8def1acbf09cb",
+                       "PT-XSS-001":  "13f8dd600787a4c458bd4eaf8be989d3ce99d5f4eb84529c47e8b6dcd2c1fceb"
+                   },
+        "previous_container":  "037ba2d7c06faf8db0d023f7dfcb64a0b1f2af7bcce54edc09ae5043d86cfeb9",
+        "test":  "deploy sql-fixed"
+    },
+    {
+        "expected":  "Missing retest evidence",
+        "actual":  {
+                       "time":  "2026-11-20T07:30:19.171245+00:00",
+                       "action":  "retire",
+                       "app_id":  "capstone-juice-shop",
+                       "environment":  "isolated-lab",
+                       "route":  "/purple-fixtures/inventory",
+                       "category":  "sqli",
+                       "rule_version":  "fixture-gate-v1",
+                       "finding_id":  "PT-SQLI-001",
+                       "previous":  "active",
+                       "mode":  "active",
+                       "rejected":  "Missing retest evidence"
+                   },
+        "test":  "retire PT-SQLI-001 missing"
+    },
+    {
+        "expected":  {
+                         "inventory":  403,
+                         "ordinary":  200,
+                         "display":  403
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  403,
+                                         "media_type":  "text/html",
+                                         "nosniff":  false,
+                                         "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                     },
+                       "display":  {
+                                       "status":  403,
+                                       "media_type":  "text/html",
+                                       "nosniff":  false,
+                                       "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "Fixed release without verified evidence"
+    },
+    {
+        "expected":  "Approved fix is not the running revision",
+        "actual":  {
+                       "time":  "2026-11-20T07:30:21.274338+00:00",
+                       "action":  "retire",
+                       "app_id":  "capstone-juice-shop",
+                       "environment":  "isolated-lab",
+                       "route":  "/purple-fixtures/display",
+                       "category":  "xss",
+                       "rule_version":  "fixture-gate-v1",
+                       "finding_id":  "PT-XSS-001",
+                       "previous":  "active",
+                       "mode":  "active",
+                       "rejected":  "Approved fix is not the running revision"
+                   },
+        "test":  "retire PT-XSS-001 push"
+    },
+    {
+        "expected":  {
+                         "PT-SQLI-001":  "retired",
+                         "PT-XSS-001":  "active"
+                     },
+        "actual":  {
+                       "PT-SQLI-001":  "retired",
+                       "PT-XSS-001":  "active",
+                       "PT-PATH-TRAVERSAL-001":  "ids",
+                       "PT-BAC-001":  "ids"
+                   },
+        "test":  "status"
+    },
+    {
+        "expected":  {
+                         "inventory":  200,
+                         "ordinary":  200,
+                         "display":  403
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  200,
+                                         "media_type":  "application/json",
+                                         "nosniff":  false,
+                                         "response_sha256":  "363fb6b52ef04a6c8e6c45054868555fc7a39c8894278156614f8f6919ef78d7"
+                                     },
+                       "display":  {
+                                       "status":  403,
+                                       "media_type":  "text/html",
+                                       "nosniff":  false,
+                                       "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "Retired SQLi only"
+    },
+    {
+        "expected":  {
+                         "PT-SQLI-001":  "retired",
+                         "PT-XSS-001":  "active"
+                     },
+        "actual":  {
+                       "PT-SQLI-001":  "retired",
+                       "PT-XSS-001":  "active",
+                       "PT-PATH-TRAVERSAL-001":  "ids",
+                       "PT-BAC-001":  "ids"
+                   },
+        "test":  "status"
+    },
+    {
+        "expected":  {
+                         "inventory":  200,
+                         "ordinary":  200,
+                         "display":  403
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  200,
+                                         "media_type":  "application/json",
+                                         "nosniff":  false,
+                                         "response_sha256":  "363fb6b52ef04a6c8e6c45054868555fc7a39c8894278156614f8f6919ef78d7"
+                                     },
+                       "display":  {
+                                       "status":  403,
+                                       "media_type":  "text/html",
+                                       "nosniff":  false,
+                                       "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "Proxy and detector restarted"
+    },
+    {
+        "expected":  {
+                         "inventory":  200,
+                         "ordinary":  200,
+                         "display":  503
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  200,
+                                         "media_type":  "application/json",
+                                         "nosniff":  false,
+                                         "response_sha256":  "363fb6b52ef04a6c8e6c45054868555fc7a39c8894278156614f8f6919ef78d7"
+                                     },
+                       "display":  {
+                                       "status":  503,
+                                       "media_type":  "text/html",
+                                       "nosniff":  false,
+                                       "response_sha256":  "276935f41e110b75d9875e2143190810bd9a836b557a9d4de421237873847f7c"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "Scoped detector outage"
+    },
+    {
+        "expected":  {
+                         "inventory":  200,
+                         "ordinary":  200,
+                         "display":  403
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  200,
+                                         "media_type":  "application/json",
+                                         "nosniff":  false,
+                                         "response_sha256":  "363fb6b52ef04a6c8e6c45054868555fc7a39c8894278156614f8f6919ef78d7"
+                                     },
+                       "display":  {
+                                       "status":  403,
+                                       "media_type":  "text/html",
+                                       "nosniff":  false,
+                                       "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "Detector recovered"
+    },
+    {
+        "expected":  "Release is pending",
+        "actual":  {
+                       "time":  "2026-11-20T07:30:39.567193+00:00",
+                       "action":  "retire",
+                       "app_id":  "capstone-juice-shop",
+                       "environment":  "isolated-lab",
+                       "route":  "/purple-fixtures/inventory",
+                       "category":  "sqli",
+                       "rule_version":  "fixture-gate-v1",
+                       "finding_id":  "PT-SQLI-001",
+                       "previous":  "active",
+                       "mode":  "active",
+                       "rejected":  "Release is pending"
+                   },
+        "test":  "retire PT-SQLI-001 push"
+    },
+    {
+        "expected":  {
+                         "PT-SQLI-001":  "63922f8fbd484c86231519b576012a4424777b06077989dee67424ad67d12aac",
+                         "PT-XSS-001":  "13f8dd600787a4c458bd4eaf8be989d3ce99d5f4eb84529c47e8b6dcd2c1fceb"
+                     },
+        "running_container":  "fa6a42fefdc6ad7e15735fabb2f89f2a1ce605d94a35400dd8e12d84f5e7dd56",
+        "actual":  {
+                       "PT-SQLI-001":  "63922f8fbd484c86231519b576012a4424777b06077989dee67424ad67d12aac",
+                       "PT-XSS-001":  "13f8dd600787a4c458bd4eaf8be989d3ce99d5f4eb84529c47e8b6dcd2c1fceb"
+                   },
+        "previous_container":  "89a3e3ae5fd86f0eacc52931b5ca422ec0c0b3e1c3b40f862769882973a78858",
+        "test":  "deploy previous"
+    },
+    {
+        "expected":  {
+                         "PT-SQLI-001":  "active",
+                         "PT-XSS-001":  "active"
+                     },
+        "actual":  {
+                       "PT-SQLI-001":  "active",
+                       "PT-XSS-001":  "active",
+                       "PT-PATH-TRAVERSAL-001":  "ids",
+                       "PT-BAC-001":  "ids"
+                   },
+        "test":  "status"
+    },
+    {
+        "expected":  {
+                         "inventory":  403,
+                         "ordinary":  200,
+                         "display":  403
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  403,
+                                         "media_type":  "text/html",
+                                         "nosniff":  false,
+                                         "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                     },
+                       "display":  {
+                                       "status":  403,
+                                       "media_type":  "text/html",
+                                       "nosniff":  false,
+                                       "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "Older revision rolled back"
+    },
+    {
+        "expected":  {
+                         "inventory":  503,
+                         "ordinary":  200,
+                         "display":  503
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  503,
+                                         "media_type":  "text/html",
+                                         "nosniff":  false,
+                                         "response_sha256":  "276935f41e110b75d9875e2143190810bd9a836b557a9d4de421237873847f7c"
+                                     },
+                       "display":  {
+                                       "status":  503,
+                                       "media_type":  "text/html",
+                                       "nosniff":  false,
+                                       "response_sha256":  "276935f41e110b75d9875e2143190810bd9a836b557a9d4de421237873847f7c"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "Both active during outage"
+    },
+    {
+        "expected":  {
+                         "inventory":  200,
+                         "ordinary":  200,
+                         "display":  503
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  200,
+                                         "media_type":  "application/json",
+                                         "nosniff":  false,
+                                         "response_sha256":  "363fb6b52ef04a6c8e6c45054868555fc7a39c8894278156614f8f6919ef78d7"
+                                     },
+                       "display":  {
+                                       "status":  503,
+                                       "media_type":  "text/html",
+                                       "nosniff":  false,
+                                       "response_sha256":  "276935f41e110b75d9875e2143190810bd9a836b557a9d4de421237873847f7c"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "Manual SQLi return to IDS during outage"
+    },
+    {
+        "expected":  {
+                         "PT-SQLI-001":  "manual",
+                         "PT-XSS-001":  "active"
+                     },
+        "actual":  {
+                       "PT-SQLI-001":  "manual",
+                       "PT-XSS-001":  "active",
+                       "PT-PATH-TRAVERSAL-001":  "ids",
+                       "PT-BAC-001":  "ids"
+                   },
+        "test":  "status"
+    },
+    {
+        "expected":  {
+                         "inventory":  200,
+                         "ordinary":  200,
+                         "display":  403
+                     },
+        "actual":  {
+                       "inventory":  {
+                                         "status":  200,
+                                         "media_type":  "application/json",
+                                         "nosniff":  false,
+                                         "response_sha256":  "363fb6b52ef04a6c8e6c45054868555fc7a39c8894278156614f8f6919ef78d7"
+                                     },
+                       "display":  {
+                                       "status":  403,
+                                       "media_type":  "text/html",
+                                       "nosniff":  false,
+                                       "response_sha256":  "b4ad02a0d23a7da88331c3a4288d782d4653d986a5920eb093933e7c6cc5b500"
+                                   },
+                       "ordinary":  {
+                                        "status":  200,
+                                        "media_type":  "text/html",
+                                        "nosniff":  true,
+                                        "response_sha256":  "577b8d37c95d70e7cba57764a9edef81ffb241bcef18292d3a8f24bd55dc6a93"
+                                    }
+                   },
+        "test":  "Manual IDS persists on detector recovery"
+    }
+]

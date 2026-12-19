@@ -1,0 +1,275 @@
+{
+  "schema_version": "secure-ci-hosted-current-runs-audit/v3",
+  "audited_at_utc": "2026-12-04T09:25:00Z",
+  "repository": "ThiagoMicki1/capstone-secure-ci-integration-20261204",
+  "result": "hosted_ci_passed_trusted_release_held",
+  "source_patch_pr": {
+    "number": 3,
+    "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/pull/3",
+    "state": "MERGED",
+    "head": "165bf33ca9f391f522e432b873a1d130f1ba4de8",
+    "merge_commit": "0c51743fb6453f04ef7066e1123588d004181d6c",
+    "files": [
+      "Dockerfile",
+      "package-lock.json",
+      "package.json"
+    ]
+  },
+  "ci_pr": {
+    "number": 1,
+    "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/pull/1",
+    "state": "MERGED",
+    "merged_at": "2026-12-04T08:38:52Z",
+    "head": "3e5fb8af2c97e35bb7f12dd7c2a895e651cf51be",
+    "merge_commit": "8fcf49c06517ae4632693abf2a64460fa8197344",
+    "files": [
+      ".github/workflows/security-ci.yml",
+      ".github/workflows/security-release.yml",
+      "ci/compose.ci.yaml",
+      "ci/secure_release.py",
+      "ci/security_ci.py",
+      "ci/security-policy.json",
+      "ci/semgrep.yml"
+    ],
+    "fresh_pr_run": {
+      "id": 47299211521,
+      "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47299211521",
+      "event": "pull_request",
+      "head": "3e5fb8af2c97e35bb7f12dd7c2a895e651cf51be",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "compose",
+          "conclusion": "success"
+        },
+        {
+          "name": "secrets",
+          "conclusion": "success"
+        },
+        {
+          "name": "unit",
+          "conclusion": "success"
+        },
+        {
+          "name": "semgrep",
+          "conclusion": "success"
+        },
+        {
+          "name": "required",
+          "conclusion": "success"
+        }
+      ]
+    },
+    "reports": [
+      {
+        "artifact_id": 15823966024,
+        "artifact_name": "security-ci-unit-7b632317f5663c5dc89409bfd47833ec9e20207d",
+        "artifact_sha256": "sha256:e042a1744a21821a2c0123344ecfb0c6b30dd0c9335590aec614b1da36ab548a",
+        "artifact_size_bytes": 394,
+        "report": "evidence/secure-ci-integration/hosted/pr-1-post-source-merge/security-ci-unit-7b632317f5663c5dc89409bfd47833ec9e20207d/unit.json",
+        "report_sha256": "d5d23fc5a5842cb778868d6317819d001d466104036104ea3702a15d942b92c6",
+        "check": "unit",
+        "result": "passed",
+        "revision": "7b632317f5663c5dc89409bfd47833ec9e20207d",
+        "pull_request_head": "3e5fb8af2c97e35bb7f12dd7c2a895e651cf51be"
+      },
+      {
+        "artifact_id": 15823397259,
+        "artifact_name": "security-ci-secrets-7b632317f5663c5dc89409bfd47833ec9e20207d",
+        "artifact_sha256": "sha256:0fa48d82cc8f046f2ce6a98278cc7366b08dbd26fb5f8c4c3b18e4de0f38f27a",
+        "artifact_size_bytes": 541,
+        "report": "evidence/secure-ci-integration/hosted/pr-1-post-source-merge/security-ci-secrets-7b632317f5663c5dc89409bfd47833ec9e20207d/secrets.json",
+        "report_sha256": "11111aad3c82dc7b2ab760d3cb3c258dd061c77cb83eddeaea3ea7156daa2134",
+        "check": "secrets",
+        "result": "passed",
+        "revision": "7b632317f5663c5dc89409bfd47833ec9e20207d",
+        "pull_request_head": "3e5fb8af2c97e35bb7f12dd7c2a895e651cf51be"
+      },
+      {
+        "artifact_id": 15822747803,
+        "artifact_name": "security-ci-compose-7b632317f5663c5dc89409bfd47833ec9e20207d",
+        "artifact_sha256": "sha256:7b3fc7df7b8f3aa4eace306c4f82ba7472b92a2bb5d0e718e4874abf1c606a6d",
+        "artifact_size_bytes": 396,
+        "report": "evidence/secure-ci-integration/hosted/pr-1-post-source-merge/security-ci-compose-7b632317f5663c5dc89409bfd47833ec9e20207d/compose.json",
+        "report_sha256": "02d306b18fbc0d2fb9e0b91ae8a47eb8a7b90040e102f3d29791bcb771b00be0",
+        "check": "compose",
+        "result": "passed",
+        "revision": "7b632317f5663c5dc89409bfd47833ec9e20207d",
+        "pull_request_head": "3e5fb8af2c97e35bb7f12dd7c2a895e651cf51be"
+      },
+      {
+        "artifact_id": 15822169600,
+        "artifact_name": "security-ci-semgrep-7b632317f5663c5dc89409bfd47833ec9e20207d",
+        "artifact_sha256": "sha256:8f25ec3d5f6f28ae53e184a32ba10d923eb1bb93a66189a630f8df53dc8e9b23",
+        "artifact_size_bytes": 447,
+        "report": "evidence/secure-ci-integration/hosted/pr-1-post-source-merge/security-ci-semgrep-7b632317f5663c5dc89409bfd47833ec9e20207d/semgrep.json",
+        "report_sha256": "3a5b3ba1d8f0f2b5cd019bc3c71848bec866b7c3d83dbce52ef90103fcf9450d",
+        "check": "semgrep",
+        "result": "passed",
+        "revision": "7b632317f5663c5dc89409bfd47833ec9e20207d",
+        "pull_request_head": "3e5fb8af2c97e35bb7f12dd7c2a895e651cf51be"
+      }
+    ]
+  },
+  "main_ci": {
+    "latest_run": {
+      "conclusion": "success",
+      "commit": "cd61626b35f8e2cc76b132954da53496f9746a06",
+      "jobs": [
+        {
+          "conclusion": "success",
+          "name": "unit"
+        },
+        {
+          "conclusion": "success",
+          "name": "compose"
+        },
+        {
+          "conclusion": "success",
+          "name": "secrets"
+        },
+        {
+          "conclusion": "success",
+          "name": "semgrep"
+        },
+        {
+          "conclusion": "success",
+          "name": "required"
+        }
+      ],
+      "event": "push",
+      "id": 47305778336,
+      "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47305778336"
+    },
+    "prior_runs": [
+      {
+        "commit": "8fcf49c06517ae4632693abf2a64460fa8197344",
+        "id": 47299367201,
+        "conclusion": "success"
+      },
+      {
+        "commit": "90e822d690ad82c8b08590652ef9dd1f9457f524",
+        "id": 47303140734,
+        "conclusion": "success"
+      }
+    ]
+  },
+  "negative_control": {
+    "number": 2,
+    "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/pull/2",
+    "state": "OPEN",
+    "draft": true,
+    "head": "d4862c1d18b545e8b84347eaffaafd3b0cd29191",
+    "run_id": 47292833201,
+    "run_url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47292833201",
+    "result": "intentional unit failure; required aggregate failure",
+    "files": [
+      ".github/workflows/security-ci.yml",
+      ".github/workflows/security-release.yml",
+      "ci/compose.ci.yaml",
+      "ci/secure_release.py",
+      "ci/security_ci.py",
+      "ci/security-policy.json",
+      "ci/semgrep.yml",
+      "health.test.mjs"
+    ]
+  },
+  "trusted_release": {
+    "latest_run": {
+      "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47305778056",
+      "decision": "held",
+      "oci_image_produced": false,
+      "commit": "cd61626b35f8e2cc76b132954da53496f9746a06",
+      "attempt": 1,
+      "release_digest": "f3fbf95437ce2aeab8a11270fc95520ff86bc7f232b8efd962ae686d9c0c15cb",
+      "conclusion": "failure",
+      "diagnostics": {
+        "grype_db_status": {
+          "build_step": null,
+          "failure_class": "database_metadata_unavailable",
+          "exit_code": 1
+        },
+        "docker_build": {
+          "build_step": null,
+          "failure_class": "build_failed",
+          "exit_code": 1
+        }
+      },
+      "artifact_sha256": "sha256:16e8795759bf7c2cf264ee4fd20eb4cc4cab5320d508f4e8905a4e8a3ea99b4d",
+      "id": 47305778056,
+      "event": "push",
+      "artifact_id": 15824904413
+    },
+    "prior_runs": [
+      {
+        "commit": "8fcf49c06517ae4632693abf2a64460fa8197344",
+        "reason": "Python bytecode cache dirtied checkout before clean-check",
+        "id": 47299367361,
+        "artifact_count": 0,
+        "conclusion": "failure"
+      },
+      {
+        "conclusion": "failure",
+        "artifacts": [
+          {
+            "sha256": "sha256:04756879c85637ab93619006efe575610632a4657c8b001e5511cc32fafbf685",
+            "id": 15825870240
+          },
+          {
+            "sha256": "sha256:935e7bff2111314676424ed8e32708f354c738bb0b82a4cd1d13a824c30adfd6",
+            "id": 15825033452
+          }
+        ],
+        "commit": "90e822d690ad82c8b08590652ef9dd1f9457f524",
+        "attempts": 2,
+        "reason": "Docker build failed; raw subprocess output was not retained",
+        "id": 47303140757
+      }
+    ]
+  },
+  "restrictions": {
+    "repository_settings_changed": false,
+    "production_deployment": false,
+    "registry_push": false,
+    "holdout_access": "none"
+  },
+  "workflow_fix_pr": {
+    "number": 4,
+    "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/pull/4",
+    "state": "MERGED",
+    "head": "da7e6b96262be9106b64696cc63428a9afa04a79",
+    "merge_commit": "90e822d690ad82c8b08590652ef9dd1f9457f524",
+    "files": [
+      ".github/workflows/security-release.yml"
+    ],
+    "pr_run": {
+      "id": 47303004092,
+      "conclusion": "success"
+    }
+  },
+  "diagnostic_patch_pr": {
+    "number": 5,
+    "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/pull/5",
+    "state": "MERGED",
+    "head": "b29bc1b7520adff0148927a4feb11740aedef542",
+    "merge_commit": "cd61626b35f8e2cc76b132954da53496f9746a06",
+    "files": [
+      "ci/secure_release.py"
+    ],
+    "checks": [
+      {
+        "event": "push",
+        "id": 47305597124,
+        "conclusion": "success"
+      },
+      {
+        "event": "pull_request",
+        "id": 47305605268,
+        "conclusion": "success"
+      }
+    ]
+  },
+  "fixture_source_identity": "hosted/fixture-source-identity.json",
+  "local_build_reproduction": "hosted/local-build-reproduction.json",
+  "hosted_image_staging": "not performed: trusted release held without an OCI image"
+}

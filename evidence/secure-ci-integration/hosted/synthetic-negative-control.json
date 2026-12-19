@@ -1,0 +1,66 @@
+{
+  "branch": "codex/synthetic-failing-control",
+  "head_revision": "701c4d5443b79a7b1c94db7d463446c6c18ce883",
+  "pr": {
+    "baseRefName": "main",
+    "files": [
+      {
+        "path": ".github/workflows/security-ci.yml",
+        "additions": 118,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": ".github/workflows/security-release.yml",
+        "additions": 36,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "ci/compose.ci.yaml",
+        "additions": 3,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "ci/secure_release.py",
+        "additions": 538,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "ci/security-policy.json",
+        "additions": 78,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "ci/security_ci.py",
+        "additions": 264,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "ci/semgrep.yml",
+        "additions": 19,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "health.test.mjs",
+        "additions": 1,
+        "deletions": 1,
+        "changeType": "MODIFIED"
+      }
+    ],
+    "headRefName": "codex/synthetic-failing-control",
+    "headRefOid": "701c4d5443b79a7b1c94db7d463446c6c18ce883",
+    "isDraft": true,
+    "number": 2,
+    "state": "OPEN",
+    "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/pull/2"
+  },
+  "runs": null,
+  "expected_unit": "failure",
+  "merge": "not authorized"
+}

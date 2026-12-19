@@ -1,0 +1,42 @@
+﻿{
+    "source_revision":  "a99717f13de3da789a0aabe35f526c63388356a3",
+    "app_denials_persist_during_detector_outage":  true,
+    "events_recorded_after_recovery":  [
+                                           {
+                                               "finding_id":  "PT-SSRF-001",
+                                               "before":  1,
+                                               "after":  2,
+                                               "expected_delta":  1,
+                                               "passed":  true
+                                           },
+                                           {
+                                               "finding_id":  "PT-UPLOAD-001",
+                                               "before":  2,
+                                               "after":  4,
+                                               "expected_delta":  2,
+                                               "passed":  true
+                                           },
+                                           {
+                                               "finding_id":  "PT-UPLOAD-002",
+                                               "before":  1,
+                                               "after":  2,
+                                               "expected_delta":  1,
+                                               "passed":  true
+                                           },
+                                           {
+                                               "finding_id":  "PT-UPLOAD-003",
+                                               "before":  1,
+                                               "after":  2,
+                                               "expected_delta":  1,
+                                               "passed":  true
+                                           },
+                                           {
+                                               "finding_id":  "PT-LOGIN-RATE-001",
+                                               "before":  1,
+                                               "after":  2,
+                                               "expected_delta":  1,
+                                               "passed":  true
+                                           }
+                                       ],
+    "passed":  true
+}

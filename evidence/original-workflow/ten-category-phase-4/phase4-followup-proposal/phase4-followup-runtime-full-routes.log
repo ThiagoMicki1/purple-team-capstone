@@ -1,0 +1,46 @@
+Command: docker compose --project-name capstone-phase4-followup-d20d -f lab/compose.yaml -f lab/compose.ids.yaml -f lab/compose.phase4.yaml -f lab/compose.isolated.yaml -f lab/compose.checks.yaml run --rm --no-deps -T checks python -B /checks/phase4_checks.py
+ Container capstone-phase4-followup-d20d-checks-run-15038110df88 Creating 
+ Container capstone-phase4-followup-d20d-checks-run-15038110df88 Created 
+{
+  "checks": {
+    "legacy_upload": true,
+    "login_abuse": true,
+    "memory_upload": true,
+    "profile_upload": true,
+    "revision_matches": true,
+    "ssrf": true
+  },
+  "image_id": "sha256:7e0db81a49f80df632e3775712447ed2ea239cbdc34e89a4c04ab3a88806f817",
+  "login": {
+    "failed_attempts_before_limit": 20,
+    "failed_statuses": [
+      401
+    ],
+    "limit_body_redacted": true,
+    "ordinary_success": 200,
+    "spoofed_forwarded_headers_still_limited": 429,
+    "window_recovery": 200
+  },
+  "passed": true,
+  "proxy_blocking": false,
+  "source_revision": "d20d68935fc16e931c52f0324c2aac6a3d196c56",
+  "ssrf": {
+    "approved_test_double": true,
+    "disallowed_host": 403,
+    "profile_unchanged": true
+  },
+  "uploads": {
+    "memory_count_delta": 1,
+    "memory_spoof": 415,
+    "memory_spoof_count_unchanged": true,
+    "memory_valid": 200,
+    "oversize_memory": 413,
+    "pdf": 204,
+    "profile_spoof": 415,
+    "profile_unchanged_after_spoof": true,
+    "profile_valid": 302,
+    "xml": 410,
+    "yaml": 410,
+    "zip": 415
+  }
+}

@@ -1,0 +1,60 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Detector.JuiceShop.Dockerfile
+#1 transferring dockerfile: 3.32kB 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/purple-team/offline-ids:v1-17914f353edfc958
+#2 DONE 0.1s
+
+#3 [internal] load build context
+#3 transferring context: 28B
+#3 ...
+
+#4 [1/9] FROM docker.io/purple-team/offline-ids:v1-17914f353edfc958@sha256:444d5a13e9713bb8885cd6933d6b8c8e03ec23154bcb7da201999d5798093b29
+#4 resolve docker.io/purple-team/offline-ids:v1-17914f353edfc958@sha256:444d5a13e9713bb8885cd6933d6b8c8e03ec23154bcb7da201999d5798093b29 0.0s done
+#4 DONE 0.0s
+
+#3 [internal] load build context
+#3 transferring context: 4.62MB 0.3s done
+#3 DONE 0.3s
+
+#4 [1/9] FROM docker.io/purple-team/offline-ids:v1-17914f353edfc958@sha256:444d5a13e9713bb8885cd6933d6b8c8e03ec23154bcb7da201999d5798093b29
+#4 CACHED
+
+#5 [2/9] COPY lab/protection/ids.py lab/protection/sqli_router_runtime.py lab/protection/xss_candidate_runtime.py lab/protection/juice_shop_onboarding_check.py /protection/
+#5 DONE 0.1s
+
+#6 [3/9] COPY lab/protection/demo.py /protection/
+#6 DONE 0.0s
+
+#7 [4/9] COPY evidence/original-workflow/ten-category-phase-5/phase5-sqli-controlled-benchmark-20261122/step2-profile-router-freeze-v2.json evidence/original-workflow/ten-category-phase-5/phase5-sqli-controlled-benchmark-20261122/freeze_profile_router_v2.py /router/
+#7 DONE 0.0s
+
+#8 [5/9] COPY evidence/original-workflow/ten-category-phase-5/phase5-sqli-accepted-gate-proof-20261122/candidate-package-v1/contract.json /bundle-b/contract.json
+#8 DONE 0.1s
+
+#9 [6/9] COPY evidence/original-workflow/ten-category-phase-5/phase5-sqli-accepted-gate-proof-20261122/candidate-package-v1/model.joblib /bundle-b/model.joblib
+#9 DONE 0.0s
+
+#10 [7/9] COPY evidence/original-workflow/ten-category-phase-5/phase5-sqli-accepted-gate-proof-20261122/candidate-package-v1/vectorizer.joblib /bundle-b/vectorizer.joblib
+#10 DONE 0.0s
+
+#11 [8/9] COPY evidence/original-workflow/ten-category-phase-5/phase5-xss-precision-20261124/artifacts/dedicated_decoded_c1-model.joblib /xss-candidate/model.joblib
+#11 DONE 0.0s
+
+#12 [9/9] COPY evidence/original-workflow/ten-category-phase-5/phase5-xss-precision-20261124/artifacts/dedicated_decoded_c1-vectorizer.joblib /xss-candidate/vectorizer.joblib
+#12 DONE 0.0s
+
+#13 exporting to image
+#13 exporting layers
+#13 exporting layers 0.4s done
+#13 exporting manifest sha256:e3138f4524b0c73bea46d8edfd8cf80fa83f0ac4020b6f128516877b1b644b20 0.0s done
+#13 exporting config sha256:7f871780b15f6edd3ab933757111b8081fda3ce16301ad5f308025f355c9405c 0.0s done
+#13 exporting attestation manifest sha256:dd50bfdb7a505e5a9a2692d62a80d203be7dd8a2416cf723e18916e3761d3c54 0.0s done
+#13 exporting manifest list sha256:5b344aa385da0b4936fa8bc34c6d4e82c38cfcc83f21206934249d537f406123 0.0s done
+#13 naming to docker.io/purple-team/offline-ids:juice-shop-sqli-xss-v1-20261124-gate1 done
+#13 unpacking to docker.io/purple-team/offline-ids:juice-shop-sqli-xss-v1-20261124-gate1 0.1s done
+#13 DONE 0.7s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/jyhodqa3h0e4qc2029t870o9h

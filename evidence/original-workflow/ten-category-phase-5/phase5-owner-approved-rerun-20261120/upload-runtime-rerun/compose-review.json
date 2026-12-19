@@ -1,0 +1,12 @@
+{
+  "gate_service": false,
+  "app_published_ports": 0,
+  "proxy_published_ports": 0,
+  "scanner_published_ports": 0,
+  "app_mode": "production",
+  "scanner_image": "clamav/clamav@sha256:e852c9a5cb14d39edb1b6ceb0eb7cd1dc220daa0418ac0261087c55d22c00a55",
+  "source_revision": "57ffbd0982e2f8d7583bccbbe690446b1d2c911c",
+  "app_image_id": "sha256:f34f94e810c61d6b96330832101795174c038093123617c49aae81be3a208daf",
+  "detector_image": "purple-team/offline-ids-phase5-observe:e96c73b86ba0",
+  "detector_image_id": "sha256:b5a81766af6706b735dfae40c8f377c8c9e031aa28b3ba03032fd4962822c420"
+}

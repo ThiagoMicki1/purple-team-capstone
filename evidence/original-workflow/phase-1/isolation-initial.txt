@@ -1,0 +1,9 @@
+Compose args: --env-file onboarding.env -p purple-isolation-27076 -f compose.yaml -f compose.checks.yaml -f compose.isolated.yaml
+Canary control command: docker run --rm -i --network <outside> <pinned Python> python - <canary IP> control
+Non-lab peer to canary: HTTP 200
+Start command: docker compose <args> run -d --name <check> checks python -c <sleep>
+origin network: internal bridge, isolated IPv4 gateway mode, IPv6 disabled
+edge network: internal bridge, isolated IPv4 gateway mode, IPv6 disabled
+Namespace probe command: docker run --rm -i --network container:<service id> <pinned Python> python - <canary IP> isolated
+Isolation teardown left zero project resources.
+Exit 1: Unexpected bindings, privileges, DNS or mounts for app.

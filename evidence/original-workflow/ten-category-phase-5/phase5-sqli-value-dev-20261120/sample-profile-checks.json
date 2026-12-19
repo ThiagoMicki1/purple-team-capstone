@@ -1,0 +1,83 @@
+{
+    "checkout_revision":  "585a853dff45c21475fa375bf0bd27b6026ac834",
+    "express_image":  "sha256:4e60ec2ddc7851b62bffb4382f4819162035fc981af76c3eac7da58b7eb5cb36",
+    "django_image":  "sha256:c8b0b62a2a3af799e70b16e856c6837ee8995f5e5f6b13b9a14fa3c6f8ba2b22",
+    "image_content_sha256":  {
+                                 "/app/app.py":  "eef28d2e198f77f867d024a8cfa5208ca358ac1e8ca1a0647163f2bf099c8768",
+                                 "/app/health.test.mjs":  "64cf4d77f94b2c420ceb8ad8d42c642e8655a1a90e221f01a39e42989f7ea943",
+                                 "/app/app.mjs":  "51d24f19d5fd9654d299ba99692d804fea2b6d9f3700e0b37ec3dcb5fd61d9f4"
+                             },
+    "framework_extraction":  [
+                                 {
+                                     "framework":  "Express 5.1.0",
+                                     "fixtures":  8,
+                                     "passed":  true,
+                                     "decode_once":  true,
+                                     "duplicate_rejected":  true,
+                                     "empty_and_missing_rejected":  true,
+                                     "utf8_bound":  2048
+                                 },
+                                 {
+                                     "framework":  "Django 5.2.0",
+                                     "fixtures":  8,
+                                     "passed":  true,
+                                     "decode_once":  true,
+                                     "duplicate_rejected":  true,
+                                     "empty_and_missing_rejected":  true,
+                                     "utf8_bound":  2048
+                                 }
+                             ],
+    "sample_routes":  [
+                          {
+                              "app":  "Express sample",
+                              "route":  "/health",
+                              "user_input_profile":  false,
+                              "ordinary_queries":  3,
+                              "status":  200,
+                              "response_unchanged":  true,
+                              "passed":  true
+                          },
+                          {
+                              "app":  "Django sample",
+                              "route":  "/healthz",
+                              "user_input_profile":  false,
+                              "ordinary_queries":  3,
+                              "status":  200,
+                              "response_unchanged":  true,
+                              "passed":  true
+                          }
+                      ],
+    "express_health_test_output":  [
+                                       "TAP version 13",
+                                       "# Subtest: health response omits the framework identification header",
+                                       "ok 1 - health response omits the framework identification header",
+                                       "  ---",
+                                       "  duration_ms: 43.031803",
+                                       "  type: \u0027test\u0027",
+                                       "  ...",
+                                       "1..1",
+                                       "# tests 1",
+                                       "# suites 0",
+                                       "# pass 1",
+                                       "# fail 0",
+                                       "# cancelled 0",
+                                       "# skipped 0",
+                                       "# todo 0",
+                                       "# duration_ms 157.488604"
+                                   ],
+    "source_sha256":  {
+                          "tests/compose-onboarding/django/Dockerfile":  "9b2c8c456486ac3e08cfcb660f747d2f5d77ed2be0601ee70b1f9251e4004525",
+                          "tests/compose-onboarding/django/app.py":  "eef28d2e198f77f867d024a8cfa5208ca358ac1e8ca1a0647163f2bf099c8768",
+                          "lab/protection/ids.py":  "ad8fca036bc39fd23ebcedd828fc6e1a2b2c104e5c3a0e4430edea411bb3d2ce",
+                          "tests/compose-onboarding/express/app.mjs":  "51d24f19d5fd9654d299ba99692d804fea2b6d9f3700e0b37ec3dcb5fd61d9f4",
+                          "lab/nginx.ids.conf":  "12129f5b3789ea69c8e5d3f99e94e94255884f83dd1f8453a66ca80cfd1c37b5",
+                          "tests/compose-onboarding/express/health.test.mjs":  "64cf4d77f94b2c420ceb8ad8d42c642e8655a1a90e221f01a39e42989f7ea943",
+                          "tests/compose-onboarding/express/Dockerfile":  "d77698d5c7a32070958bf44d77a579c163a735136b5883fc6cc7de94ec313819"
+                      },
+    "detector_signal":  {
+                            "app_handoff":  "Neither sample app forwards an approved decoded query value to IDS.",
+                            "scorer":  "Current IDS call uses method GET, target route, and empty body.",
+                            "nginx":  "Fixed allowlisted path only; mirrored query and body are omitted."
+                        },
+    "conclusion":  "Framework extraction fixtures pass; these sample apps remain unsuitable for SQLi input-profile coverage because their only routes are health endpoints."
+}

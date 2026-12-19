@@ -1,0 +1,44 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 483B 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/purple-team/juice-shop-phase4-followup-tests:1f98d2496e17271a0b99e20f107ede94cb012397
+#2 DONE 0.1s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 16.01kB 0.0s done
+#4 DONE 0.1s
+
+#5 [1/4] FROM docker.io/purple-team/juice-shop-phase4-followup-tests:1f98d2496e17271a0b99e20f107ede94cb012397@sha256:fbe3e2ed0d73e97cf9dcc62e5ffd6bbb5f4ffa6979f8db318a132a1860652045
+#5 resolve docker.io/purple-team/juice-shop-phase4-followup-tests:1f98d2496e17271a0b99e20f107ede94cb012397@sha256:fbe3e2ed0d73e97cf9dcc62e5ffd6bbb5f4ffa6979f8db318a132a1860652045 0.1s done
+#5 DONE 0.3s
+
+#6 [2/4] COPY build/lib/purpleTeamEvents.js /juice-shop/build/lib/purpleTeamEvents.js
+#6 DONE 0.1s
+
+#7 [3/4] COPY build/lib/startup/registerWebsocketEvents.js /juice-shop/build/lib/startup/registerWebsocketEvents.js
+#7 DONE 0.1s
+
+#8 [4/4] COPY build/routes/search.js /juice-shop/build/routes/search.js
+#8 DONE 0.1s
+
+#9 exporting to image
+#9 exporting layers
+#9 exporting layers 0.3s done
+#9 exporting manifest sha256:e0c011cdb501d75265b2083d8eeee0d0fec0426be47c0f81d298e5dda410edc6 0.0s done
+#9 exporting config sha256:973b1144ad6b883cce5356bec9ca60b819225651c5de401b65bca11900b0b90a 0.1s done
+#9 exporting attestation manifest sha256:4a3ce00802177ab3169e68c5b2bb25eab2e7122cd79754dffa440afd07dd96d4
+#9 exporting attestation manifest sha256:4a3ce00802177ab3169e68c5b2bb25eab2e7122cd79754dffa440afd07dd96d4 0.1s done
+#9 exporting manifest list sha256:f34f94e810c61d6b96330832101795174c038093123617c49aae81be3a208daf 0.0s done
+#9 naming to docker.io/purple-team/juice-shop-phase5-sqli-xss:57ffbd0982e2f8d7583bccbbe690446b1d2c911c
+#9 naming to docker.io/purple-team/juice-shop-phase5-sqli-xss:57ffbd0982e2f8d7583bccbbe690446b1d2c911c done
+#9 unpacking to docker.io/purple-team/juice-shop-phase5-sqli-xss:57ffbd0982e2f8d7583bccbbe690446b1d2c911c 0.1s done
+#9 DONE 0.8s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/nc74itq211guf6729uzlpnebt

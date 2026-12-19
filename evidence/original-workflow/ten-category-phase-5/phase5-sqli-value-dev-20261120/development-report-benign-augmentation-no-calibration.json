@@ -1,0 +1,435 @@
+{
+  "baseline": {
+    "feature_contract": "method,target,body (frozen)",
+    "latency_ms": {
+      "p50": 1.00955,
+      "p95": 1.6515049999999998,
+      "samples": 1000
+    },
+    "same_clean_validation_rows": {
+      "accuracy": 0.9981981981981982,
+      "benign": 1316,
+      "f1": 0.9956958393113342,
+      "false_positive_rate": 0.0007598784194528875,
+      "fn": 2,
+      "fp": 1,
+      "fpr_wilson_95": [
+        0.00013414979575087065,
+        0.004291729374550077
+      ],
+      "group_gate_met": true,
+      "minimum_qualifying_group_recall": null,
+      "n": 1665,
+      "positive": 349,
+      "positive_groups": 349,
+      "precision": 0.9971264367816092,
+      "qualifying_positive_groups": 0,
+      "recall": 0.994269340974212,
+      "recall_wilson_95": [
+        0.9793492171313369,
+        0.9984270372609254
+      ],
+      "tn": 1315,
+      "tp": 347
+    },
+    "threshold": 0.20708153611682614,
+    "version": "v1-17914f353edfc958"
+  },
+  "benign_fixture_controls": {
+    "baseline_false_alerts": 0,
+    "count": 100,
+    "fixtures_are_synthetic_development_controls_not_independent_final_controls": true,
+    "strata": {
+      "apostrophe_searches": 50,
+      "technical_text_searches": 50
+    },
+    "value_candidate_false_alerts": {},
+    "value_candidate_total_false_alerts": 0
+  },
+  "candidate_comparisons": [
+    {
+      "all_clean_validation_rows": {
+        "accuracy": 0.9117117117117117,
+        "benign": 1316,
+        "f1": 0.7332123411978221,
+        "false_positive_rate": 0.0,
+        "fn": 147,
+        "fp": 0,
+        "fpr_wilson_95": [
+          0.0,
+          0.002910545653056352
+        ],
+        "group_gate_met": true,
+        "minimum_qualifying_group_recall": null,
+        "n": 1665,
+        "positive": 349,
+        "positive_groups": 349,
+        "precision": 1.0,
+        "qualifying_positive_groups": 0,
+        "recall": 0.5787965616045845,
+        "recall_wilson_95": [
+          0.526412570200977,
+          0.6294648036876445
+        ],
+        "tn": 1316,
+        "tp": 202
+      },
+      "candidate_fingerprint": "148a10fb57a408f9da15fda99f8364baa0370b81b62fa1480f99e0a5cf2d04ad",
+      "configuration": {
+        "C": 1.0,
+        "class_weight": null,
+        "kind": "tfidf_logreg",
+        "name": "char_3_5_logreg_C1",
+        "ngrams": [
+          3,
+          5
+        ],
+        "sublinear_tf": false
+      },
+      "development_gate_met": false,
+      "input_present_calibration_gate_met": false,
+      "input_present_rows_only": {
+        "accuracy": 0.9394904458598726,
+        "benign": 93,
+        "f1": 0.9550827423167849,
+        "false_positive_rate": 0.0,
+        "fn": 19,
+        "fp": 0,
+        "fpr_wilson_95": [
+          0.0,
+          0.03966750261173514
+        ],
+        "group_gate_met": true,
+        "minimum_qualifying_group_recall": null,
+        "n": 314,
+        "positive": 221,
+        "positive_groups": 221,
+        "precision": 1.0,
+        "qualifying_positive_groups": 0,
+        "recall": 0.9140271493212669,
+        "recall_wilson_95": [
+          0.8696356225228146,
+          0.944271211918863
+        ],
+        "tn": 93,
+        "tp": 202
+      },
+      "name": "char_3_5_logreg_C1",
+      "no_value_rows": 1351,
+      "threshold_selected_on_development": 0.5917274167317157,
+      "threshold_selection_population": "validation rows with at least one nonempty decoded query value"
+    },
+    {
+      "all_clean_validation_rows": {
+        "accuracy": 0.9123123123123124,
+        "benign": 1316,
+        "f1": 0.7355072463768115,
+        "false_positive_rate": 0.0,
+        "fn": 146,
+        "fp": 0,
+        "fpr_wilson_95": [
+          0.0,
+          0.002910545653056352
+        ],
+        "group_gate_met": true,
+        "minimum_qualifying_group_recall": null,
+        "n": 1665,
+        "positive": 349,
+        "positive_groups": 349,
+        "precision": 1.0,
+        "qualifying_positive_groups": 0,
+        "recall": 0.5816618911174785,
+        "recall_wilson_95": [
+          0.5292947710230412,
+          0.6322508710069846
+        ],
+        "tn": 1316,
+        "tp": 203
+      },
+      "candidate_fingerprint": "64bc552dfe35d497b37975ee0534f5db7d8f63474b77859cb9ed872dd2c87e6a",
+      "configuration": {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "kind": "tfidf_logreg",
+        "name": "char_2_6_balanced_logreg_C1",
+        "ngrams": [
+          2,
+          6
+        ],
+        "sublinear_tf": true
+      },
+      "development_gate_met": false,
+      "input_present_calibration_gate_met": false,
+      "input_present_rows_only": {
+        "accuracy": 0.9426751592356688,
+        "benign": 93,
+        "f1": 0.9575471698113208,
+        "false_positive_rate": 0.0,
+        "fn": 18,
+        "fp": 0,
+        "fpr_wilson_95": [
+          0.0,
+          0.03966750261173514
+        ],
+        "group_gate_met": true,
+        "minimum_qualifying_group_recall": null,
+        "n": 314,
+        "positive": 221,
+        "positive_groups": 221,
+        "precision": 1.0,
+        "qualifying_positive_groups": 0,
+        "recall": 0.918552036199095,
+        "recall_wilson_95": [
+          0.874940715655118,
+          0.9478612754471244
+        ],
+        "tn": 93,
+        "tp": 203
+      },
+      "name": "char_2_6_balanced_logreg_C1",
+      "no_value_rows": 1351,
+      "threshold_selected_on_development": 0.5645014412426631,
+      "threshold_selection_population": "validation rows with at least one nonempty decoded query value"
+    },
+    {
+      "all_clean_validation_rows": {
+        "accuracy": 0.9123123123123124,
+        "benign": 1316,
+        "f1": 0.7355072463768115,
+        "false_positive_rate": 0.0,
+        "fn": 146,
+        "fp": 0,
+        "fpr_wilson_95": [
+          0.0,
+          0.002910545653056352
+        ],
+        "group_gate_met": true,
+        "minimum_qualifying_group_recall": null,
+        "n": 1665,
+        "positive": 349,
+        "positive_groups": 349,
+        "precision": 1.0,
+        "qualifying_positive_groups": 0,
+        "recall": 0.5816618911174785,
+        "recall_wilson_95": [
+          0.5292947710230412,
+          0.6322508710069846
+        ],
+        "tn": 1316,
+        "tp": 203
+      },
+      "candidate_fingerprint": "642e1fb5e004d07516c9ecaca47dff60655f36d3eb0c60c23f0d1497433fa386",
+      "configuration": {
+        "C": 0.5,
+        "class_weight": "balanced",
+        "kind": "tfidf_logreg",
+        "name": "char_3_6_balanced_logreg_C0.5",
+        "ngrams": [
+          3,
+          6
+        ],
+        "sublinear_tf": true
+      },
+      "development_gate_met": false,
+      "input_present_calibration_gate_met": false,
+      "input_present_rows_only": {
+        "accuracy": 0.9426751592356688,
+        "benign": 93,
+        "f1": 0.9575471698113208,
+        "false_positive_rate": 0.0,
+        "fn": 18,
+        "fp": 0,
+        "fpr_wilson_95": [
+          0.0,
+          0.03966750261173514
+        ],
+        "group_gate_met": true,
+        "minimum_qualifying_group_recall": null,
+        "n": 314,
+        "positive": 221,
+        "positive_groups": 221,
+        "precision": 1.0,
+        "qualifying_positive_groups": 0,
+        "recall": 0.918552036199095,
+        "recall_wilson_95": [
+          0.874940715655118,
+          0.9478612754471244
+        ],
+        "tn": 93,
+        "tp": 203
+      },
+      "name": "char_3_6_balanced_logreg_C0.5",
+      "no_value_rows": 1351,
+      "threshold_selected_on_development": 0.4908272046064287,
+      "threshold_selection_population": "validation rows with at least one nonempty decoded query value"
+    },
+    {
+      "all_clean_validation_rows": {
+        "accuracy": 0.7903903903903904,
+        "benign": 1316,
+        "f1": 0.0,
+        "false_positive_rate": 0.0,
+        "fn": 349,
+        "fp": 0,
+        "fpr_wilson_95": [
+          0.0,
+          0.002910545653056352
+        ],
+        "group_gate_met": true,
+        "minimum_qualifying_group_recall": null,
+        "n": 1665,
+        "positive": 349,
+        "positive_groups": 349,
+        "precision": 0.0,
+        "qualifying_positive_groups": 0,
+        "recall": 0.0,
+        "recall_wilson_95": [
+          0.0,
+          0.01088720932492875
+        ],
+        "tn": 1316,
+        "tp": 0
+      },
+      "candidate_fingerprint": "fa6401398d2244f0764b25950da1918471bcec0a2907b1d51d47cc649c34bb7c",
+      "configuration": {
+        "alpha": 0.1,
+        "kind": "binary_count_complement_nb",
+        "name": "char_2_6_complement_naive_bayes",
+        "ngrams": [
+          2,
+          6
+        ]
+      },
+      "development_gate_met": false,
+      "input_present_calibration_gate_met": false,
+      "input_present_rows_only": {
+        "accuracy": 0.2961783439490446,
+        "benign": 93,
+        "f1": 0.0,
+        "false_positive_rate": 0.0,
+        "fn": 221,
+        "fp": 0,
+        "fpr_wilson_95": [
+          0.0,
+          0.03966750261173514
+        ],
+        "group_gate_met": true,
+        "minimum_qualifying_group_recall": null,
+        "n": 314,
+        "positive": 221,
+        "positive_groups": 221,
+        "precision": 0.0,
+        "qualifying_positive_groups": 0,
+        "recall": 0.0,
+        "recall_wilson_95": [
+          0.0,
+          0.017085189007591345
+        ],
+        "tn": 93,
+        "tp": 0
+      },
+      "name": "char_2_6_complement_naive_bayes",
+      "no_value_rows": 1351,
+      "threshold_selected_on_development": 1.0000000000000002,
+      "threshold_selection_population": "validation rows with at least one nonempty decoded query value"
+    }
+  ],
+  "dataset": {
+    "app_identity": "Not present in the export; whole-app held-out positives cannot be identified.",
+    "clean_validation_rows": {
+      "benign": 1316,
+      "sqli": 349
+    },
+    "labels": "Dataset request labels; prior audit removed privacy rows, duplicate/conflicting projections, and 7 ambiguous sampled SQLi rows; label support is sampled rather than independent per-row exploit confirmation.",
+    "license": "CC BY 4.0; pinned source-file hash recorded in docs/dataset-audit.md",
+    "q_profile_support": {
+      "train": {
+        "benign_rows_with_nonempty_q": 16,
+        "sqli_rows_with_nonempty_q": 7
+      },
+      "validation": {
+        "benign_rows_with_nonempty_q": 3,
+        "sqli_rows_with_nonempty_q": 0
+      }
+    },
+    "qualifying_sqli_validation_groups": 0,
+    "source": "Multi-Class Web Attack Dataset v2 (Mendeley), DOI 10.17632/zhzd5j9ffy.2",
+    "source_group_overlap": 0,
+    "synthetic_benign_training_controls": {
+      "groups": 20,
+      "normalized_value_manifest_sha256": "4777d1d68054f5dd8fb25dcc869939040708765259a89985d33ba06b6ec67850",
+      "rows": 200,
+      "source": "locally authored ordinary apostrophe and technical search fixtures"
+    },
+    "train_query_value_count": 4177,
+    "train_rows_sqlI_benign": {
+      "benign": 7211,
+      "sqli": 2208
+    },
+    "training_distinct_normalized_values": 2608,
+    "training_export_sha256": "34ecdde8fc9153419e1414377bce6408f0c124b7433feba8d317c5c14acdc88b",
+    "training_label_conflict_value_keys_removed": 68,
+    "training_unique_value_examples": 2540,
+    "training_validation_casefold_alnum_overlap": 169,
+    "training_validation_exact_value_overlap": 100,
+    "validation_distinct_normalized_values": 617,
+    "validation_export_sha256": "94b734e18cf9dd608cf9defbc117f5180e369bbcb57ba5e097383c68fc565bfc",
+    "validation_query_value_count": 879,
+    "validation_rows_excluded_for_projected_value_overlap": {
+      "benign": 230,
+      "sqli": 125
+    },
+    "validation_rows_sqli_benign": {
+      "benign": 1546,
+      "sqli": 474
+    }
+  },
+  "independent_final_evaluation": {
+    "historical_crs_evaluation_touched": false,
+    "original_capstone_holdouts_touched": false,
+    "reason": "No independent, app-attributed reserve with the required 120 SQLi positives, 100 benign controls, and approved value profile was available under the current holdout boundary.",
+    "status": "NOT_RUN"
+  },
+  "input_contract": {
+    "excluded_model_features": [
+      "app",
+      "route",
+      "parameter name",
+      "method",
+      "headers",
+      "credentials",
+      "cookies",
+      "response"
+    ],
+    "fit_match_limit": "Source rows are generic requests with no app/route attribution; request-level labels are transferred to each query value. This is a development-only proxy for a value model, not verified app-profile training.",
+    "model_feature": "one bounded, decoded user-value string; this development projection scores each nonempty decoded URI query value independently and takes the maximum per request.",
+    "preprocessing": "URI query decoding once with parse_qsl; discard parameter names; UTF-8 bound 2048 bytes after decoding; empty/missing values produce no score.",
+    "runtime_status": "No input-only adapter is installed; current IDS proxy still sends route-only target and empty body.",
+    "version": "pt-sqli-value/1-dev"
+  },
+  "iteration": "A new benign-text augmentation run after the first value-only candidates showed ordinary-text false alerts; controls are grouped by base phrase and held out by phrase family.",
+  "no_source_or_telemetry_change": true,
+  "runner_sha256": "e62c9b26be7254d851c591f8b9fbfc8561baa99e519cec04d549698587936fc3",
+  "scope": "SQLi-only development; no XSS score, fit, or tuning",
+  "selected_development_comparator": {
+    "development_gate_met": false,
+    "fingerprint": "64bc552dfe35d497b37975ee0534f5db7d8f63474b77859cb9ed872dd2c87e6a",
+    "latency_ms": {
+      "p50": 0.0054,
+      "p95": 0.4890699999999998,
+      "samples": 1000
+    },
+    "name": "char_2_6_balanced_logreg_C1",
+    "selection_reason": "Best SQLi-only value candidate on the cleaned development validation; acceptance gates were not relaxed.",
+    "threshold": 0.5645014412426631
+  },
+  "split": {
+    "grouping": "Original group IDs retained; cross-split projected values normalized with NFKC+casefold+alphanumeric-only; validation requests containing a training-colliding value excluded before fitting/scoring.",
+    "independent_final": "Not available in the authorized development files; original capstone holdouts and prior failed evaluation were not opened or changed.",
+    "train_manifest_sha256": "34ecdde8fc9153419e1414377bce6408f0c124b7433feba8d317c5c14acdc88b",
+    "type": "existing authorized train/validation exports; row groups are disjoint and their SHA-256 values are frozen in scripts/train_detectors.py.",
+    "validation_filtered_manifest_sha256": "c3a8ffb1f967a169cdfa7f247f79c8fecf7f50b7243f09e496a9f598e73c817b",
+    "whole_app_holdout": "Unavailable because source app IDs are absent; Express and Django contain no labeled SQLi routes and were not included in fit/tuning."
+  },
+  "workspace_revision": "585a853dff45c21475fa375bf0bd27b6026ac834"
+}

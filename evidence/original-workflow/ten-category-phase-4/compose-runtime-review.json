@@ -1,0 +1,21 @@
+﻿{
+    "services":  [
+                     "app",
+                     "checks",
+                     "detector",
+                     "proxy"
+                 ],
+    "started_services":  [
+                             "app",
+                             "proxy",
+                             "detector"
+                         ],
+    "published_port_services":  [
+
+                                ],
+    "gate_service_present":  false,
+    "app_image":  "purple-team/juice-shop-phase4-tests:a99717f13de3da789a0aabe35f526c63388356a3",
+    "source_revision":  "a99717f13de3da789a0aabe35f526c63388356a3",
+    "edge_internal":  true,
+    "origin_internal":  true
+}

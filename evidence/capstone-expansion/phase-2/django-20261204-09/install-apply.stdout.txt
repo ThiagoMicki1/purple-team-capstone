@@ -1,0 +1,1 @@
+{"files_added": 9, "files_reused": 0, "proposal_digest": "2c70ccf39c6f18bf18bf918fa0d2ec421ccad75d3930515c2125366436370bdc", "record": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\capstone-expansion\\phase-2\\django-20261204-09\\install-record.json", "result": "installed", "simulation": true}

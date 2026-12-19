@@ -1,0 +1,1173 @@
+{
+  "app_id": "shop-6f48204867209c48",
+  "app_image": "purple-team/juice-shop-phase5-sqli-parameterized-search:ab63d9bf0122",
+  "app_image_expected_id": "sha256:bc25927bf367e5163c87efc8c2f90b8c952f0f1d9b1dfe42c58f7809539bb70c",
+  "app_profile": "juice-shop",
+  "app_source_revision": "57ffbd0982e2f8d7583bccbbe690446b1d2c911c",
+  "app_url": null,
+  "blocking_enabled": false,
+  "blocking_readiness": "not_assessed",
+  "catalog_response": null,
+  "ci": "workflow_installed",
+  "ci_checkout_verified": false,
+  "cleanup": {
+    "containers_remaining": [],
+    "expected_volumes": [
+      "purple-990d27df736e_ids-state"
+    ],
+    "networks_remaining": [],
+    "passed": true,
+    "project": "purple-990d27df736e",
+    "volumes_before_teardown": [
+      "purple-990d27df736e_ids-state"
+    ],
+    "volumes_remaining": []
+  },
+  "compose_sha256": "6f48204867209c4802b9eab150c96701e235857b8d2159c2828cd79c4b8a1615",
+  "coverage": {
+    "app_hook": {
+      "enabled_only_with_ids_overlay": true,
+      "event": "Socket.IO verifyLocalXssChallenge",
+      "image": "purple-team/juice-shop-phase5-sqli-parameterized-search:ab63d9bf0122",
+      "required": true,
+      "source_revision": "57ffbd0982e2f8d7583bccbbe690446b1d2c911c"
+    },
+    "categories": {
+      "broken_access_control": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "credential_stuffing": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "csrf": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "os_command_injection": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "path_traversal": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "sqli": {
+        "check": "check --ids verifies decoded app input, selected model, and redaction",
+        "enforcement": "monitor_only",
+        "missing_prerequisites": [],
+        "routes": [
+          "/rest/products/search"
+        ],
+        "signal": "GET /rest/products/search?q; frozen router decodes once, applies the existing 200 UTF-16-unit and 2,048-byte caps",
+        "status": "configured"
+      },
+      "ssrf": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "unsafe_deserialization": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "unsafe_file_uploads": {
+        "check": null,
+        "enforcement": "unsupported",
+        "missing_prerequisites": [
+          "trusted category signal",
+          "defensive app check"
+        ],
+        "routes": [],
+        "signal": null,
+        "status": "unsupported"
+      },
+      "xss": {
+        "check": null,
+        "enforcement": "monitor_only",
+        "missing_prerequisites": [],
+        "routes": [
+          "/rest/products/search"
+        ],
+        "signal": "Signed Juice Shop Socket.IO search input; app hook sends decoded q to /score-input (2,048-byte target cap)",
+        "status": "configured"
+      }
+    },
+    "detectors": {
+      "sqli_router": "profile-router-sqli-v2; Juice Shop query selects B, VAmPI username path selects A, WordPress JSON title selects B; no-value requests fall back to A when request context exists",
+      "xss": "p5-xss-decoded-q-char-v1-20261124; signed app-side decoded-q hook"
+    },
+    "per_route": [
+      {
+        "alert_basis": "decoded query value",
+        "can_alert": [
+          "sqli"
+        ],
+        "input": "query field q",
+        "inspectable": [
+          "method",
+          "route",
+          "query:q"
+        ],
+        "method": "GET",
+        "mode": "monitor_only",
+        "needs_app_integration": [],
+        "route": "/rest/products/search"
+      },
+      {
+        "alert_basis": "decoded socket value",
+        "can_alert": [
+          "xss"
+        ],
+        "input": "decoded search value q",
+        "inspectable": [
+          "socket event",
+          "decoded q"
+        ],
+        "method": "Socket.IO",
+        "mode": "monitor_only",
+        "needs_app_integration": [
+          "signed Juice Shop search hook"
+        ],
+        "route": "/search"
+      }
+    ],
+    "telemetry_redaction": "No raw values, query strings, bodies, credentials, cookies, or client addresses are logged or retained."
+  },
+  "defensive_checks": "not_provided",
+  "defensive_image": null,
+  "detector_image_id": "sha256:0a780ec24886b1d1184c0b9705e7566b05cc2ed74c53116db1d5e9b6e3a28528",
+  "detector_startup_identity": {
+    "sqli_router": {
+      "event": "frozen_sqli_router_ready",
+      "models": {
+        "A": {
+          "model_sha256": "05a49b0bf0c70fa289b976010aa61b1c9ddf0902eb485c852f37dd229f5c2828",
+          "threshold": 0.20708153611682614,
+          "vectorizer_sha256": "bd9ec5824b779b263e4b6ac17891ef64e9b43a86063abc1c04a8fffe145180cd",
+          "version": "v1-17914f353edfc958"
+        },
+        "B": {
+          "contract_sha256": "82a450fde161f3f86dbda103eb0839ef75fafea1dcd99084b6d29fc0e0a1b0f3",
+          "fingerprint": "b6a234a6bab4b2b10c99a1f814a91e92e014c594eec6a2d24bece5c497421804",
+          "model_sha256": "e8f8e610ae56f9d9169b1a8bff582ec9c22bf27738e0659408a3716839d76f76",
+          "threshold": 0.35786529154200997,
+          "vectorizer_sha256": "daf8b2330557e9ca4feb28a340417626bc4c9394f0b4474891ec28c7fce184cb",
+          "version": "sqli-superviz26-char-superviz26-v1-dev"
+        }
+      },
+      "raw_values_logged": false,
+      "router_code_sha256": "e6230660fbd881cac4030f559356556e811630c71ce387de10ef3e0150973d6a",
+      "router_sha256": "96153eb4570091d8ca8de05e0c721dc35770ecdd91ecafd6e16f9e2d895beac5",
+      "router_version": "profile-router-sqli-v2",
+      "selected_model_by_profile": {
+        "juice_shop_query": "B",
+        "vampi_username_path": "A",
+        "wordpress_json_title": "B"
+      }
+    },
+    "xss_detector": {
+      "event": "xss_candidate_ready",
+      "fingerprint": "86664e7f60734b0d4e4bb1084ad9b7c8242bacc68c995f684febb399c3bedff5",
+      "input": "decoded q only; single query value; target cap 2048 UTF-8 bytes",
+      "model_sha256": "700aec00d810ccdc9b6e7790566d91076c161ced1715033c088af244dcb31ef5",
+      "model_version": "p5-xss-decoded-q-char-v1-20261124",
+      "raw_values_logged": false,
+      "threshold": 0.7574261506846934,
+      "vectorizer_sha256": "ef172c210a8bd8b178c7c90342565edeaa9462a9682bf92ea2e12d32822ba7ed"
+    }
+  },
+  "environment": "isolated-lab",
+  "expected_image_id": "sha256:bc25927bf367e5163c87efc8c2f90b8c952f0f1d9b1dfe42c58f7809539bb70c",
+  "health": "/",
+  "http_status": 200,
+  "ids_alerts": {
+    "sqli": {
+      "app_id": "shop-6f48204867209c48",
+      "categories": [
+        "sqli"
+      ],
+      "classification": [
+        "sqli"
+      ],
+      "correlation_id": "5b7811e97b3d47119bbdd5b0cea33480",
+      "decision_source": "offline_model",
+      "disposition": "monitor_only",
+      "enforcement_outcome": "monitor_only",
+      "environment": "isolated-lab",
+      "event": "detector_alert",
+      "finding_id": "PT-SQLI-001",
+      "input_available": true,
+      "input_bytes": 26,
+      "input_profile": "juice_shop_query",
+      "model_fingerprint": "b6a234a6bab4b2b10c99a1f814a91e92e014c594eec6a2d24bece5c497421804",
+      "model_sha256": "e8f8e610ae56f9d9169b1a8bff582ec9c22bf27738e0659408a3716839d76f76",
+      "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+      "models_scored": 1,
+      "reason": "model_score",
+      "route": "/rest/products/search",
+      "router_version": "profile-router-sqli-v2",
+      "rule_version": null,
+      "score": 0.882592759733467,
+      "scores": {
+        "sqli": 0.882592759733467
+      },
+      "selected_model": "B",
+      "signal_category": "sqli",
+      "signal_profile": "sqli_search",
+      "source": "approved_offline_fixture",
+      "source_revision": "57ffbd0982e2f8d7583bccbbe690446b1d2c911c",
+      "target_utf8_bytes": 62,
+      "threshold": 0.35786529154200997,
+      "timestamp": "2026-11-25T07:49:43Z"
+    },
+    "xss": {
+      "app_id": "shop-6f48204867209c48",
+      "categories": [
+        "xss"
+      ],
+      "classification": [
+        "xss"
+      ],
+      "correlation_id": "19aa24dd6f184ffda29d8e2bd7a74dd6",
+      "disposition": "monitor_only",
+      "enforcement_outcome": "monitor_only",
+      "environment": "isolated-lab",
+      "event": "detector_alert",
+      "finding_id": "PT-XSS-001",
+      "model_fingerprint": "86664e7f60734b0d4e4bb1084ad9b7c8242bacc68c995f684febb399c3bedff5",
+      "model_sha256": "700aec00d810ccdc9b6e7790566d91076c161ced1715033c088af244dcb31ef5",
+      "model_version": "p5-xss-decoded-q-char-v1-20261124",
+      "reason": "model_score",
+      "route": "/#/search",
+      "rule_version": null,
+      "scores": {
+        "sqli": 0.0,
+        "xss": 0.8851886545276458
+      },
+      "signal_category": "xss",
+      "signal_profile": "xss_search",
+      "source": "approved_offline_fixture",
+      "source_revision": "57ffbd0982e2f8d7583bccbbe690446b1d2c911c",
+      "target_utf8_bytes": 140,
+      "threshold": 0.7574261506846934,
+      "timestamp": "2026-11-25T07:49:43Z",
+      "vectorizer_sha256": "ef172c210a8bd8b178c7c90342565edeaa9462a9682bf92ea2e12d32822ba7ed"
+    }
+  },
+  "ids_fixture_alerts": {
+    "raw_values_written": false,
+    "source": "approved_offline_fixture",
+    "sqli": {
+      "case": "approved_frozen_superviz_fixture",
+      "correlation_id": "5b7811e97b3d47119bbdd5b0cea33480",
+      "fixture_sha256": "824a362b55d17e550c2f0b2c7e503861b45c9296fa805d97d1ab9a0ae546988d",
+      "input_sha256": "824a362b55d17e550c2f0b2c7e503861b45c9296fa805d97d1ab9a0ae546988d",
+      "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+      "profile": "sqli_search",
+      "score": 0.882592759733467,
+      "target_utf8_bytes": 62,
+      "threshold": 0.35786529154200997
+    },
+    "status": "PASS_POSTED_TO_ISOLATED_SCORER",
+    "xss": {
+      "case": "escaped_script_code_example",
+      "correlation_id": "19aa24dd6f184ffda29d8e2bd7a74dd6",
+      "input_sha256": "53306dd13d129d9ec5f5a9bde9b53eceffa37ca2161d33c55fdd24c837cb0099",
+      "model_version": "p5-xss-decoded-q-char-v1-20261124",
+      "profile": "xss_search",
+      "score": 0.8851886545276458,
+      "target_utf8_bytes": 140,
+      "threshold": 0.7574261506846934
+    }
+  },
+  "ids_fixture_source": {
+    "destination": "read-only detector mount; offline scorer only",
+    "mounted_to_app_or_proxy": false,
+    "source": "previously_approved_offline_fixture",
+    "value_bytes": 26,
+    "value_sha256": "824a362b55d17e550c2f0b2c7e503861b45c9296fa805d97d1ab9a0ae546988d"
+  },
+  "ids_incidents": [
+    {
+      "evidence": {
+        "app_id": "shop-6f48204867209c48",
+        "categories": [
+          "sqli"
+        ],
+        "classification": [
+          "sqli"
+        ],
+        "correlation_id": "5b7811e97b3d47119bbdd5b0cea33480",
+        "decision_source": "offline_model",
+        "disposition": "monitor_only",
+        "enforcement_outcome": "monitor_only",
+        "environment": "isolated-lab",
+        "event": "detector_alert",
+        "finding_id": "PT-SQLI-001",
+        "input_available": true,
+        "input_bytes": 26,
+        "input_profile": "juice_shop_query",
+        "model_fingerprint": "b6a234a6bab4b2b10c99a1f814a91e92e014c594eec6a2d24bece5c497421804",
+        "model_sha256": "e8f8e610ae56f9d9169b1a8bff582ec9c22bf27738e0659408a3716839d76f76",
+        "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+        "models_scored": 1,
+        "reason": "model_score",
+        "route": "/rest/products/search",
+        "router_version": "profile-router-sqli-v2",
+        "rule_version": null,
+        "score": 0.882592759733467,
+        "scores": {
+          "sqli": 0.882592759733467
+        },
+        "selected_model": "B",
+        "signal_category": "sqli",
+        "signal_profile": "sqli_search",
+        "source": "approved_offline_fixture",
+        "source_revision": "57ffbd0982e2f8d7583bccbbe690446b1d2c911c",
+        "target_utf8_bytes": 62,
+        "threshold": 0.35786529154200997,
+        "timestamp": "2026-11-25T07:49:43Z"
+      },
+      "history": [],
+      "id": "66abc7d51f7f4f1d91bb2ed4ebfc0511",
+      "last_seen": "2026-11-25T07:49:43Z",
+      "occurrences": 1,
+      "status": "open"
+    },
+    {
+      "evidence": {
+        "app_id": "shop-6f48204867209c48",
+        "categories": [
+          "xss"
+        ],
+        "classification": [
+          "xss"
+        ],
+        "correlation_id": "19aa24dd6f184ffda29d8e2bd7a74dd6",
+        "disposition": "monitor_only",
+        "enforcement_outcome": "monitor_only",
+        "environment": "isolated-lab",
+        "event": "detector_alert",
+        "finding_id": "PT-XSS-001",
+        "model_fingerprint": "86664e7f60734b0d4e4bb1084ad9b7c8242bacc68c995f684febb399c3bedff5",
+        "model_sha256": "700aec00d810ccdc9b6e7790566d91076c161ced1715033c088af244dcb31ef5",
+        "model_version": "p5-xss-decoded-q-char-v1-20261124",
+        "reason": "model_score",
+        "route": "/#/search",
+        "rule_version": null,
+        "scores": {
+          "sqli": 0.0,
+          "xss": 0.8851886545276458
+        },
+        "signal_category": "xss",
+        "signal_profile": "xss_search",
+        "source": "approved_offline_fixture",
+        "source_revision": "57ffbd0982e2f8d7583bccbbe690446b1d2c911c",
+        "target_utf8_bytes": 140,
+        "threshold": 0.7574261506846934,
+        "timestamp": "2026-11-25T07:49:43Z",
+        "vectorizer_sha256": "ef172c210a8bd8b178c7c90342565edeaa9462a9682bf92ea2e12d32822ba7ed"
+      },
+      "history": [],
+      "id": "76811a0378a24330a5e2d10f7d3688d8",
+      "last_seen": "2026-11-25T07:49:43Z",
+      "occurrences": 1,
+      "status": "open"
+    }
+  ],
+  "ids_outage": {
+    "health_alert": {
+      "app_id": "shop-6f48204867209c48",
+      "categories": [],
+      "classification": [],
+      "disposition": "forwarded",
+      "enforcement_outcome": "forwarded",
+      "environment": "isolated-lab",
+      "event": "monitoring_health_alert",
+      "finding_id": null,
+      "model_version": null,
+      "reason": "unavailable",
+      "route": "/rest/products/search",
+      "rule_version": null
+    },
+    "http_status": 200
+  },
+  "ids_recovery": {
+    "http_status": 200,
+    "incident_persistence": true,
+    "new_outage_alerts": 0,
+    "readiness": "ready"
+  },
+  "image_id_verified": true,
+  "input_handoff": {
+    "raw_values_in_scoring_logs": false,
+    "sqli_benign_flags": 0,
+    "sqli_proxy_router_decisions": [
+      {
+        "case": "apostrophe",
+        "flag": false,
+        "http_status": 200,
+        "input_bytes": 16,
+        "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+        "request_id": "f181c6fe5d9e74c71ff404b92ef604e3",
+        "selected_model": "B"
+      },
+      {
+        "case": "empty",
+        "flag": false,
+        "http_status": 200,
+        "input_bytes": 0,
+        "model_version": "v1-17914f353edfc958",
+        "request_id": "97f9c46b977cb1401c50038723fedf02",
+        "selected_model": "A"
+      },
+      {
+        "case": "exact_200_utf16_units",
+        "flag": false,
+        "http_status": 200,
+        "input_bytes": 200,
+        "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+        "request_id": "be89c30950eb328f570f207062133f7b",
+        "selected_model": "B"
+      },
+      {
+        "case": "missing",
+        "flag": false,
+        "http_status": 200,
+        "input_bytes": 0,
+        "model_version": "v1-17914f353edfc958",
+        "request_id": "70fa8498faf64505557272caa01de51a",
+        "selected_model": "A"
+      },
+      {
+        "case": "over_200_utf16_units",
+        "flag": false,
+        "http_status": 200,
+        "input_bytes": 200,
+        "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+        "request_id": "5b2cbf5a8ff45d06d1b9b370935ac830",
+        "selected_model": "B"
+      },
+      {
+        "case": "plain",
+        "flag": false,
+        "http_status": 200,
+        "input_bytes": 23,
+        "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+        "request_id": "3d79919930624972939ef1599203df18",
+        "selected_model": "B"
+      },
+      {
+        "case": "technical",
+        "flag": false,
+        "http_status": 200,
+        "input_bytes": 13,
+        "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+        "request_id": "30219da1acf92377b4789720a8f7c670",
+        "selected_model": "B"
+      },
+      {
+        "case": "unicode",
+        "flag": false,
+        "http_status": 200,
+        "input_bytes": 12,
+        "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+        "request_id": "f27fde8a933c11aceea5ca1475f8109a",
+        "selected_model": "B"
+      }
+    ],
+    "sqli_signed_decoded_value_handoffs": [
+      {
+        "case": "apostrophe",
+        "flag": false,
+        "input_bytes": 16,
+        "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+        "selected_model": "B"
+      },
+      {
+        "case": "exact_200_utf16_units",
+        "flag": false,
+        "input_bytes": 200,
+        "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+        "selected_model": "B"
+      },
+      {
+        "case": "over_200_utf16_units",
+        "flag": false,
+        "input_bytes": 200,
+        "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+        "selected_model": "B"
+      },
+      {
+        "case": "plain",
+        "flag": false,
+        "input_bytes": 23,
+        "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+        "selected_model": "B"
+      },
+      {
+        "case": "technical",
+        "flag": false,
+        "input_bytes": 13,
+        "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+        "selected_model": "B"
+      },
+      {
+        "case": "unicode",
+        "flag": false,
+        "input_bytes": 12,
+        "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+        "selected_model": "B"
+      }
+    ],
+    "sqli_signed_value_no_score_cases": [
+      "empty",
+      "missing"
+    ],
+    "status": "PASS",
+    "xss_false_alerts_on_benign_cases": 0,
+    "xss_no_score_cases": [
+      "missing",
+      "over_target_limit"
+    ],
+    "xss_scored_cases": [
+      "apostrophe",
+      "at_target_limit",
+      "empty",
+      "plain",
+      "technical",
+      "unicode"
+    ]
+  },
+  "input_probe_summary": [
+    {
+      "case": "apostrophe",
+      "http_status": 200,
+      "request_id": "f181c6fe5d9e74c71ff404b92ef604e3",
+      "target_utf8_bytes": 42
+    },
+    {
+      "case": "empty",
+      "http_status": 200,
+      "request_id": "97f9c46b977cb1401c50038723fedf02",
+      "target_utf8_bytes": 24
+    },
+    {
+      "case": "exact_200_utf16_units",
+      "http_status": 200,
+      "request_id": "be89c30950eb328f570f207062133f7b",
+      "target_utf8_bytes": 224
+    },
+    {
+      "case": "missing",
+      "http_status": 200,
+      "request_id": "70fa8498faf64505557272caa01de51a",
+      "target_utf8_bytes": 21
+    },
+    {
+      "case": "over_200_utf16_units",
+      "http_status": 200,
+      "request_id": "5b2cbf5a8ff45d06d1b9b370935ac830",
+      "target_utf8_bytes": 225
+    },
+    {
+      "case": "plain",
+      "http_status": 200,
+      "request_id": "3d79919930624972939ef1599203df18",
+      "target_utf8_bytes": 51
+    },
+    {
+      "case": "technical",
+      "http_status": 200,
+      "request_id": "30219da1acf92377b4789720a8f7c670",
+      "target_utf8_bytes": 45
+    },
+    {
+      "case": "unicode",
+      "http_status": 200,
+      "request_id": "f27fde8a933c11aceea5ca1475f8109a",
+      "target_utf8_bytes": 46
+    }
+  ],
+  "input_scoring_expectations": {
+    "raw_values_written": false,
+    "sqli": [
+      {
+        "case": "apostrophe",
+        "flag": false,
+        "input_bytes": 16,
+        "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+        "score": 0.14090513546397232,
+        "selected_model": "B",
+        "target_utf8_bytes": 42,
+        "threshold": 0.35786529154200997
+      },
+      {
+        "case": "empty",
+        "flag": false,
+        "input_bytes": 0,
+        "model_version": "v1-17914f353edfc958",
+        "score": 0.0484599090938713,
+        "selected_model": "A",
+        "target_utf8_bytes": 24,
+        "threshold": 0.20708153611682614
+      },
+      {
+        "case": "exact_200_utf16_units",
+        "flag": false,
+        "input_bytes": 200,
+        "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+        "score": 0.17703726817146703,
+        "selected_model": "B",
+        "target_utf8_bytes": 224,
+        "threshold": 0.35786529154200997
+      },
+      {
+        "case": "missing",
+        "flag": false,
+        "input_bytes": 0,
+        "model_version": "v1-17914f353edfc958",
+        "score": 0.04796552765001481,
+        "selected_model": "A",
+        "target_utf8_bytes": 21,
+        "threshold": 0.20708153611682614
+      },
+      {
+        "case": "over_200_utf16_units",
+        "flag": false,
+        "input_bytes": 200,
+        "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+        "score": 0.17703726817146703,
+        "selected_model": "B",
+        "target_utf8_bytes": 225,
+        "threshold": 0.35786529154200997
+      },
+      {
+        "case": "plain",
+        "flag": false,
+        "input_bytes": 23,
+        "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+        "score": 0.12906958747654743,
+        "selected_model": "B",
+        "target_utf8_bytes": 51,
+        "threshold": 0.35786529154200997
+      },
+      {
+        "case": "technical",
+        "flag": false,
+        "input_bytes": 13,
+        "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+        "score": 0.17816811370494323,
+        "selected_model": "B",
+        "target_utf8_bytes": 45,
+        "threshold": 0.35786529154200997
+      },
+      {
+        "case": "unicode",
+        "flag": false,
+        "input_bytes": 12,
+        "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+        "score": 0.12227209366983077,
+        "selected_model": "B",
+        "target_utf8_bytes": 46,
+        "threshold": 0.35786529154200997
+      }
+    ],
+    "status": "PASS",
+    "xss": [
+      {
+        "case": "apostrophe",
+        "flag": false,
+        "no_score": false,
+        "score": 0.21529987842950454,
+        "target_utf8_bytes": 28,
+        "threshold": 0.7574261506846934
+      },
+      {
+        "case": "at_target_limit",
+        "flag": false,
+        "no_score": false,
+        "score": 0.44758852593415327,
+        "target_utf8_bytes": 2048,
+        "threshold": 0.7574261506846934
+      },
+      {
+        "case": "empty",
+        "flag": false,
+        "no_score": false,
+        "score": 0.3665783835071757,
+        "target_utf8_bytes": 10,
+        "threshold": 0.7574261506846934
+      },
+      {
+        "case": "missing",
+        "flag": false,
+        "no_score": true,
+        "score": null,
+        "target_utf8_bytes": 7,
+        "threshold": 0.7574261506846934
+      },
+      {
+        "case": "over_target_limit",
+        "flag": false,
+        "no_score": true,
+        "score": null,
+        "target_utf8_bytes": 2049,
+        "threshold": 0.7574261506846934
+      },
+      {
+        "case": "plain",
+        "flag": false,
+        "no_score": false,
+        "score": 0.22907361206935278,
+        "target_utf8_bytes": 37,
+        "threshold": 0.7574261506846934
+      },
+      {
+        "case": "technical",
+        "flag": false,
+        "no_score": false,
+        "score": 0.31408818340836236,
+        "target_utf8_bytes": 31,
+        "threshold": 0.7574261506846934
+      },
+      {
+        "case": "unicode",
+        "flag": false,
+        "no_score": false,
+        "score": 0.3316066435492508,
+        "target_utf8_bytes": 32,
+        "threshold": 0.7574261506846934
+      }
+    ]
+  },
+  "isolated_bridges": [
+    "app-events",
+    "edge",
+    "origin"
+  ],
+  "isolated_startup": true,
+  "live_status": "prelaunch",
+  "monitoring_mode": "offline_model_fixtures",
+  "monitoring_readiness": "ready",
+  "passed": true,
+  "port": 3000,
+  "proxy_access": true,
+  "proxy_health_events": [],
+  "revision": "5dd1f766dad79664001cbd7fa40189299b564f67",
+  "running_image_id": "sha256:bc25927bf367e5163c87efc8c2f90b8c952f0f1d9b1dfe42c58f7809539bb70c",
+  "runtime_images": {
+    "probe": {
+      "image_id": "sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177",
+      "reference": "purple-team/local/python-pinned:05a994d2344e"
+    },
+    "proxy": {
+      "image_id": "sha256:0dcc88822d45581e65ae329f8be769762bf628d3b2bb7d2a077d4aa5c98b30e3",
+      "reference": "purple-team/local/nginx-pinned:0dcc88822d45"
+    }
+  },
+  "scorer_event_summary": [
+    {
+      "event": "decision",
+      "input_bytes": 16,
+      "input_profile": "juice_shop_query",
+      "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+      "models_scored": 1,
+      "request_id": "f181c6fe5d9e74c71ff404b92ef604e3",
+      "route": "/rest/products/search",
+      "router_version": "profile-router-sqli-v2",
+      "score": 0.14090513546397232,
+      "scores": null,
+      "selected_model": "B",
+      "signal_profile": null,
+      "target_utf8_bytes": 44,
+      "threshold": 0.35786529154200997
+    },
+    {
+      "event": "decision",
+      "input_bytes": 16,
+      "input_profile": "juice_shop_query",
+      "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+      "models_scored": 1,
+      "request_id": null,
+      "route": "/rest/products/search",
+      "router_version": "profile-router-sqli-v2",
+      "score": 0.14090513546397232,
+      "scores": {
+        "sqli": 0.14090513546397232
+      },
+      "selected_model": "B",
+      "signal_profile": "sqli_search",
+      "target_utf8_bytes": 42,
+      "threshold": 0.35786529154200997
+    },
+    {
+      "event": "decision",
+      "input_bytes": 0,
+      "input_profile": "juice_shop_query",
+      "model_version": "v1-17914f353edfc958",
+      "models_scored": 1,
+      "request_id": "97f9c46b977cb1401c50038723fedf02",
+      "route": "/rest/products/search",
+      "router_version": "profile-router-sqli-v2",
+      "score": 0.0484599090938713,
+      "scores": null,
+      "selected_model": "A",
+      "signal_profile": null,
+      "target_utf8_bytes": 24,
+      "threshold": 0.20708153611682614
+    },
+    {
+      "event": "decision",
+      "input_bytes": 200,
+      "input_profile": "juice_shop_query",
+      "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+      "models_scored": 1,
+      "request_id": "be89c30950eb328f570f207062133f7b",
+      "route": "/rest/products/search",
+      "router_version": "profile-router-sqli-v2",
+      "score": 0.17703726817146703,
+      "scores": null,
+      "selected_model": "B",
+      "signal_profile": null,
+      "target_utf8_bytes": 224,
+      "threshold": 0.35786529154200997
+    },
+    {
+      "event": "decision",
+      "input_bytes": 200,
+      "input_profile": "juice_shop_query",
+      "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+      "models_scored": 1,
+      "request_id": null,
+      "route": "/rest/products/search",
+      "router_version": "profile-router-sqli-v2",
+      "score": 0.17703726817146703,
+      "scores": {
+        "sqli": 0.17703726817146703
+      },
+      "selected_model": "B",
+      "signal_profile": "sqli_search",
+      "target_utf8_bytes": 224,
+      "threshold": 0.35786529154200997
+    },
+    {
+      "event": "decision",
+      "input_bytes": 0,
+      "input_profile": "juice_shop_query",
+      "model_version": "v1-17914f353edfc958",
+      "models_scored": 1,
+      "request_id": "70fa8498faf64505557272caa01de51a",
+      "route": "/rest/products/search",
+      "router_version": "profile-router-sqli-v2",
+      "score": 0.04796552765001481,
+      "scores": null,
+      "selected_model": "A",
+      "signal_profile": null,
+      "target_utf8_bytes": 21,
+      "threshold": 0.20708153611682614
+    },
+    {
+      "event": "decision",
+      "input_bytes": 200,
+      "input_profile": "juice_shop_query",
+      "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+      "models_scored": 1,
+      "request_id": "5b2cbf5a8ff45d06d1b9b370935ac830",
+      "route": "/rest/products/search",
+      "router_version": "profile-router-sqli-v2",
+      "score": 0.17703726817146703,
+      "scores": null,
+      "selected_model": "B",
+      "signal_profile": null,
+      "target_utf8_bytes": 225,
+      "threshold": 0.35786529154200997
+    },
+    {
+      "event": "decision",
+      "input_bytes": 200,
+      "input_profile": "juice_shop_query",
+      "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+      "models_scored": 1,
+      "request_id": null,
+      "route": "/rest/products/search",
+      "router_version": "profile-router-sqli-v2",
+      "score": 0.17703726817146703,
+      "scores": {
+        "sqli": 0.17703726817146703
+      },
+      "selected_model": "B",
+      "signal_profile": "sqli_search",
+      "target_utf8_bytes": 224,
+      "threshold": 0.35786529154200997
+    },
+    {
+      "event": "decision",
+      "input_bytes": 23,
+      "input_profile": "juice_shop_query",
+      "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+      "models_scored": 1,
+      "request_id": "3d79919930624972939ef1599203df18",
+      "route": "/rest/products/search",
+      "router_version": "profile-router-sqli-v2",
+      "score": 0.12906958747654743,
+      "scores": null,
+      "selected_model": "B",
+      "signal_profile": null,
+      "target_utf8_bytes": 51,
+      "threshold": 0.35786529154200997
+    },
+    {
+      "event": "decision",
+      "input_bytes": 23,
+      "input_profile": "juice_shop_query",
+      "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+      "models_scored": 1,
+      "request_id": null,
+      "route": "/rest/products/search",
+      "router_version": "profile-router-sqli-v2",
+      "score": 0.12906958747654743,
+      "scores": {
+        "sqli": 0.12906958747654743
+      },
+      "selected_model": "B",
+      "signal_profile": "sqli_search",
+      "target_utf8_bytes": 51,
+      "threshold": 0.35786529154200997
+    },
+    {
+      "event": "decision",
+      "input_bytes": 13,
+      "input_profile": "juice_shop_query",
+      "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+      "models_scored": 1,
+      "request_id": "30219da1acf92377b4789720a8f7c670",
+      "route": "/rest/products/search",
+      "router_version": "profile-router-sqli-v2",
+      "score": 0.17816811370494323,
+      "scores": null,
+      "selected_model": "B",
+      "signal_profile": null,
+      "target_utf8_bytes": 45,
+      "threshold": 0.35786529154200997
+    },
+    {
+      "event": "decision",
+      "input_bytes": 13,
+      "input_profile": "juice_shop_query",
+      "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+      "models_scored": 1,
+      "request_id": null,
+      "route": "/rest/products/search",
+      "router_version": "profile-router-sqli-v2",
+      "score": 0.17816811370494323,
+      "scores": {
+        "sqli": 0.17816811370494323
+      },
+      "selected_model": "B",
+      "signal_profile": "sqli_search",
+      "target_utf8_bytes": 45,
+      "threshold": 0.35786529154200997
+    },
+    {
+      "event": "decision",
+      "input_bytes": 12,
+      "input_profile": "juice_shop_query",
+      "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+      "models_scored": 1,
+      "request_id": "f27fde8a933c11aceea5ca1475f8109a",
+      "route": "/rest/products/search",
+      "router_version": "profile-router-sqli-v2",
+      "score": 0.12227209366983077,
+      "scores": null,
+      "selected_model": "B",
+      "signal_profile": null,
+      "target_utf8_bytes": 46,
+      "threshold": 0.35786529154200997
+    },
+    {
+      "event": "decision",
+      "input_bytes": 12,
+      "input_profile": "juice_shop_query",
+      "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+      "models_scored": 1,
+      "request_id": null,
+      "route": "/rest/products/search",
+      "router_version": "profile-router-sqli-v2",
+      "score": 0.12227209366983077,
+      "scores": {
+        "sqli": 0.12227209366983077
+      },
+      "selected_model": "B",
+      "signal_profile": "sqli_search",
+      "target_utf8_bytes": 46,
+      "threshold": 0.35786529154200997
+    },
+    {
+      "event": "decision",
+      "input_bytes": null,
+      "input_profile": null,
+      "model_version": "p5-xss-decoded-q-char-v1-20261124",
+      "models_scored": null,
+      "request_id": null,
+      "route": "/#/search",
+      "router_version": null,
+      "score": null,
+      "scores": {
+        "sqli": 0.0,
+        "xss": 0.21529987842950454
+      },
+      "selected_model": null,
+      "signal_profile": "xss_search",
+      "target_utf8_bytes": 28,
+      "threshold": 0.7574261506846934
+    },
+    {
+      "event": "decision",
+      "input_bytes": null,
+      "input_profile": null,
+      "model_version": "p5-xss-decoded-q-char-v1-20261124",
+      "models_scored": null,
+      "request_id": null,
+      "route": "/#/search",
+      "router_version": null,
+      "score": null,
+      "scores": {
+        "sqli": 0.0,
+        "xss": 0.44758852593415327
+      },
+      "selected_model": null,
+      "signal_profile": "xss_search",
+      "target_utf8_bytes": 2048,
+      "threshold": 0.7574261506846934
+    },
+    {
+      "event": "decision",
+      "input_bytes": null,
+      "input_profile": null,
+      "model_version": "p5-xss-decoded-q-char-v1-20261124",
+      "models_scored": null,
+      "request_id": null,
+      "route": "/#/search",
+      "router_version": null,
+      "score": null,
+      "scores": {
+        "sqli": 0.0,
+        "xss": 0.3665783835071757
+      },
+      "selected_model": null,
+      "signal_profile": "xss_search",
+      "target_utf8_bytes": 10,
+      "threshold": 0.7574261506846934
+    },
+    {
+      "event": "decision",
+      "input_bytes": null,
+      "input_profile": null,
+      "model_version": "p5-xss-decoded-q-char-v1-20261124",
+      "models_scored": null,
+      "request_id": null,
+      "route": "/#/search",
+      "router_version": null,
+      "score": null,
+      "scores": {
+        "sqli": 0.0,
+        "xss": 0.22907361206935278
+      },
+      "selected_model": null,
+      "signal_profile": "xss_search",
+      "target_utf8_bytes": 37,
+      "threshold": 0.7574261506846934
+    },
+    {
+      "event": "decision",
+      "input_bytes": null,
+      "input_profile": null,
+      "model_version": "p5-xss-decoded-q-char-v1-20261124",
+      "models_scored": null,
+      "request_id": null,
+      "route": "/#/search",
+      "router_version": null,
+      "score": null,
+      "scores": {
+        "sqli": 0.0,
+        "xss": 0.31408818340836236
+      },
+      "selected_model": null,
+      "signal_profile": "xss_search",
+      "target_utf8_bytes": 31,
+      "threshold": 0.7574261506846934
+    },
+    {
+      "event": "decision",
+      "input_bytes": null,
+      "input_profile": null,
+      "model_version": "p5-xss-decoded-q-char-v1-20261124",
+      "models_scored": null,
+      "request_id": null,
+      "route": "/#/search",
+      "router_version": null,
+      "score": null,
+      "scores": {
+        "sqli": 0.0,
+        "xss": 0.3316066435492508
+      },
+      "selected_model": null,
+      "signal_profile": "xss_search",
+      "target_utf8_bytes": 32,
+      "threshold": 0.7574261506846934
+    }
+  ],
+  "service": "shop",
+  "teardown": true
+}

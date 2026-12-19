@@ -1,0 +1,13 @@
+PASS docs/compose-onboarding.md
+PASS docs/ten-category-coverage-matrix.md
+PASS docs/original-workflow-progress.md
+PASS evidence/compose-onboarding-matrix/phase1-input-discovery-20261125/phase1-input-discovery-report.md
+PASS evidence/compose-onboarding-matrix/phase1-input-discovery-20261125/phase1-input-discovery-results.json
+PASS evidence/compose-onboarding-matrix/phase1-input-discovery-20261125/express-proposals.json
+PASS evidence/compose-onboarding-matrix/phase1-input-discovery-20261125/django-proposals.json
+PASS evidence/compose-onboarding-matrix/phase1-input-discovery-20261125/openapi-proposals.json
+PASS evidence/compose-onboarding-matrix/phase1-input-discovery-20261125/test_input_discovery-output.txt
+PASS evidence/compose-onboarding-matrix/phase1-input-discovery-20261125/test_onboard_compose-output.txt
+PASS evidence/compose-onboarding-matrix/phase1-input-discovery-20261125/cleanup-verification.json
+PASS tests/fixtures/input-discovery/openapi-v3.yaml
+PASS evidence/compose-onboarding-matrix/phase2-configurable-inputs-20261124/phase2-configurable-inputs-report.md

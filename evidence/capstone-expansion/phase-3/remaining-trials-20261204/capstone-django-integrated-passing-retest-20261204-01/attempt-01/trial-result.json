@@ -1,0 +1,78 @@
+{
+  "app": "django",
+  "approval_request_sha256": "a417ddff4a31118b5791c9948519bee1d574f69f92484dd7111a1e58234bfb09",
+  "approval_timestamp_semantics": "recorded receipt time; chat message timestamp is not exposed",
+  "archive_sha256": "fd8fb0a4165ffbd6fc698af14df70f00f0ce57fa7b9094c17561107b2585d9a7",
+  "case": "passing_retest",
+  "completed_at_utc": "2026-12-04T22:33:07.010171+00:00",
+  "compose_sha256": "0b91c318f08a37623fcbae6511ab7ca591b68115c74d2d2efdd638c01df39143",
+  "error": "RuntimeError: post-stage-pre-monitor project resources are not empty: {'containers': 2, 'networks': 1, 'volumes': 1}",
+  "expected": "independent PT-BAC-001 retest binds to running manifest; fresh Grype scan runs; only the isolated intended finding changes",
+  "failure_injection_patch_applied_to_temporary_runner": false,
+  "failure_injection_patch_sha256": null,
+  "fixture_secret_stored": false,
+  "fixture_secrets_stored": false,
+  "image_manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "method": "integrated",
+  "observed": {
+    "case_passed": false,
+    "decision": "held or failed verification"
+  },
+  "owner_approval_sha256": "9c41dc98658e2cb6febf1438a5916fd60c9ca9549ad507de4ed597d87a1ed5ae",
+  "passed": false,
+  "project": "capstone-django-integrated-passing-retest-20261204-01",
+  "release_digest": "f9968399fa4f14f157b3d076648932076d0348bc7d6cf012e9c5ca661141e4b9",
+  "release_record_sha256": "f5f32812ca6594e39cadeb3936bed2cc1ab82d0615f87b89fa5287d84245dc92",
+  "runner_copy_removed": true,
+  "runner_sha256": "719d46af9959a8aa8aed452570055b3db8af134a9b7099fb9ce52ab70bbd3102",
+  "schema_version": "capstone-approved-comparison-trial/v1",
+  "source_revision": "f34a82c0caa9d6a7afe732d2a48b7a6ee27fd24e",
+  "source_runner_sha256": "719d46af9959a8aa8aed452570055b3db8af134a9b7099fb9ce52ab70bbd3102",
+  "stage": {
+    "stage_passed": true,
+    "stage_record": {
+      "compose_sha256": "0b91c318f08a37623fcbae6511ab7ca591b68115c74d2d2efdd638c01df39143",
+      "defensive_test": "passed",
+      "expected_image_manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+      "fixture_compose_sha256": "05785443de586e413b97e9e7dfd266788f57fb937b2d92254a6fb27ceb5a6393",
+      "health_check": "passed",
+      "image_manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+      "project": "capstone-django-integrated-passing-retest-20261204-01",
+      "release_digest": "f9968399fa4f14f157b3d076648932076d0348bc7d6cf012e9c5ca661141e4b9",
+      "repository_id": "local:capstone-secure-ci-django-django-20261204-09",
+      "running_image_manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+      "schema_version": "secure-ci-staging/v1",
+      "source_revision": "f34a82c0caa9d6a7afe732d2a48b7a6ee27fd24e",
+      "state": "running",
+      "test_harness": {
+        "dockerfile": {
+          "path": "ci/Dockerfile.test",
+          "sha256": "bdc18377f59d867ca31cc41c8ca9109424e94109bcfc398a14aaea0bb2c502d6"
+        },
+        "mode": "django-client",
+        "script": {
+          "path": "ci/django_defensive_test.py",
+          "sha256": "38e6ac64fba63a2a72fc44a5a814c4f10c8c9dd4f1c9e3e8df317fad679bc6c8"
+        }
+      },
+      "test_mode": "django-client",
+      "test_runner_image_removed": true
+    }
+  },
+  "started_at_utc": "2026-12-04T22:32:50.275128+00:00",
+  "teardown": {
+    "fixture_secrets_stored": false,
+    "passed": true,
+    "project": "capstone-django-integrated-passing-retest-20261204-01",
+    "remaining": {
+      "containers": 0,
+      "networks": 0,
+      "volumes": 0
+    },
+    "schema_version": "capstone-compose-trial-teardown/v1",
+    "temporary_test_image_removed": true,
+    "verified_at_utc": "2026-12-04T22:33:07.006996+00:00"
+  },
+  "timing_boundary": "after exact request/release/archive/image preflight and before integrated stage entry or manual Compose generation/load",
+  "trial_seconds": 16.7342
+}

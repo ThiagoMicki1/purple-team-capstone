@@ -1,0 +1,13 @@
+{
+  "compose_down_exit_code": 0,
+  "remaining_networks": 0,
+  "verified_at_utc": "2026-12-04T21:10:56.5637499+00:00",
+  "compose_down_record": "teardown-command.json",
+  "schema_version": "capstone-manual-teardown-verification/v1",
+  "test_runner_image_removed": true,
+  "remaining_volumes": 0,
+  "temporary_env_removed": true,
+  "remaining_containers": 0,
+  "project": "capstone-django-manual-20261204-01",
+  "passed": true
+}

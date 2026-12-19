@@ -1,0 +1,4 @@
+$ docker image inspect --format {{.Id}} purple-team/local/wordpress-seed:lab
+sha256:2d2eb9c1cc51c438684c04fd3f3b473c00bfadf67cf4c7aa425eee830849efa1
+
+[exit_code=0]

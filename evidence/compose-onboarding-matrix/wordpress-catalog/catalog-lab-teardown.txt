@@ -1,0 +1,29 @@
+$ docker compose --env-file .purple-team/lab.env --project-name pt-matrix-wordpress-catalog --file .purple-team/compose.json down --volumes --remove-orphans
+
+[stderr]
+ Container pt-matrix-wordpress-catalog-purple-proxy-1 Stopping 
+ Container pt-matrix-wordpress-catalog-purple-proxy-1 Stopped 
+ Container pt-matrix-wordpress-catalog-purple-proxy-1 Removing 
+ Container pt-matrix-wordpress-catalog-purple-proxy-1 Removed 
+ Container pt-matrix-wordpress-catalog-web-1 Stopping 
+ Container pt-matrix-wordpress-catalog-web-1 Stopped 
+ Container pt-matrix-wordpress-catalog-web-1 Removing 
+ Container pt-matrix-wordpress-catalog-web-1 Removed 
+ Container pt-matrix-wordpress-catalog-seed-1 Stopping 
+ Container pt-matrix-wordpress-catalog-seed-1 Stopped 
+ Container pt-matrix-wordpress-catalog-seed-1 Removing 
+ Container pt-matrix-wordpress-catalog-seed-1 Removed 
+ Container pt-matrix-wordpress-catalog-db-1 Stopping 
+ Container pt-matrix-wordpress-catalog-db-1 Stopped 
+ Container pt-matrix-wordpress-catalog-db-1 Removing 
+ Container pt-matrix-wordpress-catalog-db-1 Removed 
+ Volume pt-matrix-wordpress-catalog_wordpress-db Removing 
+ Volume pt-matrix-wordpress-catalog_wordpress-files Removing 
+ Network pt-matrix-wordpress-catalog_origin Removing 
+ Network pt-matrix-wordpress-catalog_edge Removing 
+ Volume pt-matrix-wordpress-catalog_wordpress-db Removed 
+ Volume pt-matrix-wordpress-catalog_wordpress-files Removed 
+ Network pt-matrix-wordpress-catalog_origin Removed 
+ Network pt-matrix-wordpress-catalog_edge Removed 
+
+[exit_code=0]

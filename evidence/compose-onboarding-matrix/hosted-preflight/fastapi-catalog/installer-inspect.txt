@@ -1,0 +1,21 @@
+$ python -B "C:\Users\Thiago Micki\School\Capstone\scripts\onboard_compose.py" inspect --compose lab/compose.purple-team.yaml --status prelaunch --service web --port 8000 --health /health --catalog-route /api/products --catalog-contains Notebook --catalog-contains "Desk Lamp" --catalog-contains "Water Bottle"
+{
+  "candidates": [
+    "web"
+  ],
+  "catalog_contains": [
+    "Notebook",
+    "Desk Lamp",
+    "Water Bottle"
+  ],
+  "catalog_route": "/api/products",
+  "defensive_service": null,
+  "health": "/health",
+  "ids": null,
+  "live_status": "prelaunch",
+  "next_action": "Review the isolated result. Confirm launch before any live action.",
+  "port": 8000,
+  "service": "web"
+}
+
+[exit_code=0]

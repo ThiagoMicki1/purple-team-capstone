@@ -1,0 +1,42 @@
+{
+  "schema_version": "capstone-disposable-candidate-scan/v1",
+  "image": "capstone-django-sqlite-edge-candidate:20261204-01",
+  "image_id": "sha256:935c01a0db8e6babcea4f71ec69eec98c9f7072cab10044cc010243c29c31885",
+  "image_repo_digests": [
+    "capstone-django-sqlite-edge-candidate@sha256:935c01a0db8e6babcea4f71ec69eec98c9f7072cab10044cc010243c29c31885"
+  ],
+  "manifest_digest": null,
+  "dockerfile_sha256": "5b7cbe35d0aead74be8893636b488cfc51d5f836ded3ba4268020466ff6841b1",
+  "source_app_sha256": "cc97fc64f8568ff55e0179cd6fe2a6303bfc3e552ad371164daa721ed8fa2109",
+  "checked_in_app_sha256": "cc97fc64f8568ff55e0179cd6fe2a6303bfc3e552ad371164daa721ed8fa2109",
+  "syft_exit_code": 0,
+  "grype_version_exit_code": 0,
+  "grype_db_exit_code": 0,
+  "grype_scan_exit_code": 0,
+  "grype_version": "Application:         grype\r\nVersion:             0.121.3\r\nBuildDate:           2026-11-09T15:11:52Z\r\nGitCommit:           cd1f23eb50dfb52647090158f453c7359172591f\r\nGitDescription:      v0.121.3\r\nPlatform:            windows/amd64\r\nGoVersion:           go1.27.3\r\nCompiler:            gc\r\nSyft Version:        v1.57.1\r\nSupported DB Schema: 6\r\n",
+  "advisory_database": {
+    "schemaVersion": "v6.1.10",
+    "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-04T00:27:45Z_1796365309.tar.zst?checksum=sha256%3A6e4e69bb66b7b2d14337629042272975189baeb9d1d4dec5668df1a77e57bbb7",
+    "built": "2026-12-04T06:21:49Z",
+    "path": "C:\\Users\\Thiago Micki\\AppData\\Local\\cache\\grype\\db\\6\\vulnerability.db",
+    "valid": true
+  },
+  "component_count": 952,
+  "match_count": 24,
+  "blocking_count": 1,
+  "blocking_severity_counts": {
+    "Critical": 0,
+    "Unknown": 0,
+    "High": 1
+  },
+  "decision": "held",
+  "blocking_findings": [
+    {
+      "advisory_id": "CVE-2026-119586",
+      "severity": "High",
+      "package": "sqlite-libs",
+      "version": "3.54.1-r0",
+      "fix_versions": []
+    }
+  ]
+}

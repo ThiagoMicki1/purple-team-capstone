@@ -1,0 +1,4 @@
+Untagged: purple-team/offline-ids:juice-shop-sqli-xss-v1-20261124-gate1
+Deleted: sha256:5b344aa385da0b4936fa8bc34c6d4e82c38cfcc83f21206934249d537f406123
+Untagged: purple-team/offline-ids:juice-shop-sqli-xss-v1-20261124-gate2
+Deleted: sha256:7652d454d30894a43029f8f88210b883b165469b62931372dc5208a01f0143b5

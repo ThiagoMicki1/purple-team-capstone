@@ -1,0 +1,29 @@
+{
+  "check": "release vulnerability policy",
+  "result": "held",
+  "release_digest": "2a0a38a5be1d024a97e6ac6520a53816d16f1173b551745675908ab9dfc0591d",
+  "source_revision": "12cb53fe4acc83d9d67dff409f950890fb87a1fa",
+  "manifest_digest": "sha256:049bb76eab515be86e012211456634e58e2e65a36bc0b8bdec823370657b175e",
+  "severity_counts": {
+    "Critical": 1,
+    "High": 21,
+    "Low": 0,
+    "Medium": 11,
+    "Negligible": 0,
+    "Unknown": 2
+  },
+  "checks": {
+    "build": "passed",
+    "compose": "passed",
+    "image_test": "passed",
+    "secrets": "passed",
+    "semgrep": "passed"
+  },
+  "hold_reasons": [
+    "blocking Critical or High advisory found",
+    "advisory severity is unknown"
+  ],
+  "diagnosis": "Artifact identity now matched the scanned manifest and the image test passed. The policy held only because Grype found fixable Critical, High, and Unknown advisories in Alpine packages.",
+  "next_action": "On a new source revision, upgrade the pinned Alpine release packages during the Docker build, rerun local CI, then build and scan one new candidate.",
+  "promotion_attempted": false
+}

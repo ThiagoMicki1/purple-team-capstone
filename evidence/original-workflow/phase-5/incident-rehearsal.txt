@@ -1,0 +1,45 @@
+Started disposable IDS-only project with an inert detector decision.
+#1 [internal] load local bake definitions
+#1 reading from stdin 645B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Detector.Dockerfile
+#2 transferring dockerfile: 406B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177
+#3 DONE 0.0s
+
+#4 [1/3] FROM docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177
+#4 resolve docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 44B
+#5 transferring context: 46B done
+#5 DONE 0.0s
+
+#6 [2/3] COPY requirements-detector.txt /tmp/requirements-detector.txt
+#6 CACHED
+
+#7 [3/3] RUN python -m pip install --disable-pip-version-check --no-cache-dir -r /tmp/requirements-detector.txt
+#7 CACHED
+
+#8 exporting to image
+#8 exporting layers done
+#8 exporting manifest sha256:069d3ea91f73c32e45ddde7ec370b2b906635e91eeae35a0d64f4bf9a6d344d6 0.0s done
+#8 exporting config sha256:5ce0804a4973376a7ab2e0566bdfbef9fb7a6f316af1628d9856b1ca7a0b4e0a 0.0s done
+#8 exporting attestation manifest sha256:86d7fcd81dca73a4d9818949f39a68faec30e544c4a267aadefe05a9ec5d2894
+#8 exporting attestation manifest sha256:86d7fcd81dca73a4d9818949f39a68faec30e544c4a267aadefe05a9ec5d2894 0.0s done
+#8 exporting manifest list sha256:c64ff576b95ed8ae5daaae86528363da1cc20bc3d12e67df1afb755057b7e2bb 0.0s done
+#8 naming to docker.io/library/purple-phase5-inert-20528-detector:latest done
+#8 unpacking to docker.io/library/purple-phase5-inert-20528-detector:latest 0.0s done
+#8 DONE 0.2s
+
+#9 resolving provenance for metadata file
+#9 DONE 0.0s
+acknowledge yielded acknowledged
+investigate yielded investigated
+document yielded documented
+close yielded closed
+Ordinary search returned HTTP 200 and the inert alert completed the incident lifecycle.

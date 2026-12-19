@@ -1,0 +1,240 @@
+{
+  "advisory_data": {
+    "grype": {
+      "built": "2026-08-24T06:22:13Z",
+      "schemaVersion": "v6.1.9",
+      "valid": false
+    }
+  },
+  "app": "django",
+  "assessment_image": {
+    "base_id": "sha256:c8b0b62a2a3af799e70b16e856c6837ee8995f5e5f6b13b9a14fa3c6f8ba2b22",
+    "base_identity_matches": true,
+    "base_reference": "purple-onboarding-django:local",
+    "build_exit_code": 0,
+    "id": "sha256:6cd6510e598968d4422d1d4e0d160f9fb1e378a84d1b17942ed925a44cc38287",
+    "reference": "purple-assessment/django:4c7b1b56e732",
+    "removed": true,
+    "source_files_match_workspace": true,
+    "source_files_sha256": {
+      "app.py": "cc97fc64f8568ff55e0179cd6fe2a6303bfc3e552ad371164daa721ed8fa2109"
+    }
+  },
+  "checks": [
+    {
+      "affected_location": "purple-assessment/django:4c7b1b56e732",
+      "app": "django",
+      "category": "assessment_integrity",
+      "evidence_source": "Temporary source-derived assessment image removal.",
+      "id": "assessment-image-cleanup",
+      "image_id": "sha256:6cd6510e598968d4422d1d4e0d160f9fb1e378a84d1b17942ed925a44cc38287",
+      "result": "successful_check",
+      "severity": "info",
+      "source_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+      "source_snapshot_sha256": "77b5a995a7faa8cf06e83460caf9936a55d779710a95aa226b3b7c1ee173cf11",
+      "suggested_remediation": "Remove the temporary assessment image before completing the run."
+    },
+    {
+      "affected_location": "purple-assessment/django:4c7b1b56e732",
+      "app": "django",
+      "category": "assessment_integrity",
+      "evidence_source": "SHA-256 comparison of copied app/test source in the disposable image against the assessed workspace files.",
+      "id": "image-source-binding",
+      "image_id": "sha256:6cd6510e598968d4422d1d4e0d160f9fb1e378a84d1b17942ed925a44cc38287",
+      "observed": {
+        "source_matches": true
+      },
+      "result": "successful_check",
+      "severity": "info",
+      "source_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+      "source_snapshot_sha256": "77b5a995a7faa8cf06e83460caf9936a55d779710a95aa226b3b7c1ee173cf11",
+      "suggested_remediation": "Review the image build input and source hashes when they differ."
+    },
+    {
+      "affected_location": "purple-onboarding-django:phase2-input-profiles-20261124",
+      "app": "django",
+      "category": "assessment_integrity",
+      "evidence_source": "Local onboarding image ID compared with the pinned identity.",
+      "id": "installed-image-identity",
+      "image_id": "sha256:8108906fd06f1a57bd1a3f03aa854a2a717b0aca1ddcb8f264773757a89f8ee3",
+      "observed": {
+        "identity_matches": true,
+        "installed_image_source_matches_workspace": false
+      },
+      "result": "successful_check",
+      "severity": "info",
+      "source_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+      "source_snapshot_sha256": "77b5a995a7faa8cf06e83460caf9936a55d779710a95aa226b3b7c1ee173cf11",
+      "suggested_remediation": "Restore the pinned onboarding image before using this profile."
+    },
+    {
+      "affected_location": "purple-onboarding-django:phase2-input-profiles-20261124",
+      "app": "django",
+      "category": "assessment_integrity",
+      "evidence_source": "SHA-256 comparison of app/test source in the installed image against the assessed workspace files.",
+      "id": "installed-image-source-binding",
+      "image_id": "sha256:8108906fd06f1a57bd1a3f03aa854a2a717b0aca1ddcb8f264773757a89f8ee3",
+      "observed": {
+        "source_matches": false
+      },
+      "result": "scanner_candidate",
+      "severity": "medium",
+      "source_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+      "source_snapshot_sha256": "77b5a995a7faa8cf06e83460caf9936a55d779710a95aa226b3b7c1ee173cf11",
+      "suggested_remediation": "Review and refresh the installed image when its source differs from the assessed checkout."
+    },
+    {
+      "affected_location": "tests/compose-onboarding/django",
+      "app": "django",
+      "category": "assessment_integrity",
+      "evidence_source": "SHA-256 before/after comparison of the declared source, test, Dockerfile, and Compose files.",
+      "id": "read-only-snapshot",
+      "image_id": "sha256:6cd6510e598968d4422d1d4e0d160f9fb1e378a84d1b17942ed925a44cc38287",
+      "result": "successful_check",
+      "severity": "info",
+      "source_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+      "source_snapshot_sha256": "77b5a995a7faa8cf06e83460caf9936a55d779710a95aa226b3b7c1ee173cf11",
+      "suggested_remediation": "Investigate any changed app or traffic configuration files."
+    },
+    {
+      "affected_location": "tests/compose-onboarding/django/compose.yaml",
+      "app": "django",
+      "category": "configuration",
+      "evidence_source": "Docker Compose config validation; resolved output withheld.",
+      "id": "compose-config",
+      "image_id": "sha256:8108906fd06f1a57bd1a3f03aa854a2a717b0aca1ddcb8f264773757a89f8ee3",
+      "result": "successful_check",
+      "severity": "info",
+      "source_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+      "source_snapshot_sha256": "77b5a995a7faa8cf06e83460caf9936a55d779710a95aa226b3b7c1ee173cf11",
+      "suggested_remediation": "Correct the Compose configuration before onboarding."
+    },
+    {
+      "affected_location": "tests/compose-onboarding/django/app.py:21",
+      "app": "django",
+      "category": "configuration_and_secrets",
+      "evidence_source": "detect-secrets 1.5.49 / Secret_Keyword; value redacted",
+      "id": "secret-review-Secret_Keyword",
+      "image_id": "sha256:8108906fd06f1a57bd1a3f03aa854a2a717b0aca1ddcb8f264773757a89f8ee3",
+      "result": "scanner_candidate",
+      "severity": "unrated",
+      "source_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+      "source_snapshot_sha256": "77b5a995a7faa8cf06e83460caf9936a55d779710a95aa226b3b7c1ee173cf11",
+      "suggested_remediation": "Confirm whether this is a test placeholder; keep real credentials in a secret store."
+    },
+    {
+      "affected_location": "tests/compose-onboarding/django/compose.yaml:9",
+      "app": "django",
+      "category": "configuration_and_secrets",
+      "evidence_source": "detect-secrets 1.5.49 / Secret_Keyword; value redacted",
+      "id": "secret-review-Secret_Keyword",
+      "image_id": "sha256:8108906fd06f1a57bd1a3f03aa854a2a717b0aca1ddcb8f264773757a89f8ee3",
+      "result": "scanner_candidate",
+      "severity": "unrated",
+      "source_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+      "source_snapshot_sha256": "77b5a995a7faa8cf06e83460caf9936a55d779710a95aa226b3b7c1ee173cf11",
+      "suggested_remediation": "Confirm whether this is a test placeholder; keep real credentials in a secret store."
+    },
+    {
+      "affected_location": "purple-assessment/django:4c7b1b56e732",
+      "app": "django",
+      "category": "dependency_and_image_advisory",
+      "evidence_source": "Grype 0.114.0; Local Grype advisory database is invalid or stale; database metadata: {'schemaVersion': 'v6.1.9', 'built': '2026-08-24T06:22:13Z', 'valid': False}.",
+      "id": "image-advisory-scan",
+      "image_id": "sha256:6cd6510e598968d4422d1d4e0d160f9fb1e378a84d1b17942ed925a44cc38287",
+      "result": "not_run",
+      "severity": "unrated",
+      "source_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+      "source_snapshot_sha256": "77b5a995a7faa8cf06e83460caf9936a55d779710a95aa226b3b7c1ee173cf11",
+      "suggested_remediation": "Refresh advisory data only through the approved local process, then rerun."
+    },
+    {
+      "affected_location": "tests/compose-onboarding/django",
+      "app": "django",
+      "category": "dependency_and_image_advisory",
+      "evidence_source": "No package lock or standalone dependency manifest is present in the reference fixture.",
+      "id": "dependency-manifest-scan",
+      "image_id": "sha256:6cd6510e598968d4422d1d4e0d160f9fb1e378a84d1b17942ed925a44cc38287",
+      "result": "not_run",
+      "severity": "unrated",
+      "source_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+      "source_snapshot_sha256": "77b5a995a7faa8cf06e83460caf9936a55d779710a95aa226b3b7c1ee173cf11",
+      "suggested_remediation": "Add a reviewed lockfile if manifest-level advisory resolution is required."
+    },
+    {
+      "affected_location": "/rest/basket/:id",
+      "app": "django",
+      "app_check_exit_codes": {
+        "policy": 0
+      },
+      "app_check_image": "purple-assessment/django:4c7b1b56e732",
+      "category": "reviewed_app_defensive_check",
+      "evidence_source": "Image-pinned Django PT-BAC-001 owner/denial check; synthetic identity only; no database-backed route invoked.",
+      "id": "PT-BAC-001-check",
+      "image_id": "sha256:6cd6510e598968d4422d1d4e0d160f9fb1e378a84d1b17942ed925a44cc38287",
+      "observed": {
+        "other_owner": 403,
+        "owner": 200,
+        "policy": "PT-BAC-001",
+        "root": 200
+      },
+      "result": "successful_check",
+      "severity": "info",
+      "source_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+      "source_snapshot_sha256": "77b5a995a7faa8cf06e83460caf9936a55d779710a95aa226b3b7c1ee173cf11",
+      "suggested_remediation": "Keep the reviewed ownership check in the defensive regression suite."
+    },
+    {
+      "affected_location": "django",
+      "app": "django",
+      "category": "static_source_analysis",
+      "evidence_source": "Semgrep 1.173.0 with local rules; no configured pattern matched.",
+      "id": "static-analysis",
+      "image_id": "sha256:8108906fd06f1a57bd1a3f03aa854a2a717b0aca1ddcb8f264773757a89f8ee3",
+      "result": "successful_check",
+      "severity": "info",
+      "source_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+      "source_snapshot_sha256": "77b5a995a7faa8cf06e83460caf9936a55d779710a95aa226b3b7c1ee173cf11",
+      "suggested_remediation": "Keep the local rule set scoped and review it as coverage changes."
+    }
+  ],
+  "installed_image": {
+    "actual_id": "sha256:8108906fd06f1a57bd1a3f03aa854a2a717b0aca1ddcb8f264773757a89f8ee3",
+    "embedded_source_matches_workspace": false,
+    "embedded_source_sha256": {
+      "app.py": "1224faf3e084fadf95917af65d801fae0d463157734ed33d3863e5d7a59027d3"
+    },
+    "expected_id": "sha256:8108906fd06f1a57bd1a3f03aa854a2a717b0aca1ddcb8f264773757a89f8ee3",
+    "identity_matches": true,
+    "reference": "purple-onboarding-django:phase2-input-profiles-20261124"
+  },
+  "redaction": {
+    "credentials": false,
+    "raw_secrets": false,
+    "raw_source_lines": false,
+    "request_values": false,
+    "scanner_output": "normalized before reporting"
+  },
+  "report_path": "evidence/defensive-assessment-phase1-20261125/django-assessment-final.json",
+  "repository_revision": "585a853dff45c21475fa375bf0bd27b6026ac834",
+  "result_counts": {
+    "confirmed_finding": 0,
+    "not_run": 2,
+    "scanner_candidate": 3,
+    "successful_check": 7
+  },
+  "rules_sha256": "16d0f60db0e07e8a03ddb1d0912034085b01143f8d2f6437bd2e3c83b868d32f",
+  "schema_version": "purple-team-assessment/v1",
+  "source_and_traffic_configuration_unchanged": true,
+  "source_file_sha256": {
+    "tests/compose-onboarding/django/Dockerfile": "9b2c8c456486ac3e08cfcb660f747d2f5d77ed2be0601ee70b1f9251e4004525",
+    "tests/compose-onboarding/django/app.py": "cc97fc64f8568ff55e0179cd6fe2a6303bfc3e552ad371164daa721ed8fa2109",
+    "tests/compose-onboarding/django/compose.yaml": "05785443de586e413b97e9e7dfd266788f57fb937b2d92254a6fb27ceb5a6393"
+  },
+  "source_snapshot_sha256": "77b5a995a7faa8cf06e83460caf9936a55d779710a95aa226b3b7c1ee173cf11",
+  "tool_versions": {
+    "detect_secrets": "1.5.49",
+    "grype": "0.114.0",
+    "semgrep": "1.173.0"
+  }
+}

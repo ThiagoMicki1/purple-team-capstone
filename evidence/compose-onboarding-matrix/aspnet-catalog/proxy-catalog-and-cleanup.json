@@ -1,0 +1,41 @@
+{
+  "image_id": "sha256:d8d512570f59dab509dbd3594acc2f4f989cbb7b8ded49a9ec5807143202a44a",
+  "probe": {
+    "passed": true,
+    "results": [
+      {
+        "attempts": 1,
+        "check": "health",
+        "http_status": 200,
+        "passed": true,
+        "path": "/health"
+      },
+      {
+        "attempts": 1,
+        "check": "products",
+        "http_status": 200,
+        "passed": true,
+        "path": "/api/products"
+      }
+    ]
+  },
+  "project": "pt-matrix-aspnet-catalog",
+  "resources_after_teardown": {
+    "containers": [],
+    "networks": [],
+    "volumes": []
+  },
+  "resources_before_teardown": {
+    "containers": [
+      "83dd1d3d66e4",
+      "e0c1b7108930"
+    ],
+    "networks": [
+      "a1cfa0fd01e1",
+      "35ade8c4c3e1"
+    ],
+    "volumes": []
+  },
+  "revision": "cd9c3f3c675c9faa73767efa539846a190460fee",
+  "teardown": true
+}

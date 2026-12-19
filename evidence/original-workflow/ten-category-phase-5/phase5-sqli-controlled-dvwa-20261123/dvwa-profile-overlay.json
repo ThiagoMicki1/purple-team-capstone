@@ -1,0 +1,33 @@
+{
+  "overlay_version": "dvwa-sqli-profile/v1",
+  "status": "FROZEN_BEFORE_BENCHMARK_SCORING",
+  "app_profile": "dvwa_sqli_query_id",
+  "app_revision": "502ac150ce37c20ca6e04cab7c5ca959f315f2d0",
+  "route": "/vulnerabilities/sqli/",
+  "app_field": "GET query parameter id (PHP $_GET['id'])",
+  "proxy_handoff": {
+    "method": "GET",
+    "request_target": "normalized route path only; query and user_token omitted",
+    "raw_input_header": "trusted NGINX $arg_id value; not client routing metadata",
+    "body": "empty"
+  },
+  "preprocessing": {
+    "decode": "one application/x-www-form-urlencoded percent-decoding pass using UTF-8 and plus-as-space semantics",
+    "app_truncation": "none in the pinned DVWA source for this field",
+    "detector_truncation": "UTF-8 byte cap 2048, then decode complete code points",
+    "usable_value": "exactly one nonempty id; duplicate-id requests are outside this profile",
+    "missing_or_empty_fallback": "existing router fallback: model A when method and route context exist; otherwise no-score"
+  },
+  "branch": "B",
+  "branch_rationale": "Precommitted from development-only profile comparison: the existing query-value profile selected B; B also selected for the decoded WordPress JSON scalar. DVWA is a decoded scalar query value. No DVWA benchmark row or score was consulted for this choice.",
+  "thresholds_unchanged": {
+    "A": 0.20708153611682614,
+    "B": 0.35786529154200997
+  },
+  "model_hashes_unchanged": {
+    "A": "05a49b0bf0c70fa289b976010aa61b1c9ddf0902eb485c852f37dd229f5c2828",
+    "B": "e8f8e610ae56f9d9169b1a8bff582ec9c22bf27738e0659408a3716839d76f76"
+  },
+  "raw_values_logged": false,
+  "gate_enabled": false
+}

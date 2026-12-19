@@ -1,0 +1,25 @@
+﻿{
+    "total_count":  1,
+    "artifacts":  [
+                      {
+                          "id":  14492198434,
+                          "node_id":  "MDg6QXJ0aWZhY3QxNDQ5MjE5ODQzNA==",
+                          "name":  "purple-team-ed6054e0d379682a8a1a0530d9be3f50bc5634e6",
+                          "size_in_bytes":  746,
+                          "url":  "https://api.github.com/repos/ThiagoMicki1/juice-shop-purple-team/actions/artifacts/14492198434",
+                          "archive_download_url":  "https://api.github.com/repos/ThiagoMicki1/juice-shop-purple-team/actions/artifacts/14492198434/zip",
+                          "expired":  false,
+                          "digest":  "sha256:db3f7043b920d079f4898a2fbddb1ad47e34284a990e9c3c7a059f9689954fc2",
+                          "created_at":  "2026-11-19T02:35:59Z",
+                          "updated_at":  "2026-11-19T02:35:59Z",
+                          "expires_at":  "2027-02-17T02:22:42Z",
+                          "workflow_run":  {
+                                               "id":  44443859909,
+                                               "repository_id":  1463350036,
+                                               "head_repository_id":  1463350036,
+                                               "head_branch":  "ci/juice-shop-phase1-hosted",
+                                               "head_sha":  "5960fe0d01019b794858f9d5af58c1f95ecfbf79"
+                                           }
+                      }
+                  ]
+}

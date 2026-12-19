@@ -1,0 +1,33 @@
+{
+  "app_profile": "dvwa_sqli_query_id",
+  "checks": {
+    "expected_scope": true,
+    "frozen_model_identity": true,
+    "frozen_threshold": true,
+    "http_status_204_monitor_only": true,
+    "labeled_fixture_stayed_off_app_and_proxy": true,
+    "monitor_only": true,
+    "real_model_b_positive": true,
+    "redacted_incident": true,
+    "trusted_model_source": true
+  },
+  "classification": [
+    "sqli"
+  ],
+  "disposition": "monitor_only",
+  "fixture_record_id": "P001",
+  "http_status": 204,
+  "incident_id": "d71003b7a6be42eb8936d0b88012cd39",
+  "labeled_fixture_sent_to_app_or_proxy": false,
+  "model_fingerprint": "b6a234a6bab4b2b10c99a1f814a91e92e014c594eec6a2d24bece5c497421804",
+  "model_sha256": "e8f8e610ae56f9d9169b1a8bff582ec9c22bf27738e0659408a3716839d76f76",
+  "model_version": "sqli-superviz26-char-superviz26-v1-dev",
+  "raw_values_logged": false,
+  "request_id": "d9574f396f0a4219bcb6c9e86d032a41",
+  "route": "/vulnerabilities/sqli/",
+  "score": 0.9190181882317331,
+  "selected_model": "B",
+  "source": "offline_model",
+  "threshold": 0.35786529154200997,
+  "verdict": "PASS_REAL_MODEL_MONITOR_ONLY_IDS_ALERT"
+}

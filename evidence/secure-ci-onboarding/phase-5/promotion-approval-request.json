@@ -1,0 +1,19 @@
+{
+  "schema_version": "secure-ci-promotion-approval/v1",
+  "decision": "pending_owner_approval",
+  "approved_by": null,
+  "approved_at_utc": null,
+  "repository_id": "local:secure-ci-approved-express-2cv2_o04",
+  "source_revision": "e99b258c2b12f0198fadd0397fb07e6faaf2cdfd",
+  "release_digest": "d5585cbe83b3463e6b7c9ddce1d7d23cc3f7ab600e7f69b23b5ded7502e775d7",
+  "image_manifest_digest": "sha256:1b4588eae5c69b277561340922a8771ef44a2fbb28c463ffc421498912271d3f",
+  "simulation": false,
+  "requested_action": "start isolated local Compose staging for verification, then perform the planned clean rollback",
+  "hosted_actions": false,
+  "target": "disposable Express fixture only",
+  "known_gaps": [
+    "the Express fixture has no npm lockfile, so dependency resolution is not reproducible",
+    "the node:22-alpine base is a mutable tag; this candidate itself is frozen, scanned, and bound to the manifest digest in the approval"
+  ],
+  "approval_scope": "This approval authorizes only the local isolated Compose staging check for this manifest digest, followed by verification and clean rollback. It does not authorize hosted Actions, a real target repository, or repository settings changes."
+}

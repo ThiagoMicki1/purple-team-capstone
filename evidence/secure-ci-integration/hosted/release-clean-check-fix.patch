@@ -1,0 +1,32 @@
+diff --git a/templates/secure-ci/.github/workflows/security-release.yml b/templates/secure-ci/.github/workflows/security-release.yml
+index 2bc8358..a20b10c 100644
+--- a/templates/secure-ci/.github/workflows/security-release.yml
++++ b/templates/secure-ci/.github/workflows/security-release.yml
+@@ -21,12 +21,12 @@ jobs:
+       - name: Install pinned source scanners
+         run: python3 -m pip install --disable-pip-version-check semgrep==1.173.0 detect-secrets==1.5.0
+       - name: Install checksum-verified Syft and Grype
+-        run: python3 ci/secure_release.py install-tools --bin-dir "$RUNNER_TEMP/secure-tools"
++        run: python3 -B ci/secure_release.py install-tools --bin-dir "$RUNNER_TEMP/secure-tools"
+       - name: Build once, test, generate CycloneDX, and scan the OCI artifact
+         env:
+           SYFT_BIN: ${{ runner.temp }}/secure-tools/syft
+           GRYPE_BIN: ${{ runner.temp }}/secure-tools/grype
+-        run: python3 ci/secure_release.py run --revision "$GITHUB_SHA" --output "$RUNNER_TEMP/secure-release"
++        run: python3 -B ci/secure_release.py run --revision "$GITHUB_SHA" --output "$RUNNER_TEMP/secure-release"
+       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+         if: always()
+         with:
+diff --git a/tests/test_secure_ci_policy.py b/tests/test_secure_ci_policy.py
+index 00a5997..c9466c2 100644
+--- a/tests/test_secure_ci_policy.py
++++ b/tests/test_secure_ci_policy.py
+@@ -264,6 +264,8 @@ class SecureCIPolicyTests(unittest.TestCase):
+         self.assertNotIn("${{ secrets.", ci_path.read_text(encoding="utf-8"))
+         self.assertIn("detect-secrets==1.5.0", ci_path.read_text(encoding="utf-8"))
+         self.assertIn("detect-secrets==1.5.0", release_path.read_text(encoding="utf-8"))
++        self.assertIn("python3 -B ci/secure_release.py install-tools", release_path.read_text(encoding="utf-8"))
++        self.assertIn("python3 -B ci/secure_release.py run", release_path.read_text(encoding="utf-8"))
+ 
+ 
+ if __name__ == "__main__":

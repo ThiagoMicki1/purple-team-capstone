@@ -1,0 +1,139 @@
+{
+  "verdict": "open: hosted report is trusted, but its exact tested image is unavailable locally and no Juice Shop-specific gate transition was executed",
+  "target_repo": {
+    "origin": "https://github.com/ThiagoMicki1/juice-shop-purple-team",
+    "checkout_sha": "b27525b911b8bbf9f7b83131149197e2461d2964"
+  },
+  "hosted_push": {
+    "run_id": 44432838637,
+    "url": "https://github.com/ThiagoMicki1/juice-shop-purple-team/actions/runs/44432838637",
+    "event": "push",
+    "conclusion": "success",
+    "head_sha": "b27525b911b8bbf9f7b83131149197e2461d2964",
+    "artifact_id": 14488790267,
+    "artifact_digest": "sha256:bbda612571d9fe81617e89b531d95bbe1112a7e2e8b08ef28e070552a27f3aa5",
+    "artifact_name": "purple-team-b27525b911b8bbf9f7b83131149197e2461d2964",
+    "artifact_files": [
+      "purple-team-b27525b911b8bbf9f7b83131149197e2461d2964\\purple-team-report.json"
+    ],
+    "report_sha256": "27ebb977041e0f19ed8416537e82980a8e9b569785ba8c7d4dcda832830f9ca6",
+    "report": {
+      "checkout_sha": "b27525b911b8bbf9f7b83131149197e2461d2964",
+      "blocking_enabled": false,
+      "finding_outcomes": {
+        "JS-LOGIN-SQLI-001": "success",
+        "JS-SEARCH-XSS-001": "success"
+      },
+      "image_build_outcome": "success",
+      "expected_image_id": "sha256:5188241372abe0edd0f594079d7c66e6fbd6bf41d591fb6b70499e91efe4310e",
+      "running_image_id": "sha256:5188241372abe0edd0f594079d7c66e6fbd6bf41d591fb6b70499e91efe4310e",
+      "image_id_verified": true,
+      "http_status": 200,
+      "teardown": true
+    }
+  },
+  "hosted_pr": {
+    "run_id": 44434202040,
+    "url": "https://github.com/ThiagoMicki1/juice-shop-purple-team/actions/runs/44434202040",
+    "event": "pull_request",
+    "conclusion": "success",
+    "head_sha": "b27525b911b8bbf9f7b83131149197e2461d2964",
+    "artifact_id": 14489161527,
+    "artifact_digest": "sha256:b71ba3f592db4a6aa61112206fe2fd05860975b9fac731e6498f5490c74839dc",
+    "artifact_name": "purple-team-35113fa70e1b471224bf3026298d186ddf626ec1",
+    "report_sha256": "6020456cc8f0f9b48975188d9b410662fe796d05070a0f60f11d485590130aaf",
+    "report": {
+      "checkout_sha": "35113fa70e1b471224bf3026298d186ddf626ec1",
+      "blocking_enabled": false,
+      "finding_outcomes": {
+        "JS-LOGIN-SQLI-001": "success",
+        "JS-SEARCH-XSS-001": "success"
+      },
+      "image_build_outcome": "success",
+      "expected_image_id": "sha256:7eb21952daa7ed978ebab63548b2582a36c02b132be5bbe13fb18ac4217ed3d2",
+      "running_image_id": "sha256:7eb21952daa7ed978ebab63548b2582a36c02b132be5bbe13fb18ac4217ed3d2",
+      "image_id_verified": true,
+      "http_status": 200,
+      "teardown": true
+    }
+  },
+  "local_rebuild": {
+    "command": "docker build --build-arg VCS_REF=b27525b911b8bbf9f7b83131149197e2461d2964 --build-arg CYCLONEDX_NPM_VERSION=6.0.1 --tag purple-team/juice-shop:b27525b911b8bbf9f7b83131149197e2461d2964 .",
+    "docker_engine": "29.7.2",
+    "buildkit": "v0.32.2",
+    "image_id": "sha256:a25f1f4ece7c7ef149157c4ad91b6540b969b3badd7e9db8377fed7305f27bab",
+    "size_bytes": 149793734,
+    "revision_label": "b27525b911b8bbf9f7b83131149197e2461d2964",
+    "matches_hosted_report_image": false
+  },
+  "local_runtime_checks": {
+    "hosted_id_expected": {
+      "exit_code": 1,
+      "http_status": 200,
+      "image_id_verified": false,
+      "running_image_id": "sha256:a25f1f4ece7c7ef149157c4ad91b6540b969b3badd7e9db8377fed7305f27bab",
+      "passed": false,
+      "teardown": true
+    },
+    "local_id_expected": {
+      "exit_code": 0,
+      "http_status": 200,
+      "image_id_verified": true,
+      "running_image_id": "sha256:a25f1f4ece7c7ef149157c4ad91b6540b969b3badd7e9db8377fed7305f27bab",
+      "passed": true,
+      "teardown": true
+    }
+  },
+  "workflow_preparation": {
+    "file": "Juice Shop Purple Team/.github/workflows/juice-shop-purple-team.yml",
+    "uncommitted": true,
+    "push_performed": false,
+    "actions_setting_changed": false,
+    "permissions": "contents: read",
+    "image_artifact": "push only, SHA recorded in report, one-day retention",
+    "static_validation": {
+      "yaml_parsed": true,
+      "bash_syntax": "valid",
+      "cases": [
+        {
+          "case": "pr-only",
+          "exit_code": 0,
+          "expected_reject": false
+        },
+        {
+          "case": "push-complete",
+          "exit_code": 0,
+          "expected_reject": false
+        },
+        {
+          "case": "push-missing-image",
+          "exit_code": 1,
+          "expected_reject": true
+        }
+      ],
+      "permissions": {
+        "contents": "read"
+      }
+    },
+    "current_workflows": [
+      "CI/CD Pipeline\tdisabled_manually\t423121825",
+      "CodeQL Scan\tdisabled_manually\t423121828",
+      "Juice Shop Purple Team CI\tactive\t423272116",
+      "Let me lint:fix that for you\tdisabled_manually\t423121829",
+      "Lock Threads\tdisabled_manually\t423121832",
+      "Purple Team Compose\tactive\t423272118",
+      "Automatic Rebase\tdisabled_manually\t423121834",
+      "Release Pipeline\tdisabled_manually\t423121836",
+      "Close stale issues and PR\tdisabled_manually\t423121837",
+      "Update challenges in Companion Guide\tdisabled_manually\t423121838",
+      "Update challenges on owasp-juice.shop\tdisabled_manually\t423121840",
+      "Update news on owasp-juice.shop\tdisabled_manually\t423121841",
+      "ZAP Baseline Scan\tdisabled_manually\t423121842"
+    ]
+  },
+  "limits": [
+    "Hosted artifact contains the report only, no image archive.",
+    "Existing Capstone gate module covers PT-SQLI-001/PT-XSS-001 recorder fixtures, not JS-LOGIN-SQLI-001/JS-SEARCH-XSS-001.",
+    "No gate state transition or rollback was attempted because the exact hosted image could not be verified running."
+  ]
+}

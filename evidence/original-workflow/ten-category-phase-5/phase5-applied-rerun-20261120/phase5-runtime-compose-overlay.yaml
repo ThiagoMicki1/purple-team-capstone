@@ -1,0 +1,22 @@
+services:
+  app:
+    image: ${PURPLE_TEAM_APP_IMAGE:?set app candidate image}
+    pull_policy: never
+    environment:
+      NODE_ENV: test
+      PURPLE_TEAM_APP_ID: ${PURPLE_TEAM_APP_ID:?set app id}
+      PURPLE_TEAM_ENVIRONMENT: ${PURPLE_TEAM_ENVIRONMENT:?set environment}
+      PURPLE_TEAM_SOURCE_REVISION: ${PURPLE_TEAM_SOURCE_REVISION:?set source revision}
+      PURPLE_TEAM_APP_IMAGE_ID: ${PURPLE_TEAM_APP_IMAGE_ID:?set app image id}
+      PURPLE_TEAM_EVENT_SECRET: ${PURPLE_TEAM_EVENT_SECRET:?set event secret}
+    networks: [origin, app-events]
+  detector:
+    image: ${PURPLE_TEAM_DETECTOR_IMAGE:?set detector candidate image}
+    pull_policy: never
+    command: ["serve"]
+    environment:
+      PURPLE_TEAM_APP_ID: ${PURPLE_TEAM_APP_ID:?set app id}
+      PURPLE_TEAM_ENVIRONMENT: ${PURPLE_TEAM_ENVIRONMENT:?set environment}
+      PURPLE_TEAM_SOURCE_REVISION: ${PURPLE_TEAM_SOURCE_REVISION:?set source revision}
+      PURPLE_TEAM_APP_EVENT_SECRET: ${PURPLE_TEAM_EVENT_SECRET:?set event secret}
+    networks: [edge, app-events]

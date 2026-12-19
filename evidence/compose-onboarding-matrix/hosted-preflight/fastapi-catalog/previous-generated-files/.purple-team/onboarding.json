@@ -1,0 +1,11 @@
+{
+  "compose": "lab/compose.purple-team.yaml",
+  "compose_sha256": "da38189e9c21bfea382a2612685fcc0b6f1d29ebc0b98e6eb93caa2d13d2bdcf",
+  "defensive_service": null,
+  "health": "/health",
+  "ids": null,
+  "live_status": "prelaunch",
+  "next_action": "Review the isolated result. Confirm launch before any live action.",
+  "port": 8000,
+  "service": "web"
+}

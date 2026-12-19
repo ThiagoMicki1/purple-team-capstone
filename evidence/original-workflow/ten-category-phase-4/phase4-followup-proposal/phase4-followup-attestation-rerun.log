@@ -1,0 +1,46 @@
+Command: ConvertFrom-Json -InputObject (Get-Content -Raw); validate 5 Phase 4 IDs, source, revision, route, operation, category, IDS mode, and absence of sensitive keys.
+Expected: 5 trusted, revision-bound, redacted incidents; gate disabled.
+Actual:
+[
+    {
+        "finding":  "PT-SSRF-001",
+        "records":  1,
+        "occurrences":  3,
+        "trusted":  true,
+        "revision_bound":  true,
+        "redacted":  true
+    },
+    {
+        "finding":  "PT-UPLOAD-001",
+        "records":  1,
+        "occurrences":  4,
+        "trusted":  true,
+        "revision_bound":  true,
+        "redacted":  true
+    },
+    {
+        "finding":  "PT-UPLOAD-002",
+        "records":  1,
+        "occurrences":  2,
+        "trusted":  true,
+        "revision_bound":  true,
+        "redacted":  true
+    },
+    {
+        "finding":  "PT-UPLOAD-003",
+        "records":  1,
+        "occurrences":  2,
+        "trusted":  true,
+        "revision_bound":  true,
+        "redacted":  true
+    },
+    {
+        "finding":  "PT-LOGIN-RATE-001",
+        "records":  1,
+        "occurrences":  4,
+        "trusted":  true,
+        "revision_bound":  true,
+        "redacted":  true
+    }
+]
+Saved: phase4-followup-incident-attestation.json

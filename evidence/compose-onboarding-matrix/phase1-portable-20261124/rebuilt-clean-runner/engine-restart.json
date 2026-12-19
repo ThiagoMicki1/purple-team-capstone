@@ -1,0 +1,10 @@
+{
+  "prior_dind_id": "df3bf40c44e6a31b8d269213d9eae5b31952d67d24c2410b2d6acb6d1a82517a",
+  "prior_engine": "29.10.0 overlayfs",
+  "prior_loaded_image_count": 10,
+  "prior_inner_container_count": 0,
+  "preserved_image_store_volume": "a3aeb0ef19a981a6b3c91e07db22f61015c22f99893caaa794711870e54f5a0c",
+  "custom_runner_image_id": "sha256:386ffc842280d0a88a16575aef005ffe7d7ccc160efdd28412dac4079e14ee3c",
+  "new_socket_volume": "purple-team-phase1-rebuilt-runner-socket-20261124",
+  "prior_container_removed_without_volume_deletion": true
+}

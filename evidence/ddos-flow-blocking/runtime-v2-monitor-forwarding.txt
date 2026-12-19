@@ -1,0 +1,4 @@
+{"body": {"recorded": true, "route": "targeted"}, "path": "/ddos-recorder/targeted", "status": 200}
+{"body": {"recorded": true, "route": "control"}, "path": "/ddos-recorder/control", "status": 200}
+{"body": {"recorded": true, "route": "below_threshold"}, "path": "/ddos-recorder/below-threshold", "status": 200}
+snapshot {"targeted":4,"control":3,"below_threshold":2}

@@ -1,0 +1,20 @@
+{
+  "check": "secure CI evidence integrity audit",
+  "checks": {
+    "all_json_valid": true,
+    "approval_request_matches_candidate": true,
+    "current_candidate_not_staged_before_approval": true,
+    "final_candidate_crosscheck_passed": true,
+    "held_control_remains_held": true,
+    "hosted_actions_not_run": true,
+    "new_candidate_digest_valid": true,
+    "new_candidate_eligible": true,
+    "old_approval_not_reused": true,
+    "prior_digest_diagnostic_clean": true,
+    "secret_canary_absent": true,
+    "secret_scanner_reports_redacted": true
+  },
+  "invalid_json_files": [],
+  "json_files_checked": 159,
+  "result": "passed"
+}

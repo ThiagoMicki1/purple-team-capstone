@@ -1,0 +1,28 @@
+{
+  "verdict": "PASS_INPUT_HANDOFF_STAGING",
+  "project": "capstone-p5-xss-benign-input-20261123",
+  "app_revision": "57ffbd0982e2f8d7583bccbbe690446b1d2c911c",
+  "app_image_id": "sha256:f34f94e810c61d6b96330832101795174c038093123617c49aae81be3a208daf",
+  "detector_image_id": "sha256:e0537cf92a25197c96456f4c6ffee0579889ed3ac67de670fd10dd544dffce83",
+  "gate_service": false,
+  "host_ports": false,
+  "build_or_pull": false,
+  "app_events_network_internal": true,
+  "probe_cases": [
+    "plain",
+    "apostrophe",
+    "unicode",
+    "technical",
+    "empty",
+    "missing",
+    "at_target_limit",
+    "over_target_limit"
+  ],
+  "expected_scored_cases": 6,
+  "expected_no_event_cases": [
+    "missing",
+    "over_target_limit"
+  ],
+  "target_limit_utf8_bytes": 2048,
+  "raw_values_logged": false
+}

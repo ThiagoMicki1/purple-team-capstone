@@ -1,0 +1,22 @@
+{
+  "run_id": 44443859909,
+  "url": "https://github.com/ThiagoMicki1/juice-shop-purple-team/actions/runs/44443859909",
+  "event": "pull_request",
+  "conclusion": "success",
+  "head_sha": "5960fe0d01019b794858f9d5af58c1f95ecfbf79",
+  "checkout_sha": "ed6054e0d379682a8a1a0530d9be3f50bc5634e6",
+  "report_sha256": "bca57c43167ba86d66286221d4de3e85cbbb183fec19021c1e474f2f4dcf2391",
+  "expected_image_id": "sha256:cb624940f6b4869714f022d00a7e67087fc88221444bbcb8218c7291d38d4f15",
+  "running_image_id": "sha256:cb624940f6b4869714f022d00a7e67087fc88221444bbcb8218c7291d38d4f15",
+  "defensive_checks": {
+    "JS-LOGIN-SQLI-001": "success",
+    "JS-SEARCH-XSS-001": "success"
+  },
+  "http_status": 200,
+  "proxy_access": true,
+  "teardown": true,
+  "image_archive": "skipped for pull_request",
+  "artifact_id": 14492198434,
+  "artifact_digest": "sha256:db3f7043b920d079f4898a2fbddb1ad47e34284a990e9c3c7a059f9689954fc2",
+  "verified": true
+}

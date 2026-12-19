@@ -1,0 +1,3 @@
+Supplemental evidence-check attempt: failed before assertions because the validator assumed UTF-8 while PowerShell had written summary.json as UTF-16LE with a BOM.
+Correction: decode the summary according to its BOM, then rerun revision, report, coverage, cleanup, and link assertions.
+Result: PASS; see handoff-validation.txt.

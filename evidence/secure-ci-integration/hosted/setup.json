@@ -1,0 +1,97 @@
+{
+  "repository": "ThiagoMicki1/capstone-secure-ci-integration-20261204",
+  "private": true,
+  "seed_revision": "a20d961",
+  "feature_revision": "3b77d5b12d21b3475b462609498e916cb30197df",
+  "feature_branch": "codex/secure-ci-integration",
+  "files": [
+    ".github/workflows/security-ci.yml",
+    ".github/workflows/security-release.yml",
+    "ci/compose.ci.yaml",
+    "ci/secure_release.py",
+    "ci/security-policy.json",
+    "ci/security_ci.py",
+    "ci/semgrep.yml"
+  ],
+  "draft_pr": {
+    "baseRefName": "main",
+    "files": [
+      {
+        "path": ".github/workflows/security-ci.yml",
+        "additions": 118,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": ".github/workflows/security-release.yml",
+        "additions": 36,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "ci/compose.ci.yaml",
+        "additions": 3,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "ci/secure_release.py",
+        "additions": 538,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "ci/security-policy.json",
+        "additions": 78,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "ci/security_ci.py",
+        "additions": 264,
+        "deletions": 0,
+        "changeType": "ADDED"
+      },
+      {
+        "path": "ci/semgrep.yml",
+        "additions": 19,
+        "deletions": 0,
+        "changeType": "ADDED"
+      }
+    ],
+    "headRefName": "codex/secure-ci-integration",
+    "headRefOid": "3b77d5b12d21b3475b462609498e916cb30197df",
+    "isDraft": true,
+    "number": 1,
+    "state": "OPEN",
+    "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/pull/1"
+  },
+  "initial_runs": [
+    {
+      "conclusion": "",
+      "createdAt": "2026-12-04T07:19:35Z",
+      "databaseId": 47288287382,
+      "displayTitle": "Add secure CI integration checks",
+      "event": "pull_request",
+      "headSha": "3b77d5b12d21b3475b462609498e916cb30197df",
+      "status": "in_progress",
+      "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47288287382",
+      "workflowName": "Security CI"
+    },
+    {
+      "conclusion": "",
+      "createdAt": "2026-12-04T07:19:34Z",
+      "databaseId": 47288285052,
+      "displayTitle": "Add secure CI checks and release workflow",
+      "event": "push",
+      "headSha": "3b77d5b12d21b3475b462609498e916cb30197df",
+      "status": "in_progress",
+      "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47288285052",
+      "workflowName": "Security CI"
+    }
+  ],
+  "synthetic_failure_pr": "pending",
+  "merge": "not authorized",
+  "trusted_release": "not authorized",
+  "settings_changes": "not authorized"
+}

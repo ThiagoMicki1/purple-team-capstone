@@ -1,0 +1,20 @@
+﻿{
+    "incident_count_before":  0,
+    "incident_count_after":  2,
+    "expected_categories":  [
+                                "csrf",
+                                "unsafe_deserialization"
+                            ],
+    "expected_denial_occurrences":  {
+                                        "csrf":  3,
+                                        "unsafe_deserialization":  2
+                                    },
+    "observed_denial_occurrences":  {
+                                        "csrf":  3,
+                                        "unsafe_deserialization":  2
+                                    },
+    "counts_correct":  true,
+    "revision_bound_and_redacted":  true,
+    "no_incident_for_same_origin_origin_or_referer_pdf_or_ordinary_routes":  true,
+    "passed":  true
+}

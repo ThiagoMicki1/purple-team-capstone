@@ -1,0 +1,12 @@
+{
+  "exit_code": 0,
+  "started_utc": "2026-12-04T19:21:08.4691345+00:00",
+  "finished_utc": "2026-12-04T19:21:41.2447957+00:00",
+  "elapsed_seconds": 32.776,
+  "candidate_revision": "36f2bccd9e00406f08f5cd95b7a5bf76906a615f",
+  "artifact_path": "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\django-sqlite-excluded-profile-fixed-20261204-01",
+  "expected_app_profile": "django-compose",
+  "syft_version": "1.57.2",
+  "grype_version": "0.121.3",
+  "checkout_clean_after_run": true
+}

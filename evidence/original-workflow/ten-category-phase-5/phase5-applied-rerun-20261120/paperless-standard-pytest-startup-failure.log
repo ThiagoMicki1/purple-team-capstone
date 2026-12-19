@@ -1,0 +1,10 @@
+ImportError while loading conftest 'C:\p5s20261120\paperless\src\documents\tests\conftest.py'.
+documents\__init__.py:2: in <module>
+    from documents.checks import parser_check
+documents\checks.py:7: in <module>
+    from paperless.parsers.registry import get_parser_registry
+paperless\__init__.py:1: in <module>
+    from paperless.celery import app as celery_app
+paperless\celery.py:3: in <module>
+    from celery import Celery
+E   ModuleNotFoundError: No module named 'celery'

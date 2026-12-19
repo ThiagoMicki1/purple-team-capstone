@@ -1,0 +1,41 @@
+{
+  "image_id": "sha256:f5fe0d53ecabcc0b69c537fb90160d05daf672fd4bd4a77f53313a246c1eae78",
+  "probe": {
+    "passed": true,
+    "results": [
+      {
+        "attempts": 1,
+        "check": "health",
+        "http_status": 200,
+        "passed": true,
+        "path": "/health"
+      },
+      {
+        "attempts": 1,
+        "check": "products",
+        "http_status": 200,
+        "passed": true,
+        "path": "/api/products"
+      }
+    ]
+  },
+  "project": "pt-matrix-fastapi-catalog",
+  "resources_after_teardown": {
+    "containers": [],
+    "networks": [],
+    "volumes": []
+  },
+  "resources_before_teardown": {
+    "containers": [
+      "bbb221180e76",
+      "e3e568371f78"
+    ],
+    "networks": [
+      "e865ddd2f25d",
+      "ae797c7dac81"
+    ],
+    "volumes": []
+  },
+  "revision": "71230d7f2a32e420a2f075b8d715b43175e49ccd",
+  "teardown": true
+}

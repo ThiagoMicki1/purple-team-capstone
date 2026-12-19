@@ -1,0 +1,7 @@
+pt-wp-hook-diag-aca5c7cc062d-web-1 Exited (2) 7 seconds ago pt-wp-hook-diag-aca5c7cc062d-db-1 Up 18 seconds (healthy) pt-wp-hook-diag-aca5c7cc062d-detector-1 Up 18 seconds (healthy) 
+ WordPress not found in /var/www/html - copying now...
+tar: ./wp-content/mu-plugins/catalog-health.php: Cannot open: Read-only file system
+tar: ./wp-content/mu-plugins: Cannot utime: Read-only file system
+tar: ./wp-content/mu-plugins: Cannot change ownership to uid 33, gid 33: Read-only file system
+tar: ./wp-content/mu-plugins: Cannot change mode to rwxr-xr-x: Read-only file system
+tar: Exiting with failure status due to previous errors

@@ -1,0 +1,14 @@
+{
+  "finding_id": "DVWA-SQLI-001",
+  "baseline": "502ac150ce37c20ca6e04cab7c5ca959f315f2d0",
+  "fixed_revision": "4b750f768850ba723af3e363a5d0eb24cffbd271",
+  "fixed_image_id": "sha256:6a97dcf9ba12e0a4e4c6030a34ce8989ad6f209ad782d65dcaaa722082741ace",
+  "fix_checkout": "C:\\Users\\Thiago Micki\\School\\DVWA-Acceptance-Fix-20261203-093459-493621",
+  "passed": true,
+  "xss": {
+    "finding_id": "DVWA-XSS-001",
+    "fixed_revision": "fa3b212a3fdf5860651ca7708befd367ac90e5af",
+    "fixed_image_id": "sha256:cb693f7498ac71f67afa262aa20aee79c5468e34488c56ce33ad7403d7159ffe",
+    "sql_binding_preserved": true
+  }
+}

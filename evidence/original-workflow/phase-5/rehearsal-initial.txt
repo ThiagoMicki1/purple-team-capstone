@@ -1,0 +1,2 @@
+Baseline: docker compose -p purple-phase5-handoff-9372 --env-file lab/onboarding.env -f lab/compose.yaml -f lab/compose.checks.yaml -f lab/compose.isolated.yaml up -d --wait proxy
+Initial exit 1. Docker inspect returned a Windows host mount path. A forward-slash suffix assertion rejected the correct read-only mount.

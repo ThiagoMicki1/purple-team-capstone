@@ -1,0 +1,14 @@
+{
+  "simulation": false,
+  "approval_request_sha256": "a2aa00f53f7f3b12ff8ab4712be68edccb3a9d0a8322492751519af281f016c2",
+  "release_digest": "77c9fa96769d87f8279a61e9d723a48be641c5eaa12eebd84d65778dcfaf0269",
+  "source_revision": "81245882d0120db5ecc377635f430bd65ca35dea",
+  "schema_version": "secure-ci-promotion-approval/v1",
+  "repository_id": "local:capstone-secure-ci-demo-20261204-06",
+  "approved_at_utc": "2026-12-04T19:59:16.9245734Z",
+  "approval_request": "replacement-promotion-request.pending.json",
+  "approved_by": "Owner via explicit approval in Codex conversation",
+  "decision": "approve",
+  "image_manifest_digest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+  "approved_scope": "Stage this exact local image in one disposable Compose project with no published ports; verify running image, health and PT-BAC-001; fresh-scan the replacement SBOM with real Grype; close only if the component is fixed or absent; teardown and verify zero residual resources. No registry push."
+}

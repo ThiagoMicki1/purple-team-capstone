@@ -1,0 +1,77 @@
+{
+  "app": "express",
+  "approval_request_sha256": "a417ddff4a31118b5791c9948519bee1d574f69f92484dd7111a1e58234bfb09",
+  "approval_timestamp_semantics": "recorded receipt time; chat message timestamp is not exposed",
+  "archive_sha256": "ff0c37544152a2f19e2ffe70070711ea6f7d34741dce9bed0101185b45a67232",
+  "case": "failed_defensive_test",
+  "completed_at_utc": "2026-12-04T22:30:54.815061+00:00",
+  "compose_sha256": "7c9d7361bde04fc2f996f6ddd7a12731f64eee9151cde938c2bfb2022653af9a",
+  "expected": "controlled defensive service exits nonzero; workflow holds and cleans the isolated project; no successful staging record or finding closure",
+  "failure_injection_patch_applied_to_temporary_runner": true,
+  "failure_injection_patch_sha256": "8ca31c067efe60152bbaa017346b33c5e2ded8009292725463b1dbbd569f6430",
+  "fixture_secret_stored": false,
+  "fixture_secrets_stored": false,
+  "health": {
+    "exit_code": 0,
+    "output": "{\"status\":200,\"ready\":true}",
+    "passed": true
+  },
+  "image_manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+  "method": "manual",
+  "observed": {
+    "case_passed": true,
+    "closure_created": false,
+    "decision": "held after controlled defensive failure",
+    "defensive_exit_code": 1,
+    "finding_state_changed": false,
+    "pt_bac_passed": true
+  },
+  "operator_actions": [
+    "Verify exact approved release, request, archive, policy and image bindings.",
+    "Generate and render the isolated Compose configuration.",
+    "Load the approved OCI archive and verify its image identity.",
+    "Start the app and database without published ports.",
+    "Verify running manifest and application health.",
+    "Run the defensive Compose service.",
+    "Run the independent same-image PT-BAC-001 check with network mode none.",
+    "Exercise the case-specific finding gate.",
+    "Tear down and verify zero project containers, networks and volumes."
+  ],
+  "owner_approval_sha256": "b6a67703ae9c97bf7512e3f954652e12f07b8b6c821a4b29defdf28fd7fd34da",
+  "passed": true,
+  "project": "capstone-express-manual-failed-defensive-20261204-01",
+  "pt_bac_retest_path": "pt-bac-001-retest.json",
+  "pt_bac_retest_sha256": "ca23deced3d86bf9b58090b0efca7a5c9122202f2a72099ded6ff5c48f90b7d5",
+  "pt_bac_script_sha256": "294f2b951f6845054ee03d9cb605b5ce50e2c0e154b9f0415beec2b4da399c25",
+  "release_digest": "da8200ab53af1ce26ba5484f29f4b1588605c86fbec6d3209ead00b54091cc8a",
+  "release_record_sha256": "a7fa772ac79eb4eef6fadb2269a5e83d62c025d86d6e1e2d73cc90a2f256e1e8",
+  "runner_copy_removed": true,
+  "runner_sha256": "b1a189dd4a100e33f4e3c653c3636854d80acaaf0eaab4fea8688bc92f8c43a5",
+  "running_container_id": "db2e3fac304e73dbd245fc04029732b2141e0252bcfef41e4fea9e68ed70ceee",
+  "running_image_id": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+  "schema_version": "capstone-approved-comparison-trial/v1",
+  "source_revision": "cd8e42b5a3d223b840c7806900db909af0150493",
+  "source_runner_sha256": "719d46af9959a8aa8aed452570055b3db8af134a9b7099fb9ce52ab70bbd3102",
+  "stage": {
+    "defensive_exit_code": 1,
+    "expected_hold": true,
+    "stage_passed": false
+  },
+  "stage_decision_seconds": 9.0169,
+  "started_at_utc": "2026-12-04T22:30:41.540076+00:00",
+  "teardown": {
+    "fixture_secrets_stored": false,
+    "passed": true,
+    "project": "capstone-express-manual-failed-defensive-20261204-01",
+    "remaining": {
+      "containers": 0,
+      "networks": 0,
+      "volumes": 0
+    },
+    "schema_version": "capstone-compose-trial-teardown/v1",
+    "temporary_test_image_removed": true,
+    "verified_at_utc": "2026-12-04T22:30:54.810463+00:00"
+  },
+  "timing_boundary": "after exact request/release/archive/image preflight and before integrated stage entry or manual Compose generation/load",
+  "trial_seconds": 13.2756
+}

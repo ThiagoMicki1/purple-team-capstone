@@ -1,0 +1,1534 @@
+{
+  "benign_count": 100,
+  "benign_rows": [
+    {
+      "group": "synthetic_product",
+      "record_id": "benign-081f4eb6879c72466de885eb",
+      "value_sha256": "d2fb6bbea0b7ca1e2db9a5b78756e37da10a2bddc13a88b652f9fe3b7a475ad0"
+    },
+    {
+      "group": "synthetic_product",
+      "record_id": "benign-0e11029ef568bc4f094de238",
+      "value_sha256": "9159f418984ba603568f28df435fc92f122f5943b63cff4357d7e649083c924b"
+    },
+    {
+      "group": "synthetic_product",
+      "record_id": "benign-3de756e5df98e79ab6334fb5",
+      "value_sha256": "d9b65515bf5137ae66aeacdb9527f2f55fbb1aef241b062a7cff1afd817a5f10"
+    },
+    {
+      "group": "synthetic_product",
+      "record_id": "benign-e729e47cbff81a763bf1372c",
+      "value_sha256": "ae974d9b1045a00436104d03b70e51ba9606107a402c6e2c64a112af2732af14"
+    },
+    {
+      "group": "synthetic_product",
+      "record_id": "benign-80391e058db4eacc894e7aeb",
+      "value_sha256": "747964dfb9c862a66ac55487613c14379b6b519d4f14623f9fbfa1c9f8f00e47"
+    },
+    {
+      "group": "synthetic_product",
+      "record_id": "benign-67717e076fea9866216b493f",
+      "value_sha256": "2126e07c2cf31beb96fe9d9f2b664f64337f4b33b79d23a410de9fe8ba0f827e"
+    },
+    {
+      "group": "synthetic_product",
+      "record_id": "benign-631c1868e62e442d3b57b968",
+      "value_sha256": "2745305c19cecd83a4d4045096d68ea824a87c4430597ee1465db00b10a2331b"
+    },
+    {
+      "group": "synthetic_product",
+      "record_id": "benign-fcfd87b74cbbda1a9caca6bf",
+      "value_sha256": "5fceac818767d5f96f2dbfb65402e31142dc8b4b9bb5229f3196db182ed1066e"
+    },
+    {
+      "group": "synthetic_product",
+      "record_id": "benign-853839dc8f504eee0204374e",
+      "value_sha256": "719a8104554fc4bf7f578f12f286754e865d50687e12f66c9b0904195789556f"
+    },
+    {
+      "group": "synthetic_product",
+      "record_id": "benign-682a9f592a5020c1c7b0478b",
+      "value_sha256": "8d4adf7395449043a6ec3beada37ca67e5b4dd341b412022abccc5cc4e795126"
+    },
+    {
+      "group": "synthetic_product",
+      "record_id": "benign-a273669780a07b5d99aa2676",
+      "value_sha256": "2d1adf3e84e32b278928aa40201182f9d871c13ac58a6c21ede819bc45eff729"
+    },
+    {
+      "group": "synthetic_product",
+      "record_id": "benign-2e55ba4e669de441d924bfdc",
+      "value_sha256": "e46d532c0bbae4ec01c0dfc102fdbec2a76f25a094cff04ee5a684a503a8b289"
+    },
+    {
+      "group": "synthetic_product",
+      "record_id": "benign-124b7936c8f2924911eaf796",
+      "value_sha256": "2ed9b65879528744c718a6ef043fca48888d671f7e18a531b2648dcd91bf65ed"
+    },
+    {
+      "group": "synthetic_product",
+      "record_id": "benign-bd5c4cbf38d5773f096fa64d",
+      "value_sha256": "14a300af6e7d77c365c80b2cb1fb00c1cf0935c4456fa73b4cb292901bd9e8a1"
+    },
+    {
+      "group": "synthetic_product",
+      "record_id": "benign-3d45158940df4147097e92b5",
+      "value_sha256": "1336d490bf0c3c86145eb1c2078b606aa156b563d0e6730e292b3b263af35e7e"
+    },
+    {
+      "group": "synthetic_product",
+      "record_id": "benign-a75bdae64a90a71476aa5936",
+      "value_sha256": "518e3219d2a61d20790cb293e0666afa470c674c96031f4761dcde3b4e10a32b"
+    },
+    {
+      "group": "synthetic_product",
+      "record_id": "benign-54bae8c95cc496c55264a0a2",
+      "value_sha256": "815c8ab1f96bbabc49fa3335097afd79a0577636ad9b5f7204b94d7c88796f3c"
+    },
+    {
+      "group": "synthetic_product",
+      "record_id": "benign-2f99e5edc5bc19208ae3dce1",
+      "value_sha256": "7c390edc09eaebb0d298f4adbe5bb1f355a54e701e145cd732c7f07a4944543f"
+    },
+    {
+      "group": "synthetic_product",
+      "record_id": "benign-4e766e2429423af416110622",
+      "value_sha256": "d4479bd11054c302295a971a023df8ad01e826c4a60bef8737ac5ba716854889"
+    },
+    {
+      "group": "synthetic_product",
+      "record_id": "benign-59a45aca07b34252397a3b96",
+      "value_sha256": "6de1faa107e31a86f62d2eaddb2b2c678ecde9372d73f2f606149ae9b08f8769"
+    },
+    {
+      "group": "synthetic_apostrophe",
+      "record_id": "benign-19db5b30f6baa61d56bc747b",
+      "value_sha256": "74647697a6ce0d8da0613027a1e7c69c741e9bb22d89a9559472453528110682"
+    },
+    {
+      "group": "synthetic_apostrophe",
+      "record_id": "benign-b88f123242389ad446be1723",
+      "value_sha256": "00e3b482b9a3551b4a22ebb3f27b17742c85d3aee592b6b6268fab32b34f8d15"
+    },
+    {
+      "group": "synthetic_apostrophe",
+      "record_id": "benign-3b78bd03476cf0a23b943a2b",
+      "value_sha256": "4cba9ffafa03629d4caaa8c0ba888b2e75dc67445658f71545fcf4748fbb4104"
+    },
+    {
+      "group": "synthetic_apostrophe",
+      "record_id": "benign-b2b7a9c856b6111bf84b0516",
+      "value_sha256": "8e895c4ce870e13df2f51ea8afc19802db3f8d29816a1a8da63803887b05458c"
+    },
+    {
+      "group": "synthetic_apostrophe",
+      "record_id": "benign-062ff45f046f983616f3c6ed",
+      "value_sha256": "b5d044eab96b7dab360b17921497f6770db0eea985da945c9f4d4daa6b284f0f"
+    },
+    {
+      "group": "synthetic_apostrophe",
+      "record_id": "benign-affa20ec4766b1176c0b69a6",
+      "value_sha256": "94ee4a12a9b28087ba14a46d1435b85f0362a7e0011e512f3e63e2bab0b2a471"
+    },
+    {
+      "group": "synthetic_apostrophe",
+      "record_id": "benign-05e2430bead69a750dbf0f96",
+      "value_sha256": "80f0ea1284852ca8aaed4c31cc132a9e1799b8a6a98320edffd59b0101b6f918"
+    },
+    {
+      "group": "synthetic_apostrophe",
+      "record_id": "benign-724c17b77726e9e7f7481460",
+      "value_sha256": "317175032e1b2bd20aa707ef9fa9a1eef2b5a71021ac3443b3a9adb934c463eb"
+    },
+    {
+      "group": "synthetic_apostrophe",
+      "record_id": "benign-f273e4d119c3a46e6137cb31",
+      "value_sha256": "1d572ea7ad7155da8bf0e94786f4a7f5e917d5d06b72f09910880f2ff7fea662"
+    },
+    {
+      "group": "synthetic_apostrophe",
+      "record_id": "benign-f281bb4deb4f0863501dba81",
+      "value_sha256": "43617c65c2df2848d3c190da12efa0864435cb4c4d509b33d2159c9047e68900"
+    },
+    {
+      "group": "synthetic_apostrophe",
+      "record_id": "benign-e55991c33511313afc06aef8",
+      "value_sha256": "098fe881f98cb7732fd62148926d475d66ce2927005703508d0528eaeb08e9ae"
+    },
+    {
+      "group": "synthetic_apostrophe",
+      "record_id": "benign-26bdadbea414579220bbf0c5",
+      "value_sha256": "467d63c47f5cb789ad84ce04f369982e43c47fcb7bcba31f8175a5f88a4e3967"
+    },
+    {
+      "group": "synthetic_apostrophe",
+      "record_id": "benign-a1905008a52589d3307bcd70",
+      "value_sha256": "ace3bf530f4d7ddaedaff7af1891e527adf3e2750f4a8b5aa10bbfde98f2457a"
+    },
+    {
+      "group": "synthetic_apostrophe",
+      "record_id": "benign-fdbb79ca3382c4d8394e2219",
+      "value_sha256": "c97b77c63dc54c52a892d94f1526f85222d9e0192dc9bd10143810750beb58fa"
+    },
+    {
+      "group": "synthetic_apostrophe",
+      "record_id": "benign-489ec37db77fd50b9450160e",
+      "value_sha256": "c4477a680817ed2e56876a10a713f32c36c4f4d85557cc88701623893c231ca6"
+    },
+    {
+      "group": "synthetic_apostrophe",
+      "record_id": "benign-7dfacffe8d3e34e5c8f5665a",
+      "value_sha256": "179828f99d24b5517861dd1d6cc200e6c8e3f87db569334f8ffa1ea54adc92e3"
+    },
+    {
+      "group": "synthetic_apostrophe",
+      "record_id": "benign-49bab73b14f45893b8933ed2",
+      "value_sha256": "761efa69c8eb67d6c57d53898c1bfa5929f1d9b1775c7fa13683464bcfa7389a"
+    },
+    {
+      "group": "synthetic_apostrophe",
+      "record_id": "benign-ac9432146b1fdce4e227241e",
+      "value_sha256": "74f88a9d718424d8b966f7b089d18e2f6c31eef79d4952cd82b9157a4c988eb5"
+    },
+    {
+      "group": "synthetic_apostrophe",
+      "record_id": "benign-f4275702c96c52f2b134974a",
+      "value_sha256": "d3e4dec0b9e2afc3774507688ef456a5c2193e51f3834f5e5395c449e4f355b1"
+    },
+    {
+      "group": "synthetic_apostrophe",
+      "record_id": "benign-fb539f654a051d8bed357f6e",
+      "value_sha256": "f18cc13d96f42936b4332561df673e4ebbcdcfce6143053743b8074c35c092ba"
+    },
+    {
+      "group": "synthetic_unicode",
+      "record_id": "benign-36167c03c55cec226777caf3",
+      "value_sha256": "482d77b8e065067e028756e275c1c06259eba1991935a96deb1027787174c1df"
+    },
+    {
+      "group": "synthetic_unicode",
+      "record_id": "benign-6f056988adc86b2185badd31",
+      "value_sha256": "bec11e72ba6d49714d413517fe531cedcea0be1d26ddd782a5a5be7a2c84e2e6"
+    },
+    {
+      "group": "synthetic_unicode",
+      "record_id": "benign-3ac3176283c733853d77d475",
+      "value_sha256": "9396a7f5a027365fccb778281fd46143c539b11c345016078ab3e85f7463bfa4"
+    },
+    {
+      "group": "synthetic_unicode",
+      "record_id": "benign-b5713574cf517e95255a81e8",
+      "value_sha256": "9057826e7e9ed7905d8a787685cad5808ed239d583853e58d47bd5850113b53d"
+    },
+    {
+      "group": "synthetic_unicode",
+      "record_id": "benign-510d63155d0c37955ca0ac43",
+      "value_sha256": "7d718ba409482128af645aa951db81a0351649ed41da9100a4f7f3756a69a9f9"
+    },
+    {
+      "group": "synthetic_unicode",
+      "record_id": "benign-b4856b60a15d65c617c6dc2f",
+      "value_sha256": "691b5922c2b1b81923968c63d9c216cfb307a1cb17590c7a207e79922742ed79"
+    },
+    {
+      "group": "synthetic_unicode",
+      "record_id": "benign-1ccd22f6083719cb5a86d6d4",
+      "value_sha256": "22798478a7dec118ac01132a84f717279383de53cfbe5e5b49418a6b45582e99"
+    },
+    {
+      "group": "synthetic_unicode",
+      "record_id": "benign-c685928bf50b1dd686063af1",
+      "value_sha256": "dd8d617a7f27cf02750a2a83728d32fb0fb98f4823d8f51c9f3a1083270d0a57"
+    },
+    {
+      "group": "synthetic_unicode",
+      "record_id": "benign-cd706e068106a596d5b53460",
+      "value_sha256": "d39a16004f6a7cb8d317e836ac29fadd9e31120a4abc68468bc20ad57bdb8e01"
+    },
+    {
+      "group": "synthetic_unicode",
+      "record_id": "benign-25cf62fb78fe95ff87f4cd66",
+      "value_sha256": "aa5e607e3dff0f6ff36f9218c97debffe73076c6f4a76b551a3816532482029a"
+    },
+    {
+      "group": "synthetic_unicode",
+      "record_id": "benign-82c04eda0d089e79d42d7d55",
+      "value_sha256": "6a4da6de9050af726e36b1312d6d688ad741c2225f989189f9128fa788e808f5"
+    },
+    {
+      "group": "synthetic_unicode",
+      "record_id": "benign-cfd3be439f063adc1374b950",
+      "value_sha256": "b019bdfed1cf5d27aaf0bd17e108d4039ba14998dd1137aeb230d0b1d95f08d0"
+    },
+    {
+      "group": "synthetic_unicode",
+      "record_id": "benign-0217293ff47e388e39b9b0aa",
+      "value_sha256": "5d01fa163b4c656925451e2c6a7d1a8335ce34e744aeee2789ea6a1e55dbd07c"
+    },
+    {
+      "group": "synthetic_unicode",
+      "record_id": "benign-d717cd2c4c94c94d9e88edd9",
+      "value_sha256": "58f3a163cb18f4b6893ee5a7042db2cd978c9e5ec058b0990e72ee299fc50df5"
+    },
+    {
+      "group": "synthetic_unicode",
+      "record_id": "benign-bbcd8f454c30c0da106548bb",
+      "value_sha256": "7c49ed6d6b2a13f789786440a2cf83270ad4106a824a65dba236bc9e71dc1385"
+    },
+    {
+      "group": "synthetic_unicode",
+      "record_id": "benign-b3e348bf09f2082745d897f8",
+      "value_sha256": "f100b13eb2e25d03af561bf56dedf23898951cb568fdedd57e5e099c57e27362"
+    },
+    {
+      "group": "synthetic_unicode",
+      "record_id": "benign-94a99ec9c993ea4dad6cc7fc",
+      "value_sha256": "493a09673207e1e5d5387de83092c1bc595575a6fb4c5e87d3c5a6bc70737905"
+    },
+    {
+      "group": "synthetic_unicode",
+      "record_id": "benign-561f3acf566d783a83f4801b",
+      "value_sha256": "3883b354004c26136100ab14dd4a654f7c808250a7017b381da7e5d8f8d6fb66"
+    },
+    {
+      "group": "synthetic_unicode",
+      "record_id": "benign-108ab094cdc901969bf598e6",
+      "value_sha256": "a29f9d5996b938ed1c22ca090183d40fc731632389d6a266cc0659084eec18bc"
+    },
+    {
+      "group": "synthetic_unicode",
+      "record_id": "benign-06cf47c0d38d2df9f0188908",
+      "value_sha256": "2ee7357d3724b896e963e9d2003f5a763090ab3920d3078e1e00f122a347b353"
+    },
+    {
+      "group": "synthetic_technical",
+      "record_id": "benign-dafaefb03467d48205ee5d82",
+      "value_sha256": "93a74af0829b1cc07f607f1f9655a58cf44e7febc0c1bbb8ea0238e67db5997a"
+    },
+    {
+      "group": "synthetic_technical",
+      "record_id": "benign-e5cd56e6dca14f260b49bf22",
+      "value_sha256": "4efb31fc3991ec6d79438afa958abf0569940a5f63555c968737075751ef8e46"
+    },
+    {
+      "group": "synthetic_technical",
+      "record_id": "benign-1d369a3c3ce0c501b56e2a15",
+      "value_sha256": "41f47ee486a7cb7e3c13bf059719137a4cbb0d1a1f485b88488f81ee75a0de3b"
+    },
+    {
+      "group": "synthetic_technical",
+      "record_id": "benign-1076e1a4ecb30d6797b046a1",
+      "value_sha256": "59fb92d96859478fc058589407ffc572decf0d556921174829db01d2643a075b"
+    },
+    {
+      "group": "synthetic_technical",
+      "record_id": "benign-49c3f6bffebfd7dbc8fc3081",
+      "value_sha256": "a51c7704726b1f1b92346da4a66b6a0ba6d35e229271f8b585f8df539b93b153"
+    },
+    {
+      "group": "synthetic_technical",
+      "record_id": "benign-65bb4281d14b8c5af4789600",
+      "value_sha256": "2b2b05829c89ea5b25600bcd8d89ed747ef2d3c7a9fe7365a1ba6aa04f3765a8"
+    },
+    {
+      "group": "synthetic_technical",
+      "record_id": "benign-372fef131a9a194241c245b5",
+      "value_sha256": "17dd0bd023965947589c3f17071e1f2cff3ffef75551312b3389eb1b6ed13bd2"
+    },
+    {
+      "group": "synthetic_technical",
+      "record_id": "benign-2607518ebd0b1e6a25253fae",
+      "value_sha256": "029c1517c0a6a7f91311697b2cff84b6f4935e6375b5e14e91552b390a939b8e"
+    },
+    {
+      "group": "synthetic_technical",
+      "record_id": "benign-64f2477e23a990a581669ca5",
+      "value_sha256": "ecf9136fa9d5caf5e33e80c7e14be8eab70b731849a1dfa482c4d2e8fe872511"
+    },
+    {
+      "group": "synthetic_technical",
+      "record_id": "benign-e25e76dd71d8f2fc8e611839",
+      "value_sha256": "bc08e05b5aa2839847b4cbe490fc6c5b24e20ced236718d18a887e4780d96032"
+    },
+    {
+      "group": "synthetic_technical",
+      "record_id": "benign-43cb761951ffa72e84f929ed",
+      "value_sha256": "f55f4694e726e85a8f422ceda940db28a252bc946d3127544a8f1b6f344721a1"
+    },
+    {
+      "group": "synthetic_technical",
+      "record_id": "benign-2bf86d5e66fae381c31bf330",
+      "value_sha256": "317a852eae0f93e14a82976b01f4df3366b66310fb4f7da0f4c19bb9a7a304c0"
+    },
+    {
+      "group": "synthetic_technical",
+      "record_id": "benign-108db3b0b5ce7554884ad3b1",
+      "value_sha256": "6fc5def4e639297667a36d368e7be835b60116bbffe2ffd285001cfbec8249b4"
+    },
+    {
+      "group": "synthetic_technical",
+      "record_id": "benign-6348b0b83f24152e3617f867",
+      "value_sha256": "6989d1b65b34befedecab2af740560091fc8b8d31fa6084fc5a4d9a77998f85b"
+    },
+    {
+      "group": "synthetic_technical",
+      "record_id": "benign-18a20a151e8aee9a4504c17d",
+      "value_sha256": "beb5cb8e91de30c30be8bdcd777c95094fe0996835b4a348f88277178787d449"
+    },
+    {
+      "group": "synthetic_technical",
+      "record_id": "benign-b3e285e469e478336bca82fb",
+      "value_sha256": "502ab95611b85da6cc755550636084d5ef6bd0a89d269bffcde555882f93f6dc"
+    },
+    {
+      "group": "synthetic_technical",
+      "record_id": "benign-a52cfe38cd238397304094e3",
+      "value_sha256": "beddf67dab7d1cf616f831b8af2a4d542c19b8cc43091722dac7dd061fe4f44c"
+    },
+    {
+      "group": "synthetic_technical",
+      "record_id": "benign-ef75590407ff74df6dc6fa34",
+      "value_sha256": "64ba12d6901485eb0fbd238d4b84e53ccf2b039dbd4a661f9372437204f28e35"
+    },
+    {
+      "group": "synthetic_technical",
+      "record_id": "benign-96c546941cd0a848e4a0756f",
+      "value_sha256": "b4441ea244d50225200ee900ab41b82f7240c6c397a109324d85e34fc35daf8f"
+    },
+    {
+      "group": "synthetic_technical",
+      "record_id": "benign-f256e14fe1e912575053687c",
+      "value_sha256": "80d897aff65f6d04d5d74eeccc37134054bcbaefd216bfd1b1ac728827c671ed"
+    },
+    {
+      "group": "synthetic_long",
+      "record_id": "benign-3584befb352e72b6323e2ae2",
+      "value_sha256": "6803969ee877259d5a46ce844b361cdb35e7ff5761084d22c34c39ae9b535293"
+    },
+    {
+      "group": "synthetic_long",
+      "record_id": "benign-8bcbdf8ba8a405a04b414157",
+      "value_sha256": "f2fdbe31047088bf97c63dc1ecad80ada34f1c8a03dea9445f1d2532e84f1d7c"
+    },
+    {
+      "group": "synthetic_long",
+      "record_id": "benign-2fc2ceb1fe2cf63e37e625b0",
+      "value_sha256": "92f6bb0145d57c9bc9b5e7ad2581cbbf1ec8c8ec6d3e46002311569fa60dff5c"
+    },
+    {
+      "group": "synthetic_long",
+      "record_id": "benign-11d1bf9f8da1698e2943ebaf",
+      "value_sha256": "22efce7c8b3c3d8f1567c263412e10038852ffed5aa1e02841d019fcb6706985"
+    },
+    {
+      "group": "synthetic_long",
+      "record_id": "benign-f571ddf57caf2c0609369384",
+      "value_sha256": "f3032dcca8c9df3bb00d7ba88bb47eb8c3a9669553588d224b11af966a0f45ff"
+    },
+    {
+      "group": "synthetic_long",
+      "record_id": "benign-eb69a9a136eaa85874fe6cc5",
+      "value_sha256": "a8def88549c0e1af370103c7bf43ee5bd0e2202264317bc6b3ef1df799734a44"
+    },
+    {
+      "group": "synthetic_long",
+      "record_id": "benign-eba471b1cd0306fc8811e4a6",
+      "value_sha256": "778a5b7d3f6d5d5b71898e1ef76a57b3237ae313cc4019095b07fd810d1f8576"
+    },
+    {
+      "group": "synthetic_long",
+      "record_id": "benign-61e325d42ecebec008afb5fb",
+      "value_sha256": "83f878f26d5c7261d5f5c458e8ab96fbae206cad2d8eadd3e21bb112ad7b2bdc"
+    },
+    {
+      "group": "synthetic_long",
+      "record_id": "benign-66dc00ce0f92d91b7bd46181",
+      "value_sha256": "129aaacadfac5d95d85624f2b7003b1943f3c9bda07c15c03b42dde47473b7e0"
+    },
+    {
+      "group": "synthetic_long",
+      "record_id": "benign-7cadcc488b5817ae0102a630",
+      "value_sha256": "eca493ee860fd45e2ae41731601f12a0685ac7da047d13e70d46051e9f99129d"
+    },
+    {
+      "group": "synthetic_long",
+      "record_id": "benign-4185a136051e22d981c73342",
+      "value_sha256": "e2249d5b405a2636e2b108d31bd31944e16f03225f4df5b780eccf5adfb54171"
+    },
+    {
+      "group": "synthetic_long",
+      "record_id": "benign-f0f0956c0aba5b837c31cdcf",
+      "value_sha256": "d68b0a1e35fda6aeb3d76e4ceb25ff3c91ed463be0654462030b145c933f681e"
+    },
+    {
+      "group": "synthetic_long",
+      "record_id": "benign-9ba5cc6041376aaf1b10c77c",
+      "value_sha256": "87da50e7ac2fd4b5c43c94218afd355f084fc0a50aacbfaef393f7b8d6adac37"
+    },
+    {
+      "group": "synthetic_long",
+      "record_id": "benign-8dcdc98fd9ac335c9f34751a",
+      "value_sha256": "f24cfe6ae3416a554e7f78b0a20b672f6d14aff13c324b8230cda5aa271410b2"
+    },
+    {
+      "group": "synthetic_long",
+      "record_id": "benign-916f7db0fa48843d7db53549",
+      "value_sha256": "526b712598f18a115c589b9d6ff3ca09b4e32866d41d11bcc07c98759b816779"
+    },
+    {
+      "group": "synthetic_long",
+      "record_id": "benign-1f0d9f40fa57d034d07b4620",
+      "value_sha256": "4d4e75235556702346af3456b9c2f33744487c613c19cc38bbec3caa74eb86a2"
+    },
+    {
+      "group": "synthetic_long",
+      "record_id": "benign-dcfefddb3538aba3c46e30a9",
+      "value_sha256": "7270c47b7bd2f630f2b8d77cef8899d5081fba63d203f6394dc3a3ff7df24c7a"
+    },
+    {
+      "group": "synthetic_long",
+      "record_id": "benign-9a58db805d804e141f66b262",
+      "value_sha256": "a802d92b86eda1e514e6999f1285ad63eb26752f35867e56eab2d8693b94082c"
+    },
+    {
+      "group": "synthetic_long",
+      "record_id": "benign-3c32fbeaa88c7e32077741dc",
+      "value_sha256": "15204b04a5f00f1a8333fb8cfa59edc1629524524e62ec463278010327e458d0"
+    },
+    {
+      "group": "synthetic_long",
+      "record_id": "benign-41eb78aa610064cae9d8412e",
+      "value_sha256": "937f5691ad432eedbfcb6d6e4071de21b1ba5ecde59acff77ed56dad0cb31687"
+    }
+  ],
+  "benign_template_group_counts": {
+    "synthetic_apostrophe": 20,
+    "synthetic_long": 20,
+    "synthetic_product": 20,
+    "synthetic_technical": 20,
+    "synthetic_unicode": 20
+  },
+  "curation_script_sha256": "005f406766d9cbb6573df3d23ce747e5e2d87e26c2d441a4601473e4eb6a82ee",
+  "dataset_version": "controlled-xss-payloadsallthethings-v1",
+  "development_exact_and_template_overlap_removed": true,
+  "development_export_sha256": {
+    "train-inputs.jsonl": "34ecdde8fc9153419e1414377bce6408f0c124b7433feba8d317c5c14acdc88b",
+    "validation-inputs.jsonl": "94b734e18cf9dd608cf9defbc117f5180e369bbcb57ba5e097383c68fc565bfc"
+  },
+  "development_overlap_removals": {
+    "exact": 12,
+    "template": 4
+  },
+  "historical_failed_evaluation_or_original_holdout_opened": false,
+  "input_fields": [
+    "method",
+    "target",
+    "body"
+  ],
+  "input_profile": "xss_search",
+  "known_model_training_source_overlap": "Cannot be ruled out for the frozen Mendeley-derived model; this controlled result is not independent acceptance.",
+  "labels": {
+    "benign": "synthetic ordinary-search controls; not observed user traffic",
+    "xss": "public XSS documentation code-example attack intent; not verified app execution"
+  },
+  "license_sha256": "a1c631e8d42f463b2275167321bb8c9ea1d40ee5f6f797c9f2e3cd5768263247",
+  "positive_count": 120,
+  "positive_pattern_family_counts": {
+    "angular_expression": 8,
+    "documented_xss_code_example": 36,
+    "event_handler": 8,
+    "javascript_action": 36,
+    "javascript_uri": 1,
+    "markup_or_script": 11,
+    "polyglot": 20
+  },
+  "positive_rows": [
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "markup_or_script",
+      "record_id": "xss-1863e034a441b86a027f6dbd",
+      "source_line": 162,
+      "template_group": "043844f571d57ec23d32c060",
+      "value_sha256": "08ef6e54a4464683727932332b9892348cc332c9420881c4832b07880f0fce2c"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "event_handler",
+      "record_id": "xss-2c478b7679b0847b6f6664c5",
+      "source_line": 178,
+      "template_group": "f4015e7b50243f88f47f6204",
+      "value_sha256": "0b21ed584bc20c96a25d82f40f28c40ecac78d476b5b0db7062f31b85f8d4b43"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-b0363a7cd75d7219e9dc3d1d",
+      "source_line": 387,
+      "template_group": "9b29eae119f18da2152b743e",
+      "value_sha256": "9f69c1042929797b314591f28012e048526e5b9c96f5bc8f9f1cac0863974219"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-edd93b35235e114c4b0ddbf2",
+      "source_line": 536,
+      "template_group": "9e1d60cc95bc69522cd90f28",
+      "value_sha256": "9e1d60cc95bc69522cd90f289356981e6ff5d0a3999190e8a236144dd0c1986f"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-2ce7b778eaea408fbaf4c71e",
+      "source_line": 270,
+      "template_group": "41c4a11998a1d711e003f109",
+      "value_sha256": "68165dafef0b383b2f27dcb6ab97ea50213a87bc11fd528fe61694ed14acb4ec"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-f6e3973aa698d38313e0f5f8",
+      "source_line": 268,
+      "template_group": "a6d4c4efe848ae78af4ee3e4",
+      "value_sha256": "f3eea0f6c67abeacd77a8230ff65b98c75d0dc1f97f8017073113a8fb108fe91"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-0a7ea7b624258306cba5df8a",
+      "source_line": 329,
+      "template_group": "89f5171f96607fcc88babcd7",
+      "value_sha256": "ecf33573baab9e010fcca78943702513e31695bd952097e3fe8a5f130a871259"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "markup_or_script",
+      "record_id": "xss-db0f226b6b23a5f72b1758e9",
+      "source_line": 57,
+      "template_group": "c6979673803d91d0f93313b7",
+      "value_sha256": "c6979673803d91d0f93313b7ac8836bfdf9e9fd93ef8ec9fd686ecf9952673a0"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-13b3084a492e9b6022e36b2f",
+      "source_line": 552,
+      "template_group": "42c4f3a3f07a3320a111aa2f",
+      "value_sha256": "42c4f3a3f07a3320a111aa2f3f8e1c0c5ed313bd318c5d23198bfb9340d5db4e"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "markup_or_script",
+      "record_id": "xss-9c12b46903d70c26a625ed95",
+      "source_line": 95,
+      "template_group": "fdfe0993e6e9e9917554bb95",
+      "value_sha256": "fdfe0993e6e9e9917554bb95b1137af5870146fd38da5f13bea1b530ac05b296"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-8553eab19b21dfd3f571158c",
+      "source_line": 396,
+      "template_group": "372435467e321dcf42943e2c",
+      "value_sha256": "7e471cf930342d301e908683450eadf7f4edf006eee3b2778cf98dfa372124d1"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "javascript_uri",
+      "record_id": "xss-564e7b062479354e70a34c1b",
+      "source_line": 473,
+      "template_group": "7890cc9d8a6be15b7b4b94a3",
+      "value_sha256": "0f0d934591b5c240f160f232a0d92cb0a5b70437e840524cd390768371f837cc"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-4a4d53535e238f2a3ae8ef13",
+      "source_line": 563,
+      "template_group": "1dcc0387ecc705f84798deed",
+      "value_sha256": "1dcc0387ecc705f84798deedd911d4600e551c11818f56a54293de1ceae3456c"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-220843d488423b1d5696c826",
+      "source_line": 355,
+      "template_group": "e9a250d293209fbe4b7ceae0",
+      "value_sha256": "e9a250d293209fbe4b7ceae0839ff92e8403390d9fce9e5bd6ae0ee9768d13d8"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-0866b4adcd7d37d5047a85a0",
+      "source_line": 393,
+      "template_group": "b2df4076689b880773e38f66",
+      "value_sha256": "93571346c2f815b85e3b4a0473b1bf7f67c22142b76d1f6725f5eda6ff8dcabf"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-f49d34a812e01a68e4a47513",
+      "source_line": 271,
+      "template_group": "849c192a7f031f6f0aa921bb",
+      "value_sha256": "d6080a00324f784e3dd63062b5e564cc5f7014e94526e13f0dd026b12cd5aae0"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-810cd95f23bc13921fc58c23",
+      "source_line": 394,
+      "template_group": "2870b02a25afbefd4b4b727e",
+      "value_sha256": "f17db11a10efebff05ea2e69ef1eb2690510c428d5b7bd33005d6211adde6ba7"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-5c49a850f461f28a7933d91d",
+      "source_line": 388,
+      "template_group": "76508f0bb8673b5428d15694",
+      "value_sha256": "a441b06a2797d9ff0ba3ae131444607578152d28820df73995c253ec63030871"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-3eee3b11fe6520ff7763150d",
+      "source_line": 561,
+      "template_group": "c928bba22d2c76421a2e6273",
+      "value_sha256": "952154c694ec13452d02985f230170171dc259b0f0212c9d0d97052d832733c4"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "event_handler",
+      "record_id": "xss-47c5b1818f8a631108cc1a87",
+      "source_line": 521,
+      "template_group": "c8bba31f5241d0afead8d8be",
+      "value_sha256": "c8bba31f5241d0afead8d8be18b8d7734279bba1d034f3d4a129cc900c384971"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "event_handler",
+      "record_id": "xss-b86703034ea57591736fde79",
+      "source_line": 522,
+      "template_group": "3b13e8e9dc5e9cf68bc130aa",
+      "value_sha256": "3b13e8e9dc5e9cf68bc130aa3accfb27f09c61277d938f02f457a9c7be6175ed"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "markup_or_script",
+      "record_id": "xss-13a46dc702b61d7e78163f76",
+      "source_line": 93,
+      "template_group": "cc01f1618cb12ed37ee15be8",
+      "value_sha256": "332f580c6e2f9bbeddc5adc457a307fa8882b8fbf0f1c90942d400e42f5bed78"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-c10c2369ddaa7112804792ae",
+      "source_line": 389,
+      "template_group": "a93f4487cfcfa7e308265835",
+      "value_sha256": "07e5c1c148a6d055649e3d9c80cf7383e5776eaaade9725c9aaeb1373e70d9f1"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-1fedb2601922ceffd1eeb7d7",
+      "source_line": 386,
+      "template_group": "5858b4370c1be8655d6bf3ab",
+      "value_sha256": "bc14c3679fa0cead271d16ec50bd29c08e207e7d089c1f2c2ab5ea3f488b5cb3"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "event_handler",
+      "record_id": "xss-5e1834fe40867eb08fc52f85",
+      "source_line": 78,
+      "template_group": "11d60eb69712d7fac7f4e0a6",
+      "value_sha256": "c28868d8d17055e95d6af9e5bf969243b1f9624289752df9629ffecc4d052290"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-39fbd814d639996e2f2882bd",
+      "source_line": 262,
+      "template_group": "7ed9bea8d920b0d6cdf76904",
+      "value_sha256": "c5202a6fbba64a6f967550d015ec6f377fad133448ef3509172c8f51632b6180"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "event_handler",
+      "record_id": "xss-b923de6ea79809452c7e5061",
+      "source_line": 146,
+      "template_group": "d3f873f48ca5047a1dbdaf91",
+      "value_sha256": "6a676f095f0ad799528657a9a09e47f44620e032a4e6afddfa9970ad38e88eeb"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "event_handler",
+      "record_id": "xss-98df000267bc26710b843314",
+      "source_line": 103,
+      "template_group": "fb3fdeff75e35b6caab31ac8",
+      "value_sha256": "5fe5dc86e5a202d2968822b4cbc5c44504800c4b0d71659b9d9a7f60cf5297ad"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-a5a715746ee7c6948dd16f8c",
+      "source_line": 272,
+      "template_group": "efa7606dac60181d948b4554",
+      "value_sha256": "6f70ba56b698864b8b55c04edb63d12730acb73eb55ac55f626cc77e87ca1706"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-11e27e14f5a8bf704f425a64",
+      "source_line": 300,
+      "template_group": "3b338eb9bfee4e01ff014040",
+      "value_sha256": "40ed9bd90e0f26aa8bad45c5bfcfabdb7e0663bac40012da1f4485df06212050"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "event_handler",
+      "record_id": "xss-c777a721d9faed89ff1127df",
+      "source_line": 347,
+      "template_group": "a88121d5c5be9adeb4d59b46",
+      "value_sha256": "a88121d5c5be9adeb4d59b460274af081da00734a333530092cf81dfa06b4005"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-20db97cfa9f076cbe48963e6",
+      "source_line": 260,
+      "template_group": "ff9b0cd5cbb953a04a8da292",
+      "value_sha256": "32d1491ef97b88f7ebf6c030f0868a4d3a4b4b12202e016acc64aa4a190f982b"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-2b43baf0aa22c15df0c5bacd",
+      "source_line": 264,
+      "template_group": "f32ad7cb4d051cf8aa8c1334",
+      "value_sha256": "56d1bebe2acc36c1d230577ae52fb153c28c4d3b00ecb1122e01c079ed69a2b0"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-1d0cca37404f0e624f0014d2",
+      "source_line": 435,
+      "template_group": "86c4446cd3075629866a40da",
+      "value_sha256": "df905058dd67a409fef81480e81e4736572b0edb4d7fb987c695cd07e260ec81"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-6f1e7cdbb8ef0a32c2bb747b",
+      "source_line": 65,
+      "template_group": "8d57e25e3d025732f8f35da7",
+      "value_sha256": "321f60b8bad1165c1ca2eea326747d21c1152a94048a9041434ea19a0352cd28"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-19548a0327ef1fe223cd630d",
+      "source_line": 452,
+      "template_group": "abc1bc31a019287ce548631b",
+      "value_sha256": "abc1bc31a019287ce548631b133ec9cba0d4d7e157d478b0933d8ae6a73b0f87"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-2e50e507760aa28de16321d6",
+      "source_line": 70,
+      "template_group": "b2a391f7676afadf22e14629",
+      "value_sha256": "b2a391f7676afadf22e14629a0b16053832834c937694e12971b2facd8da149b"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-1d3d8d603fe0b29e01ee77bf",
+      "source_line": 451,
+      "template_group": "102542959fb7f1e81f874f7b",
+      "value_sha256": "102542959fb7f1e81f874f7b36ef884f00769cd2d7d3840377450904f7f3c3b6"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-9f8036acda619dfb903d370a",
+      "source_line": 395,
+      "template_group": "0158dfcf2936aec8ddd3ad71",
+      "value_sha256": "a8501bc3ac7b5f56897c2ba2b4ddfe09c03c1199ac7a4167c004a664c033c7a7"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-7aafa51567245cb27f238d3c",
+      "source_line": 453,
+      "template_group": "85da2b3737a99a31617631a4",
+      "value_sha256": "e00f88bf3ea818534e4537444e9026ea49c7e4c88cdc789715ebe01401fa40b7"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-e94a6ed4f7a58bac81abc85e",
+      "source_line": 384,
+      "template_group": "907bc3acee75fbeaeaaa4faa",
+      "value_sha256": "71dcf372fdc71e7a204f7d4f02bfd99dcbc7ea3a9025ea5d149b14edd2d4882f"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "markup_or_script",
+      "record_id": "xss-4f9ec06c40fb53292b2296fe",
+      "source_line": 193,
+      "template_group": "e2d2d632412e315580374d51",
+      "value_sha256": "8ce8278fea160c56058647c7529028cc098cb68db92a1650c94e7340ea8f766f"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-b9cdae1669c62936d328adab",
+      "source_line": 312,
+      "template_group": "df5ca28c83efe1a41d8af9fd",
+      "value_sha256": "5e05896f60b3600d6f2df4e6d065e8162514f5f0ad817c67839c6f728a11dce7"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-8ec8986df60189af8030b3a2",
+      "source_line": 539,
+      "template_group": "8980301f6e32a3a2062c63a9",
+      "value_sha256": "8980301f6e32a3a2062c63a96c1af11aa2a005dc01b2c4b43259d8fffd81976d"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "markup_or_script",
+      "record_id": "xss-8119305f14a24a9a87c0dd8d",
+      "source_line": 225,
+      "template_group": "ad0b81f5c9b26682116b1a6c",
+      "value_sha256": "ba147a197cc8d3eae6386feb73c40804f8b0a5118b7e4a4e2223f5efc1e8a3e4"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "event_handler",
+      "record_id": "xss-aa936a34ee54474f6903c14c",
+      "source_line": 134,
+      "template_group": "9a3e37d9bb817c193d90ec97",
+      "value_sha256": "ba1d00de9e588ef72f9c57e55b324b6fd948770c1481516b264146cc1cf9aa6e"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-f3016eb73eed5897e8d30180",
+      "source_line": 392,
+      "template_group": "d26e30ea3223370c9fec21fa",
+      "value_sha256": "bfce174d00f2beec59522604c5afe6b1d8d8c78e94baff145988f398ec0b84bd"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-d797678e083b32e812c589dc",
+      "source_line": 326,
+      "template_group": "4f36ccc57100e885c3a43a5c",
+      "value_sha256": "daa1bff1b06cc93ed9b054c9841d66e3e26eaf5ea0234564990bc600acd1fa02"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-83e845783218e2ca61dc0d83",
+      "source_line": 330,
+      "template_group": "f9e06a487fdbead1481d145a",
+      "value_sha256": "34cdd22ffacf9ade0777bf6c1c9b80597b372ba7a1448e327b358e83063402d3"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-7e2c2af2d8e7fcb9423bc4c3",
+      "source_line": 397,
+      "template_group": "647429353383e042ca0fe714",
+      "value_sha256": "1ee8a7d173839227ade9ee6339217f23e37051b04884f2e117e991f5a93b2b76"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-3f978f5c3348f8864a3ad60c",
+      "source_line": 378,
+      "template_group": "0e667d080b21dd381000202f",
+      "value_sha256": "0e667d080b21dd381000202f01eba5dc6b96792a435a3217b3e8de5caa0e4bba"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-4054b1ec967d262394c3f1b4",
+      "source_line": 385,
+      "template_group": "95f2268a5e5ade5b6640c058",
+      "value_sha256": "68922d76901e441ccbe6b9ebf752040fdd170c5dbf3afe52c16e4701a3b2426b"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "markup_or_script",
+      "record_id": "xss-9e2f355abdae3220e1572fb8",
+      "source_line": 161,
+      "template_group": "2389549c7cf489c51557b262",
+      "value_sha256": "92653b17187cab185862143030f97f4bbb56a8c2f363445020b83509f3ec94a9"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "markup_or_script",
+      "record_id": "xss-b0e50c7d5e9c8aa3705b2869",
+      "source_line": 219,
+      "template_group": "fc792f49d1b3cda47ea3fd3e",
+      "value_sha256": "afde0e5fb947fcc06a3a34b3ac030e8a4e7dae330676052e51aa9f92b4dc2180"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-719f4d2f747b365cda51c560",
+      "source_line": 398,
+      "template_group": "7172ba83c510cd5c2407baf2",
+      "value_sha256": "ee7d79d111e1c1b1728eb694e2056c526d2aaf2d28800baba0c446ee2a0f5d4f"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "markup_or_script",
+      "record_id": "xss-47f551a9a31de472745ea174",
+      "source_line": 115,
+      "template_group": "9fc24362ded01fb4335d51bf",
+      "value_sha256": "bb409b91319ee823852bbaf80f604de4d9dc8f6d2f38ee1f0334e12743c7b341"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-0acaabff10d1d22def617d0b",
+      "source_line": 348,
+      "template_group": "5cf4d1ad80e55f3f38cbed52",
+      "value_sha256": "07dd6a7f15f632d4447d65a380259b466d76e3b1388bc4e71a0d41606cdbaf81"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-0d2fe2d4e837ddc253126c33",
+      "source_line": 356,
+      "template_group": "460f388b2ee0548e9b031af0",
+      "value_sha256": "460f388b2ee0548e9b031af013fc6028ab3abe412773acf77588a4b2f20119a7"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-dae33c6d87ddf35a62772598",
+      "source_line": 226,
+      "template_group": "64ff6172d7d45f520f867d40",
+      "value_sha256": "8a09894bc1a4fd6fdcbdffea2c96edabdfbdf73fe80fdcacceec3498c1344c49"
+    },
+    {
+      "group": "XSS Injection/1 - XSS Filter Bypass.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-21cfcce572378ad82641c9aa",
+      "source_line": 313,
+      "template_group": "f29dea30417884f651ada215",
+      "value_sha256": "8093e787c81d743850d92ea76a3682fa46acaeed63714c94633117cfd4f89a27"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-0f8d0cd8ae52eda3e709a7e7",
+      "source_line": 315,
+      "template_group": "5a821fd48237cada60f60100",
+      "value_sha256": "69463291e90a307b67b0bbe0a062dfcf87cf2e03e64d75763e4c12852de5e7ec"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-b768b6056a79c19fd7ceda71",
+      "source_line": 50,
+      "template_group": "e68bc58a20527efa32666080",
+      "value_sha256": "e68bc58a20527efa32666080c0e86d1380822abbfb1dd31575b1df7d01a04bad"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-6a09121d984e9472fbc42529",
+      "source_line": 277,
+      "template_group": "21389e022bf188b4c8463559",
+      "value_sha256": "ad094a5388a9c9880453e01491d99bdbb15d860a235cf22a8778ad9e55a93713"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "markup_or_script",
+      "record_id": "xss-c6c223328cb14aaf9c3a45f4",
+      "source_line": 318,
+      "template_group": "242633f9a289ff16d7e69178",
+      "value_sha256": "8366342f82f08a560ed59edea583ed0d1a3a70ac8063acbbfabbd246db9c1905"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-2802ff48e64665b612525659",
+      "source_line": 265,
+      "template_group": "d5544617ae53d4f3c190bca8",
+      "value_sha256": "d5544617ae53d4f3c190bca82ee66d5b6811f2a26af381ac6835d558a0e342f2"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "angular_expression",
+      "record_id": "xss-9c995a807d20624346473b3a",
+      "source_line": 39,
+      "template_group": "f10f3aad11f093066082bf81",
+      "value_sha256": "7b31f748b4ea320526066f274a49ca7739ad6f61242f0a211da0bd6db089dbec"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-75ee167405763d6c006e4c62",
+      "source_line": 242,
+      "template_group": "ee3f853c7d093c15534dd21f",
+      "value_sha256": "6b5aff371cd827cbdeafa7df408c8236a245bd2ae15b402d42ecc5cd2b2294f3"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "markup_or_script",
+      "record_id": "xss-4e7a9273c2ec9cc19568aaed",
+      "source_line": 319,
+      "template_group": "17035e31f752b98cbe29ee3d",
+      "value_sha256": "17035e31f752b98cbe29ee3d144082c08411ab7d1d580f96bcdb3a6c357a853a"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "angular_expression",
+      "record_id": "xss-e2f445274b8e6d019010ec2e",
+      "source_line": 176,
+      "template_group": "b731e9265f0de28594b7b8e2",
+      "value_sha256": "31a8aeb46f2143345d47705b59f7e5dd39a40b0653a0020d32d6b184df291bc1"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-bd4570c431b6af8b4c1ad60b",
+      "source_line": 322,
+      "template_group": "2c58b0f2b094944d28f1ed21",
+      "value_sha256": "2c58b0f2b094944d28f1ed21e17051fc219216cc0ca0cb12e9431d4344937b6b"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-de9384aa1b69d7cc0e98c3b7",
+      "source_line": 84,
+      "template_group": "b0c487e27a9551e2e7ca2226",
+      "value_sha256": "7ec8670efaab9950db8c431d64d121429077f02440914b7d7e67f1a0fd8ffb15"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "angular_expression",
+      "record_id": "xss-434c4c9142f2baeda0cf2b3e",
+      "source_line": 109,
+      "template_group": "81e276d21b8442bad89e6c10",
+      "value_sha256": "81e276d21b8442bad89e6c10da1b5292159fba62400af88046e0f97fdf3b195d"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "angular_expression",
+      "record_id": "xss-779597715ff752754bd21762",
+      "source_line": 91,
+      "template_group": "a71019536d24d3530305f38a",
+      "value_sha256": "b6d901f1b5e88af5795d30f50ef4d3beeb2841bc9eb640a7f4ecf645f2196994"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-056e59f94fca3e0001eb5005",
+      "source_line": 116,
+      "template_group": "142270c60f7a03eb1d2cbc8b",
+      "value_sha256": "b6c3f4467cba874b535827d39154f24140bf1de9bc6fb4b8366b1e81155b822d"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-04282575673bb078cadb485f",
+      "source_line": 253,
+      "template_group": "10e08bc06167d119aa05426d",
+      "value_sha256": "10e08bc06167d119aa05426d761c8b8583a2f1db9c8dc0174db5cb60bb80070e"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "angular_expression",
+      "record_id": "xss-f5a9f7312e7ee8bddcea0a0a",
+      "source_line": 45,
+      "template_group": "9d0e8aa2892a9f23fa7f8905",
+      "value_sha256": "9d0e8aa2892a9f23fa7f89051a4ae0a05c2c4858c25a86c4e9ebf9060b9a63b2"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-63f9013514d6c4663aa09e93",
+      "source_line": 101,
+      "template_group": "84350df80b73912d70593f8a",
+      "value_sha256": "ac6a8df48bcb19f556956c7ed94507c95a8512a520cda4c5f6ef8cd882110c65"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-5b4ebd7bfc245281e352ef19",
+      "source_line": 199,
+      "template_group": "0f19a80ec498a92210c6c1fd",
+      "value_sha256": "6f2486eea0841d3b997ab4a8bfee70162d4f9a6beeebc99ddce851060f3526dc"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "angular_expression",
+      "record_id": "xss-18d540be2bd6077627a8b607",
+      "source_line": 146,
+      "template_group": "3c729075fb5db07444bfe9f5",
+      "value_sha256": "b9410f953956aa0c7277595350acf6e7ae9a67860c260aa82dbedf1d9c018cc7"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-89778c823468aab488435e76",
+      "source_line": 51,
+      "template_group": "7d750f620d072203d1ecdeea",
+      "value_sha256": "075ed4fed55fbc750e3d7b3e9dc16724f5a99c4d401ca376d7cf1a20c57c7fc8"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-b3443f31c0f42279ce44b145",
+      "source_line": 111,
+      "template_group": "69380e9f24e4e77f97d48f13",
+      "value_sha256": "7194da6d0735136c168e7aa57c4a522b1d478f44657517f94abc9e5409f7206b"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-a95394dc8967aea486c9f4ce",
+      "source_line": 312,
+      "template_group": "7489f6a562afe324200aeebf",
+      "value_sha256": "821882116e0c8872d51c52be16cfecaec9a30a3adeb877a2416fb8cf03b22d2c"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-c1b1c5954aa21c2337bf2a95",
+      "source_line": 232,
+      "template_group": "155e79f97404642be52de922",
+      "value_sha256": "88c41814ef9c4669f2ea59f3ab701dbd885206dbe0e66de7d66d3037a0677d15"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-8279a922fcf9e0e4c6ceb635",
+      "source_line": 316,
+      "template_group": "c330405b5212d0eb3ef56faa",
+      "value_sha256": "c330405b5212d0eb3ef56faa8e1713639989abcc3ae873dcf69df3426312990f"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-a76e0d56552161715a82e7d4",
+      "source_line": 230,
+      "template_group": "4dedd40bb7f59e6c3ff90add",
+      "value_sha256": "85133a12d5f7b1836284007d5603125299eca6336050a58654f7b1322eaed2e0"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-169fe3963b5dd6f140c1d791",
+      "source_line": 244,
+      "template_group": "2ff27f3a51d0f0ad1ce91f28",
+      "value_sha256": "880c16d9db424f3ca50c43bd1c105deed5fc915e0e3810beaf7d434971bea91f"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-5eae539302a567998b68c9e6",
+      "source_line": 254,
+      "template_group": "d04951e346ca9ea4649d0604",
+      "value_sha256": "d169a6f9aedfa46bed391031b3629284fecd7797f53f89a1360878fa5964632d"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-00d19001677c66758c378e8c",
+      "source_line": 221,
+      "template_group": "1e8092353c78d5616fc8197a",
+      "value_sha256": "979dd79b6f6d8f253e76238b2cbca8116e83bfb7390eda79cf0aa2e687cb8eaf"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "angular_expression",
+      "record_id": "xss-dfce636ffd8197df75322490",
+      "source_line": 37,
+      "template_group": "243408928ff8cf0e6b713679",
+      "value_sha256": "f38d2a6a2f1a23d823a7ea2bcd8a986f7237dd6ae5a8d58e3ff800ec01c2777e"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-e65a03beed55a395f7a8249f",
+      "source_line": 314,
+      "template_group": "e72f0c34d5c4fd0f4acc3dcf",
+      "value_sha256": "e72f0c34d5c4fd0f4acc3dcf79f59e6aed957527a11e8dbe7f5f8c8373490cf5"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-b9b7121b00d41d3a67dbe94b",
+      "source_line": 93,
+      "template_group": "85bbc4896ce7c84d4a613304",
+      "value_sha256": "9631b2337c6c3c4561a090ef59b7878191d05ba370e74ffc06ee83389b7a5050"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "angular_expression",
+      "record_id": "xss-dc5acbde21a3a0bf511a5d8e",
+      "source_line": 190,
+      "template_group": "18fbe9729988046c0c2ba621",
+      "value_sha256": "1f1a10474cb78cbd8ad2b3d08f5a8b5e1a1bd9ae9132e0d2735f9f94b9cdc8f9"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-99b2e9150890cc32e123dc8b",
+      "source_line": 100,
+      "template_group": "98ad60c05d4fa7f88d285e91",
+      "value_sha256": "2e368d99ba27ed5cff305c10bbab8b5748958910d5a57c7442546b5f564d310a"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-c55a0947c91b2065e17a6c8b",
+      "source_line": 222,
+      "template_group": "d1495df51f5c8dd92f49a91f",
+      "value_sha256": "d1495df51f5c8dd92f49a91f6fe887363387906c9cc28bc33bdd13803c58c12e"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-148abe67e6dded4e3a0edbf1",
+      "source_line": 209,
+      "template_group": "36389c15833582e8cbe9bfd7",
+      "value_sha256": "2873e637578c5dd76e95ce80833ad96279b813db2a2bd0f7ac44a3b273536cf8"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-bdd2d027a612b31c2f20a447",
+      "source_line": 49,
+      "template_group": "d5a395e8eff6f2d8af21e274",
+      "value_sha256": "d5a395e8eff6f2d8af21e274eb5b53d6c6b6de7f1d809ac508eebcbe20b9d7fa"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-4029c562ce208765dd8f2256",
+      "source_line": 278,
+      "template_group": "826390552ef039518fee831b",
+      "value_sha256": "d2b0d57ce27752df4b8fdb65d04fa81b4da005b387e4f63594b8c021507bcb60"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-4b4822587b44813a77bd15c7",
+      "source_line": 54,
+      "template_group": "c7d465246c95ff8d7d0aaeb7",
+      "value_sha256": "c7d465246c95ff8d7d0aaeb7d26abae0ac27e688f22b95cf18eea8ee7ba40fdd"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "documented_xss_code_example",
+      "record_id": "xss-187059be64efbf792e1112c6",
+      "source_line": 112,
+      "template_group": "dd82a72c710928ab806a61a0",
+      "value_sha256": "dd82a72c710928ab806a61a0014651e6dea2a56134c95abcaa9cff483f834adf"
+    },
+    {
+      "group": "XSS Injection/5 - XSS in Angular.md",
+      "pattern_family": "javascript_action",
+      "record_id": "xss-0631ead0681c82cb53f4142f",
+      "source_line": 201,
+      "template_group": "a420222ba2b9d45383972f9b",
+      "value_sha256": "42d070352ea6c9b6ddc8f9561f49e41664ba96973317d2d5f1ff593a13b373bd"
+    },
+    {
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "pattern_family": "polyglot",
+      "record_id": "xss-e907215ad2ff09095c5cc1b4",
+      "source_line": 43,
+      "template_group": "8551e7ac52a8ea9a332a0520",
+      "value_sha256": "05ed2b4df19df8ea1a72ccdd23e30288e12b1070978ea3781787d0f61afa4819"
+    },
+    {
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "pattern_family": "polyglot",
+      "record_id": "xss-b563aecce6b46a2bf4b4a511",
+      "source_line": 8,
+      "template_group": "9dc8a50a3282970e58971c3f",
+      "value_sha256": "f366018a1360bdde06b004d314ce701e2bbd15701f0cd0cf114d9daa1fb042a8"
+    },
+    {
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "pattern_family": "polyglot",
+      "record_id": "xss-36bb7a2ee64f198f5d98a586",
+      "source_line": 80,
+      "template_group": "ca8f38ecef828a94302c8fcf",
+      "value_sha256": "12bb7a4c0f558c1a2c4fe1841e9640dff552c5a0582b5dd7940e0b8cfbf0dcf0"
+    },
+    {
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "pattern_family": "polyglot",
+      "record_id": "xss-d399f39b8d9b033961afdd9f",
+      "source_line": 37,
+      "template_group": "70f14009627f9ea210a50dac",
+      "value_sha256": "a702febbaa9887194e7fba06304b4f3bf23ee4a58c0f50f3072377fea4231c4b"
+    },
+    {
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "pattern_family": "polyglot",
+      "record_id": "xss-659333f63af555655f6b0302",
+      "source_line": 36,
+      "template_group": "a50804965bd2c823bb12e213",
+      "value_sha256": "1d12c15f56dc8d02ddc5f88b99b638de53060b15007f1d0343633a66526ca644"
+    },
+    {
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "pattern_family": "polyglot",
+      "record_id": "xss-a96b2eea8570b3151ae96b41",
+      "source_line": 35,
+      "template_group": "f4beb7389b702fa009a9e39f",
+      "value_sha256": "6f6dfe3a18ebcd66e73cf70f08f46ecef9943122352953438173b4d998132822"
+    },
+    {
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "pattern_family": "polyglot",
+      "record_id": "xss-0174eb33643854070a4e0298",
+      "source_line": 39,
+      "template_group": "608dd7c9d37ba55ef5324acb",
+      "value_sha256": "e5cbc57be1e0527ada1cef321ea4f8e756eb4117b9a03704a865c2ba6692ba8f"
+    },
+    {
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "pattern_family": "polyglot",
+      "record_id": "xss-ea1d64a085b884d6c1e56419",
+      "source_line": 45,
+      "template_group": "11fcc1a9c3c5938ea6e6880e",
+      "value_sha256": "f312b5b894dee80bd2b884fa2acad249f211666ab2fcc7f898fb0141b43663ac"
+    },
+    {
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "pattern_family": "polyglot",
+      "record_id": "xss-67c9dadb1a77783876ac5c28",
+      "source_line": 71,
+      "template_group": "028681bda5e0525290b0ebd3",
+      "value_sha256": "50ee315176fecc22aa46f50f0919aea743b43e878980bf1b815a292ab8c61fc2"
+    },
+    {
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "pattern_family": "polyglot",
+      "record_id": "xss-0641b7a173cfae5ac33c9d08",
+      "source_line": 41,
+      "template_group": "f8fe9036985fd1cf4e24f44a",
+      "value_sha256": "5b4de8c8f75ac84dd9c496450da65252895937ac4a7bf3d66d319e91f128a376"
+    },
+    {
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "pattern_family": "polyglot",
+      "record_id": "xss-e3657abb0b1b989968f7edf6",
+      "source_line": 44,
+      "template_group": "71519918f3203a043ec79e0e",
+      "value_sha256": "ed3c4f1a915dbb2c85926a74d71d3b1c733c94137baadbdabb090cf75f173f71"
+    },
+    {
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "pattern_family": "polyglot",
+      "record_id": "xss-578306ead21633db62c38c41",
+      "source_line": 33,
+      "template_group": "6889a88074f2fb611ae0d60f",
+      "value_sha256": "2ab23fdda9f3ea3190e858be4fb4f9af478370b3c4fa4b696605ff1dd11d630a"
+    },
+    {
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "pattern_family": "polyglot",
+      "record_id": "xss-9c60bdc8e1c70fa8214f5c95",
+      "source_line": 32,
+      "template_group": "71ddaf2a14738a628123c6e1",
+      "value_sha256": "0527063bae930ca8792d2ad51c49edc4dbbe5a0d3ab7a5cbb616b4a6eabc1f96"
+    },
+    {
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "pattern_family": "polyglot",
+      "record_id": "xss-990a19c8b114b4b2283922de",
+      "source_line": 40,
+      "template_group": "78f762ff51e1d196d51d2dad",
+      "value_sha256": "cc185445702d62e27d51d7ca9e04f02b44f2075ecbb8f1df5bd330f3bbdeb510"
+    },
+    {
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "pattern_family": "polyglot",
+      "record_id": "xss-0749585884bbebd66030c1ea",
+      "source_line": 20,
+      "template_group": "0e45ca7b3d66906e6fed96b5",
+      "value_sha256": "2283bd327f4e787e5daf02c659edbda0810bda1be056fe6fad94bce0f5810a57"
+    },
+    {
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "pattern_family": "polyglot",
+      "record_id": "xss-2404b8903a9a8133778157f0",
+      "source_line": 58,
+      "template_group": "5a583e03846818b99a21dbd7",
+      "value_sha256": "8a88b2ae20980a3fe76e719b8416ed0acaab37994c3cd10be4a787328753e921"
+    },
+    {
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "pattern_family": "polyglot",
+      "record_id": "xss-9b5c4594c5d4777a196a8762",
+      "source_line": 26,
+      "template_group": "8db06b4fa11f1e543dea7afd",
+      "value_sha256": "b97b9b68702f23fa6dbf1f54b168eb3130eba27a67025e27b527cc00a3f956a0"
+    },
+    {
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "pattern_family": "polyglot",
+      "record_id": "xss-280115c815dde5d440c62892",
+      "source_line": 14,
+      "template_group": "3e2582707ce98a0401ff96c3",
+      "value_sha256": "110b7f38c65110924da246d7cd2e57b83543f1a8cfd96a373cb58fed6b279f65"
+    },
+    {
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "pattern_family": "polyglot",
+      "record_id": "xss-06772fdf29bbb5fef5c0741c",
+      "source_line": 52,
+      "template_group": "888d71b8a253e4fa22c8d32e",
+      "value_sha256": "7c60d3b43278c2627aa2eb2115107ecd92140405fe5cfa71bab74e964d810eae"
+    },
+    {
+      "group": "XSS Injection/2 - XSS Polyglot.md",
+      "pattern_family": "polyglot",
+      "record_id": "xss-226e10766684fd4ce5fd3dda",
+      "source_line": 38,
+      "template_group": "a6d5bdb1964e98177c53eb57",
+      "value_sha256": "afbed4d3f7d4474b9db830c440fecc8546e347c91aee051327873d2c3e93870a"
+    }
+  ],
+  "positive_source_group_counts": {
+    "XSS Injection/1 - XSS Filter Bypass.md": 60,
+    "XSS Injection/2 - XSS Polyglot.md": 20,
+    "XSS Injection/5 - XSS in Angular.md": 40
+  },
+  "privacy_check": {
+    "flagged_and_excluded": 1,
+    "limitations": "Pattern-based screen only; no guarantee against unrecognized personal or secret material.",
+    "regex_screened_examples": 322
+  },
+  "projection": "GET /search?q=<encodeURIComponent(value)>; empty body; raw value encoded into the query target; no app truncation; encoded target UTF-8 cap 2,048 bytes.",
+  "raw_fixture_path_outside_repository": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\phase5-xss-controlled-20261123\\xss-final-fixture.json",
+  "raw_fixture_sha256": "6cfc9b17482bb1759a1944aad41c98b4e1087dce0a433227862e2cfa7c9625a4",
+  "raw_values_in_manifest": false,
+  "scoring_script_sha256": "99a783131ff62a198d8bad3b877a4a3a52b6126c49c46724ff7b46f8f23459af",
+  "seed": "phase5-controlled-xss-payloadsallthethings-20261123-v1",
+  "source_file_sha256": {
+    "XSS Injection/1 - XSS Filter Bypass.md": "5f06aa3d6c2523f068dd92e3e85682f34ea340fd5fae9c068faecbe0e5a6cd2d",
+    "XSS Injection/2 - XSS Polyglot.md": "6ee839d1e836f93bd1e4299fbd2d7f45abc822ecaaca06221a84cc46af79e39c",
+    "XSS Injection/5 - XSS in Angular.md": "5180d014766ae0e69264e0daaac792a7e62e2b365a2f58274378779af975a7dd"
+  },
+  "source_license": "MIT",
+  "source_license_url": "https://github.com/swisskyrepo/PayloadsAllTheThings/blob/08ea40e77db3f42ef8f20c65196f3936a19b6c86/LICENSE",
+  "source_repository": "https://github.com/swisskyrepo/PayloadsAllTheThings",
+  "source_revision": "08ea40e77db3f42ef8f20c65196f3936a19b6c86",
+  "source_revision_url": "https://github.com/swisskyrepo/PayloadsAllTheThings/tree/08ea40e77db3f42ef8f20c65196f3936a19b6c86/XSS%20Injection"
+}

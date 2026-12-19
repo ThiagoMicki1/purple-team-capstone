@@ -1,0 +1,55 @@
+{
+  "classifier": {
+    "C": 1.0,
+    "class_weight": "balanced",
+    "max_iter": 1000,
+    "random_state": 20261205,
+    "solver": "liblinear",
+    "type": "LogisticRegression"
+  },
+  "dedup_silence_seconds": 60,
+  "episode_gap_seconds": 60,
+  "false_incident_budget_per_benign_source_hour": 0.01,
+  "feature_names": [
+    "flows_per_10s_window",
+    "distinct_destination_count_capped_1024",
+    "distinct_destination_ports_capped_1024",
+    "tcp_fraction",
+    "udp_fraction",
+    "icmp_fraction",
+    "syn_without_ack_fraction",
+    "single_packet_fraction",
+    "mean_duration_source_units",
+    "bytes_per_packet"
+  ],
+  "fixed_rule": {
+    "cutoff": 1024.0,
+    "expression": "distinct_destination_ports_capped_1024 >= cutoff",
+    "selection": {
+      "cutoff": 1024.0,
+      "false_incident_budget_per_benign_source_hour": 0.01,
+      "selected_on": "validation only; 201 score quantiles plus no-alert point",
+      "validation_false_incident_rate": 0.0
+    }
+  },
+  "latency": {
+    "fixed_rule_p50_ms": 0.0005,
+    "fixed_rule_p95_ms": 0.0006,
+    "measured_calls": 1000,
+    "model_p50_ms": 0.137,
+    "model_p95_ms": 0.1451,
+    "scope": "warm in-process scorer; excludes flow collection and window formation",
+    "warmup_calls": 300
+  },
+  "model_cutoff": 1.0,
+  "model_cutoff_selection": {
+    "cutoff": 1.0,
+    "false_incident_budget_per_benign_source_hour": 0.01,
+    "selected_on": "validation only; 201 score quantiles plus no-alert point",
+    "validation_false_incident_rate": 0.0
+  },
+  "model_version": "pt-portscan-flow-logreg-dorothea-v1",
+  "preprocessing": "StandardScaler fitted on D1 train source groups only",
+  "protocol": "portscan-dorothea-episode-v1",
+  "window_seconds": 10
+}

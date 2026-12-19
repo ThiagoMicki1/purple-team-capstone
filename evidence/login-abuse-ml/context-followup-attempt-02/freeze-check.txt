@@ -1,0 +1,4 @@
+PASS: source, rule, feature code, both models, preprocessing, cutoffs, dependencies, development inputs, and pre-training test seal verified before opening test rows/map.
+Freeze: 2026-12-05T04:49:26.167427+00:00 UTC.
+Verified: 2026-12-05T04:49:40.153788+00:00.
+Sealed test SHA-256: 549cb0b1f81cb824d017e83a53ebe04108a63beb5a20dd872d9f5189319fd09b

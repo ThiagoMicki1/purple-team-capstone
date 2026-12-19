@@ -1,0 +1,36 @@
+Clean initial checkout: True
+36870cbbdfe7864698e1adf644c7bf772f67ebb7
+Installed 10 files. Assess isolated copy. Confirm deployment status before any live action.
+Installed 0 files. Assess isolated copy. Confirm deployment status before any live action.
+Identical path and SHA-256 snapshot after second install, 11 paths:
+.github/workflows/defensive-checks.yml 0CC7D733C3EAAF8AE40CF41DC17DC5EE0065C974DC103FC65ECD3CA5AAA63700
+lab/checks/approved-revisions.json E822253012A064201F314BD061859FC3F245DEA2A4206D0949E95E2F7C70E03E
+lab/checks/checks.py 50D9BAD7E375C33A0AE1FAEA93872D06F77D20EFA61B1C3C71FBE5AC2417575F
+lab/checks/display_fixture.py 967080EEB39E65558C9549BEDE307D036795C22A557B3CAA36FD92C8FE603FAC
+lab/checks/inventory_fixture.py FD6FE9A28129BFE255944D0C5EB7099DEF6050C1E9ECD02E0FD8DEF1ACBF09CB
+lab/compose.checks.yaml 1D9F797462457B55414B07CA8E5FA74924C0AD3B51AC9D18C8634F8EF9BBBE9F
+lab/compose.isolated.yaml 4D2833369E918691ED32A6B08FD4C0A22510D2DFBD8E43C24B48145366640CDF
+lab/compose.yaml D5BD89C497C4C8A279B3605323B3B09DD5F1B1020F02E1BAD872DEC6F22D6226
+lab/nginx.conf 1F8499ACAF5495D6409191FF0E460AFCCE4EA84436042D789CF6ABA637767477
+lab/onboarding.env 248C6E2D747FBC6DFB8AF922403E980B8155D7A1577FD99C797AFD3AB19BCD23
+lab/onboarding.json F47D92260140572E89562A752191C24E0A7165E80AFEC6F872AAE060575E2D52
+Installed 0 files. Assess isolated copy. Live routing requires separate approval.
+live -> Assess isolated copy. Live routing requires separate approval.
+Installed 0 files. Assess isolated copy. Confirm launch and obtain separate routing approval.
+prelaunch -> Assess isolated copy. Confirm launch and obtain separate routing approval.
+Installed 0 files. Assess isolated copy. Confirm deployment status before any live action.
+unknown -> Assess isolated copy. Confirm deployment status before any live action.
+{
+    "profile":  "Juice Shop 19.0.0",
+    "source_revision":  "36870cbbdfe7864698e1adf644c7bf772f67ebb7",
+    "live_status":  "unknown",
+    "app_entry_point":  "/nodejs/bin/node /juice-shop/build/app.js",
+    "health_route":  "GET / -\u003e HTTP 200",
+    "deployed_revision_evidence":  "Running image digest mapped to source SHA",
+    "owner_evidence_available":  [
+
+                                 ],
+    "next_action":  "Assess isolated copy. Confirm deployment status before any live action."
+}
+Unsupported profile. Phase 1 supports the pinned Juice Shop 19.0.0 checkout only.
+Unsupported checkout left untouched.

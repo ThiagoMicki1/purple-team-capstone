@@ -1,0 +1,544 @@
+{
+  "app_ids_present": false,
+  "cross_source_overlap": {
+    "exact": {
+      "ai-waf-dataset_vs_csic-2010_shared_groups": 8,
+      "ai-waf-dataset_vs_payloadsallthethings_shared_groups": 8,
+      "ai-waf-dataset_vs_synthetic_heavy_control_shared_groups": 6830,
+      "ai-waf-dataset_vs_synthetic_heavy_polymorphic_shared_groups": 8,
+      "ai-waf-dataset_vs_synthetic_shared_groups": 9728,
+      "csic-2010_vs_payloadsallthethings_shared_groups": 8,
+      "csic-2010_vs_synthetic_heavy_control_shared_groups": 1,
+      "csic-2010_vs_synthetic_heavy_polymorphic_shared_groups": 8,
+      "csic-2010_vs_synthetic_shared_groups": 8,
+      "payloadsallthethings_vs_synthetic_heavy_control_shared_groups": 1,
+      "payloadsallthethings_vs_synthetic_heavy_polymorphic_shared_groups": 8,
+      "payloadsallthethings_vs_synthetic_shared_groups": 39,
+      "synthetic_heavy_control_vs_synthetic_heavy_polymorphic_shared_groups": 1,
+      "synthetic_vs_synthetic_heavy_control_shared_groups": 8157,
+      "synthetic_vs_synthetic_heavy_polymorphic_shared_groups": 8
+    },
+    "template": {
+      "ai-waf-dataset_vs_csic-2010_shared_groups": 2,
+      "ai-waf-dataset_vs_payloadsallthethings_shared_groups": 2,
+      "ai-waf-dataset_vs_synthetic_heavy_control_shared_groups": 132,
+      "ai-waf-dataset_vs_synthetic_heavy_polymorphic_shared_groups": 2,
+      "ai-waf-dataset_vs_synthetic_shared_groups": 133,
+      "csic-2010_vs_payloadsallthethings_shared_groups": 3,
+      "csic-2010_vs_synthetic_heavy_control_shared_groups": 1,
+      "csic-2010_vs_synthetic_heavy_polymorphic_shared_groups": 2,
+      "csic-2010_vs_synthetic_shared_groups": 2,
+      "payloadsallthethings_vs_synthetic_heavy_control_shared_groups": 1,
+      "payloadsallthethings_vs_synthetic_heavy_polymorphic_shared_groups": 3,
+      "payloadsallthethings_vs_synthetic_shared_groups": 37,
+      "synthetic_heavy_control_vs_synthetic_heavy_polymorphic_shared_groups": 1,
+      "synthetic_vs_synthetic_heavy_control_shared_groups": 132,
+      "synthetic_vs_synthetic_heavy_polymorphic_shared_groups": 5
+    }
+  },
+  "cross_split_overlap": {
+    "exact": {
+      "train_vs_test_shared_groups": 10704,
+      "train_vs_validation_shared_groups": 10720,
+      "validation_vs_test_shared_groups": 6688
+    },
+    "template": {
+      "train_vs_test_shared_groups": 6777,
+      "train_vs_validation_shared_groups": 6886,
+      "validation_vs_test_shared_groups": 3228
+    }
+  },
+  "dataset": "neuroX3/MicroData",
+  "download_manifest": {
+    "files": [
+      {
+        "bytes": 6003325,
+        "path": "data/test/test-00000.parquet",
+        "sha256": "59d5f6060279d6edefd5cb94eee8f9ea99d5d476916a8afa17f565b1b6b19937"
+      },
+      {
+        "bytes": 1209994,
+        "path": "data/test/test-00001.parquet",
+        "sha256": "d45b5949db7b4b4af36fa1bf10b74285fe827564415a9216564f0a1491f55cbd"
+      },
+      {
+        "bytes": 6021774,
+        "path": "data/train/train-00000.parquet",
+        "sha256": "9cc88cbe063cc3f1604a58f6b3c3de12c473a8c8c04e5e87508b54b32d1cf6c6"
+      },
+      {
+        "bytes": 6019304,
+        "path": "data/train/train-00001.parquet",
+        "sha256": "f5c22911a33ad6edb63ffaa9bf0cb13f6b80f19e2ee5a8be58efb3971399a513"
+      },
+      {
+        "bytes": 5988175,
+        "path": "data/train/train-00002.parquet",
+        "sha256": "0dd5cc3c2330b08692c0c4c8b23507d83aa424718ff246e726c67a08044da333"
+      },
+      {
+        "bytes": 5979024,
+        "path": "data/train/train-00003.parquet",
+        "sha256": "d2cb6197f4dc3a37a91bad2797859411d8d7ba4733400182632979a7f6a60e55"
+      },
+      {
+        "bytes": 5965218,
+        "path": "data/train/train-00004.parquet",
+        "sha256": "bdae60e36b501d263da523184476bbb7a63a42a8f32a8a8ea960a46f09d57315"
+      },
+      {
+        "bytes": 3551443,
+        "path": "data/train/train-00005.parquet",
+        "sha256": "569911cecf816c176eba513a4161a17c939bdc9e8ebf2c0f3cf91ef659b2b2d1"
+      },
+      {
+        "bytes": 5988015,
+        "path": "data/validation/validation-00000.parquet",
+        "sha256": "b68b89ba52c48a3f7803f3969b4c7d6527d5fcee2b4aaf836e140bc88ce8ee30"
+      },
+      {
+        "bytes": 1201667,
+        "path": "data/validation/validation-00001.parquet",
+        "sha256": "c593052fe75bf765fc3d192916c2bf3b9cc29394f3808b1c8a0d701eeca5378e"
+      }
+    ],
+    "revision": "6428f0c213737478aee09300c9566741dc6ec13a",
+    "total_bytes": 47927939
+  },
+  "feature_contract": {
+    "bounds_utf8_bytes": {
+      "body": 8192,
+      "method": 32,
+      "target": 2048
+    },
+    "fields": [
+      "method",
+      "target",
+      "body"
+    ],
+    "headers_dropped": true,
+    "host_used_as_model_feature": false
+  },
+  "final_model_scores_computed": false,
+  "holdouts_opened": false,
+  "label_consistency_mismatches": 0,
+  "license_claim": "MIT on dataset card; record-level upstream rights still require review.",
+  "raw_values_printed_or_written": false,
+  "revision": "6428f0c213737478aee09300c9566741dc6ec13a",
+  "source_app_attribution_established": false,
+  "source_ids_present": true,
+  "source_lineage_claim": [
+    "CSIC 2010-derived",
+    "PayloadsAllTheThings",
+    "notesbymuneeb/ai-waf-dataset",
+    "synthetic"
+  ],
+  "source_split_and_route_shortcut_note": "Counts are aggregate only; no request values are included.",
+  "split_results": {
+    "test": {
+      "distinct_exact_runtime_inputs": 72784,
+      "exact_juice_shop_q_profile_counts": {
+        "benign|/search": 188,
+        "polymorphic_hybrid|/search": 2
+      },
+      "expected_family_cue_counts": {
+        "benign_xss_cue": 3,
+        "sqli_expected_cue": 1049,
+        "sqli_header_only_cue": 378,
+        "xss_expected_cue": 2033,
+        "xss_header_only_cue": 1048
+      },
+      "families": {
+        "benign": 72131,
+        "ldap": 2539,
+        "path_traversal": 2598,
+        "polymorphic_hybrid": 21431,
+        "rce": 3132,
+        "sqli": 3428,
+        "ssrf": 3126,
+        "ssti": 3180,
+        "upload_injection": 2567,
+        "xss": 3314,
+        "xxe": 2554
+      },
+      "host_groups_with_at_least_20_positive_rows": {
+        "sqli": 6,
+        "xss": 6
+      },
+      "host_headers_present": 119518,
+      "labels": {
+        "0": 72131,
+        "1": 47869
+      },
+      "largest_host_group_by_family": {
+        "sqli": 658,
+        "xss": 665
+      },
+      "methods": {
+        "DELETE": 14106,
+        "GET": 38626,
+        "HEAD": 37,
+        "OPTIONS": 58,
+        "OTHER": 394,
+        "PATCH": 14392,
+        "POST": 38229,
+        "PUT": 14072
+      },
+      "near_duplicate_template_groups": 13801,
+      "other_method_rows": 394,
+      "parse_failures": 86,
+      "placeholder_or_reserved_host_count": 114648,
+      "positive_group_summary": {
+        "sqli": {
+          "groups": 788,
+          "groups_at_least_20": 22,
+          "largest_group": 641
+        },
+        "xss": {
+          "groups": 624,
+          "groups_at_least_20": 23,
+          "largest_group": 624
+        }
+      },
+      "positive_template_groups_at_least_20": {
+        "sqli": 22,
+        "xss": 23
+      },
+      "privacy_screen_counts_on_target_body_only": {
+        "email_like": 290,
+        "header_email_like": 115,
+        "header_jwt_like": 91,
+        "header_long_digit_run": 17,
+        "jwt_like": 44,
+        "long_digit_run": 49
+      },
+      "q_profile_counts_by_family": {
+        "benign": 1866,
+        "polymorphic_hybrid": 2
+      },
+      "route_count": 8303,
+      "rows": 120000,
+      "single_label_route_row_share": 0.06838333333333334,
+      "single_label_route_rows": 8206,
+      "source_family_counts": {
+        "ai-waf-dataset|benign": 20890,
+        "ai-waf-dataset|ldap": 202,
+        "ai-waf-dataset|path_traversal": 118,
+        "ai-waf-dataset|polymorphic_hybrid": 5101,
+        "ai-waf-dataset|rce": 638,
+        "ai-waf-dataset|sqli": 486,
+        "ai-waf-dataset|ssrf": 575,
+        "ai-waf-dataset|ssti": 74,
+        "ai-waf-dataset|upload_injection": 115,
+        "ai-waf-dataset|xss": 554,
+        "ai-waf-dataset|xxe": 41,
+        "csic-2010|path_traversal": 34,
+        "payloadsallthethings|ldap": 5,
+        "payloadsallthethings|path_traversal": 66,
+        "payloadsallthethings|polymorphic_hybrid": 4956,
+        "payloadsallthethings|rce": 186,
+        "payloadsallthethings|sqli": 533,
+        "payloadsallthethings|ssrf": 212,
+        "payloadsallthethings|ssti": 697,
+        "payloadsallthethings|upload_injection": 81,
+        "payloadsallthethings|xss": 366,
+        "payloadsallthethings|xxe": 151,
+        "synthetic_heavy_control|benign": 13690,
+        "synthetic_heavy_polymorphic|polymorphic_hybrid": 9005,
+        "synthetic|benign": 37551,
+        "synthetic|ldap": 2332,
+        "synthetic|path_traversal": 2380,
+        "synthetic|polymorphic_hybrid": 2369,
+        "synthetic|rce": 2308,
+        "synthetic|sqli": 2409,
+        "synthetic|ssrf": 2339,
+        "synthetic|ssti": 2409,
+        "synthetic|upload_injection": 2371,
+        "synthetic|xss": 2394,
+        "synthetic|xxe": 2362
+      },
+      "sources": {
+        "ai-waf-dataset": 28794,
+        "csic-2010": 34,
+        "payloadsallthethings": 7253,
+        "synthetic": 61224,
+        "synthetic_heavy_control": 13690,
+        "synthetic_heavy_polymorphic": 9005
+      },
+      "unique_host_header_count_hashed": 2523
+    },
+    "train": {
+      "distinct_exact_runtime_inputs": 307595,
+      "exact_juice_shop_q_profile_counts": {
+        "benign|/search": 920,
+        "polymorphic_hybrid|/search": 13,
+        "sqli|/search": 1,
+        "ssrf|/search": 1,
+        "xss|/search": 2
+      },
+      "expected_family_cue_counts": {
+        "benign_xss_cue": 13,
+        "sqli_expected_cue": 4730,
+        "sqli_header_only_cue": 1887,
+        "xss_expected_cue": 9389,
+        "xss_header_only_cue": 4910
+      },
+      "families": {
+        "benign": 335916,
+        "ldap": 12145,
+        "path_traversal": 12086,
+        "polymorphic_hybrid": 100778,
+        "rce": 14660,
+        "sqli": 15701,
+        "ssrf": 14635,
+        "ssti": 14739,
+        "upload_injection": 11978,
+        "xss": 15303,
+        "xxe": 12059
+      },
+      "host_groups_with_at_least_20_positive_rows": {
+        "sqli": 10,
+        "xss": 12
+      },
+      "host_headers_present": 557779,
+      "labels": {
+        "0": 335916,
+        "1": 224084
+      },
+      "largest_host_group_by_family": {
+        "sqli": 3009,
+        "xss": 2835
+      },
+      "methods": {
+        "DELETE": 66318,
+        "GET": 179863,
+        "HEAD": 168,
+        "OPTIONS": 192,
+        "OTHER": 1809,
+        "PATCH": 66105,
+        "POST": 178852,
+        "PUT": 66283
+      },
+      "near_duplicate_template_groups": 46796,
+      "other_method_rows": 1809,
+      "parse_failures": 410,
+      "placeholder_or_reserved_host_count": 535815,
+      "positive_group_summary": {
+        "sqli": {
+          "groups": 2621,
+          "groups_at_least_20": 34,
+          "largest_group": 2874
+        },
+        "xss": {
+          "groups": 2037,
+          "groups_at_least_20": 29,
+          "largest_group": 2843
+        }
+      },
+      "positive_template_groups_at_least_20": {
+        "sqli": 34,
+        "xss": 29
+      },
+      "privacy_screen_counts_on_target_body_only": {
+        "email_like": 1355,
+        "header_email_like": 448,
+        "header_jwt_like": 400,
+        "header_long_digit_run": 142,
+        "jwt_like": 224,
+        "long_digit_run": 230
+      },
+      "q_profile_counts_by_family": {
+        "benign": 8962,
+        "polymorphic_hybrid": 23,
+        "sqli": 1,
+        "ssrf": 1,
+        "xss": 4
+      },
+      "route_count": 34660,
+      "rows": 560000,
+      "single_label_route_row_share": 0.061157142857142854,
+      "single_label_route_rows": 34248,
+      "source_family_counts": {
+        "ai-waf-dataset|benign": 97077,
+        "ai-waf-dataset|ldap": 887,
+        "ai-waf-dataset|path_traversal": 505,
+        "ai-waf-dataset|polymorphic_hybrid": 24233,
+        "ai-waf-dataset|rce": 2729,
+        "ai-waf-dataset|sqli": 2248,
+        "ai-waf-dataset|ssrf": 2548,
+        "ai-waf-dataset|ssti": 405,
+        "ai-waf-dataset|upload_injection": 520,
+        "ai-waf-dataset|xss": 2600,
+        "ai-waf-dataset|xxe": 176,
+        "csic-2010|path_traversal": 193,
+        "payloadsallthethings|ldap": 47,
+        "payloadsallthethings|path_traversal": 280,
+        "payloadsallthethings|polymorphic_hybrid": 23438,
+        "payloadsallthethings|rce": 879,
+        "payloadsallthethings|sqli": 2382,
+        "payloadsallthethings|ssrf": 1018,
+        "payloadsallthethings|ssti": 3266,
+        "payloadsallthethings|upload_injection": 391,
+        "payloadsallthethings|xss": 1633,
+        "payloadsallthethings|xxe": 696,
+        "synthetic_heavy_control|benign": 62745,
+        "synthetic_heavy_polymorphic|polymorphic_hybrid": 42098,
+        "synthetic|benign": 176094,
+        "synthetic|ldap": 11211,
+        "synthetic|path_traversal": 11108,
+        "synthetic|polymorphic_hybrid": 11009,
+        "synthetic|rce": 11052,
+        "synthetic|sqli": 11071,
+        "synthetic|ssrf": 11069,
+        "synthetic|ssti": 11068,
+        "synthetic|upload_injection": 11067,
+        "synthetic|xss": 11070,
+        "synthetic|xxe": 11187
+      },
+      "sources": {
+        "ai-waf-dataset": 133928,
+        "csic-2010": 193,
+        "payloadsallthethings": 34030,
+        "synthetic": 287006,
+        "synthetic_heavy_control": 62745,
+        "synthetic_heavy_polymorphic": 42098
+      },
+      "unique_host_header_count_hashed": 7932
+    },
+    "validation": {
+      "distinct_exact_runtime_inputs": 72914,
+      "exact_juice_shop_q_profile_counts": {
+        "benign|/search": 191,
+        "polymorphic_hybrid|/search": 1,
+        "rce|/search": 1
+      },
+      "expected_family_cue_counts": {
+        "benign_xss_cue": 2,
+        "sqli_expected_cue": 956,
+        "sqli_header_only_cue": 393,
+        "xss_expected_cue": 2014,
+        "xss_header_only_cue": 1039
+      },
+      "families": {
+        "benign": 71953,
+        "ldap": 2538,
+        "path_traversal": 2579,
+        "polymorphic_hybrid": 21545,
+        "rce": 3225,
+        "sqli": 3335,
+        "ssrf": 3279,
+        "ssti": 3185,
+        "upload_injection": 2585,
+        "xss": 3282,
+        "xxe": 2494
+      },
+      "host_groups_with_at_least_20_positive_rows": {
+        "sqli": 5,
+        "xss": 7
+      },
+      "host_headers_present": 119491,
+      "labels": {
+        "0": 71953,
+        "1": 48047
+      },
+      "largest_host_group_by_family": {
+        "sqli": 643,
+        "xss": 625
+      },
+      "methods": {
+        "DELETE": 14079,
+        "GET": 38611,
+        "HEAD": 41,
+        "OPTIONS": 54,
+        "OTHER": 409,
+        "PATCH": 14377,
+        "POST": 38157,
+        "PUT": 14175
+      },
+      "near_duplicate_template_groups": 13790,
+      "other_method_rows": 409,
+      "parse_failures": 97,
+      "placeholder_or_reserved_host_count": 114695,
+      "positive_group_summary": {
+        "sqli": {
+          "groups": 767,
+          "groups_at_least_20": 22,
+          "largest_group": 615
+        },
+        "xss": {
+          "groups": 610,
+          "groups_at_least_20": 22,
+          "largest_group": 624
+        }
+      },
+      "positive_template_groups_at_least_20": {
+        "sqli": 22,
+        "xss": 22
+      },
+      "privacy_screen_counts_on_target_body_only": {
+        "email_like": 278,
+        "header_email_like": 79,
+        "header_jwt_like": 81,
+        "header_long_digit_run": 35,
+        "jwt_like": 39,
+        "long_digit_run": 49
+      },
+      "q_profile_counts_by_family": {
+        "benign": 1894,
+        "polymorphic_hybrid": 5,
+        "rce": 1
+      },
+      "route_count": 8428,
+      "rows": 120000,
+      "single_label_route_row_share": 0.06943333333333333,
+      "single_label_route_rows": 8332,
+      "source_family_counts": {
+        "ai-waf-dataset|benign": 20529,
+        "ai-waf-dataset|ldap": 223,
+        "ai-waf-dataset|path_traversal": 113,
+        "ai-waf-dataset|polymorphic_hybrid": 5162,
+        "ai-waf-dataset|rce": 569,
+        "ai-waf-dataset|sqli": 450,
+        "ai-waf-dataset|ssrf": 621,
+        "ai-waf-dataset|ssti": 65,
+        "ai-waf-dataset|upload_injection": 101,
+        "ai-waf-dataset|xss": 542,
+        "ai-waf-dataset|xxe": 39,
+        "csic-2010|path_traversal": 45,
+        "payloadsallthethings|ldap": 9,
+        "payloadsallthethings|path_traversal": 59,
+        "payloadsallthethings|polymorphic_hybrid": 5015,
+        "payloadsallthethings|rce": 166,
+        "payloadsallthethings|sqli": 515,
+        "payloadsallthethings|ssrf": 216,
+        "payloadsallthethings|ssti": 748,
+        "payloadsallthethings|upload_injection": 73,
+        "payloadsallthethings|xss": 354,
+        "payloadsallthethings|xxe": 154,
+        "synthetic_heavy_control|benign": 13565,
+        "synthetic_heavy_polymorphic|polymorphic_hybrid": 8897,
+        "synthetic|benign": 37859,
+        "synthetic|ldap": 2306,
+        "synthetic|path_traversal": 2362,
+        "synthetic|polymorphic_hybrid": 2471,
+        "synthetic|rce": 2490,
+        "synthetic|sqli": 2370,
+        "synthetic|ssrf": 2442,
+        "synthetic|ssti": 2372,
+        "synthetic|upload_injection": 2411,
+        "synthetic|xss": 2386,
+        "synthetic|xxe": 2301
+      },
+      "sources": {
+        "ai-waf-dataset": 28414,
+        "csic-2010": 45,
+        "payloadsallthethings": 7309,
+        "synthetic": 61770,
+        "synthetic_heavy_control": 13565,
+        "synthetic_heavy_polymorphic": 8897
+      },
+      "unique_host_header_count_hashed": 2549
+    }
+  },
+  "training_performed": false
+}

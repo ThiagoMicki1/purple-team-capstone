@@ -1,0 +1,40 @@
+{
+  "checkout_revision": "5c09dbe9a56e4e8b37bc910759a4f40bd176e58f",
+  "checkout_status_clean": true,
+  "generated_lab_files_remain": false,
+  "approved_fixture_remains": false,
+  "temporary_fixture_overlays_remaining": 0,
+  "compose_projects": [
+    {
+      "project": "purple-772a89660e39",
+      "containers": 0,
+      "networks": 0,
+      "volumes": 0
+    },
+    {
+      "project": "purple-2995baf1520c",
+      "containers": 0,
+      "networks": 0,
+      "volumes": 0
+    },
+    {
+      "project": "purple-4f33e908056e",
+      "containers": 0,
+      "networks": 0,
+      "volumes": 0
+    },
+    {
+      "project": "purple-d35c7884fe73",
+      "containers": 0,
+      "networks": 0,
+      "volumes": 0
+    },
+    {
+      "project": "capstone-p5-sqli-contract-20261121",
+      "containers": 0,
+      "networks": 0,
+      "volumes": 0
+    }
+  ],
+  "all_project_resources_removed": true
+}

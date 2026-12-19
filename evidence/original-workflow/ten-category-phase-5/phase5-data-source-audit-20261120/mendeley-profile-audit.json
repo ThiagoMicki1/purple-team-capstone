@@ -1,0 +1,374 @@
+{
+  "applications_contacted": false,
+  "approved_development_exports": {
+    "train-inputs.jsonl": {
+      "rows": 11230,
+      "sha256": "34ecdde8fc9153419e1414377bce6408f0c124b7433feba8d317c5c14acdc88b"
+    },
+    "validation-inputs.jsonl": {
+      "rows": 2408,
+      "sha256": "94b734e18cf9dd608cf9defbc117f5180e369bbcb57ba5e097383c68fc565bfc"
+    }
+  },
+  "audit_only": true,
+  "dataset": {
+    "collection_description": "Authors describe attack payloads collected from OpenBugBounty, SecLists, PayloadsAllTheThings, PortSwigger, and Kaggle sources, with benign URLs merged to reduce domain bias.",
+    "description_sha256": "c649c1c8efa9abefe33483a27e352d7bd583745002fe955d5907f6b599ada7e2",
+    "doi": "10.17632/zhzd5j9ffy.2",
+    "excluded_fields": [
+      "req_is_post",
+      "url_len",
+      "body_len",
+      "url_param_count",
+      "url_max_param_len",
+      "url_avg_param_len",
+      "body_param_count",
+      "body_max_param_len",
+      "body_avg_param_len",
+      "url_path_depth",
+      "url_domain_count",
+      "url_encoding_count",
+      "body_encoding_count",
+      "url_double_encoded",
+      "url_has_script_tag",
+      "body_has_script_tag",
+      "url_has_javascript_proto",
+      "body_has_javascript_proto",
+      "url_has_special_chars",
+      "body_has_special_chars",
+      "url_has_cookie_access",
+      "body_has_cookie_access",
+      "url_has_event_handlers",
+      "body_has_event_handlers",
+      "url_has_html_tags",
+      "body_has_html_tags",
+      "url_xss_score",
+      "body_xss_score",
+      "url_has_sql_keywords",
+      "body_has_sql_keywords",
+      "url_has_sql_comments",
+      "body_has_sql_comments",
+      "url_has_quote_injection",
+      "body_has_quote_injection",
+      "url_has_sql_functions",
+      "body_has_sql_functions",
+      "url_has_shell_operators",
+      "body_has_shell_operators",
+      "url_has_shell_commands",
+      "body_has_shell_commands",
+      "url_has_exec_wrappers",
+      "body_has_exec_wrappers",
+      "url_directory_traversal_count",
+      "body_directory_traversal_count",
+      "url_has_sensitive_files",
+      "body_has_sensitive_files",
+      "url_has_null_byte",
+      "body_has_null_byte",
+      "url_has_url_scheme",
+      "body_has_url_scheme",
+      "url_has_internal_ip",
+      "body_has_internal_ip",
+      "url_has_localhost",
+      "body_has_localhost",
+      "url_has_port_in_param",
+      "body_has_port_in_param"
+    ],
+    "field_contract": [
+      "method",
+      "url",
+      "payload",
+      "label"
+    ],
+    "file": "baseline_dataset.csv",
+    "file_bytes": 9163473,
+    "file_sha256": "d3b3509555924de6e1d37522806f2debd97ea6659e8254a95ad98d19c28a24d6",
+    "get_empty_body_rows": 21626,
+    "id": "zhzd5j9ffy",
+    "known_source_overlap": "SecLists is explicitly one of the attack sources; row-level source provenance is absent, so independent-origin rows cannot be identified.",
+    "label_semantics": "Dataset class label for Normal/XSS/SQLi request; no per-row exploit outcome or independent label audit is supplied in the description.",
+    "license": "CC BY 4.0 per Mendeley dataset page",
+    "method_counts": {
+      "GET": 21643,
+      "POST": 4093
+    },
+    "name": "Multi-Class Web Attack Dataset with Iterative LLM-Generated Adversarial Payloads",
+    "official_url": "https://data.mendeley.com/datasets/zhzd5j9ffy/2",
+    "raw_class_counts": {
+      "0": 12000,
+      "1": 3057,
+      "2": 3216,
+      "3": 2568,
+      "4": 3000,
+      "5": 1895
+    },
+    "retained_fields": [
+      "method",
+      "URL path/query only",
+      "payload as body"
+    ],
+    "rows": 25736,
+    "version": 2
+  },
+  "evaluation_scored": false,
+  "exact_deployed_profile_rows": {
+    "sqli": {
+      "benign_rows": 0,
+      "positive_rows": 0
+    },
+    "xss": {
+      "benign_rows": 0,
+      "positive_rows": 0
+    }
+  },
+  "historical_CRS_evaluation_opened": false,
+  "holdouts_opened": false,
+  "known_limits": [
+    "Exact deployed route/q profile support may be absent even though the schema has method, URL, and body.",
+    "Projecting an arbitrary single query parameter to the app's fixed q route changes the original path and can change attack context.",
+    "The dataset explicitly includes SecLists among its source collections and lacks row-level origin IDs; duplicate filtering cannot prove source independence.",
+    "Benign query values come from URLs but are not labeled as ordinary product-search behavior.",
+    "Dataset description provides class labels and derived features but no manual per-row label validation or exploit outcomes."
+  ],
+  "raw_values_printed": false,
+  "seclists_limited_privacy_screen": {
+    "limitations": "This is a conservative indicator scan, not a guarantee that payload lists contain no personal or secret material; flagged rows were not silently excluded.",
+    "method": "limited pattern scan for email-like text, JWT-like tokens, PEM private-key markers, and AWS access-key-like strings",
+    "patterns": [
+      "email_like",
+      "jwt_like",
+      "private_key_marker",
+      "aws_access_key_like"
+    ],
+    "raw_values_printed": false,
+    "results": {
+      "sqli": {
+        "files": {
+          "Generic-BlindSQLi.fuzzdb.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 41
+          },
+          "Generic-SQLi.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 267
+          },
+          "MSSQL.fuzzdb.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 16
+          },
+          "MySQL-SQLi-Login-Bypass.fuzzdb.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 5
+          },
+          "MySQL.fuzzdb.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 6
+          },
+          "Oracle.fuzzdb.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 54
+          },
+          "SQLi-Polyglots.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 3
+          },
+          "boolean_blind.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 56
+          },
+          "error_based.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 52
+          },
+          "inline_query.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 8
+          },
+          "quick-SQLi.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 77
+          },
+          "sqli.auth.bypass.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 96
+          },
+          "stacked_queries.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 9
+          },
+          "time_blind.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 31
+          }
+        },
+        "flagged_rows": 0,
+        "flagged_rows_excluded": 0,
+        "markers": {},
+        "rows_scanned": 801
+      },
+      "xss": {
+        "files": {
+          "XSS-BruteLogic.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 114
+          },
+          "XSS-Bypass-Strings-BruteLogic.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 17
+          },
+          "XSS-Cheat-Sheet-PortSwigger.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 6047
+          },
+          "XSS-EnDe-evation.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 164
+          },
+          "XSS-EnDe-h4k.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 206
+          },
+          "XSS-EnDe-mario.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 52
+          },
+          "XSS-EnDe-xssAttacks.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 109
+          },
+          "XSS-Fuzzing.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 3807
+          },
+          "XSS-Jhaddix.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 110
+          },
+          "XSS-OFJAAAH.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 2974
+          },
+          "XSS-Polyglot-Ultimate-0xsobky.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 1
+          },
+          "XSS-Polyglots-Dmiessler.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 11
+          },
+          "XSS-Polyglots.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 14
+          },
+          "XSS-RSNAKE.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 73
+          },
+          "XSS-Somdev.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 22
+          },
+          "XSS-Vectors-Mario.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 137
+          },
+          "XSS-innerht-ml.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 49
+          },
+          "XSS-payloadbox.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 2688
+          },
+          "xss-without-parentheses-semi-colons-portswigger.txt": {
+            "flagged_rows": 0,
+            "markers": {},
+            "rows_scanned": 8
+          }
+        },
+        "flagged_rows": 0,
+        "flagged_rows_excluded": 0,
+        "markers": {},
+        "rows_scanned": 16603
+      }
+    }
+  },
+  "single_query_value_projection": {
+    "benign": {
+      "cross_label_conflict_values_excluded": 1,
+      "exact_overlap_with_approved_development": 522,
+      "exact_overlap_with_projected_SecLists": 0,
+      "query_values_not_confirmed_as_search_traffic": true,
+      "template_group_count": 419,
+      "unique_projected_query_values": 604,
+      "unique_values_after_exact_overlap_and_conflict_removal": 82
+    },
+    "exact_cross_label_conflict_values": 1,
+    "mapping": "For offline audit only: GET with empty payload and exactly one nonempty URL query parameter maps that decoded value to the category's fixed route?q=<encodeURIComponent(value)>; Normal rows map to both fixed routes. This changes path and may change parameter name, so owner review is required before using it.",
+    "positives": {
+      "sqli": {
+        "cross_label_conflict_values_excluded": 1,
+        "exact_overlap_with_approved_development": 1436,
+        "exact_overlap_with_projected_SecLists": 25,
+        "template_group_count": 1647,
+        "template_groups_after_overlap_removal": 354,
+        "template_groups_with_at_least_20": 2,
+        "template_groups_with_at_least_20_after_overlap_removal": 0,
+        "template_overlap_with_approved_development": 1484,
+        "template_overlap_with_projected_SecLists": 27,
+        "unique_projected_values": 1871,
+        "unique_values_after_all_reported_overlap_removal": 360
+      },
+      "xss": {
+        "cross_label_conflict_values_excluded": 0,
+        "exact_overlap_with_approved_development": 1015,
+        "exact_overlap_with_projected_SecLists": 64,
+        "template_group_count": 1164,
+        "template_groups_after_overlap_removal": 146,
+        "template_groups_with_at_least_20": 0,
+        "template_groups_with_at_least_20_after_overlap_removal": 0,
+        "template_overlap_with_approved_development": 1041,
+        "template_overlap_with_projected_SecLists": 68,
+        "unique_projected_values": 1256,
+        "unique_values_after_all_reported_overlap_removal": 147
+      }
+    },
+    "raw_class_counts_after_projectability": {
+      "benign": 1228,
+      "sqli": 1882,
+      "xss": 1353
+    }
+  },
+  "training_performed": false
+}

@@ -1,0 +1,13 @@
+{
+  "active_configuration_changed": false,
+  "approval_sha256": "eeee87c619b1a04147817dc384f407d1dfb1677acc9e39b1b6d27a361d5ab3f0",
+  "approved_profile_ids": [
+    "form_search_sqli"
+  ],
+  "config_sha256": "2d419fc706ba95933daadd3378e7be08d0c8a321328a2a04889c8466024dd28c",
+  "monitoring_active": false,
+  "output": "evidence/compose-onboarding-matrix/phase2-discovery-verified-20261125/approved-form-profiles.json",
+  "proposal_sha256": "020ef41df018d8d5c0110ef1d2c6691c440e1fb4c408d62901318b603da2053b",
+  "runtime_verification_required": true,
+  "status": "PASS"
+}

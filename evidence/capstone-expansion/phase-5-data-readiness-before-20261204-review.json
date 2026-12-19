@@ -1,0 +1,57 @@
+{
+  "data_access": {
+    "CapstonePhase2Staging_enumerated": false,
+    "development_exports_read": false,
+    "holdout_read": false,
+    "private_split_artifacts_read": false,
+    "raw_source_read": false,
+    "read": "redacted project protocol and aggregate evidence only"
+  },
+  "evidence": [
+    "evidence/cmdi-lfi-extension/phase-2-audit.md",
+    "evidence/cmdi-lfi-extension/phase-3-model-freeze.md",
+    "evidence/cmdi-lfi-extension/phase-4-final-evaluation.md"
+  ],
+  "frozen_model": {
+    "manifest_sha256": "6091cd1a76a1f409ddfa728b889180b6dafd7f567f5927de9f9a43d31f6a8ef8",
+    "prior_model_only_test_evidence": "evidence/cmdi-lfi-extension/phase-4-final-evaluation.json",
+    "version": "cmdi-lfi-v2-b85d4c2e277d6ec3"
+  },
+  "qualifying_fresh_source_exists": true,
+  "reason": "The SR-BH source passes quality and independent-label audit, but its only sealed evaluation split was already used for model-only final evaluation. No fresh, unexposed, group-supported cohort qualifies for paired rules-versus-model scoring. The ECML/PKDD 2007 reuse license was not located; HttpParamsDataset supports only a narrower parameter-only study; Mendeley v2 was a metadata lead excluded from this extension audit.",
+  "required_to_resume": [
+    "identify a new independently labeled and group-supported unexposed evaluation cohort",
+    "freeze and hash the rules baseline and comparison protocol before scoring",
+    "obtain separate approval to release the exact cohort for final evaluation"
+  ],
+  "rules_baseline": {
+    "frozen_and_scored": false,
+    "paired_same_rows": false
+  },
+  "schema_version": "capstone-expansion-data-readiness/v1",
+  "source": "SR-BH 2020 Harvard Dataverse v1.2; CC0; independently labeled CAPEC-88 and CAPEC-126; strict subset audit and group-support evidence passed in the separate extension study",
+  "status": "unmeasured",
+  "qualifying_unexposed_evaluation_cohort_exists": false,
+  "sources_checked": [
+    {
+      "source": "SR-BH 2020 Harvard Dataverse v1.2",
+      "source_audit": "qualified source; test split already used for model-only final evaluation",
+      "paired_cohort": "not fresh/unexposed"
+    },
+    {
+      "source": "ECML/PKDD 2007 challenge",
+      "source_audit": "reuse license not located",
+      "paired_cohort": "not qualified"
+    },
+    {
+      "source": "HttpParamsDataset",
+      "source_audit": "MIT metadata; parameter-only scope only",
+      "paired_cohort": "not qualified for both target families/full HTTP claim"
+    },
+    {
+      "source": "Mendeley v2 public record",
+      "source_audit": "metadata lead excluded from extension audit",
+      "paired_cohort": "not qualified"
+    }
+  ]
+}

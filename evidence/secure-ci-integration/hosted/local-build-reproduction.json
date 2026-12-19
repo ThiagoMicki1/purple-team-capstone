@@ -1,0 +1,18 @@
+{
+  "schema_version": "secure-ci-local-build-reproduction/v1",
+  "purpose": "Reproduce the disposable hosted fixture Docker build locally; not a trusted release and not a promotion candidate",
+  "hosted_repository": "ThiagoMicki1/capstone-secure-ci-integration-20261204",
+  "hosted_main_revision": "cd61626b35f8e2cc76b132954da53496f9746a06",
+  "local_fixture_checkout": "capstone-hosted-release-fix clone at da7e6b96262be9106b64696cc63428a9afa04a79 when built",
+  "command": "docker buildx build --progress=plain --no-cache --platform linux/amd64 --provenance=false --sbom=false --file Dockerfile --tag secure-ci-hosted-repro:da7e6b96262b-nocache --output type=oci,dest=%TEMP%\\secure-ci-hosted-repro-20261204-002.oci.tar .",
+  "result": "passed",
+  "exit_code": 0,
+  "docker_server_version": "29.9.3",
+  "buildx_version": "v0.38.1",
+  "manifest_digest": "sha256:5e72085b129c5c5737068243e122e5fbebaba7a946f8937d32a8eba9da81eb4c",
+  "archive_sha256": "af1eea9a0766dc74e857287892974f5c46b58911c409365cf0965ca45a2d469a",
+  "archive_size_bytes": 66611712,
+  "archive_path": "C:\\Users\\THIAGO~1\\AppData\\Local\\Temp\\secure-ci-hosted-repro-20261204-002.oci.tar",
+  "identity_evidence": "hosted/fixture-source-identity.json",
+  "difference_from_hosted": "Local reproduction passed; it does not establish the cause of the hosted runner failure."
+}

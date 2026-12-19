@@ -1,0 +1,36 @@
+{
+  "schema_version": "capstone-disposable-candidate-scan/v1",
+  "image": "capstone-django-sqlite-excluded-candidate:20261204-01",
+  "image_id": "sha256:1cdb320a65c0db20d208b19a78e2e0bc9d1523fa95cf8b2c710898e1804b9f22",
+  "image_repo_digests": [
+    "capstone-django-sqlite-excluded-candidate@sha256:1cdb320a65c0db20d208b19a78e2e0bc9d1523fa95cf8b2c710898e1804b9f22"
+  ],
+  "dockerfile_sha256": "7a4186f9856c70dc64d519d1493263d94d3e4a268af6caa3fe46997dfc139be5",
+  "source_app_sha256": "cc97fc64f8568ff55e0179cd6fe2a6303bfc3e552ad371164daa721ed8fa2109",
+  "checked_in_app_sha256": "cc97fc64f8568ff55e0179cd6fe2a6303bfc3e552ad371164daa721ed8fa2109",
+  "syft_exit_code": 0,
+  "grype_version_exit_code": 0,
+  "grype_db_exit_code": 0,
+  "grype_scan_exit_code": 0,
+  "grype_version": "0.121.3",
+  "advisory_database": {
+    "schemaVersion": "v6.1.10",
+    "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-04T00:27:45Z_1796365309.tar.zst?checksum=sha256%3A6e4e69bb66b7b2d14337629042272975189baeb9d1d4dec5668df1a77e57bbb7",
+    "built": "2026-12-04T06:21:49Z",
+    "path": "C:\\Users\\Thiago Micki\\AppData\\Local\\cache\\grype\\db\\6\\vulnerability.db",
+    "valid": true
+  },
+  "component_count": 950,
+  "match_count": 23,
+  "blocking_count": 0,
+  "blocking_severity_counts": {
+    "High": 0,
+    "Unknown": 0,
+    "Critical": 0
+  },
+  "blocking_findings": [],
+  "defensive_test_build_exit_code": 0,
+  "defensive_test_exit_code": 0,
+  "runtime_import_smoke_exit_code": 0,
+  "decision": "eligible_candidate_functional_checks_passed_not_approved"
+}

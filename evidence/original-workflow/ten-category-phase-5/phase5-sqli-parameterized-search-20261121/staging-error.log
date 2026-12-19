@@ -1,0 +1,9 @@
+Expected 6 signed inputs and 8 route mirrors; got 0 and 8
+At C:\Users\Thiago Micki\School\Capstone\evidence\original-workflow\ten-category-phase-5\phase5-sqli-parameterized-sear
+ch-20261121\run_parameterized_search.ps1:152 char:5
++     throw "Expected 6 signed inputs and 8 route mirrors; got $($signe ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Expected 6 sign...rs; got 0 and 8:String) [], RuntimeException
+    + FullyQualifiedErrorId : Expected 6 signed inputs and 8 route mirrors; got 0 and 8
+ 
+

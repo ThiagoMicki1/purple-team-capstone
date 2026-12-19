@@ -1,0 +1,21 @@
+$ docker compose --env-file .purple-team/lab.env --project-name pt-matrix-aspnet-catalog --file .purple-team/compose.json up --detach --no-build purple-proxy
+
+[stderr]
+ Network pt-matrix-aspnet-catalog_origin Creating 
+ Network pt-matrix-aspnet-catalog_edge Creating 
+ Network pt-matrix-aspnet-catalog_origin Creating 
+ Network pt-matrix-aspnet-catalog_edge Creating 
+ Network pt-matrix-aspnet-catalog_origin Created 
+ Network pt-matrix-aspnet-catalog_origin Created 
+ Container pt-matrix-aspnet-catalog-web-1 Creating 
+ Network pt-matrix-aspnet-catalog_edge Created 
+ Network pt-matrix-aspnet-catalog_edge Created 
+ Container pt-matrix-aspnet-catalog-web-1 Created 
+ Container pt-matrix-aspnet-catalog-purple-proxy-1 Creating 
+ Container pt-matrix-aspnet-catalog-purple-proxy-1 Created 
+ Container pt-matrix-aspnet-catalog-web-1 Starting 
+ Container pt-matrix-aspnet-catalog-web-1 Started 
+ Container pt-matrix-aspnet-catalog-purple-proxy-1 Starting 
+ Container pt-matrix-aspnet-catalog-purple-proxy-1 Started 
+
+[exit_code=0]

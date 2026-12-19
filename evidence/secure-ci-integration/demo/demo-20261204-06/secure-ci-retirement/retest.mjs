@@ -1,0 +1,14 @@
+import crypto from "node:crypto";
+import { once } from "node:events";
+import { app } from "/app/app.mjs";
+const server = app.listen(0, "127.0.0.1");
+await once(server, "listening");
+const port = server.address().port;
+const secret = process.env.PURPLE_FIXTURE_AUTH_MATERIAL;
+const token = principal => `Bearer ${principal}.` + crypto.createHmac("sha256", secret).update(principal).digest("hex");
+const status = async (principal, basket) => (await fetch(`http://127.0.0.1:${port}/rest/basket/${basket}`, { headers: { Authorization: token(principal) } })).status;
+const results = { alice_own: await status("alice", "own"), alice_other: await status("alice", "other"), bob_own: await status("bob", "other"), bob_other: await status("bob", "own") };
+await new Promise(resolve => server.close(resolve));
+const passed = results.alice_own === 200 && results.alice_other === 403 && results.bob_own === 200 && results.bob_other === 403;
+console.log(JSON.stringify({ finding_id: "PT-BAC-001", route: "/rest/basket/:id", operation: "basket.read", test_identity: "synthetic principals alice and bob", results, passed }));
+if (!passed) process.exitCode = 1;

@@ -1,0 +1,17 @@
+{
+  "candidate_release_digest": "b0eff5d63a4b21f99328f33b1f01d6fcd78cdfbcad0c2fe3b2b68307604d5b59",
+  "source_revision": "5a19beb3ce11e61eefb21c5fc72d52842238a9de",
+  "expected_manifest_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "expected_config_digest": "sha256:146e98b43f35446b2f55ae71fe1030ae3d14e51448c6e592cfd80638adefbf59",
+  "observed_container_config_digest": "sha256:d310f995d010f8ffc1a22497afeee1777817a4e656d5a63956844c8b1a0961ee",
+  "container_id": "2488d476231c9dc90a8f977706612898093ab99fcd75e1f09bc299c71ee8dc87",
+  "container_health": "healthy",
+  "health_probe": "passed",
+  "database_ready": true,
+  "published_ports": 1,
+  "internal_network": true,
+  "image_identity_matches": false,
+  "start_utc": "2026-12-04T18:52:18.4300723Z",
+  "verified_utc": "2026-12-04T18:52:24.6136562Z",
+  "elapsed_seconds": 6.184
+}

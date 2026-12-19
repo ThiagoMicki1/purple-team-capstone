@@ -1,0 +1,64 @@
+{
+  "audited_on": "2026-11-19",
+  "scope": "Phase 3 ML readiness for OS command injection, CSRF, and unsafe deserialization",
+  "deployed_detector_input": {
+    "method": "GET",
+    "target": "one of five fixed allowlisted paths",
+    "body": "empty",
+    "excluded": ["query parameters", "request bodies", "headers", "credentials", "cookies", "client addresses"]
+  },
+  "candidates": [
+    {
+      "name": "HttpParamsDataset",
+      "revision": "926670a710283f87c05b554680facf3f9530548c",
+      "sha256": "a4e62ba13435ad3dd583c5790db2175629020fc41c56e1b26baa02a9ae45f03d",
+      "license": "Repository states MIT; rights for attributed upstream sources remain unresolved.",
+      "labels_and_counts": {"command_injection": 89, "path_traversal": 290, "benign": 19304},
+      "schema": ["payload", "length", "attack_type", "label"],
+      "checks": {
+        "malformed_rows": 0,
+        "normalized_exact_duplicates": 0,
+        "near_duplicates": "not computed",
+        "privacy_screen": "1788 email-like pattern matches; limited pattern screen only; raw values not printed"
+      },
+      "runtime_match": false,
+      "runtime_gap": "Isolated parameter values have no method, route, body position, or application context; the detector does not retain the values.",
+      "readiness": "blocked_for_model_development"
+    },
+    {
+      "name": "Multi-Class Web Attack Dataset baseline",
+      "version": 2,
+      "doi": "10.17632/zhzd5j9ffy.2",
+      "archive_sha256": "d3b3509555924de6e1d37522806f2debd97ea6659e8254a95ad98d19c28a24d6",
+      "license": "CC BY 4.0",
+      "labels": {"3": "command injection", "4": "local file inclusion", "5": "SSRF"},
+      "redacted_new_category_counts": "unavailable",
+      "path_traversal_coverage": "Not labeled; local file inclusion does not establish path traversal.",
+      "runtime_match": false,
+      "runtime_gap": "Published method, URL, payload, and derived features do not match the fixed GET/path/empty-body detector input.",
+      "readiness": "blocked_for_model_development"
+    }
+  ],
+  "category_verdicts": {
+    "os_command_injection": "Blocked: no production process boundary exists in the supported Juice Shop profile; the audited candidate signals do not match runtime inputs, support is small or unavailable, and source/near-duplicate gaps remain.",
+    "csrf": "No ML candidate selected. Use the scoped same-origin app check and trusted application event; this is not model coverage.",
+    "unsafe_deserialization": "No ML candidate selected. Reject deprecated XML/YAML formats before parsing and report the trusted app event; this is not model coverage."
+  },
+  "training_started": false,
+  "split_freeze": {
+    "status": "not_frozen",
+    "reason": "No candidate has labels and retained signals that match the deployed detector input; no new model is proposed for the app-rule categories.",
+    "before_future_training": "Resolve the runtime signal gap, source rights, label support, and grouped near-duplicate checks, then freeze grouped train, validation, and test manifests before fitting."
+  },
+  "holdout_and_staging_access": {
+    "original_capstone_holdouts_accessed": false,
+    "CapstonePhase2Staging_enumerated_or_opened": false,
+    "raw_source_data_or_private_split_artifacts_accessed": false
+  },
+  "provenance": [
+    "docs/ten-category-defense-plan.md: Dataset discovery gate before training",
+    "docs/dataset-audit.md",
+    "evidence/original-workflow/ten-category-phase-1/data/dataset-audit.json",
+    "evidence/original-workflow/ten-category-phase-2/data-readiness.json"
+  ]
+}

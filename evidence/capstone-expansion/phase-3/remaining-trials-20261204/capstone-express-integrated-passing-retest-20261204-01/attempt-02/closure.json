@@ -1,0 +1,24 @@
+{
+  "advisory_id": "CVE-2025-60876",
+  "closed_at_utc": "2026-12-04T22:34:48.912370+00:00",
+  "finding_id": "DEP-c06e147b6f64f7b72639",
+  "pt_bac_001_retest": {
+    "finding_id": "PT-BAC-001",
+    "image_manifest_digest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+    "passed": true,
+    "project": "capstone-express-integrated-passing-retest-20261204-01",
+    "results": {
+      "alice_other": 403,
+      "alice_own": 200,
+      "bob_other": 403,
+      "bob_own": 200
+    }
+  },
+  "replacement_deployment_id": "8da9abd6f9b5d0daa2961c4f84caa5bfafb53bf2d6f88d113cb0d8764b7876d8",
+  "replacement_image_manifest_digest": "sha256:0f988a3b75ff744bc28de6c7c7e6c6027a6cfe34e445662952a2d2855a647f78",
+  "replacement_release_digest": "77c9fa96769d87f8279a61e9d723a48be641c5eaa12eebd84d65778dcfaf0269",
+  "replacement_scan_id": "7af08ce286ab4952a3143da04430d03c",
+  "result": "closed",
+  "retest_sha256": "2425c1ba43ca9cdb879e1a515d7a3d5fe46c6c60f0357a2ddaa8679b951a33ed",
+  "schema_version": "capstone-sbom-closure/v1"
+}

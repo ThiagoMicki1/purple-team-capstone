@@ -1,0 +1,17 @@
+{
+    "evidence":  {
+                     "classification":  [
+                                            "sqli"
+                                        ],
+                     "disposition":  "monitor_only",
+                     "event":  "detector_alert",
+                     "model_version":  "v1-17914f353edfc958",
+                     "route":  "/rest/products/search",
+                     "source":  "inert_test"
+                 },
+    "history":  [
+
+                ],
+    "id":  "d2ee42dc9d344cceb5fb18ec9a4b470e",
+    "status":  "open"
+}

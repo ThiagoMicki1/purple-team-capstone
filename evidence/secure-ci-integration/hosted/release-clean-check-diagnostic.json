@@ -1,0 +1,17 @@
+{
+  "schema_version": "secure-ci-hosted-release-clean-check-diagnostic/v1",
+  "release_run_id": 47299367361,
+  "release_commit": "8fcf49c06517ae4632693abf2a64460fa8197344",
+  "failure": "trusted release requires a clean checkout",
+  "plain_clone_revision": "8fcf49c06517ae4632693abf2a64460fa8197344",
+  "plain_invocation": "python ci/secure_release.py --help",
+  "plain_exit": 0,
+  "plain_git_status": [
+    "?? ci/__pycache__/security_ci.cpython-312.pyc"
+  ],
+  "no_bytecode_clone_revision": "8fcf49c06517ae4632693abf2a64460fa8197344",
+  "no_bytecode_invocation": "python -B ci/secure_release.py --help",
+  "no_bytecode_exit": 0,
+  "no_bytecode_git_status": [],
+  "diagnosis": "Importing security_ci creates an untracked ci/__pycache__ before clean_checkout runs; -B prevents bytecode writes and leaves the tree clean."
+}

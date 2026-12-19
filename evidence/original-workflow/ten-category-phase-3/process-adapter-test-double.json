@@ -1,0 +1,19 @@
+{
+  "verdict": "PASS",
+  "process_invocations": 1,
+  "argv": [
+    "C:\\Users\\Thiago Micki\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "C:\\Users\\Thiago Micki\\School\\Capstone\\lab\\checks\\process_adapter_worker.py",
+    "lookup",
+    "sku-001"
+  ],
+  "shell": false,
+  "malicious_input_reached_process": false,
+  "trusted_incident_count": 1,
+  "trusted_source": "trusted_app_event",
+  "finding_id": "PT-OS-COMMAND-INJECTION-001",
+  "source_revision": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "revision_is_synthetic_test_value": true,
+  "attempted_input_redacted": true,
+  "process_launched": false
+}

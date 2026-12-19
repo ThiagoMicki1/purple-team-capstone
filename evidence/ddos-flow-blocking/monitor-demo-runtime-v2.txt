@@ -1,0 +1,5 @@
+ Container capstone-ddos-flow-lab-monitor-run-354a3ccf21d8 Creating 
+ Container capstone-ddos-flow-lab-monitor-run-354a3ccf21d8 Created 
+{"decision": "alert", "disposition": "monitor_only", "http_status": 200, "incident_action": "incident_updated", "input_values_serialized": false, "model_version": "pt-ddos-flow-logreg-synthetic-v1", "score": 0.99998932, "threshold": 0.95946843334675}
+{"decision": "alert", "disposition": "monitor_only", "http_status": 200, "incident_action": "duplicate_suppressed", "input_values_serialized": false, "model_version": "pt-ddos-flow-logreg-synthetic-v1", "score": 0.99998932, "threshold": 0.95946843334675}
+{"decision": "benign", "disposition": "monitor_only", "http_status": 200, "incident_action": "not_required", "input_values_serialized": false, "model_version": "pt-ddos-flow-logreg-synthetic-v1", "score": 0.00069599, "threshold": 0.95946843334675}

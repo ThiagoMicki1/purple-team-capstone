@@ -1,0 +1,28 @@
+{
+  "project": "purple-phase5-onboarding-20261124",
+  "networks": [
+    {
+      "name": "app-events",
+      "internal": true,
+      "ipv6": false
+    },
+    {
+      "name": "edge",
+      "internal": true,
+      "ipv6": false
+    },
+    {
+      "name": "origin",
+      "internal": true,
+      "ipv6": false
+    }
+  ],
+  "published_ports": [],
+  "detector_image": "purple-team/offline-ids:juice-shop-sqli-xss-v1-20261124",
+  "detector_command": [
+    "serve-sqli-router-lab"
+  ],
+  "enforcement_default": "0",
+  "detector_pythonpath": "/checks:/runtime:/protection",
+  "checks_mount_ro": 1
+}

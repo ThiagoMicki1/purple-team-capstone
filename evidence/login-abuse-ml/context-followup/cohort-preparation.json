@@ -1,0 +1,49 @@
+{
+  "development_scenario_counts": {
+    "train": {
+      "benign_failures": 121,
+      "benign_rapid_failure_burst": 13,
+      "ordinary_success": 804,
+      "takeover_after_four_failures": 85,
+      "takeover_after_six_failures": 290,
+      "typo_retries": 312,
+      "valid_credential_takeover": 42
+    },
+    "validation": {
+      "benign_failures": 20,
+      "benign_rapid_failure_burst": 5,
+      "ordinary_success": 174,
+      "takeover_after_four_failures": 17,
+      "takeover_after_six_failures": 63,
+      "typo_retries": 69,
+      "valid_credential_takeover": 9
+    }
+  },
+  "partitions": {
+    "test": {
+      "benign_groups": 282,
+      "groups": 376,
+      "positive_groups": 94,
+      "positive_rows": 94,
+      "rows": 1097,
+      "sha256": "549cb0b1f81cb824d017e83a53ebe04108a63beb5a20dd872d9f5189319fd09b"
+    },
+    "train": {
+      "benign_groups": 1250,
+      "groups": 1667,
+      "positive_groups": 417,
+      "positive_rows": 417,
+      "rows": 4898,
+      "sha256": "cb6a2974a242c0c20ebb78a0074caddf7126ca464f81b89ce5dabe8215d24e78"
+    },
+    "validation": {
+      "benign_groups": 268,
+      "groups": 357,
+      "positive_groups": 89,
+      "positive_rows": 89,
+      "rows": 1037,
+      "sha256": "7d2214203513fbf7643b0dcdb9c51879f8f3ea5de863ff49678a7448c5878d25"
+    }
+  },
+  "validation_test_support_pass": true
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": "secure-ci-hosted-trusted-release/v1",
+  "repository": "ThiagoMicki1/capstone-secure-ci-integration-20261204",
+  "run_id": 47303140757,
+  "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47303140757",
+  "event": "push",
+  "branch": "main",
+  "commit": "90e822d690ad82c8b08590652ef9dd1f9457f524",
+  "created_at": "2026-12-04T09:04:39Z",
+  "status": "completed",
+  "conclusion": "failure",
+  "release_decision": "held",
+  "release_digest": "3e54907f39978812d95a7719ce639e4831e5b4ffaf22284a810039a88be20525",
+  "source_revision": "90e822d690ad82c8b08590652ef9dd1f9457f524",
+  "checks": {
+    "build": "failed",
+    "compose": "passed",
+    "image_test": "failed",
+    "secrets": "passed",
+    "semgrep": "passed"
+  },
+  "advisory_database": {
+    "built_at_utc": null,
+    "max_age_hours": 168,
+    "schema": null,
+    "valid": false,
+    "version": null
+  },
+  "hold_reasons": [
+    "required SBOM or scan evidence is missing or invalid",
+    "scanned artifact identity does not match the release artifact",
+    "a required source or Compose check failed",
+    "the image test failed",
+    "advisory database build time is unavailable"
+  ],
+  "oci_image_produced": false,
+  "workflow_artifact": {
+    "id": 15825870240,
+    "name": "secure-release-90e822d690ad82c8b08590652ef9dd1f9457f524",
+    "sha256": "sha256:04756879c85637ab93619006efe575610632a4657c8b001e5511cc32fafbf685",
+    "size_bytes": 2142,
+    "expires_at": "2027-01-03T09:05:07Z",
+    "contents": [
+      {
+        "path": "evidence/secure-ci-integration/hosted/trusted-release-run-02/secure-release-90e822d690ad82c8b08590652ef9dd1f9457f524/compose.json",
+        "sha256": "ab72693f0b79f9e736121e6a2135001fbbcb751b8dc744e99958ef8ba2e87eb4",
+        "size_bytes": 387
+      },
+      {
+        "path": "evidence/secure-ci-integration/hosted/trusted-release-run-02/secure-release-90e822d690ad82c8b08590652ef9dd1f9457f524/release-record.json",
+        "sha256": "35ab723590284819568273f79d7f86f3118b7cffe9fdc9f51d9187bc57317fda",
+        "size_bytes": 1535
+      },
+      {
+        "path": "evidence/secure-ci-integration/hosted/trusted-release-run-02/secure-release-90e822d690ad82c8b08590652ef9dd1f9457f524/secrets.json",
+        "sha256": "875bc91944f7ff8e48462f148be1ce176f857a44fee64a563d74161941cd14da",
+        "size_bytes": 1180
+      },
+      {
+        "path": "evidence/secure-ci-integration/hosted/trusted-release-run-02/secure-release-90e822d690ad82c8b08590652ef9dd1f9457f524/semgrep.json",
+        "sha256": "28586022bd169743bc546150613b78e66b82168f63303e4c20eaa878f849ef8c",
+        "size_bytes": 487
+      }
+    ]
+  },
+  "secret_report_redaction": "passed",
+  "build_diagnostic": "The release script records build=failed but does not persist the Docker build stderr; the workflow log only shows the held decision summary."
+}

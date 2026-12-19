@@ -1,0 +1,17 @@
+{
+  "evidence_root": "evidence/secure-ci-integration",
+  "holdout_access": "none",
+  "json_evidence_files": 145,
+  "json_parse_errors": [],
+  "latest_artifact_reports_redacted": true,
+  "latest_main_ci": "passed",
+  "negative_control_open_draft": true,
+  "overall": "local_flow_complete_hosted_release_held",
+  "positive_pr_exact_seven_generated_files": true,
+  "production_deployment": false,
+  "registry_push": false,
+  "repository_settings_changed": false,
+  "schema_version": "secure-ci-hosted-evidence-audit/v2",
+  "trusted_release": "held_without_oci",
+  "verified_at_utc": "2026-12-04T09:25:00Z"
+}

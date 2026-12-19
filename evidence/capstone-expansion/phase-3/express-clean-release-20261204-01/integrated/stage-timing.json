@@ -1,0 +1,24 @@
+{
+  "schema_version": "capstone-express-stage-run/v1",
+  "method": "integrated",
+  "start_utc": "2026-12-04T18:21:44.3928072Z",
+  "end_utc": "2026-12-04T18:21:53.8054679Z",
+  "process_wall_seconds": 9.411,
+  "operator_action": "One human-started generated release stage command; subcommands were automated.",
+  "command_exit_code": 0,
+  "stage_record": "staging-record.json",
+  "stage_result": {
+    "compose_sha256": "5b60eef4abce12119ce56faada3182c6b43736c1a2f253ad2f867f2b5110f855",
+    "defensive_test": "passed",
+    "expected_image_manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+    "health_check": "passed",
+    "image_manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+    "project": "secure-staging",
+    "release_digest": "da8200ab53af1ce26ba5484f29f4b1588605c86fbec6d3209ead00b54091cc8a",
+    "repository_id": "local:capstone-secure-ci-express-exp-express-20261204-01",
+    "running_image_manifest_digest": "sha256:c01d02df93c2ee67bcf0479a7e4d3ce9c68d8821218a5882c97be183efef894e",
+    "schema_version": "secure-ci-staging/v1",
+    "source_revision": "cd8e42b5a3d223b840c7806900db909af0150493",
+    "state": "running"
+  }
+}

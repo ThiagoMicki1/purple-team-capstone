@@ -1,0 +1,26 @@
+{
+  "blocking_readiness": "not_assessed",
+  "ci": "workflow_installed",
+  "ci_checkout_verified": true,
+  "compose_sha256": "ba8c231c9df747e3b6e2b9fe9237317f42fb595298071010004de8dc882c729a",
+  "defensive_checks": "not_provided",
+  "error": "Running app image differs from the checked-out build",
+  "expected_image_id": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+  "health": "/health",
+  "http_status": 200,
+  "image_id_verified": false,
+  "isolated_bridges": [
+    "origin",
+    "edge"
+  ],
+  "isolated_startup": true,
+  "live_status": "prelaunch",
+  "monitoring_readiness": "not_assessed",
+  "passed": false,
+  "port": 3000,
+  "proxy_access": true,
+  "revision": "728639bcc7984834cdd7e46ee02810cf98cbbf23",
+  "running_image_id": "sha256:280ca76dfb35750a1d5f5a55e2032f040a954e68e03828ead76d9080e0d1d499",
+  "service": "web",
+  "teardown": true
+}

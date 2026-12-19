@@ -1,0 +1,44 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 629B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Detector.Dockerfile
+#2 transferring dockerfile: 406B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177
+#3 DONE 0.0s
+
+#4 [1/3] FROM docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177
+#4 resolve docker.io/library/python@sha256:05a994d2344eb364cc186910f4fc8786a38215f39f00d0acc25bff33a08f4177 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 46B done
+#5 DONE 0.0s
+
+#6 [2/3] COPY requirements-detector.txt /tmp/requirements-detector.txt
+#6 CACHED
+
+#7 [3/3] RUN python -m pip install --disable-pip-version-check --no-cache-dir -r /tmp/requirements-detector.txt
+#7 CACHED
+
+#8 exporting to image
+#8 exporting layers done
+#8 exporting manifest sha256:c8255e76801cd51a85f260c5e8ed79a0373f2dd3d1a7e996d0148ef696f57293 0.0s done
+#8 exporting config sha256:b49c873d44e49c0e454c295a0c99e5b277c60ca566244c391c8f197fedc5f7e1
+#8 exporting config sha256:b49c873d44e49c0e454c295a0c99e5b277c60ca566244c391c8f197fedc5f7e1 0.0s done
+#8 exporting attestation manifest sha256:7177bf60cf04ce217123660770cb139c2d767954a6d3cf064e1cfa4212d27168 0.0s done
+#8 exporting manifest list sha256:620f8c91527839e9879dc4dc652e99e38618c23fe2ef5752a2b437c1fce50ac4 0.0s done
+#8 naming to docker.io/library/capstone-final-demo-30820-demo:latest done
+#8 unpacking to docker.io/library/capstone-final-demo-30820-demo:latest 0.0s done
+#8 DONE 0.1s
+
+#9 resolving provenance for metadata file
+#9 DONE 0.0s
+Automatic restart: 0 -> 1, healthy
+Stopped proxy unavailable: curl exit=7
+Direct origin unreachable: curl exit=7
+Direct origin unreachable: curl exit=28
+Post-restart state matched: 70ECC9C24397DFC845171B6E1D5437731CAEDD7F6FA7B303F8EA3C7149FF05D2
+Defensive 25/25, controlled decisions 24/24, two bundled-model checks, and closed incident verified.

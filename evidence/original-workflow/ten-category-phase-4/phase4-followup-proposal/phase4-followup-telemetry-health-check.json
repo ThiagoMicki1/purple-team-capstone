@@ -1,0 +1,8 @@
+{
+    "source_revision":  "d20d68935fc16e931c52f0324c2aac6a3d196c56",
+    "gate_enabled":  false,
+    "outage_denial_passed":  true,
+    "distinct_health_alert_observed":  false,
+    "recovery_trusted_event_observed":  true,
+    "verdict":  "gap: no distinct app-event delivery health alert"
+}

@@ -1,0 +1,10 @@
+{
+  "schema_version": "capstone-manual-pt-bac001-attempt/v1",
+  "attempt": 1,
+  "status": "powershell_parse_failed_before_command",
+  "expected": "Copy the independent PT-BAC-001 script and execute it in the staged app container.",
+  "actual": "The PowerShell command had a quoting syntax error in the operator-action wording; docker cp and docker exec were not invoked.",
+  "compose_or_container_changed": false,
+  "diagnosis": "Use a double-quoted string for the operator-action text.",
+  "next_action": "Retry the independent retest using the verified app container ID and saved script hash."
+}

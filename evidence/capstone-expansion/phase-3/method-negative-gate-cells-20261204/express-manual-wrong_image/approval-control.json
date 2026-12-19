@@ -1,0 +1,18 @@
+{
+  "schema_version": "secure-ci-promotion-approval/v1",
+  "decision": "approve",
+  "approved_by": "synthetic negative-control input; not an owner approval",
+  "approved_at_utc": "2026-12-04T21:30:00Z",
+  "repository_id": "local:capstone-secure-ci-express-exp-express-20261204-01",
+  "source_revision": "cd8e42b5a3d223b840c7806900db909af0150493",
+  "release_digest": "da8200ab53af1ce26ba5484f29f4b1588605c86fbec6d3209ead00b54091cc8a",
+  "image_manifest_digest": "sha256:ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "simulation": false,
+  "approval_request": "evidence/capstone-expansion/phase-3/express-stage-approval-request.json",
+  "approval_request_sha256": "dc2ceb4b233bfc11c3296f0589c6f908adb8420619d4966890cc6556b7c009a0",
+  "approved_methods": [
+    "integrated",
+    "manual"
+  ],
+  "approved_scope": "For each listed method, use a separate isolated local Compose project; import and stage only this archive; verify the running manifest, health, and independent PT-BAC-001 owner/other-owner retest; then tear down and verify zero remaining staging containers and networks."
+}

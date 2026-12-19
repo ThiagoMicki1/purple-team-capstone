@@ -1,0 +1,14 @@
+﻿{
+    "incident_count_after_detector_restart":  2,
+    "expected_occurrences":  {
+                                 "csrf":  3,
+                                 "unsafe_deserialization":  2
+                             },
+    "observed_occurrences":  {
+                                 "csrf":  3,
+                                 "unsafe_deserialization":  2
+                             },
+    "events_during_detector_outage_added_none":  true,
+    "revision_bound_and_redacted":  true,
+    "passed":  true
+}

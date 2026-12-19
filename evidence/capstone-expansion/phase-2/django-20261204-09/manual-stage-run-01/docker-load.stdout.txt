@@ -1,0 +1,1 @@
+Loaded image: purple-onboarding-django:release-f34a82c0caa9

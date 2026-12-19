@@ -1,0 +1,17 @@
+{
+  "closure_created": false,
+  "exit_code": 1,
+  "expected": "hold before scan; preserve isolated open state",
+  "finding_status_after": "open",
+  "observed": {
+    "reason": "an independent PT-BAC-001 retest is required for closure",
+    "result": "failed"
+  },
+  "passed": true,
+  "retest_was_run_but_withheld": true,
+  "scan_created": false,
+  "schema_version": "capstone-missing-retest-compose-trial/v1",
+  "state_after_sha256": "c3934f2524aadc5e4d9d74dc1879be662cef4252732bbe7da17555986c2e74f4",
+  "state_before_sha256": "c3934f2524aadc5e4d9d74dc1879be662cef4252732bbe7da17555986c2e74f4",
+  "withheld_retest_sha256": "59154be44670950fddef76878b8dc67e3ddb08df61380c7c2581ae37ce4737ed"
+}

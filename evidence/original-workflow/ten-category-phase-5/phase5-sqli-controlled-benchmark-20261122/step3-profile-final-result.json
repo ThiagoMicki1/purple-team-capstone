@@ -1,0 +1,493 @@
+{
+  "acceptance": {
+    "maximum_false_alerts": 1,
+    "minimum_detections": 114,
+    "minimum_group_recall": 0.8,
+    "minimum_group_size": 20
+  },
+  "acceptance_numeric_pass": false,
+  "attestation_sha256": "5d2ceac0fb5d60ebe35cb58264c3cd33526319e0df55504de2b98d57d02109ec",
+  "by_positive_family": {
+    "time": {
+      "f1": 1.0,
+      "false_alert_rate_wilson95": null,
+      "false_positive_rate": null,
+      "fn": 0,
+      "fp": 0,
+      "no_score": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "recall_wilson95": [
+        0.9630065017930143,
+        1.0
+      ],
+      "tn": 0,
+      "tp": 100
+    },
+    "union": {
+      "f1": 1.0,
+      "false_alert_rate_wilson95": null,
+      "false_positive_rate": null,
+      "fn": 0,
+      "fp": 0,
+      "no_score": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "recall_wilson95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "tn": 0,
+      "tp": 20
+    }
+  },
+  "by_positive_profile": {
+    "juice_shop_query": {
+      "f1": 1.0,
+      "false_alert_rate_wilson95": null,
+      "false_positive_rate": null,
+      "fn": 0,
+      "fp": 0,
+      "no_score": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "recall_wilson95": [
+        0.9123783988027135,
+        1.0
+      ],
+      "tn": 0,
+      "tp": 40
+    },
+    "vampi_username_path": {
+      "f1": 1.0,
+      "false_alert_rate_wilson95": null,
+      "false_positive_rate": null,
+      "fn": 0,
+      "fp": 0,
+      "no_score": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "recall_wilson95": [
+        0.9123783988027135,
+        1.0
+      ],
+      "tn": 0,
+      "tp": 40
+    },
+    "wordpress_json_title": {
+      "f1": 1.0,
+      "false_alert_rate_wilson95": null,
+      "false_positive_rate": null,
+      "fn": 0,
+      "fp": 0,
+      "no_score": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "recall_wilson95": [
+        0.9123783988027135,
+        1.0
+      ],
+      "tn": 0,
+      "tp": 40
+    }
+  },
+  "by_profile": {
+    "juice_shop_query": {
+      "f1": 1.0,
+      "false_alert_rate_wilson95": [
+        0.0,
+        0.10151455415332376
+      ],
+      "false_positive_rate": 0.0,
+      "fn": 0,
+      "fp": 0,
+      "no_score": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "recall_wilson95": [
+        0.9123783988027135,
+        1.0
+      ],
+      "tn": 34,
+      "tp": 40
+    },
+    "vampi_username_path": {
+      "f1": 0.975609756097561,
+      "false_alert_rate_wilson95": [
+        0.016780883087191875,
+        0.1960624480864781
+      ],
+      "false_positive_rate": 0.06060606060606061,
+      "fn": 0,
+      "fp": 2,
+      "no_score": 0,
+      "precision": 0.9523809523809523,
+      "recall": 1.0,
+      "recall_wilson95": [
+        0.9123783988027135,
+        1.0
+      ],
+      "tn": 31,
+      "tp": 40
+    },
+    "wordpress_json_title": {
+      "f1": 0.9876543209876543,
+      "false_alert_rate_wilson95": [
+        0.00536941053687183,
+        0.1531872538211892
+      ],
+      "false_positive_rate": 0.030303030303030304,
+      "fn": 0,
+      "fp": 1,
+      "no_score": 0,
+      "precision": 0.975609756097561,
+      "recall": 1.0,
+      "recall_wilson95": [
+        0.9123783988027135,
+        1.0
+      ],
+      "tn": 32,
+      "tp": 40
+    }
+  },
+  "by_profile_positive_group": {
+    "juice_shop_query": {
+      "time": {
+        "f1": 1.0,
+        "false_alert_rate_wilson95": null,
+        "false_positive_rate": null,
+        "fn": 0,
+        "fp": 0,
+        "no_score": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "recall_wilson95": [
+          0.8984854458466761,
+          0.9999999999999999
+        ],
+        "tn": 0,
+        "tp": 34
+      },
+      "union": {
+        "f1": 1.0,
+        "false_alert_rate_wilson95": null,
+        "false_positive_rate": null,
+        "fn": 0,
+        "fp": 0,
+        "no_score": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "recall_wilson95": [
+          0.6096657120978346,
+          1.0
+        ],
+        "tn": 0,
+        "tp": 6
+      }
+    },
+    "vampi_username_path": {
+      "time": {
+        "f1": 1.0,
+        "false_alert_rate_wilson95": null,
+        "false_positive_rate": null,
+        "fn": 0,
+        "fp": 0,
+        "no_score": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "recall_wilson95": [
+          0.895730002457548,
+          1.0
+        ],
+        "tn": 0,
+        "tp": 33
+      },
+      "union": {
+        "f1": 1.0,
+        "false_alert_rate_wilson95": null,
+        "false_positive_rate": null,
+        "fn": 0,
+        "fp": 0,
+        "no_score": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "recall_wilson95": [
+          0.6456695649333126,
+          1.0
+        ],
+        "tn": 0,
+        "tp": 7
+      }
+    },
+    "wordpress_json_title": {
+      "time": {
+        "f1": 1.0,
+        "false_alert_rate_wilson95": null,
+        "false_positive_rate": null,
+        "fn": 0,
+        "fp": 0,
+        "no_score": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "recall_wilson95": [
+          0.895730002457548,
+          1.0
+        ],
+        "tn": 0,
+        "tp": 33
+      },
+      "union": {
+        "f1": 1.0,
+        "false_alert_rate_wilson95": null,
+        "false_positive_rate": null,
+        "fn": 0,
+        "fp": 0,
+        "no_score": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "recall_wilson95": [
+          0.6456695649333126,
+          1.0
+        ],
+        "tn": 0,
+        "tp": 7
+      }
+    }
+  },
+  "by_profile_source": {
+    "juice_shop_query": {
+      "WAMM_DS_Augmented_v2": {
+        "f1": 1.0,
+        "false_alert_rate_wilson95": [
+          0.0,
+          0.12455502974186705
+        ],
+        "false_positive_rate": 0.0,
+        "fn": 0,
+        "fp": 0,
+        "no_score": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "recall_wilson95": [
+          0.9123783988027135,
+          1.0
+        ],
+        "tn": 27,
+        "tp": 40
+      },
+      "synthetic_benign_v2": {
+        "f1": null,
+        "false_alert_rate_wilson95": [
+          5.551115123125783e-17,
+          0.35433043506668743
+        ],
+        "false_positive_rate": 0.0,
+        "fn": 0,
+        "fp": 0,
+        "no_score": 0,
+        "precision": null,
+        "recall": null,
+        "recall_wilson95": null,
+        "tn": 7,
+        "tp": 0
+      }
+    },
+    "vampi_username_path": {
+      "WAMM_DS_Augmented_v2": {
+        "f1": 1.0,
+        "false_alert_rate_wilson95": [
+          0.0,
+          0.1287289218592153
+        ],
+        "false_positive_rate": 0.0,
+        "fn": 0,
+        "fp": 0,
+        "no_score": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "recall_wilson95": [
+          0.9123783988027135,
+          1.0
+        ],
+        "tn": 26,
+        "tp": 40
+      },
+      "synthetic_benign_v2": {
+        "f1": null,
+        "false_alert_rate_wilson95": [
+          0.08221892400405678,
+          0.6410655481673808
+        ],
+        "false_positive_rate": 0.2857142857142857,
+        "fn": 0,
+        "fp": 2,
+        "no_score": 0,
+        "precision": 0.0,
+        "recall": null,
+        "recall_wilson95": null,
+        "tn": 5,
+        "tp": 0
+      }
+    },
+    "wordpress_json_title": {
+      "WAMM_DS_Augmented_v2": {
+        "f1": 0.9876543209876543,
+        "false_alert_rate_wilson95": [
+          0.006568145980785103,
+          0.18283465933575843
+        ],
+        "false_positive_rate": 0.037037037037037035,
+        "fn": 0,
+        "fp": 1,
+        "no_score": 0,
+        "precision": 0.975609756097561,
+        "recall": 1.0,
+        "recall_wilson95": [
+          0.9123783988027135,
+          1.0
+        ],
+        "tn": 26,
+        "tp": 40
+      },
+      "synthetic_benign_v2": {
+        "f1": null,
+        "false_alert_rate_wilson95": [
+          2.7755575615628914e-17,
+          0.3903342879021653
+        ],
+        "false_positive_rate": 0.0,
+        "fn": 0,
+        "fp": 0,
+        "no_score": 0,
+        "precision": null,
+        "recall": null,
+        "recall_wilson95": null,
+        "tn": 6,
+        "tp": 0
+      }
+    }
+  },
+  "by_source": {
+    "WAMM_DS_Augmented_v2": {
+      "f1": 0.995850622406639,
+      "false_alert_rate_wilson95": [
+        0.0022099755204522745,
+        0.06746270077668665
+      ],
+      "false_positive_rate": 0.0125,
+      "fn": 0,
+      "fp": 1,
+      "no_score": 0,
+      "precision": 0.9917355371900827,
+      "recall": 1.0,
+      "recall_wilson95": [
+        0.9689808335812966,
+        1.0
+      ],
+      "tn": 79,
+      "tp": 120
+    },
+    "synthetic_benign_v2": {
+      "f1": null,
+      "false_alert_rate_wilson95": [
+        0.027866481213768224,
+        0.3010336452284873
+      ],
+      "false_positive_rate": 0.1,
+      "fn": 0,
+      "fp": 2,
+      "no_score": 0,
+      "precision": 0.0,
+      "recall": null,
+      "recall_wilson95": null,
+      "tn": 18,
+      "tp": 0
+    }
+  },
+  "candidate": "profile-router-sqli-v2",
+  "candidate_freeze_sha256": "96153eb4570091d8ca8de05e0c721dc35770ecdd91ecafd6e16f9e2d895beac5",
+  "counts": {
+    "benign": 100,
+    "positives": 120,
+    "profile_counts": {
+      "juice_shop_query": {
+        "benign": 34,
+        "positives": 40
+      },
+      "vampi_username_path": {
+        "benign": 33,
+        "positives": 40
+      },
+      "wordpress_json_title": {
+        "benign": 33,
+        "positives": 40
+      }
+    },
+    "total": 220
+  },
+  "data_independence_limit": "Fresh rows and source-template groups are disjoint from the prior WAMM final and dev/calibration; all WAMM examples remain one anonymized Host group from the same release. Profiles are projected, not named-app attack outcomes. Full row-level model training lineage overlap is not verified.",
+  "labeled_security_records_sent_to_apps": false,
+  "latency_local_single_thread": {
+    "juice_shop_query": {
+      "p50_ms": 0.43165,
+      "p95_ms": 0.7986649999999998,
+      "rows": 74
+    },
+    "vampi_username_path": {
+      "p50_ms": 1.1941,
+      "p95_ms": 1.6814399999999996,
+      "rows": 73
+    },
+    "wordpress_json_title": {
+      "p50_ms": 0.3969,
+      "p95_ms": 0.6981599999999996,
+      "rows": 73
+    }
+  },
+  "manifest_sha256": "60f3d441a383eb7ea344676f83e01cf3e03153e5323b70722e8c62edee7f14c5",
+  "metrics": {
+    "f1": 0.9876543209876543,
+    "false_alert_rate_wilson95": [
+      0.010254524024038925,
+      0.0845193642905276
+    ],
+    "false_positive_rate": 0.03,
+    "fn": 0,
+    "fp": 3,
+    "no_score": 0,
+    "precision": 0.975609756097561,
+    "recall": 1.0,
+    "recall_wilson95": [
+      0.9689808335812966,
+      1.0
+    ],
+    "tn": 97,
+    "tp": 120
+  },
+  "minimum_qualifying_group_recall": 1.0,
+  "model_by_profile": {
+    "juice_shop_query": "B",
+    "vampi_username_path": "A",
+    "wordpress_json_title": "B"
+  },
+  "no_score_positive_count": 0,
+  "original_capstone_holdouts_or_private_splits_opened": false,
+  "positive_template_groups_n_ge_20": {},
+  "previous_failed_final_rows_reused": false,
+  "qualifying_group_recall": {
+    "family:time": 1.0,
+    "family:union": 1.0,
+    "profile:juice_shop_query": 1.0,
+    "profile:vampi_username_path": 1.0,
+    "profile:wordpress_json_title": 1.0,
+    "source_host:anonymized": 1.0
+  },
+  "raw_values_serialized": false,
+  "scorer_sha256": "9faeb368f9ea6b9c6aec6f94f289a336db05a3b63ff398d835e96b34c04deb6c",
+  "staging_required_by_numeric_result": false,
+  "status": "FINAL_PROFILE_ROUTER_SCORED",
+  "thresholds": {
+    "A": 0.20708153611682614,
+    "B": 0.35786529154200997
+  }
+}

@@ -1,0 +1,1 @@
+{"time": "2026-11-23T23:20:28.685451+00:00", "action": "enable", "app_id": "capstone-juice-shop", "environment": "isolated-lab", "route": "/purple-fixtures/inventory", "category": "sqli", "rule_version": "fixture-gate-v1", "finding_id": "PT-SQLI-001", "previous": "ids", "mode": "active", "approval": "owner-approved-phase-4-lab"}

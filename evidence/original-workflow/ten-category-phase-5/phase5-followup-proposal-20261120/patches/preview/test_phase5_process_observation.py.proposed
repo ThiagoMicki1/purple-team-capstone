@@ -1,0 +1,129 @@
+"""Verify a signed Paperless process observation becomes a redacted IDS incident."""
+
+import hashlib
+import hmac
+import http.client
+import json
+import os
+from datetime import datetime, timezone
+from pathlib import Path
+import sys
+import tempfile
+import threading
+import unittest
+from unittest.mock import patch
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "lab" / "protection"))
+try:
+    import fcntl
+except ModuleNotFoundError:
+    import types
+    sys.modules["fcntl"] = types.SimpleNamespace(LOCK_EX=0, flock=lambda *_args: None)
+
+import ids
+
+SECRET = "phase-five-paperless-observation-secret-32-bytes"
+REVISION = "4973be8499bc61dc4f791a609d0d31e9ac9ccd41"
+FINDING = "PT-OS-COMMAND-INJECTION-002"
+
+
+class GateMustNotRun:
+    APP_FINDINGS = {FINDING}
+
+    def mode(self, _finding_id):
+        raise AssertionError("observe events must bypass gate evaluation")
+
+
+def signed_observation():
+    event = {
+        "app_id": "paperless-reference",
+        "environment": "isolated-test",
+        "category": "os_command_injection",
+        "route": "/documents/thumbnail",
+        "operation": "pdf.thumbnail",
+        "finding_id": FINDING,
+        "source_revision": REVISION,
+        "decision": "observe",
+        "rule_version": "paperless-process-observation-v1",
+        "timestamp": datetime.now(timezone.utc).isoformat(),
+    }
+    body = json.dumps(event, separators=(",", ":")).encode()
+    signature = hmac.new(SECRET.encode(), body, hashlib.sha256).hexdigest()
+    return body, signature
+
+
+class PaperlessObservationTest(unittest.TestCase):
+    def test_signed_observation_records_forwarded_safe_process_input(self):
+        with tempfile.TemporaryDirectory() as directory:
+            state = Path(directory) / "incidents.json"
+            emitted = []
+            with (
+                patch.object(ids, "STATE", state),
+                patch.object(ids, "APP_ID", "paperless-reference"),
+                patch.object(ids, "ENVIRONMENT", "isolated-test"),
+                patch.object(ids, "emit", side_effect=emitted.append),
+                patch.dict(os.environ, {"PURPLE_TEAM_SOURCE_REVISION": REVISION}),
+            ):
+                server = ids.ScoringServer(("127.0.0.1", 0), ids.ScoringHandler)
+                server.app_event_secret = SECRET
+                server.gate = GateMustNotRun()
+                thread = threading.Thread(target=server.serve_forever, daemon=True)
+                thread.start()
+                try:
+                    body, signature = signed_observation()
+                    connection = http.client.HTTPConnection(*server.server_address, timeout=3)
+                    try:
+                        connection.request("POST", "/app-event", body, {
+                            "Content-Type": "application/json",
+                            "X-Purple-Signature": signature,
+                        })
+                        response = connection.getresponse()
+                        status = response.status
+                        response.read()
+                    finally:
+                        connection.close()
+
+                    incidents = json.loads(state.read_text(encoding="utf-8"))
+                    self.assertEqual(status, 204)
+                    self.assertEqual(len(incidents), 1)
+                    evidence = next(iter(incidents.values()))["evidence"]
+                    self.assertEqual(evidence["source"], "trusted_app_event")
+                    self.assertEqual(evidence["finding_id"], FINDING)
+                    self.assertEqual(evidence["categories"], ["os_command_injection"])
+                    self.assertEqual(evidence["route"], "/documents/thumbnail")
+                    self.assertEqual(evidence["operation"], "pdf.thumbnail")
+                    self.assertEqual(evidence["reason"], "process_input_observed")
+                    self.assertEqual(evidence["enforcement_outcome"], "forwarded")
+                    self.assertEqual(evidence["gate_mode"], "ids")
+                    self.assertEqual(evidence["source_revision"], REVISION)
+                    self.assertEqual(emitted, [evidence])
+                    self.assertNotIn("P5_CMDI_MARKER", json.dumps(incidents))
+                finally:
+                    server.shutdown()
+                    server.server_close()
+                    thread.join(timeout=3)
+
+    def test_unknown_observation_policy_is_rejected_even_with_null_fields(self):
+        body, _ = signed_observation()
+        event = json.loads(body)
+        event.update({
+            "finding_id": "PT-UNKNOWN",
+            "category": None,
+            "route": None,
+            "operation": None,
+            "rule_version": None,
+        })
+        body = json.dumps(event, separators=(",", ":")).encode()
+        signature = hmac.new(SECRET.encode(), body, hashlib.sha256).hexdigest()
+        with (
+            patch.object(ids, "APP_ID", "paperless-reference"),
+            patch.object(ids, "ENVIRONMENT", "isolated-test"),
+            patch.dict(os.environ, {"PURPLE_TEAM_SOURCE_REVISION": REVISION}),
+        ):
+            with self.assertRaisesRegex(ValueError, "Unknown app-event finding"):
+                ids.validate_app_event(body, signature, SECRET)
+
+
+if __name__ == "__main__":
+    unittest.main()

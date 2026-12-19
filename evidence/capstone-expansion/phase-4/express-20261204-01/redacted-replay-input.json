@@ -1,0 +1,14 @@
+{
+  "schema_version": "capstone-sbom-redacted-advisory-replay/v1",
+  "advisory_id": "CVE-2025-60876",
+  "severity": "Medium",
+  "component": {
+    "name": "busybox",
+    "version": "1.37.0-r32",
+    "type": "apk",
+    "purl": "pkg:apk/alpine/busybox@1.37.0-r32?arch=x86_64&distro=alpine-3.24.4"
+  },
+  "fix_versions": [],
+  "reason": "Replay-path demonstration only. This advisory already appears in the original pre-release scan, so this is not evidence of a later advisory or later discovery.",
+  "source_reference": "https://security.alpinelinux.org/vuln/CVE-2025-60876"
+}

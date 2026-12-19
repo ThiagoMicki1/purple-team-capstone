@@ -1,0 +1,9 @@
+{
+  "check": "test_staging_waits_for_app_then_runs_defensive_test",
+  "expected": "the stage policy test double models every Compose command and the policy suite passes",
+  "observed": "the first test run failed because the test double did not recognize the ps -q app command",
+  "diagnosis": "test-only command matcher omitted the app container lookup; no production code or Docker state was affected",
+  "next_action": "corrected the matcher and reran the policy suite",
+  "resolution_evidence": "stage-orchestration-unit-rerun.json",
+  "result": "resolved"
+}

@@ -1,0 +1,12 @@
+{
+  "package": "purple-team-phase3-input-discovery-20261125-r3",
+  "package_path": "C:\\Users\\Thiago Micki\\School\\Purple Team Artifacts\\purple-team-phase3-input-discovery-20261125-r3",
+  "installer_source_zip_sha256": "650cf9945aa19626955c8c413fae2e1b4455c148ed2c1c4b43715dc19f9ac8e1",
+  "zip_contains_onboard_compose": true,
+  "zip_contains_compose_guide": true,
+  "zip_contains_assess_compose": false,
+  "zip_contains_security_assessment_rules": false,
+  "assessment_script_in_original_git_head": false,
+  "assessment_rule_file_in_original_git_head": false,
+  "note": "The package is local and free. Its ZIP provides onboarding but not the assessment runner/rules; the assessment run therefore used the copied, locally versioned scratch snapshot. No bundle images, fixture, holdouts, or private split files were opened."
+}

@@ -1,0 +1,11 @@
+{
+  "exit_code": 1,
+  "started_utc": "2026-12-04T19:05:12.0296058+00:00",
+  "finished_utc": "2026-12-04T19:05:46.4033573+00:00",
+  "elapsed_seconds": 34.374,
+  "candidate_revision": "fdec81b28624119c68803df47c0bebfa04f8b3a9",
+  "artifact_path": "C:\\Users\\Thiago Micki\\AppData\\Local\\CapstoneSecureCIArtifacts\\express-chainguard-node26-20261204-02",
+  "syft_bin": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\secure-ci-onboarding\\phase-4\\tools\\syft.exe",
+  "grype_bin": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\secure-ci-onboarding\\phase-4\\tools\\grype.exe",
+  "checkout_clean_after_run": true
+}

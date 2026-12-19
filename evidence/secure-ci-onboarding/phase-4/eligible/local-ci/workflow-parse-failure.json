@@ -1,0 +1,7 @@
+{
+  "check": "workflow parser evidence write",
+  "expected": "parsed workflow summary saved under local-ci",
+  "observed": "parser raised FileNotFoundError because local-ci had not been created",
+  "diagnosis": "the parser command did not create its output parent directory",
+  "next_action": "create the directory and rerun the parser"
+}

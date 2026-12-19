@@ -1,0 +1,686 @@
+[
+  {
+    "app": "nextjs-catalog",
+    "git_root": "C:\\Users\\Thiago Micki\\School\\Purple Team Test Apps\\nextjs-catalog",
+    "hosted_ci": "not run; no repo creation or push authorized",
+    "image": "purple-team/local/nextjs-catalog:lab",
+    "image_id": "sha256:95d953cea479f3b9d5c454812f6c8b4d005f7fc3ded0636092952124213c78ab",
+    "image_revision_label": "f4b53ea81ef654f14266ea6e567e309f25cd297c",
+    "installer_check": {
+      "blocking_enabled": false,
+      "blocking_readiness": "not_assessed",
+      "ci": "workflow_installed",
+      "ci_checkout_verified": false,
+      "compose_sha256": "6f0bcc4f8f3c8704d214c86786b9d3b5e2b2a30d1b1e68abe1edcc720d5d10ad",
+      "defensive_checks": "not_provided",
+      "expected_image_id": "sha256:95d953cea479f3b9d5c454812f6c8b4d005f7fc3ded0636092952124213c78ab",
+      "health": "/health",
+      "http_status": 200,
+      "image_id_verified": true,
+      "isolated_bridges": [
+        "origin",
+        "edge"
+      ],
+      "isolated_startup": true,
+      "live_status": "prelaunch",
+      "monitoring_mode": "not_enabled",
+      "monitoring_readiness": "not_assessed",
+      "passed": true,
+      "port": 3000,
+      "proxy_access": true,
+      "revision": "f4b53ea81ef654f14266ea6e567e309f25cd297c",
+      "running_image_id": "sha256:95d953cea479f3b9d5c454812f6c8b4d005f7fc3ded0636092952124213c78ab",
+      "service": "web",
+      "teardown": true
+    },
+    "installer_inspect": {
+      "candidates": [
+        "web"
+      ],
+      "defensive_service": null,
+      "health": "/health",
+      "ids": null,
+      "live_status": "prelaunch",
+      "next_action": "Review the isolated result. Confirm launch before any live action.",
+      "port": 3000,
+      "service": "web"
+    },
+    "installer_install": {
+      "candidates": [
+        "web"
+      ],
+      "defensive_service": null,
+      "files_added": 0,
+      "health": "/health",
+      "ids": null,
+      "live_status": "prelaunch",
+      "next_action": "Review the isolated result. Confirm launch before any live action.",
+      "port": 3000,
+      "service": "web"
+    },
+    "local_only_commit_files": [
+      "lab/compose.purple-team.yaml"
+    ],
+    "normal_compose_unchanged": true,
+    "proxy_catalog": {
+      "image_id": "sha256:95d953cea479f3b9d5c454812f6c8b4d005f7fc3ded0636092952124213c78ab",
+      "probe": {
+        "passed": true,
+        "results": [
+          {
+            "attempts": 1,
+            "check": "health",
+            "http_status": 200,
+            "passed": true,
+            "path": "/health"
+          },
+          {
+            "attempts": 1,
+            "check": "html",
+            "http_status": 200,
+            "passed": true,
+            "path": "/"
+          }
+        ]
+      },
+      "project": "pt-matrix-nextjs-catalog",
+      "resources_after_teardown": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "resources_before_teardown": {
+        "containers": [
+          "09f3089385f9",
+          "5139235e550c"
+        ],
+        "networks": [
+          "47645df715f9",
+          "8ac47ebd224e"
+        ],
+        "volumes": []
+      },
+      "revision": "f4b53ea81ef654f14266ea6e567e309f25cd297c",
+      "teardown": true
+    },
+    "reinstall_files_added": 0,
+    "reinstall_hashes_unchanged": true,
+    "seed_image_id": null,
+    "starting_branch": "main",
+    "starting_revision": "388dae876a7b228f9bbe30145613a24fe26642be",
+    "tested_branch": "purple-team/local-onboarding",
+    "tested_revision": "f4b53ea81ef654f14266ea6e567e309f25cd297c"
+  },
+  {
+    "app": "fastapi-catalog",
+    "git_root": "C:\\Users\\Thiago Micki\\School\\Purple Team Test Apps\\fastapi-catalog",
+    "hosted_ci": "not run; no repo creation or push authorized",
+    "image": "purple-team/local/fastapi-catalog:lab",
+    "image_id": "sha256:f5fe0d53ecabcc0b69c537fb90160d05daf672fd4bd4a77f53313a246c1eae78",
+    "image_revision_label": "71230d7f2a32e420a2f075b8d715b43175e49ccd",
+    "installer_check": {
+      "blocking_enabled": false,
+      "blocking_readiness": "not_assessed",
+      "ci": "workflow_installed",
+      "ci_checkout_verified": false,
+      "compose_sha256": "da38189e9c21bfea382a2612685fcc0b6f1d29ebc0b98e6eb93caa2d13d2bdcf",
+      "defensive_checks": "not_provided",
+      "expected_image_id": "sha256:f5fe0d53ecabcc0b69c537fb90160d05daf672fd4bd4a77f53313a246c1eae78",
+      "health": "/health",
+      "http_status": 200,
+      "image_id_verified": true,
+      "isolated_bridges": [
+        "origin",
+        "edge"
+      ],
+      "isolated_startup": true,
+      "live_status": "prelaunch",
+      "monitoring_mode": "not_enabled",
+      "monitoring_readiness": "not_assessed",
+      "passed": true,
+      "port": 8000,
+      "proxy_access": true,
+      "revision": "71230d7f2a32e420a2f075b8d715b43175e49ccd",
+      "running_image_id": "sha256:f5fe0d53ecabcc0b69c537fb90160d05daf672fd4bd4a77f53313a246c1eae78",
+      "service": "web",
+      "teardown": true
+    },
+    "installer_inspect": {
+      "candidates": [
+        "web"
+      ],
+      "defensive_service": null,
+      "health": "/health",
+      "ids": null,
+      "live_status": "prelaunch",
+      "next_action": "Review the isolated result. Confirm launch before any live action.",
+      "port": 8000,
+      "service": "web"
+    },
+    "installer_install": {
+      "candidates": [
+        "web"
+      ],
+      "defensive_service": null,
+      "files_added": 0,
+      "health": "/health",
+      "ids": null,
+      "live_status": "prelaunch",
+      "next_action": "Review the isolated result. Confirm launch before any live action.",
+      "port": 8000,
+      "service": "web"
+    },
+    "local_only_commit_files": [
+      "lab/compose.purple-team.yaml"
+    ],
+    "normal_compose_unchanged": true,
+    "proxy_catalog": {
+      "image_id": "sha256:f5fe0d53ecabcc0b69c537fb90160d05daf672fd4bd4a77f53313a246c1eae78",
+      "probe": {
+        "passed": true,
+        "results": [
+          {
+            "attempts": 1,
+            "check": "health",
+            "http_status": 200,
+            "passed": true,
+            "path": "/health"
+          },
+          {
+            "attempts": 1,
+            "check": "products",
+            "http_status": 200,
+            "passed": true,
+            "path": "/api/products"
+          }
+        ]
+      },
+      "project": "pt-matrix-fastapi-catalog",
+      "resources_after_teardown": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "resources_before_teardown": {
+        "containers": [
+          "bbb221180e76",
+          "e3e568371f78"
+        ],
+        "networks": [
+          "e865ddd2f25d",
+          "ae797c7dac81"
+        ],
+        "volumes": []
+      },
+      "revision": "71230d7f2a32e420a2f075b8d715b43175e49ccd",
+      "teardown": true
+    },
+    "reinstall_files_added": 0,
+    "reinstall_hashes_unchanged": true,
+    "seed_image_id": null,
+    "starting_branch": "main",
+    "starting_revision": "0f127e77148d67409605e1cf79298584f55b105b",
+    "tested_branch": "purple-team/local-onboarding",
+    "tested_revision": "71230d7f2a32e420a2f075b8d715b43175e49ccd"
+  },
+  {
+    "app": "flask-catalog",
+    "git_root": "C:\\Users\\Thiago Micki\\School\\Purple Team Test Apps\\flask-catalog",
+    "hosted_ci": "not run; no repo creation or push authorized",
+    "image": "purple-team/local/flask-catalog:lab",
+    "image_id": "sha256:5664725f1babc96ea590323810a1ba7ccd372b30fffd709ad4fd13085c601391",
+    "image_revision_label": "643017db223be7fb140dcb7e62e6b86244a8ff90",
+    "installer_check": {
+      "blocking_enabled": false,
+      "blocking_readiness": "not_assessed",
+      "ci": "workflow_installed",
+      "ci_checkout_verified": false,
+      "compose_sha256": "c9ba1a23a6c271d966fb07f4b6c2193e4cb4307f5bd3455b4594a1d598d75418",
+      "defensive_checks": "not_provided",
+      "expected_image_id": "sha256:5664725f1babc96ea590323810a1ba7ccd372b30fffd709ad4fd13085c601391",
+      "health": "/health",
+      "http_status": 200,
+      "image_id_verified": true,
+      "isolated_bridges": [
+        "origin",
+        "edge"
+      ],
+      "isolated_startup": true,
+      "live_status": "prelaunch",
+      "monitoring_mode": "not_enabled",
+      "monitoring_readiness": "not_assessed",
+      "passed": true,
+      "port": 5000,
+      "proxy_access": true,
+      "revision": "643017db223be7fb140dcb7e62e6b86244a8ff90",
+      "running_image_id": "sha256:5664725f1babc96ea590323810a1ba7ccd372b30fffd709ad4fd13085c601391",
+      "service": "web",
+      "teardown": true
+    },
+    "installer_inspect": {
+      "candidates": [
+        "web"
+      ],
+      "defensive_service": null,
+      "health": "/health",
+      "ids": null,
+      "live_status": "prelaunch",
+      "next_action": "Review the isolated result. Confirm launch before any live action.",
+      "port": 5000,
+      "service": "web"
+    },
+    "installer_install": {
+      "candidates": [
+        "web"
+      ],
+      "defensive_service": null,
+      "files_added": 0,
+      "health": "/health",
+      "ids": null,
+      "live_status": "prelaunch",
+      "next_action": "Review the isolated result. Confirm launch before any live action.",
+      "port": 5000,
+      "service": "web"
+    },
+    "local_only_commit_files": [
+      "lab/compose.purple-team.yaml"
+    ],
+    "normal_compose_unchanged": true,
+    "proxy_catalog": {
+      "image_id": "sha256:5664725f1babc96ea590323810a1ba7ccd372b30fffd709ad4fd13085c601391",
+      "probe": {
+        "passed": true,
+        "results": [
+          {
+            "attempts": 1,
+            "check": "health",
+            "http_status": 200,
+            "passed": true,
+            "path": "/health"
+          },
+          {
+            "attempts": 1,
+            "check": "html",
+            "http_status": 200,
+            "passed": true,
+            "path": "/"
+          }
+        ]
+      },
+      "project": "pt-matrix-flask-catalog",
+      "resources_after_teardown": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "resources_before_teardown": {
+        "containers": [
+          "a206fa054e02",
+          "172666951c3c"
+        ],
+        "networks": [
+          "e5e37cee8584",
+          "82436f90b238"
+        ],
+        "volumes": []
+      },
+      "revision": "643017db223be7fb140dcb7e62e6b86244a8ff90",
+      "teardown": true
+    },
+    "reinstall_files_added": 0,
+    "reinstall_hashes_unchanged": true,
+    "seed_image_id": null,
+    "starting_branch": "main",
+    "starting_revision": "1204f056bf79db2a5d631a61ab9e054f7338612f",
+    "tested_branch": "purple-team/local-onboarding",
+    "tested_revision": "643017db223be7fb140dcb7e62e6b86244a8ff90"
+  },
+  {
+    "app": "aspnet-catalog",
+    "git_root": "C:\\Users\\Thiago Micki\\School\\Purple Team Test Apps\\aspnet-catalog",
+    "hosted_ci": "not run; no repo creation or push authorized",
+    "image": "purple-team/local/aspnet-catalog:lab",
+    "image_id": "sha256:d8d512570f59dab509dbd3594acc2f4f989cbb7b8ded49a9ec5807143202a44a",
+    "image_revision_label": "cd9c3f3c675c9faa73767efa539846a190460fee",
+    "installer_check": {
+      "blocking_enabled": false,
+      "blocking_readiness": "not_assessed",
+      "ci": "workflow_installed",
+      "ci_checkout_verified": false,
+      "compose_sha256": "221ed7cf1be42936666cb71ceb85d3e1edc4f54a8b73650e29f16d7686c9a7ad",
+      "defensive_checks": "not_provided",
+      "expected_image_id": "sha256:d8d512570f59dab509dbd3594acc2f4f989cbb7b8ded49a9ec5807143202a44a",
+      "health": "/health",
+      "http_status": 200,
+      "image_id_verified": true,
+      "isolated_bridges": [
+        "origin",
+        "edge"
+      ],
+      "isolated_startup": true,
+      "live_status": "prelaunch",
+      "monitoring_mode": "not_enabled",
+      "monitoring_readiness": "not_assessed",
+      "passed": true,
+      "port": 8080,
+      "proxy_access": true,
+      "revision": "cd9c3f3c675c9faa73767efa539846a190460fee",
+      "running_image_id": "sha256:d8d512570f59dab509dbd3594acc2f4f989cbb7b8ded49a9ec5807143202a44a",
+      "service": "web",
+      "teardown": true
+    },
+    "installer_inspect": {
+      "candidates": [
+        "web"
+      ],
+      "defensive_service": null,
+      "health": "/health",
+      "ids": null,
+      "live_status": "prelaunch",
+      "next_action": "Review the isolated result. Confirm launch before any live action.",
+      "port": 8080,
+      "service": "web"
+    },
+    "installer_install": {
+      "candidates": [
+        "web"
+      ],
+      "defensive_service": null,
+      "files_added": 0,
+      "health": "/health",
+      "ids": null,
+      "live_status": "prelaunch",
+      "next_action": "Review the isolated result. Confirm launch before any live action.",
+      "port": 8080,
+      "service": "web"
+    },
+    "local_only_commit_files": [
+      "lab/compose.purple-team.yaml"
+    ],
+    "normal_compose_unchanged": true,
+    "proxy_catalog": {
+      "image_id": "sha256:d8d512570f59dab509dbd3594acc2f4f989cbb7b8ded49a9ec5807143202a44a",
+      "probe": {
+        "passed": true,
+        "results": [
+          {
+            "attempts": 1,
+            "check": "health",
+            "http_status": 200,
+            "passed": true,
+            "path": "/health"
+          },
+          {
+            "attempts": 1,
+            "check": "products",
+            "http_status": 200,
+            "passed": true,
+            "path": "/api/products"
+          }
+        ]
+      },
+      "project": "pt-matrix-aspnet-catalog",
+      "resources_after_teardown": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "resources_before_teardown": {
+        "containers": [
+          "83dd1d3d66e4",
+          "e0c1b7108930"
+        ],
+        "networks": [
+          "a1cfa0fd01e1",
+          "35ade8c4c3e1"
+        ],
+        "volumes": []
+      },
+      "revision": "cd9c3f3c675c9faa73767efa539846a190460fee",
+      "teardown": true
+    },
+    "reinstall_files_added": 0,
+    "reinstall_hashes_unchanged": true,
+    "seed_image_id": null,
+    "starting_branch": "main",
+    "starting_revision": "0601b098cf9420d855f136f0a756cb7347d60111",
+    "tested_branch": "purple-team/local-onboarding",
+    "tested_revision": "cd9c3f3c675c9faa73767efa539846a190460fee"
+  },
+  {
+    "app": "springboot-catalog",
+    "git_root": "C:\\Users\\Thiago Micki\\School\\Purple Team Test Apps\\springboot-catalog",
+    "hosted_ci": "not run; no repo creation or push authorized",
+    "image": "purple-team/local/springboot-catalog:lab",
+    "image_id": "sha256:788157544c22130b190f19319838e33c29316f31502cc46dc200e8b2f32628f6",
+    "image_revision_label": "1b0fa76132a48c2ecbfb3d29b17d07f5c712e249",
+    "installer_check": {
+      "blocking_enabled": false,
+      "blocking_readiness": "not_assessed",
+      "ci": "workflow_installed",
+      "ci_checkout_verified": false,
+      "compose_sha256": "2b90e9dd608efed84d2fcc59c324c8e40c8209d018b9248b102d51770097fade",
+      "defensive_checks": "not_provided",
+      "expected_image_id": "sha256:788157544c22130b190f19319838e33c29316f31502cc46dc200e8b2f32628f6",
+      "health": "/health",
+      "http_status": 200,
+      "image_id_verified": true,
+      "isolated_bridges": [
+        "origin",
+        "edge"
+      ],
+      "isolated_startup": true,
+      "live_status": "prelaunch",
+      "monitoring_mode": "not_enabled",
+      "monitoring_readiness": "not_assessed",
+      "passed": true,
+      "port": 8080,
+      "proxy_access": true,
+      "revision": "1b0fa76132a48c2ecbfb3d29b17d07f5c712e249",
+      "running_image_id": "sha256:788157544c22130b190f19319838e33c29316f31502cc46dc200e8b2f32628f6",
+      "service": "web",
+      "teardown": true
+    },
+    "installer_inspect": {
+      "candidates": [
+        "web"
+      ],
+      "defensive_service": null,
+      "health": "/health",
+      "ids": null,
+      "live_status": "prelaunch",
+      "next_action": "Review the isolated result. Confirm launch before any live action.",
+      "port": 8080,
+      "service": "web"
+    },
+    "installer_install": {
+      "candidates": [
+        "web"
+      ],
+      "defensive_service": null,
+      "files_added": 0,
+      "health": "/health",
+      "ids": null,
+      "live_status": "prelaunch",
+      "next_action": "Review the isolated result. Confirm launch before any live action.",
+      "port": 8080,
+      "service": "web"
+    },
+    "local_only_commit_files": [
+      "lab/compose.purple-team.yaml"
+    ],
+    "normal_compose_unchanged": true,
+    "proxy_catalog": {
+      "image_id": "sha256:788157544c22130b190f19319838e33c29316f31502cc46dc200e8b2f32628f6",
+      "probe": {
+        "passed": true,
+        "results": [
+          {
+            "attempts": 3,
+            "check": "health",
+            "http_status": 200,
+            "passed": true,
+            "path": "/health"
+          },
+          {
+            "attempts": 1,
+            "check": "products",
+            "http_status": 200,
+            "passed": true,
+            "path": "/api/products"
+          }
+        ]
+      },
+      "project": "pt-matrix-springboot-catalog",
+      "resources_after_teardown": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "resources_before_teardown": {
+        "containers": [
+          "52e1b892d934",
+          "ef61ed9a25ee"
+        ],
+        "networks": [
+          "cf859cbe95a4",
+          "0d5eb49a9537"
+        ],
+        "volumes": []
+      },
+      "revision": "1b0fa76132a48c2ecbfb3d29b17d07f5c712e249",
+      "teardown": true
+    },
+    "reinstall_files_added": 0,
+    "reinstall_hashes_unchanged": true,
+    "seed_image_id": null,
+    "starting_branch": "main",
+    "starting_revision": "f71098cbb0dc23d3051021042ec4197386943bd2",
+    "tested_branch": "purple-team/local-onboarding",
+    "tested_revision": "1b0fa76132a48c2ecbfb3d29b17d07f5c712e249"
+  },
+  {
+    "app": "wordpress-catalog",
+    "git_root": "C:\\Users\\Thiago Micki\\School\\Purple Team Test Apps\\wordpress-catalog",
+    "hosted_ci": "not run; no repo creation or push authorized",
+    "image": "purple-team/local/wordpress-catalog:lab",
+    "image_id": "sha256:3803eb4243bf43ea4455147017d49ce78e7233996fa5978e7cc30cf871abd735",
+    "image_revision_label": "f582a134ca79ddf9c49c37f05bdf7f2f3a7b0472",
+    "installer_check": {
+      "blocking_enabled": false,
+      "blocking_readiness": "not_assessed",
+      "ci": "workflow_installed",
+      "ci_checkout_verified": false,
+      "compose_sha256": "383ec9371bb929381715bd03d375f544899a3a9ce575c71966f687aac5ae2a83",
+      "defensive_checks": "passed",
+      "expected_image_id": "sha256:3803eb4243bf43ea4455147017d49ce78e7233996fa5978e7cc30cf871abd735",
+      "health": "/wp-json/catalog/v1/health",
+      "http_status": 200,
+      "image_id_verified": true,
+      "isolated_bridges": [
+        "origin",
+        "edge"
+      ],
+      "isolated_startup": true,
+      "live_status": "prelaunch",
+      "monitoring_mode": "not_enabled",
+      "monitoring_readiness": "not_assessed",
+      "passed": true,
+      "port": 80,
+      "proxy_access": true,
+      "revision": "f582a134ca79ddf9c49c37f05bdf7f2f3a7b0472",
+      "running_image_id": "sha256:3803eb4243bf43ea4455147017d49ce78e7233996fa5978e7cc30cf871abd735",
+      "service": "web",
+      "teardown": true
+    },
+    "installer_inspect": {
+      "candidates": [
+        "web"
+      ],
+      "defensive_service": "seed",
+      "health": "/wp-json/catalog/v1/health",
+      "ids": null,
+      "live_status": "prelaunch",
+      "next_action": "Review the isolated result. Confirm launch before any live action.",
+      "port": 80,
+      "service": "web"
+    },
+    "installer_install": {
+      "candidates": [
+        "web"
+      ],
+      "defensive_service": "seed",
+      "files_added": 0,
+      "health": "/wp-json/catalog/v1/health",
+      "ids": null,
+      "live_status": "prelaunch",
+      "next_action": "Review the isolated result. Confirm launch before any live action.",
+      "port": 80,
+      "service": "web"
+    },
+    "local_only_commit_files": [
+      "lab/Dockerfile.seed",
+      "lab/compose.purple-team.yaml",
+      "lab/seed-before-web.sh"
+    ],
+    "normal_compose_unchanged": true,
+    "proxy_catalog": {
+      "image_id": "sha256:3803eb4243bf43ea4455147017d49ce78e7233996fa5978e7cc30cf871abd735",
+      "probe": {
+        "passed": true,
+        "results": [
+          {
+            "attempts": 1,
+            "check": "health",
+            "http_status": 200,
+            "passed": true,
+            "path": "/wp-json/catalog/v1/health"
+          },
+          {
+            "attempts": 1,
+            "check": "wp-post",
+            "http_status": 200,
+            "passed": true,
+            "path": "/wp-json/wp/v2/posts?slug=purple-team-sample"
+          }
+        ]
+      },
+      "project": "pt-matrix-wordpress-catalog",
+      "resources_after_teardown": {
+        "containers": [],
+        "networks": [],
+        "volumes": []
+      },
+      "resources_before_teardown": {
+        "containers": [
+          "2f5df27f2824",
+          "00d9ded4c26d",
+          "6740d8e93dd1",
+          "a961afe21e27"
+        ],
+        "networks": [
+          "c0c0dac6c36e",
+          "27f024d02cd6"
+        ],
+        "volumes": [
+          "pt-matrix-wordpress-catalog_wordpress-db",
+          "pt-matrix-wordpress-catalog_wordpress-files"
+        ]
+      },
+      "revision": "f582a134ca79ddf9c49c37f05bdf7f2f3a7b0472",
+      "teardown": true,
+      "wordpress_two_volumes_removed": true,
+      "wordpress_volumes_before_teardown": [
+        "pt-matrix-wordpress-catalog_wordpress-db",
+        "pt-matrix-wordpress-catalog_wordpress-files"
+      ]
+    },
+    "reinstall_files_added": 0,
+    "reinstall_hashes_unchanged": true,
+    "seed_image_id": "sha256:2d2eb9c1cc51c438684c04fd3f3b473c00bfadf67cf4c7aa425eee830849efa1",
+    "starting_branch": "main",
+    "starting_revision": "2d4fd88dbf0b631215874aa5bfa6a1068d4ca3ca",
+    "tested_branch": "purple-team/local-onboarding",
+    "tested_revision": "f582a134ca79ddf9c49c37f05bdf7f2f3a7b0472"
+  }
+]

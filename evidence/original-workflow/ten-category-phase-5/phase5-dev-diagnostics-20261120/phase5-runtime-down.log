@@ -1,0 +1,17 @@
+Command: docker compose --project-name capstone-p5-dev-20261120 -f lab/compose.yaml -f lab/compose.ids.yaml -f lab/compose.phase4.yaml -f lab/compose.isolated.yaml -f lab/compose.checks.yaml -f evidence/original-workflow/ten-category-phase-5/phase5-applied-rerun-20261120/phase5-runtime-compose-overlay.yaml down --volumes --remove-orphans
+ Container capstone-p5-dev-20261120-detector-1 Stopping 
+ Container capstone-p5-dev-20261120-app-1 Stopping 
+ Container capstone-p5-dev-20261120-app-1 Stopped 
+ Container capstone-p5-dev-20261120-app-1 Removing 
+ Container capstone-p5-dev-20261120-app-1 Removed 
+ Container capstone-p5-dev-20261120-detector-1 Stopped 
+ Container capstone-p5-dev-20261120-detector-1 Removing 
+ Container capstone-p5-dev-20261120-detector-1 Removed 
+ Network capstone-p5-dev-20261120_origin Removing 
+ Network capstone-p5-dev-20261120_app-events Removing 
+ Network capstone-p5-dev-20261120_edge Removing 
+ Volume capstone-p5-dev-20261120_ids-state Removing 
+ Volume capstone-p5-dev-20261120_ids-state Removed 
+ Network capstone-p5-dev-20261120_origin Removed 
+ Network capstone-p5-dev-20261120_app-events Removed 
+ Network capstone-p5-dev-20261120_edge Removed 

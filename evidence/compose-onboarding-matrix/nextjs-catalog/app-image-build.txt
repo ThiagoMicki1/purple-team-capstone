@@ -1,0 +1,94 @@
+$ docker build --label org.opencontainers.image.revision=f4b53ea81ef654f14266ea6e567e309f25cd297c --tag purple-team/local/nextjs-catalog:lab .
+
+[stderr]
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 213B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/node:24-alpine
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 64B done
+#3 DONE 0.0s
+
+#4 [1/6] FROM docker.io/library/node:24-alpine@sha256:116b800c3754b440ee0aa3ed2f20f5bf3d99a554bfd9adeea09ea8017f6e85f5
+#4 resolve docker.io/library/node:24-alpine@sha256:116b800c3754b440ee0aa3ed2f20f5bf3d99a554bfd9adeea09ea8017f6e85f5 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 41.19kB 0.0s done
+#5 DONE 0.0s
+
+#6 [2/6] WORKDIR /app
+#6 CACHED
+
+#7 [3/6] COPY package.json package-lock.json ./
+#7 CACHED
+
+#8 [4/6] RUN npm ci
+#8 CACHED
+
+#9 [5/6] COPY . .
+#9 DONE 0.0s
+
+#10 [6/6] RUN npm run build
+#10 0.319 
+#10 0.319 > nextjs-catalog@1.0.0 build
+#10 0.319 > next build
+#10 0.319 
+#10 0.747 ▲ Next.js 16.4.6 (Turbopack)
+#10 0.768 ✓ Running next.config took 19ms
+#10 0.780 Attention: Next.js now collects completely anonymous telemetry regarding usage.
+#10 0.780 This information is used to shape Next.js' roadmap and prioritize features.
+#10 0.780 You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+#10 0.780 https://nextjs.org/telemetry
+#10 0.780 
+#10 0.819 
+#10 0.843   Creating an optimized production build ...
+#10 2.859 ✓ Compiled successfully in 2.0s
+#10 2.875   Running TypeScript ...
+#10 2.896 
+#10 2.896   We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+#10 2.896   The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+#10 2.896 
+#10 2.896   	- include was updated to add '.next/dev/types/**/*.ts'
+#10 2.896 
+#10 2.897   The following mandatory changes were made to your tsconfig.json:
+#10 2.897 
+#10 2.897   	- jsx was set to react-jsx (next.js uses the React automatic runtime)
+#10 2.897 
+#10 4.571   Finished TypeScript in 1697ms ...
+#10 4.574   Collecting page data using 5 workers ...
+#10 5.093   Generating static pages using 5 workers (0/3) ...
+#10 5.547 ✓ Generating static pages using 5 workers (3/3) in 454ms
+#10 5.551   Finalizing page optimization ...
+#10 5.557 
+#10 5.560 Route (app)
+#10 5.560 ┌ ƒ /
+#10 5.560 ├ ○ /_not-found
+#10 5.560 └ ƒ /health
+#10 5.560 
+#10 5.560 
+#10 5.560 ○  (Static)   prerendered as static content
+#10 5.560 ƒ  (Dynamic)  server-rendered on demand
+#10 5.560 
+#10 DONE 6.1s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 0.9s done
+#11 exporting manifest sha256:d07ce04e2e1f2b4ca7d08f36640b45fac015c043633f989b25e0d9f2df3e5d53 0.0s done
+#11 exporting config sha256:6737d40ca1d072937ae1959e7e112c390ed6fb3c7bdd43832bee0eec6faf7f87 0.0s done
+#11 exporting attestation manifest sha256:62b76c4dc38fde20ea6501859d2818195e7748f5cd744ce60144a4de767c47f0 0.0s done
+#11 exporting manifest list sha256:95d953cea479f3b9d5c454812f6c8b4d005f7fc3ded0636092952124213c78ab 0.0s done
+#11 naming to docker.io/purple-team/local/nextjs-catalog:lab done
+#11 unpacking to docker.io/purple-team/local/nextjs-catalog:lab
+#11 unpacking to docker.io/purple-team/local/nextjs-catalog:lab 0.2s done
+#11 DONE 1.1s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/p239xpqyqaypzoxcr3yydew53
+
+[exit_code=0]

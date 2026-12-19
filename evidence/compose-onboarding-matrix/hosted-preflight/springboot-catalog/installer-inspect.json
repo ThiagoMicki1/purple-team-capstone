@@ -1,0 +1,18 @@
+{
+  "candidates": [
+    "web"
+  ],
+  "catalog_contains": [
+    "Notebook",
+    "Desk Lamp",
+    "Water Bottle"
+  ],
+  "catalog_route": "/api/products",
+  "defensive_service": null,
+  "health": "/health",
+  "ids": null,
+  "live_status": "prelaunch",
+  "next_action": "Review the isolated result. Confirm launch before any live action.",
+  "port": 8080,
+  "service": "web"
+}

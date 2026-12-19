@@ -1,0 +1,8 @@
+{
+  "project": "capstone-p5-sqli-router-gate-20261123",
+  "remaining_containers": [],
+  "remaining_networks": [],
+  "remaining_volumes": [],
+  "host_fixture_exists": false,
+  "test_image_retained": "sha256:55e47c57f2caa3b722db25e3abef15aead7948a7202816046b3c0c4e382363d1"
+}

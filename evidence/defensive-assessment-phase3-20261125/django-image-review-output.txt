@@ -1,0 +1,47 @@
+{
+  "report": "evidence\\defensive-assessment-phase3-20261125\\django-image-review.json",
+  "images": [
+    {
+      "reference": "purple-onboarding-django:phase2-input-profiles-20261124",
+      "id": "sha256:8108906fd06f1a57bd1a3f03aa854a2a717b0aca1ddcb8f264773757a89f8ee3",
+      "identity_matches": true,
+      "source_matches_workspace": false,
+      "checks": [
+        {
+          "id": "PT-BAC-001-check",
+          "result": "scanner_candidate",
+          "exit_codes": {
+            "policy": 1
+          },
+          "observed": {
+            "other_owner": 404,
+            "owner": 404,
+            "policy": "PT-BAC-001",
+            "root": 404
+          }
+        }
+      ]
+    },
+    {
+      "reference": "purple-onboarding-django:assessment-reviewed-20261125",
+      "id": "sha256:a5626236433f698bf01604a3e0bf2dc69e3b9e2b0a9e54785c777ccbb32624e4",
+      "identity_matches": true,
+      "source_matches_workspace": true,
+      "checks": [
+        {
+          "id": "PT-BAC-001-check",
+          "result": "successful_check",
+          "exit_codes": {
+            "policy": 0
+          },
+          "observed": {
+            "other_owner": 403,
+            "owner": 200,
+            "policy": "PT-BAC-001",
+            "root": 200
+          }
+        }
+      ]
+    }
+  ]
+}

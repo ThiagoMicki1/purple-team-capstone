@@ -1,0 +1,23 @@
+{
+  "blocking_readiness": "not_assessed",
+  "ci": "workflow_installed",
+  "ci_checkout_verified": true,
+  "compose_sha256": "d54ce95197cfd5d5074ef2c5b0a46143304976b656be204dd16ba81e23d99d93",
+  "defensive_checks": "not_provided",
+  "health": "/healthz",
+  "http_status": 200,
+  "isolated_bridges": [
+    "origin",
+    "edge"
+  ],
+  "isolated_startup": true,
+  "live_status": "unknown",
+  "monitoring_readiness": "not_assessed",
+  "passed": true,
+  "port": 8000,
+  "proxy_access": true,
+  "revision": "52250d042dd1070bec6db6e24bebcd67a7a5e6b4",
+  "running_image_id": "sha256:c8b0b62a2a3af799e70b16e856c6837ee8995f5e5f6b13b9a14fa3c6f8ba2b22",
+  "service": "web",
+  "teardown": true
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "capstone-comparison-cell-timing/v1",
+  "app": "express",
+  "method": "manual",
+  "case": "clean_release",
+  "case_started_at_utc": "2026-12-04T18:25:22.4191065Z",
+  "verified_staging_at_utc": "2026-12-04T18:26:09.5104069Z",
+  "time_to_verified_staging_seconds": 47.091,
+  "stage_process_wall_seconds": 4.504,
+  "pt_bac_001_retest_process_wall_seconds": 0.652,
+  "approval_wait_seconds": null,
+  "approval_wait_status": "not_measured_across_turns",
+  "active_operator_time_seconds": null,
+  "active_operator_time_status": "not_instrumented; top-level actions and command process wall are recorded",
+  "top_level_operator_actions": [
+    "review exact proposal/CI/release/approval evidence",
+    "validate Compose config",
+    "start manual Compose app",
+    "inspect running image and network; run health request",
+    "run defensive health regression",
+    "run PT-BAC-001 retest",
+    "tear down and verify cleanup",
+    "save cell evidence"
+  ],
+  "operator_action_count": 8,
+  "command_process_wall_seconds": {
+    "defensive_test": 0.752,
+    "pt_bac_001": 0.652,
+    "compose_config": 0.139,
+    "image_health": 0.546,
+    "compose_up": 3.067
+  },
+  "staging_decision": "eligible exact image staged; verification passed"
+}

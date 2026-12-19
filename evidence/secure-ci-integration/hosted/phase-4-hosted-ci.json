@@ -1,0 +1,73 @@
+{
+  "schema_version": "secure-ci-hosted-verification/v1",
+  "verified_at_utc": "2026-12-04T07:23:41Z",
+  "private_repository": "ThiagoMicki1/capstone-secure-ci-integration-20261204",
+  "base": "main",
+  "base_revision": "a20d961",
+  "base_contents": [
+    "README.md",
+    "app.mjs",
+    "compose.yaml",
+    "discovery-routes.json",
+    "Dockerfile",
+    "Dockerfile.phase2",
+    "health.test.mjs"
+  ],
+  "positive_pr": {
+    "number": 1,
+    "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/pull/1",
+    "head": "e6490594eacce932d4d99aed719ccd6879af68be",
+    "event": "pull_request",
+    "tested_merge_revision": "081dbf7519fef3210f44c478984ed57f67bba7d7",
+    "run_id": "47288753268",
+    "run_url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47288753268",
+    "jobs": {
+      "unit": "passed",
+      "semgrep": "passed",
+      "compose": "passed",
+      "secrets": "failed: .git/FETCH_HEAD high-entropy candidate",
+      "required": "failed as expected when one required job fails"
+    },
+    "artifact_ids": [
+      15819496420,
+      15819380443,
+      15819351632,
+      15819140865
+    ]
+  },
+  "synthetic_pr": {
+    "number": 2,
+    "url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/pull/2",
+    "head": "49e8a6b95eac9b209a570aac3412a8c90f97ce5c",
+    "event": "pull_request",
+    "tested_merge_revision": "146f7258fc5f1180f59da5b77ae5250b480342f4",
+    "run_id": "47288755256",
+    "run_url": "https://github.com/ThiagoMicki1/capstone-secure-ci-integration-20261204/actions/runs/47288755256",
+    "jobs": {
+      "unit": "failed on the deliberate HTTP 201 expectation",
+      "semgrep": "passed",
+      "compose": "passed",
+      "secrets": "failed: .git/FETCH_HEAD high-entropy candidate",
+      "required": "failed"
+    },
+    "artifact_ids": [
+      15819676186,
+      15819480386,
+      15819370358,
+      15818975734
+    ]
+  },
+  "approved_remote_version_fix": {
+    "commit": "e6490594eacce932d4d99aed719ccd6879af68be",
+    "paths": [
+      ".github/workflows/security-ci.yml",
+      "ci/security-policy.json"
+    ],
+    "change": "detect-secrets pin and policy version 1.5.49 -> 1.5.0",
+    "source_generator_updated": false
+  },
+  "repository_settings_changed": false,
+  "trusted_release_run": "not run",
+  "merged": false,
+  "holdout_access": "none"
+}

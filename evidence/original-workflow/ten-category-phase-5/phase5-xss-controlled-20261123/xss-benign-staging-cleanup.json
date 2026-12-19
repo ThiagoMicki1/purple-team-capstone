@@ -1,0 +1,14 @@
+{
+  "verdict": "PASS",
+  "project": "capstone-p5-xss-benign-input-20261123",
+  "checks": {
+    "no_project_containers": true,
+    "no_project_networks": true,
+    "no_project_volumes": true
+  },
+  "remaining": {
+    "containers": [],
+    "networks": [],
+    "volumes": []
+  }
+}

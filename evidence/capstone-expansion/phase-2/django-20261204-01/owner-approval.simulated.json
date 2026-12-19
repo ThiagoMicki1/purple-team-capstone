@@ -1,0 +1,22 @@
+{
+  "schema_version": "secure-ci-owner-approval/v1",
+  "decision": "approve",
+  "approved_by": "Disposable fixture owner",
+  "approved_at_utc": "2026-12-04T09:40:19.9420290Z",
+  "repository_id": "local:capstone-secure-ci-django-django-20261204-01",
+  "target_root": "C:\\Users\\Thiago Micki\\AppData\\Local\\Temp\\capstone-secure-ci-django-django-20261204-01",
+  "base_revision": "571f785060689d735037b548dd72c482959dbc0d",
+  "proposal_digest": "d0b6c7d19f0c43ce073e8f81f960af9aac7489c0ea9ed2124897a48e4c07895f",
+  "scope": [
+    ".github/workflows/security-ci.yml",
+    ".github/workflows/security-release.yml",
+    "ci/compose.ci.yaml",
+    "ci/django_defensive_test.py",
+    "ci/Dockerfile.test",
+    "ci/secure_release.py",
+    "ci/security_ci.py",
+    "ci/security-policy.json",
+    "ci/semgrep.yml"
+  ],
+  "simulation": true
+}

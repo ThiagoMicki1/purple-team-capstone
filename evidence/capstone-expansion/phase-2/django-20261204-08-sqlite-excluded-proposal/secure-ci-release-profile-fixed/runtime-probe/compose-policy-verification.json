@@ -1,0 +1,1 @@
+{"app_has_host_ports": false, "compose_sha256": "68dcd58ee5fc8870cd6c16f04bc785b1b041d1ff22015783436146799e061205", "defensive_network_mode": "none", "services": ["app", "db", "defensive"], "staging_network_internal": true}

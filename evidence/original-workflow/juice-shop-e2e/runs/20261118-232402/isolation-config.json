@@ -1,0 +1,27 @@
+{
+  "credentials": "disposable lab-only values",
+  "networks": {
+    "edge": {
+      "driver": "bridge",
+      "driver_opts": {
+        "com.docker.network.bridge.gateway_mode_ipv4": "isolated"
+      },
+      "enable_ipv6": false,
+      "internal": true,
+      "ipam": {},
+      "name": "purple-juice-e2e-26656-1795062242_edge"
+    },
+    "origin": {
+      "driver": "bridge",
+      "driver_opts": {
+        "com.docker.network.bridge.gateway_mode_ipv4": "isolated"
+      },
+      "enable_ipv6": false,
+      "internal": true,
+      "ipam": {},
+      "name": "purple-juice-e2e-26656-1795062242_origin"
+    }
+  },
+  "project": "purple-juice-e2e-26656-1795062242",
+  "published_ports": {}
+}

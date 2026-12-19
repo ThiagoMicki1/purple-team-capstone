@@ -1,0 +1,6 @@
+ Container purple-phase5-onboarding-20261124-detector-1 Recreate 
+ Container purple-phase5-onboarding-20261124-detector-1 Recreated 
+ Container purple-phase5-onboarding-20261124-detector-1 Starting 
+ Container purple-phase5-onboarding-20261124-detector-1 Started 
+ Container purple-phase5-onboarding-20261124-detector-1 Waiting 
+container purple-phase5-onboarding-20261124-detector-1 exited (1)

@@ -1,0 +1,14 @@
+{
+  "created": "2026-11-18T18:02:43-05:00",
+  "app_checkout_sha": "a44b0f6c244ef9140fbff81e966610d9af07384a",
+  "approved_fix_commit": "9df9ee38fbd97ac6fb8bbfda9f13388d9a5abff4",
+  "branch": "ci/juice-shop-phase1-hosted",
+  "docker_build_exit": 0,
+  "docker_build_command": "docker build --build-arg VCS_REF=a44b0f6c244ef9140fbff81e966610d9af07384a --build-arg CYCLONEDX_NPM_VERSION=6.0.1 --tag purple-team/juice-shop:a44b0f6c244ef9140fbff81e966610d9af07384a .",
+  "cyclonedx_npm_version": "6.0.1",
+  "tag": "purple-team/juice-shop:a44b0f6c244ef9140fbff81e966610d9af07384a",
+  "image_id": "sha256:68c631f0bc515aeca8bec4f54306ac64ba81ff7fb2cc9cf8a4c0b77c2f0c22f6",
+  "org.opencontainers.image.revision": "a44b0f6c244ef9140fbff81e966610d9af07384a",
+  "normal_compose_unchanged": true,
+  "sbom_json_and_xml": "passed"
+}

@@ -1,0 +1,19 @@
+﻿{
+    "project":  "capstone-ten-category-p3-45b5bec",
+    "source_revision":  "45b5becc2a9b0ace8d55e8cdb7bcf26586e4d214",
+    "app_image_id":  "sha256:bf7879da1826be844bbbe44619709177e45f5a314680ecfc952a91f2d63343ac",
+    "detector_image_id":  "sha256:e154de2493ff6d6a95743b225be17abd83dcf43fd653e18ddfe4bf501fe7f7f3",
+    "services":  [
+                     "app",
+                     "checks",
+                     "detector",
+                     "proxy"
+                 ],
+    "published_ports":  [
+
+                        ],
+    "gate_service_present":  false,
+    "app_events_network_internal":  true,
+    "expected":  "Compose resolves with app, proxy, checks, detector; no published ports or gate service; app-events network is internal",
+    "passed":  true
+}

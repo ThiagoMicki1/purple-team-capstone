@@ -1,0 +1,1 @@
+{"files_added": 7, "files_reused": 0, "proposal_digest": "1555536313069db92360db91d38c26c4912147ec1327fc7eb3432f0c4f718961", "record": "C:\\Users\\Thiago Micki\\School\\Capstone\\evidence\\secure-ci-integration\\demo\\demo-20261204-06\\install-record.json", "result": "installed", "simulation": true}

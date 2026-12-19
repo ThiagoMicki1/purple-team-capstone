@@ -1,0 +1,669 @@
+{
+  "baseline": {
+    "feature_contract": "method,target,body (frozen)",
+    "latency_ms": {
+      "p50": 1.0242499999999999,
+      "p95": 1.7433,
+      "samples": 1000
+    },
+    "same_clean_validation_rows": {
+      "accuracy": 0.9981981981981982,
+      "benign": 1316,
+      "f1": 0.9956958393113342,
+      "false_positive_rate": 0.0007598784194528875,
+      "fn": 2,
+      "fp": 1,
+      "fpr_wilson_95": [
+        0.00013414979575087065,
+        0.004291729374550077
+      ],
+      "group_gate_met": true,
+      "minimum_qualifying_group_recall": null,
+      "n": 1665,
+      "positive": 349,
+      "positive_groups": 349,
+      "precision": 0.9971264367816092,
+      "qualifying_positive_groups": 0,
+      "recall": 0.994269340974212,
+      "recall_wilson_95": [
+        0.9793492171313369,
+        0.9984270372609254
+      ],
+      "tn": 1315,
+      "tp": 347
+    },
+    "same_input_present_validation_rows": {
+      "accuracy": 0.9904458598726115,
+      "benign": 93,
+      "f1": 0.9931972789115646,
+      "false_positive_rate": 0.010752688172043012,
+      "fn": 2,
+      "fp": 1,
+      "fpr_wilson_95": [
+        0.0019006420286555546,
+        0.058419172354870236
+      ],
+      "group_gate_met": true,
+      "minimum_qualifying_group_recall": null,
+      "n": 314,
+      "positive": 221,
+      "positive_groups": 221,
+      "precision": 0.9954545454545455,
+      "qualifying_positive_groups": 0,
+      "recall": 0.9909502262443439,
+      "recall_wilson_95": [
+        0.9676097904969272,
+        0.9975147071743518
+      ],
+      "tn": 92,
+      "tp": 219
+    },
+    "threshold": 0.20708153611682614,
+    "version": "v1-17914f353edfc958"
+  },
+  "benign_fixture_controls": {
+    "baseline_false_alerts": 0,
+    "count": 100,
+    "fixtures_are_synthetic_development_controls_not_independent_final_controls": true,
+    "strata": {
+      "apostrophe_searches": 50,
+      "technical_text_searches": 50
+    },
+    "value_candidate_false_alerts": {},
+    "value_candidate_total_false_alerts": 0
+  },
+  "benign_threshold_calibration_controls": {
+    "count": 100,
+    "groups": 20,
+    "normalized_value_manifest_sha256": "09cf1bd1e97f554cf3e35ff199c1347e85dcf162867a9c8dc9e715afbb9b0d30",
+    "source": "separately authored ordinary apostrophe and technical searches; not used for fitting or the 100-control evaluation set"
+  },
+  "candidate_comparisons": [
+    {
+      "all_clean_validation_rows": {
+        "accuracy": 0.9117117117117117,
+        "benign": 1316,
+        "f1": 0.7332123411978221,
+        "false_positive_rate": 0.0,
+        "fn": 147,
+        "fp": 0,
+        "fpr_wilson_95": [
+          0.0,
+          0.002910545653056352
+        ],
+        "group_gate_met": true,
+        "minimum_qualifying_group_recall": null,
+        "n": 1665,
+        "positive": 349,
+        "positive_groups": 349,
+        "precision": 1.0,
+        "qualifying_positive_groups": 0,
+        "recall": 0.5787965616045845,
+        "recall_wilson_95": [
+          0.526412570200977,
+          0.6294648036876445
+        ],
+        "tn": 1316,
+        "tp": 202
+      },
+      "candidate_fingerprint": "148a10fb57a408f9da15fda99f8364baa0370b81b62fa1480f99e0a5cf2d04ad",
+      "configuration": {
+        "C": 1.0,
+        "class_weight": null,
+        "kind": "tfidf_logreg",
+        "name": "char_3_5_logreg_C1",
+        "ngrams": [
+          3,
+          5
+        ],
+        "sublinear_tf": false
+      },
+      "development_gate_met": false,
+      "input_present_calibration_gate_met": false,
+      "input_present_rows_only": {
+        "accuracy": 0.9394904458598726,
+        "benign": 93,
+        "f1": 0.9550827423167849,
+        "false_positive_rate": 0.0,
+        "fn": 19,
+        "fp": 0,
+        "fpr_wilson_95": [
+          0.0,
+          0.03966750261173514
+        ],
+        "group_gate_met": true,
+        "minimum_qualifying_group_recall": null,
+        "n": 314,
+        "positive": 221,
+        "positive_groups": 221,
+        "precision": 1.0,
+        "qualifying_positive_groups": 0,
+        "recall": 0.9140271493212669,
+        "recall_wilson_95": [
+          0.8696356225228146,
+          0.944271211918863
+        ],
+        "tn": 93,
+        "tp": 202
+      },
+      "name": "char_3_5_logreg_C1",
+      "no_value_rows": 1351,
+      "threshold_calibration_metrics": {
+        "accuracy": 0.9516908212560387,
+        "benign": 193,
+        "f1": 0.9528301886792453,
+        "false_positive_rate": 0.0051813471502590676,
+        "fn": 19,
+        "fp": 1,
+        "fpr_wilson_95": [
+          0.0009152212874379111,
+          0.028760736489400144
+        ],
+        "group_gate_met": true,
+        "minimum_qualifying_group_recall": null,
+        "n": 414,
+        "positive": 221,
+        "positive_groups": 221,
+        "precision": 0.9950738916256158,
+        "qualifying_positive_groups": 0,
+        "recall": 0.9140271493212669,
+        "recall_wilson_95": [
+          0.8696356225228146,
+          0.944271211918863
+        ],
+        "tn": 192,
+        "tp": 202
+      },
+      "threshold_selected_on_development": 0.5917274167317157,
+      "threshold_selection_population": "validation rows with a decoded query value plus separate grouped benign calibration fixtures"
+    },
+    {
+      "all_clean_validation_rows": {
+        "accuracy": 0.9123123123123124,
+        "benign": 1316,
+        "f1": 0.7355072463768115,
+        "false_positive_rate": 0.0,
+        "fn": 146,
+        "fp": 0,
+        "fpr_wilson_95": [
+          0.0,
+          0.002910545653056352
+        ],
+        "group_gate_met": true,
+        "minimum_qualifying_group_recall": null,
+        "n": 1665,
+        "positive": 349,
+        "positive_groups": 349,
+        "precision": 1.0,
+        "qualifying_positive_groups": 0,
+        "recall": 0.5816618911174785,
+        "recall_wilson_95": [
+          0.5292947710230412,
+          0.6322508710069846
+        ],
+        "tn": 1316,
+        "tp": 203
+      },
+      "candidate_fingerprint": "64bc552dfe35d497b37975ee0534f5db7d8f63474b77859cb9ed872dd2c87e6a",
+      "configuration": {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "kind": "tfidf_logreg",
+        "name": "char_2_6_balanced_logreg_C1",
+        "ngrams": [
+          2,
+          6
+        ],
+        "sublinear_tf": true
+      },
+      "development_gate_met": false,
+      "input_present_calibration_gate_met": false,
+      "input_present_rows_only": {
+        "accuracy": 0.9426751592356688,
+        "benign": 93,
+        "f1": 0.9575471698113208,
+        "false_positive_rate": 0.0,
+        "fn": 18,
+        "fp": 0,
+        "fpr_wilson_95": [
+          0.0,
+          0.03966750261173514
+        ],
+        "group_gate_met": true,
+        "minimum_qualifying_group_recall": null,
+        "n": 314,
+        "positive": 221,
+        "positive_groups": 221,
+        "precision": 1.0,
+        "qualifying_positive_groups": 0,
+        "recall": 0.918552036199095,
+        "recall_wilson_95": [
+          0.874940715655118,
+          0.9478612754471244
+        ],
+        "tn": 93,
+        "tp": 203
+      },
+      "name": "char_2_6_balanced_logreg_C1",
+      "no_value_rows": 1351,
+      "threshold_calibration_metrics": {
+        "accuracy": 0.9565217391304348,
+        "benign": 193,
+        "f1": 0.9575471698113208,
+        "false_positive_rate": 0.0,
+        "fn": 18,
+        "fp": 0,
+        "fpr_wilson_95": [
+          0.0,
+          0.01951549660172641
+        ],
+        "group_gate_met": true,
+        "minimum_qualifying_group_recall": null,
+        "n": 414,
+        "positive": 221,
+        "positive_groups": 221,
+        "precision": 1.0,
+        "qualifying_positive_groups": 0,
+        "recall": 0.918552036199095,
+        "recall_wilson_95": [
+          0.874940715655118,
+          0.9478612754471244
+        ],
+        "tn": 193,
+        "tp": 203
+      },
+      "threshold_selected_on_development": 0.5645014412426631,
+      "threshold_selection_population": "validation rows with a decoded query value plus separate grouped benign calibration fixtures"
+    },
+    {
+      "all_clean_validation_rows": {
+        "accuracy": 0.9123123123123124,
+        "benign": 1316,
+        "f1": 0.7355072463768115,
+        "false_positive_rate": 0.0,
+        "fn": 146,
+        "fp": 0,
+        "fpr_wilson_95": [
+          0.0,
+          0.002910545653056352
+        ],
+        "group_gate_met": true,
+        "minimum_qualifying_group_recall": null,
+        "n": 1665,
+        "positive": 349,
+        "positive_groups": 349,
+        "precision": 1.0,
+        "qualifying_positive_groups": 0,
+        "recall": 0.5816618911174785,
+        "recall_wilson_95": [
+          0.5292947710230412,
+          0.6322508710069846
+        ],
+        "tn": 1316,
+        "tp": 203
+      },
+      "candidate_fingerprint": "642e1fb5e004d07516c9ecaca47dff60655f36d3eb0c60c23f0d1497433fa386",
+      "configuration": {
+        "C": 0.5,
+        "class_weight": "balanced",
+        "kind": "tfidf_logreg",
+        "name": "char_3_6_balanced_logreg_C0.5",
+        "ngrams": [
+          3,
+          6
+        ],
+        "sublinear_tf": true
+      },
+      "development_gate_met": false,
+      "input_present_calibration_gate_met": false,
+      "input_present_rows_only": {
+        "accuracy": 0.9426751592356688,
+        "benign": 93,
+        "f1": 0.9575471698113208,
+        "false_positive_rate": 0.0,
+        "fn": 18,
+        "fp": 0,
+        "fpr_wilson_95": [
+          0.0,
+          0.03966750261173514
+        ],
+        "group_gate_met": true,
+        "minimum_qualifying_group_recall": null,
+        "n": 314,
+        "positive": 221,
+        "positive_groups": 221,
+        "precision": 1.0,
+        "qualifying_positive_groups": 0,
+        "recall": 0.918552036199095,
+        "recall_wilson_95": [
+          0.874940715655118,
+          0.9478612754471244
+        ],
+        "tn": 93,
+        "tp": 203
+      },
+      "name": "char_3_6_balanced_logreg_C0.5",
+      "no_value_rows": 1351,
+      "threshold_calibration_metrics": {
+        "accuracy": 0.9541062801932367,
+        "benign": 193,
+        "f1": 0.9552941176470588,
+        "false_positive_rate": 0.0051813471502590676,
+        "fn": 18,
+        "fp": 1,
+        "fpr_wilson_95": [
+          0.0009152212874379111,
+          0.028760736489400144
+        ],
+        "group_gate_met": true,
+        "minimum_qualifying_group_recall": null,
+        "n": 414,
+        "positive": 221,
+        "positive_groups": 221,
+        "precision": 0.9950980392156863,
+        "qualifying_positive_groups": 0,
+        "recall": 0.918552036199095,
+        "recall_wilson_95": [
+          0.874940715655118,
+          0.9478612754471244
+        ],
+        "tn": 192,
+        "tp": 203
+      },
+      "threshold_selected_on_development": 0.4908272046064287,
+      "threshold_selection_population": "validation rows with a decoded query value plus separate grouped benign calibration fixtures"
+    },
+    {
+      "all_clean_validation_rows": {
+        "accuracy": 0.9123123123123124,
+        "benign": 1316,
+        "f1": 0.7364620938628158,
+        "false_positive_rate": 0.0007598784194528875,
+        "fn": 145,
+        "fp": 1,
+        "fpr_wilson_95": [
+          0.00013414979575087065,
+          0.004291729374550077
+        ],
+        "group_gate_met": true,
+        "minimum_qualifying_group_recall": null,
+        "n": 1665,
+        "positive": 349,
+        "positive_groups": 349,
+        "precision": 0.9951219512195122,
+        "qualifying_positive_groups": 0,
+        "recall": 0.5845272206303725,
+        "recall_wilson_95": [
+          0.5321787358751194,
+          0.6350351742963111
+        ],
+        "tn": 1315,
+        "tp": 204
+      },
+      "candidate_fingerprint": "0f846003ef78f75fdf808ecbc5bf7f8c3c3065e51ca7526ddcb4dfe6e7d895a6",
+      "configuration": {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "kind": "tfidf_logreg",
+        "name": "char_1_5_balanced_logreg_C1",
+        "ngrams": [
+          1,
+          5
+        ],
+        "sublinear_tf": true
+      },
+      "development_gate_met": false,
+      "input_present_calibration_gate_met": false,
+      "input_present_rows_only": {
+        "accuracy": 0.9426751592356688,
+        "benign": 93,
+        "f1": 0.9577464788732394,
+        "false_positive_rate": 0.010752688172043012,
+        "fn": 17,
+        "fp": 1,
+        "fpr_wilson_95": [
+          0.0019006420286555546,
+          0.058419172354870236
+        ],
+        "group_gate_met": true,
+        "minimum_qualifying_group_recall": null,
+        "n": 314,
+        "positive": 221,
+        "positive_groups": 221,
+        "precision": 0.9951219512195122,
+        "qualifying_positive_groups": 0,
+        "recall": 0.9230769230769231,
+        "recall_wilson_95": [
+          0.8802761330398716,
+          0.9514210147229356
+        ],
+        "tn": 92,
+        "tp": 204
+      },
+      "name": "char_1_5_balanced_logreg_C1",
+      "no_value_rows": 1351,
+      "threshold_calibration_metrics": {
+        "accuracy": 0.9565217391304348,
+        "benign": 193,
+        "f1": 0.9577464788732394,
+        "false_positive_rate": 0.0051813471502590676,
+        "fn": 17,
+        "fp": 1,
+        "fpr_wilson_95": [
+          0.0009152212874379111,
+          0.028760736489400144
+        ],
+        "group_gate_met": true,
+        "minimum_qualifying_group_recall": null,
+        "n": 414,
+        "positive": 221,
+        "positive_groups": 221,
+        "precision": 0.9951219512195122,
+        "qualifying_positive_groups": 0,
+        "recall": 0.9230769230769231,
+        "recall_wilson_95": [
+          0.8802761330398716,
+          0.9514210147229356
+        ],
+        "tn": 192,
+        "tp": 204
+      },
+      "threshold_selected_on_development": 0.5692707254805902,
+      "threshold_selection_population": "validation rows with a decoded query value plus separate grouped benign calibration fixtures"
+    },
+    {
+      "all_clean_validation_rows": {
+        "accuracy": 0.9123123123123124,
+        "benign": 1316,
+        "f1": 0.7364620938628158,
+        "false_positive_rate": 0.0007598784194528875,
+        "fn": 145,
+        "fp": 1,
+        "fpr_wilson_95": [
+          0.00013414979575087065,
+          0.004291729374550077
+        ],
+        "group_gate_met": true,
+        "minimum_qualifying_group_recall": null,
+        "n": 1665,
+        "positive": 349,
+        "positive_groups": 349,
+        "precision": 0.9951219512195122,
+        "qualifying_positive_groups": 0,
+        "recall": 0.5845272206303725,
+        "recall_wilson_95": [
+          0.5321787358751194,
+          0.6350351742963111
+        ],
+        "tn": 1315,
+        "tp": 204
+      },
+      "candidate_fingerprint": "fa6401398d2244f0764b25950da1918471bcec0a2907b1d51d47cc649c34bb7c",
+      "configuration": {
+        "alpha": 0.1,
+        "kind": "binary_count_complement_nb",
+        "name": "char_2_6_complement_naive_bayes",
+        "ngrams": [
+          2,
+          6
+        ]
+      },
+      "development_gate_met": false,
+      "input_present_calibration_gate_met": false,
+      "input_present_rows_only": {
+        "accuracy": 0.9426751592356688,
+        "benign": 93,
+        "f1": 0.9577464788732394,
+        "false_positive_rate": 0.010752688172043012,
+        "fn": 17,
+        "fp": 1,
+        "fpr_wilson_95": [
+          0.0019006420286555546,
+          0.058419172354870236
+        ],
+        "group_gate_met": true,
+        "minimum_qualifying_group_recall": null,
+        "n": 314,
+        "positive": 221,
+        "positive_groups": 221,
+        "precision": 0.9951219512195122,
+        "qualifying_positive_groups": 0,
+        "recall": 0.9230769230769231,
+        "recall_wilson_95": [
+          0.8802761330398716,
+          0.9514210147229356
+        ],
+        "tn": 92,
+        "tp": 204
+      },
+      "name": "char_2_6_complement_naive_bayes",
+      "no_value_rows": 1351,
+      "threshold_calibration_metrics": {
+        "accuracy": 0.9565217391304348,
+        "benign": 193,
+        "f1": 0.9577464788732394,
+        "false_positive_rate": 0.0051813471502590676,
+        "fn": 17,
+        "fp": 1,
+        "fpr_wilson_95": [
+          0.0009152212874379111,
+          0.028760736489400144
+        ],
+        "group_gate_met": true,
+        "minimum_qualifying_group_recall": null,
+        "n": 414,
+        "positive": 221,
+        "positive_groups": 221,
+        "precision": 0.9951219512195122,
+        "qualifying_positive_groups": 0,
+        "recall": 0.9230769230769231,
+        "recall_wilson_95": [
+          0.8802761330398716,
+          0.9514210147229356
+        ],
+        "tn": 192,
+        "tp": 204
+      },
+      "threshold_selected_on_development": 0.9999999682615629,
+      "threshold_selection_population": "validation rows with a decoded query value plus separate grouped benign calibration fixtures"
+    }
+  ],
+  "dataset": {
+    "app_identity": "Not present in the export; whole-app held-out positives cannot be identified.",
+    "clean_validation_rows": {
+      "benign": 1316,
+      "sqli": 349
+    },
+    "labels": "Dataset request labels; prior audit removed privacy rows, duplicate/conflicting projections, and 7 ambiguous sampled SQLi rows; label support is sampled rather than independent per-row exploit confirmation.",
+    "license": "CC BY 4.0; pinned source-file hash recorded in docs/dataset-audit.md",
+    "q_profile_support": {
+      "train": {
+        "benign_rows_with_nonempty_q": 16,
+        "sqli_rows_with_nonempty_q": 7
+      },
+      "validation": {
+        "benign_rows_with_nonempty_q": 3,
+        "sqli_rows_with_nonempty_q": 0
+      }
+    },
+    "qualifying_sqli_validation_groups": 0,
+    "source": "Multi-Class Web Attack Dataset v2 (Mendeley), DOI 10.17632/zhzd5j9ffy.2",
+    "source_group_overlap": 0,
+    "synthetic_benign_training_controls": {
+      "groups": 20,
+      "normalized_value_manifest_sha256": "4777d1d68054f5dd8fb25dcc869939040708765259a89985d33ba06b6ec67850",
+      "rows": 200,
+      "source": "locally authored ordinary apostrophe and technical search fixtures"
+    },
+    "train_query_value_count": 4177,
+    "train_rows_sqlI_benign": {
+      "benign": 7211,
+      "sqli": 2208
+    },
+    "training_distinct_normalized_values": 2608,
+    "training_export_sha256": "34ecdde8fc9153419e1414377bce6408f0c124b7433feba8d317c5c14acdc88b",
+    "training_label_conflict_value_keys_removed": 68,
+    "training_unique_value_examples": 2540,
+    "training_validation_casefold_alnum_overlap": 169,
+    "training_validation_exact_value_overlap": 100,
+    "validation_distinct_normalized_values": 617,
+    "validation_export_sha256": "94b734e18cf9dd608cf9defbc117f5180e369bbcb57ba5e097383c68fc565bfc",
+    "validation_query_value_count": 879,
+    "validation_rows_excluded_for_projected_value_overlap": {
+      "benign": 230,
+      "sqli": 125
+    },
+    "validation_rows_sqli_benign": {
+      "benign": 1546,
+      "sqli": 474
+    }
+  },
+  "independent_final_evaluation": {
+    "historical_crs_evaluation_touched": false,
+    "original_capstone_holdouts_touched": false,
+    "reason": "No independent, app-attributed reserve with the required 120 SQLi positives, 100 benign controls, and approved value profile was available under the current holdout boundary.",
+    "status": "NOT_RUN"
+  },
+  "input_contract": {
+    "excluded_model_features": [
+      "app",
+      "route",
+      "parameter name",
+      "method",
+      "headers",
+      "credentials",
+      "cookies",
+      "response"
+    ],
+    "fit_match_limit": "Source rows are generic requests with no app/route attribution; request-level labels are transferred to each query value. This is a development-only proxy for a value model, not verified app-profile training.",
+    "model_feature": "one bounded, decoded user-value string; this development projection scores each nonempty decoded URI query value independently and takes the maximum per request.",
+    "preprocessing": "URI query decoding once with parse_qsl; discard parameter names; UTF-8 bound 2048 bytes after decoding; empty/missing values produce no score.",
+    "runtime_status": "No input-only adapter is installed; current IDS proxy still sends route-only target and empty body.",
+    "version": "pt-sqli-value/1-dev"
+  },
+  "iteration": "Calibration iteration: candidates use development validation positives and two separate sets of authored benign controls; one set is in training, one in threshold calibration, and the 100-control evaluation set remains held out from both.",
+  "no_source_or_telemetry_change": true,
+  "runner_sha256": "9f54e1bbea631771512d08a3a34513f68067ab771ac7fc3ec25e108c86bb0087",
+  "scope": "SQLi-only development; no XSS score, fit, or tuning",
+  "selected_development_comparator": {
+    "development_gate_met": false,
+    "fingerprint": "0f846003ef78f75fdf808ecbc5bf7f8c3c3065e51ca7526ddcb4dfe6e7d895a6",
+    "latency_ms": {
+      "p50": 0.005849999999999999,
+      "p95": 0.532635,
+      "samples": 1000
+    },
+    "name": "char_1_5_balanced_logreg_C1",
+    "selection_reason": "Best SQLi-only value candidate on the input-present validation subset; acceptance gates were not relaxed.",
+    "threshold": 0.5692707254805902
+  },
+  "split": {
+    "grouping": "Original group IDs retained; cross-split projected values normalized with NFKC+casefold+alphanumeric-only; validation requests containing a training-colliding value excluded before fitting/scoring.",
+    "independent_final": "Not available in the authorized development files; original capstone holdouts and prior failed evaluation were not opened or changed.",
+    "train_manifest_sha256": "34ecdde8fc9153419e1414377bce6408f0c124b7433feba8d317c5c14acdc88b",
+    "type": "existing authorized train/validation exports; row groups are disjoint and their SHA-256 values are frozen in scripts/train_detectors.py.",
+    "validation_filtered_manifest_sha256": "c3a8ffb1f967a169cdfa7f247f79c8fecf7f50b7243f09e496a9f598e73c817b",
+    "whole_app_holdout": "Unavailable because source app IDs are absent; Express and Django contain no labeled SQLi routes and were not included in fit/tuning."
+  },
+  "workspace_revision": "585a853dff45c21475fa375bf0bd27b6026ac834"
+}

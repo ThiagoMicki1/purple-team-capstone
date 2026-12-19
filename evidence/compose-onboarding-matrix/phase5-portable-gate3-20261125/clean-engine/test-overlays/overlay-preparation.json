@@ -1,0 +1,9 @@
+{
+  "lab_overlay_only": true,
+  "models_or_thresholds_changed": false,
+  "source_or_production_files_changed": false,
+  "reused_proxy_config_sha256": "b6764fd5407a6a42bff2fc98828cd99a4cd716b2a01acfb88edcc64f447c7dd2",
+  "reused_gate_config_sha256": "fdb9f59893f0a7ee57916bf4c8342af98f8cba7ab63d76f8ef2f21a6eafb6c93",
+  "sqli_overlay_sha256": "a37841c6fdf664ba64d2b677969996c17064ab5708dc97114e75764c411bc286",
+  "xss_overlay_sha256": "ce7b9a4291ed03dd4cc93e1fe279c3e35f19c47a782e8f2f94cafc8d4a2dd456"
+}

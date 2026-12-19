@@ -1,0 +1,2 @@
+Forbidden: /rest/basket/other
+{"other_owner": 403, "owner": 200, "policy": "PT-BAC-001", "root": 200}

@@ -1,0 +1,18 @@
+{
+  "study": "PT-LOGIN-RATE-001 trusted-context follow-up v1",
+  "status": "held_by_predeclared_recall_gate",
+  "controlled_lab_evidence": true,
+  "test_samples_inert": true,
+  "model_loaded_into_ids": false,
+  "context_model_recall": 0.6063829787234043,
+  "required_recall": 0.7,
+  "unmet_gate": "recall_at_least_70_percent",
+  "model_driven_incident": "not_created",
+  "duplicate_suppression": "not_run",
+  "ordinary_login_app_handoff": "not_run_for_this_conditional_branch",
+  "detector_outage_with_rate_limiter": "not_run_for_this_conditional_branch",
+  "rate_limiter_threshold_regression": "passed; unchanged 10 prior failures within 300 seconds",
+  "rate_limiter_code_or_configuration_changed": false,
+  "coverage_count_changed": false,
+  "evidence_report": "docs/login-abuse-ml-context-followup-results.md"
+}
