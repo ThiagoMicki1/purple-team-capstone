@@ -7,7 +7,7 @@ The original `School/Capstone` checkout on this laptop is older and has local ch
 ## Before wiping the current computer
 
 1. Confirm the private repository is accessible from the new computer account. The repo remains private.
-2. Clone `https://github.com/ThiagoMicki1/purple-team-capstone.git` and confirm `main` includes the paper archive, reviewed source package, data bundles, and evidence manifest.
+2. Clone `main` using the Windows long-path setup in the [new-laptop handoff](new-laptop-handoff.md). Confirm the checkout is clean and includes the paper archive, reviewed source package, data bundles, and evidence manifest.
 3. Follow the [new-laptop handoff](new-laptop-handoff.md).
 4. Run the [frozen-model checks](reproduce-results.md#verify-the-bundled-classifiers) and the documented local Compose checks.
 5. Build the separate reviewed source package using the [instructions](../submission/final/README.md).

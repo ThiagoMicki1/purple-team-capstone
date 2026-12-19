@@ -2,9 +2,14 @@
 
 This private repository is the starting point for continuing the capstone on another machine. Give the new machine access to `ThiagoMicki1/purple-team-capstone`, then clone its `main` branch.
 
+On Windows, set the repository's long-path option before checkout. Some evidence paths exceed the default Windows path limit. This no-checkout sequence lets Git apply the setting before it writes files.
+
 ```powershell
-git clone https://github.com/ThiagoMicki1/purple-team-capstone.git
-Set-Location purple-team-capstone
+$repo = Join-Path $env:USERPROFILE 'purple-team-capstone'
+git clone --no-checkout --branch main https://github.com/ThiagoMicki1/purple-team-capstone.git $repo
+Set-Location $repo
+git config core.longpaths true
+git checkout main
 ```
 
 The submitted PDF, editable LaTeX reconstruction, research code, frozen core models, study results, recovered detailed run evidence, and restore guides are stored here. The original editable Overleaf source for Final v3 was not found, so the checked-in TeX is the accepted reconstruction from the PDF.
