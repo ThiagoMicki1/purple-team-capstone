@@ -1,2 +1,0 @@
-python -B -m py_compile scripts/assess_compose.py scripts/propose_defensive_tests.py tests/test_assess_compose.py
-Result: PASS (exit 0)

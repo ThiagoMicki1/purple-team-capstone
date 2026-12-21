@@ -1,3 +1,0 @@
-First CI-equivalent attempt: failed before image checks because Docker Desktop was stopped.
-Observed: Docker API pipe npipe:////./pipe/dockerDesktopLinuxEngine unavailable; required local CI image purple-onboarding-express:phase2-assessment-reviewed-20261125 could not be inspected.
-Correction: started Docker Desktop hidden; Docker Engine 29.9.3 became available. No application, CI, or monitoring configuration changed.

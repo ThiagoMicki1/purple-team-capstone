@@ -1,3 +1,0 @@
-Command: Start-Process -FilePath 'C:\Program Files\Docker\Docker\Docker Desktop.exe' -WindowStyle Hidden
-Poll: docker info --format '{{.ServerVersion}}'
-Observed: Docker Engine 29.9.3 became ready; context desktop-linux.

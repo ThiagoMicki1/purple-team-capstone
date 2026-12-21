@@ -1,4 +1,0 @@
-usage: propose_defensive_tests.py [-h] --assessment-report ASSESSMENT_REPORT
-                                  --output OUTPUT
-                                  {django,express}
-propose_defensive_tests.py: error: unrecognized arguments: -Append

@@ -1,1 +1,0 @@
-PASS: revision, images, owner/denial, missing/invalid auth, proposal coverage, read-only hashes, evidence files

@@ -1,2 +1,0 @@
-desktop-linux
-docker context show exit=0

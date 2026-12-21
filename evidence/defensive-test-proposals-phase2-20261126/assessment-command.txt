@@ -1,2 +1,0 @@
-{"app": "express", "report": "evidence/defensive-test-proposals-phase2-20261126/express-assessment.json", "result_counts": {"confirmed_finding": 0, "not_run": 4, "scanner_candidate": 0, "successful_check": 10}, "source_and_traffic_configuration_unchanged": true}
-assess_compose exit=0

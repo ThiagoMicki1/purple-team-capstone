@@ -1,4 +1,0 @@
-PASS: source, model, preprocessing/configuration, threshold, baseline, dependencies, development inputs, and pre-training test seal verified before opening test inputs.
-Freeze manifest: frozen at 2026-12-05T03:30:07.291492+00:00 UTC.
-Verified at 2026-12-05T03:30:19.452879+00:00.
-Sealed test SHA-256: 26bfe57e69918acc8e0f4fa11f781c5a8ef6003a80f654d410f0366620f7ddae
