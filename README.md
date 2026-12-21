@@ -24,7 +24,6 @@ The shared model had higher macro F1. The separate pair used less space and ran 
 | `docs/main-study/` | Scope, research questions, dataset audit, protocol, model validation, final evidence, and verification commands |
 | `docs/follow-up/` | Independent follow-up studies grouped by topic, with each study's protocol, results, and run records |
 | `docs/archive/original-workflow/` | Records from the earlier local integration |
-| `docs/adr/` | Design decisions |
 | `evidence/` | Saved model bundles, aggregate results, and redacted verification records |
 | `lab/`, `scripts/`, `tests/` | Defensive lab, study code, and checks |
 | `submission/` | Paper PDF and source files |

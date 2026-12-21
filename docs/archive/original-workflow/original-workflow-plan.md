@@ -54,4 +54,4 @@ Start with a limited monitoring pilot on a supported app. Use the owner’s exis
 - [Original scope and workflow](../../main-study/project-scope.md)
 - [Capstone final evidence](../../main-study/final-evidence.md)
 - [Existing protection demo](../../main-study/phase-5-protection.md)
-- [Per-finding protection](../../adr/0013-track-protection-per-confirmed-finding.md) and [detector failure behavior](../../adr/0014-use-mode-specific-detector-failure-handling.md)
+- Per-finding protection and detector failure behavior
