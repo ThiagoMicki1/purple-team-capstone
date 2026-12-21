@@ -6,7 +6,7 @@ Deliver a reproducible defensive security prototype for one self-hosted Node.js/
 
 ## Next Step
 
-Review the completed [final evidence package](docs/final-evidence.md). All six phases are complete.
+Review the completed [final evidence package](docs/main-study/final-evidence.md). All six phases are complete.
 
 ## Current Phase
 
@@ -25,7 +25,7 @@ Phases 1–6 passed. Both holdouts were accessed for the authorized final run af
 - Keep the reference profile as one local, pinned Compose installation with a single reverse proxy, bundled offline models, and no paid service dependency. The lab and CI exercise ordinary traffic, defensive source review, inert regression fixtures, and simulated detector events. Juice Shop supplies normal-use integration and reference-app traffic. Project-owned defensive fixtures may supply the remediation demonstration. Label where each result came from.
 - Use public attack-label datasets as inert local data for defensive classification. Vulnerability status comes from a separate defensive evidence record, such as the reviewed source condition and a test of the defensive invariant. A classifier prediction only establishes a traffic label. Describe remediation evidence as defensive verification and report the original exploit-confirmation and live-probe objectives as outside this execution plan. Use sanitized existing case evidence only if it is already available, approved for use, and non-executable.
 - Keep GitHub Actions limited to safe checks and the protection demo local. Production onboarding is documentation only, with protection off by default. The revised protocol proposes that IDS observes, alerts, records incident evidence and can request a one-request simulated block for an eligible high-confidence detection when the owner enables IDS response. The temporary gate and its outage policy remain scoped to opted-in unresolved findings.
-- Use the existing scope, research questions, roadmap, dataset audit, glossary, and ADRs as project inputs. Apply `$ponytail:ponytail` in full mode before coding in any phase.
+- Use the existing scope, research questions, roadmap, dataset audit, glossary, and ADRs as project inputs.
 
 ## Phases
 
@@ -39,7 +39,7 @@ Phases 1–6 passed. Both holdouts were accessed for the authorized final run af
 
 **Status:** complete
 
-**Gate evidence:** [Phase 1 preflight and verdict](progress.md#phase-1-execution--2026-11-17) and [proposed evaluation protocol](docs/evaluation-protocol.md). No repository setup or capstone remote checks were performed.
+**Gate evidence:** [Phase 1 preflight and verdict](progress.md#phase-1-execution--2026-11-17) and [proposed evaluation protocol](docs/main-study/evaluation-protocol.md). No repository setup or capstone remote checks were performed.
 
 ### Phase 2: Audit data and freeze the holdouts
 
@@ -63,7 +63,7 @@ Phases 1–6 passed. Both holdouts were accessed for the authorized final run af
 
 **Status:** complete
 
-**Gate evidence:** [Validation report](docs/model-validation.md), [frozen manifest](evidence/phase-3/frozen.json), and [rebuild and contract checks](evidence/phase-3/freeze-check.txt). Both learned organizations met the quality and runtime targets. The shared candidate had the higher validation macro F1 and was frozen with both per-family validation cutoffs. Final performance remains pending.
+**Gate evidence:** [Validation report](docs/main-study/model-validation.md), [frozen manifest](evidence/phase-3/frozen.json), and [rebuild and contract checks](evidence/phase-3/freeze-check.txt). Both learned organizations met the quality and runtime targets. The shared candidate had the higher validation macro F1 and was frozen with both per-family validation cutoffs. Final performance remains pending.
 
 ### Phase 4: Build the defensive review and retest workflow
 
@@ -75,7 +75,7 @@ Phases 1–6 passed. Both holdouts were accessed for the authorized final run af
 
 **Status:** complete
 
-**Gate evidence:** [Fixture patch review](docs/defensive-patch-review.md), [clean Compose comparison](evidence/phase-4/compare-check.txt), and [local push/PR workflow verification](evidence/phase-4/workflow-check.txt). Both approved revisions verified, five ordinary-use checks passed, and every invalid retest kept its finding open.
+**Gate evidence:** [Fixture patch review](docs/main-study/defensive-patch-review.md), [clean Compose comparison](evidence/phase-4/compare-check.txt), and [local push/PR workflow verification](evidence/phase-4/workflow-check.txt). Both approved revisions verified, five ordinary-use checks passed, and every invalid retest kept its finding open.
 
 ### Phase 5: Integrate local proxy protection and incident response
 
@@ -87,7 +87,7 @@ Phases 1–6 passed. Both holdouts were accessed for the authorized final run af
 
 **Status:** complete
 
-**Gate evidence:** [Policy matrix and operator guide](docs/protection-demo.md), [matrix verification](evidence/phase-5/matrix-verification.txt), [proxy restart](evidence/phase-5/restart-command.txt), and [frozen integration report](evidence/phase-5/verify-after.json). All simulated and real integration checks passed.
+**Gate evidence:** [Policy matrix and operator guide](docs/main-study/phase-5-protection.md), [matrix verification](evidence/phase-5/matrix-verification.txt), [proxy restart](evidence/phase-5/restart-command.txt), and [frozen integration report](evidence/phase-5/verify-after.json). All simulated and real integration checks passed.
 
 ### Phase 6: Run the final evaluation and deliver the capstone
 
@@ -99,7 +99,7 @@ Phases 1–6 passed. Both holdouts were accessed for the authorized final run af
 
 **Status:** complete
 
-**Gate evidence:** [Final report and index](docs/final-evidence.md), [verification](evidence/phase-6/verification.txt), [hosted push](https://github.com/ThiagoMicki1/purple-team-capstone/actions/runs/44224463057), and [hosted PR](https://github.com/ThiagoMicki1/purple-team-capstone/actions/runs/44224537848). No advisor rubric or second-person cold-run requirement was provided.
+**Gate evidence:** [Final report and index](docs/main-study/final-evidence.md), [verification](evidence/phase-6/verification.txt), [hosted push](https://github.com/ThiagoMicki1/purple-team-capstone/actions/runs/44224463057), and [hosted PR](https://github.com/ThiagoMicki1/purple-team-capstone/actions/runs/44224537848). No advisor rubric or second-person cold-run requirement was provided.
 
 ## Proposed evaluation targets for Phase 1 approval
 
