@@ -46,7 +46,7 @@ Start with a limited monitoring pilot on a supported app. Use the owner’s exis
 
 - Approve latency, error, false-alert, and rollback budgets before collecting pilot results. Suggested starting criteria are at most 20 ms of added p95 end-to-end latency under representative load, zero unintended blocks in the agreed staging acceptance suite, and restoration to monitoring within five minutes in the rollback drill. Record workload, duration, and sample counts.
 - Require fresh, labeled evidence relevant to the app and enrolled route before learned blocking. Record per-family precision, recall, benign false-positive rate, and uncertainty. The capstone’s public results and benign-only target capture are insufficient on their own for this decision. If relevant positive evidence is unavailable or the budget is missed, stay in monitoring. Tune only on development evidence and use a fresh evaluation set for another readiness decision.
-- Apply `$ponytail:ponytail` in full mode for all coding. Reuse the current checks, detector bundle, proxy, and policy where they meet the new requirements.
+- Reuse the current checks, detector bundle, proxy, and policy where they meet the new requirements.
 - Work on one phase at a time. Diagnose a failed check, try a targeted correction, and rerun the failed check plus affected regressions. Preserve the results. Keep an unverified gate open and give the owner the concrete blocker if meaningful work cannot continue. After each passing phase, report expected and actual results, evidence, remaining risks, and requested decisions. End the turn and wait for explicit approval naming the next phase. Phase approval is separate from approving a source patch, a live routing change, or an enforcement rule.
 
 ## Project references

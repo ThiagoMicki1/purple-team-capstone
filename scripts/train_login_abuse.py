@@ -28,7 +28,7 @@ CODE_FILES = (
     "docs/login-abuse-ml-protocol-v2-synthetic.md",
     "docs/login-abuse-ml-protocol-v3-synthetic.md",
     "docs/login-abuse-ml-plan.md",
-    "requirements-detector.txt",
+    "requirements-detector.lock",
     "lab/protection/login_abuse_features.py",
     "scripts/prepare_login_abuse.py",
     "scripts/prepare_login_abuse_synthetic.py",

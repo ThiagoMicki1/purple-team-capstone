@@ -26,7 +26,7 @@ from ddos_flow_benchmark import (TARGET_FPR, load_partition, metrics, paired_dis
 CODE_FILES = (
     "docs/ddos-flow-data-audit.md", "docs/ddos-flow-protocol-synthetic-v1.md",
     "docs/ddos-flow-runbook.md", "docs/ddos-flow-runtime-followup.md",
-    "requirements-detector.txt", "lab/Detector.Dockerfile", "lab/Detector.Dockerfile.dockerignore",
+    "requirements-detector.lock", "lab/Detector.Dockerfile", "lab/Detector.Dockerfile.dockerignore",
     "lab/protection/ddos_flow.py", "lab/protection/ids.py", "lab/protection/runtime.py",
     "lab/protection/input_profiles.py",
     "lab/ddos_flow/compose.yaml", "lab/ddos_flow/demo.py", "lab/ddos_flow/gate_operator.py",

@@ -29,10 +29,10 @@ The offline contract takes string fields `method`, `target` (path and query) and
 
 ## Repeat the Phase 3 build
 
-Use Python 3.12.4 with the versions in [requirements-detector.txt](../requirements-detector.txt). From the capstone directory, run these commands with the two approved development exports in the locations documented in [AGENTS.md](../AGENTS.md). Each training run requires a fresh output directory.
+Use Python 3.12.4 with the versions in [requirements-detector.lock](../requirements-detector.lock). From the capstone directory, run these commands with the two approved development exports in the locations documented in data-access rules. Each training run requires a fresh output directory.
 
 ```powershell
-python -m pip install -r requirements-detector.txt
+python -m pip install -r requirements-detector.lock
 python -B scripts/train_detectors.py evidence/phase-3/rebuild
 python -B scripts/offline_detector.py evidence/phase-3/rebuild/shared
 ```

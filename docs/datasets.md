@@ -1,6 +1,6 @@
 # Dataset register
 
-The original evaluation protocol kept raw archives, request bodies, capture files, and row-level split membership outside Git through Phase 6. After the final evaluation, the owner authorized a one-time archive at [research-data/phase2-staging-post-evaluation](../research-data/phase2-staging-post-evaluation/README.md). It contains public-test inputs, the app evaluation input, and row-level split and audit files. Treat those holdouts as exposed. Use a new independent holdout for future confirmatory work. The original final evaluation followed the verified freeze. For historical review, use the saved results. [Data access rule](../AGENTS.md) · [Final evidence](final-evidence.md)
+The original evaluation protocol kept raw archives, request bodies, capture files, and row-level split membership outside Git through Phase 6. After the final evaluation, the owner authorized a one-time archive at [research-data/phase2-staging-post-evaluation](../research-data/phase2-staging-post-evaluation/README.md). It contains public-test inputs, the app evaluation input, and row-level split and audit files. Treat those holdouts as exposed. Use a new independent holdout for future confirmatory work. The original final evaluation followed the verified freeze. For historical review, use the saved results. Data access rule · [Final evidence](final-evidence.md)
 
 ## Original study
 

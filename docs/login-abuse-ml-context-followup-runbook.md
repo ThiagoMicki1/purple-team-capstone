@@ -4,7 +4,7 @@ This procedure reproduces the controlled offline comparison using a **new** coho
 
 ## Requirements and inputs
 
-- Python environment matching [requirements-detector.txt](../requirements-detector.txt).
+- Python environment matching [requirements-detector.lock](../requirements-detector.lock).
 - Windows PowerShell and a writable `%LOCALAPPDATA%` directory.
 - The frozen [protocol](login-abuse-ml-context-protocol.md) and the code listed in the final freeze manifest.
 - The fixture has no trusted device-recognition telemetry. The generator supplies only the explicitly labeled offline synthetic categorical signal.

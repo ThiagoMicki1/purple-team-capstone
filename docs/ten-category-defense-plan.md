@@ -104,6 +104,6 @@ The owner authorizes the Phase 5 agent to research and audit datasets, compare i
 
 ## Agent handoff
 
-Start Phase 1 only. Read `AGENTS.md`, this plan, [the original workflow plan](original-workflow-plan.md), [the IDS guide](original-workflow-ids.md), and [the gate guide](original-workflow-gates.md). Use `$ponytail:ponytail` in full mode. Check the working tree and preserve existing changes. Reuse existing code where it already implements the required behavior.
+Begin with Phase 1 after reviewing this plan, [the original workflow plan](original-workflow-plan.md), [the IDS guide](original-workflow-ids.md), [the gate guide](original-workflow-gates.md), and the [main study evaluation protocol](main-study/evaluation-protocol.md). Check the working tree and preserve existing changes. Reuse existing code where it already implements the required behavior.
 
 Record the commands, expected and observed results, artifacts, and unresolved criteria in [the progress log](original-workflow-progress.md). When a check fails, diagnose it, make a targeted correction, and rerun that check and affected regressions. Keep the gate open if an approved signal or dependency is missing. At the end of each phase, deliver the verdict and stop for explicit approval naming the next phase. Source patch approval, production routing, and temporary enforcement approval remain separate decisions.

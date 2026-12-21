@@ -33,7 +33,7 @@ def load_frozen(rebuild):
     manifest = json.loads(path.read_text(encoding="utf-8"))
     for filename, digest in manifest["code_sha256"].items():
         checked(Path("scripts") / filename, digest)
-    checked(Path("requirements-detector.txt"), manifest["requirements_sha256"])
+    checked(Path("requirements-detector.lock"), manifest["requirements_sha256"])
     checked(Path(manifest["validation_report"]), manifest["validation_report_sha256"])
     checked(Path("evidence/phase-3/default/validation-scores.json"),
             manifest["validation_scores_sha256"])

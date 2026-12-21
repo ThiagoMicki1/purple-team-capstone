@@ -17,4 +17,4 @@ This register summarizes the sources used in the paper and the later studies. It
 
 The original paper's main performance claim concerns the fixed public dataset and the saved frozen-model evaluation. The Juice Shop capture measures ordinary-traffic behavior only. The follow-up studies have separate sources, protocols, and results. A classifier prediction is a traffic label, while an independent defensive test checks an application invariant.
 
-This register links to aggregate reports and study protocols. It does not provide raw rows, holdouts, or split-membership artifacts. Follow [`AGENTS.md`](../../AGENTS.md) and the phase record in [`task_plan.md`](../../task_plan.md) for data-access boundaries.
+This register links to aggregate reports and study protocols. It does not provide raw rows, holdouts, or split-membership artifacts. Follow `AGENTS.md` and the phase record in `task_plan.md` for data-access boundaries.

@@ -23,12 +23,12 @@ The submitted PDF, editable LaTeX reconstruction, research code, frozen core mod
 
 ## Set up the original study
 
-Use Python 3.12.4 and the pinned packages in `requirements-detector.txt`. On macOS, create a virtual environment and install the dependencies from the repository root.
+Use Python 3.12.4 and the pinned packages in `requirements-detector.lock`. On macOS, create a virtual environment and install the dependencies from the repository root.
 
 ```sh
 python3.12 -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements-detector.txt
+python -m pip install -r requirements-detector.lock
 ```
 
 The research scripts use `LOCALAPPDATA` for their staging root. Set it in each shell session on macOS so those scripts and both restore tools use the standard Application Support folder.
@@ -41,11 +41,11 @@ Docker Desktop for Mac with Compose is required for the local container lab. The
 
 The macOS setup and restore instructions have not been executed on Mac hardware. The full `scripts/verify_lab.ps1` convenience runner contains Windows-specific commands. On macOS, the direct Compose checks cover the defensive checks. The full protection-demo runner and PowerShell runbooks have not been validated on macOS.
 
-The core study is recorded as complete in [`task_plan.md`](../task_plan.md). Its final results and limitations are in [`docs/final-evidence.md`](final-evidence.md). The study's source register and access boundaries are in [`docs/datasets.md`](datasets.md) and [`AGENTS.md`](../AGENTS.md).
+The main study results and limitations are summarized in [final evidence](main-study/final-evidence.md). Dataset provenance and evaluation boundaries are documented in [datasets](main-study/datasets.md) and [evaluation protocol](main-study/evaluation-protocol.md).
 
 ## Resume the follow-up work
 
-Use [`progress.md`](../progress.md) for the chronological record and [`docs/follow-up-studies.md`](follow-up-studies.md) for the study summaries, protocols, and runbooks. The current dispositions include a port-scan source-overlap limitation and several synthetic or controlled-lab results. Preserve those limitations when describing the work.
+The follow-up studies, their protocols, and runbooks are summarized in [follow-up studies](follow-up-studies.md). The current dispositions include a port-scan source-overlap limitation and several synthetic or controlled-lab results. Preserve those limitations when describing the work.
 
 The repository now includes the local-only evidence files recovered from the previous laptop, with hashes in [the evidence archive note](local-evidence-archive.md). The excluded files are rebuildable container-image archives, scanner executables, Python caches, temporary previews, and large or unlicensed source/audit data described in the archive guides. Historical progress notes may still refer to those excluded local artifacts.
 
@@ -79,4 +79,4 @@ The old laptop also had local drafts and generated folders. The checked-in hando
 2. Install Python 3.12.4 and the pinned packages.
 3. Follow the frozen-model verification commands in `docs/reproduce-results.md`.
 4. Run the documented Compose checks if Docker is available.
-5. Read `AGENTS.md`, the evaluation protocol, and the dataset register before starting another model or evaluation run.
+5. Review the evaluation protocol and dataset register before starting another model or evaluation run.

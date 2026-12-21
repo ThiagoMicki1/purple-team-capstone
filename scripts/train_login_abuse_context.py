@@ -27,9 +27,9 @@ from login_abuse_context_benchmark import (iter_examples, load_partition,
 
 
 CODE_FILES = (
-    "AGENTS.md", "task_plan.md", "docs/login-abuse-ml-plan.md",
+    "docs/login-abuse-ml-plan.md",
     "docs/login-abuse-ml-protocol-v3-synthetic.md",
-    "docs/login-abuse-ml-context-protocol.md", "requirements-detector.txt",
+    "docs/login-abuse-ml-context-protocol.md", "requirements-detector.lock",
     "lab/protection/login_abuse_features.py",
     "lab/protection/login_abuse_context_features.py",
     "scripts/prepare_login_abuse_context_synthetic.py",

@@ -57,7 +57,7 @@ jobs:
         run: |
           python3 -m venv "$RUNNER_TEMP/assessment-venv"
           "$RUNNER_TEMP/assessment-venv/bin/pip" install --disable-pip-version-check \
-            -r requirements-detector.txt semgrep==1.173.0 detect-secrets==1.5.0
+            -r requirements-detector.lock semgrep==1.173.0 detect-secrets==1.5.0
           echo "$RUNNER_TEMP/assessment-venv/bin" >> "$GITHUB_PATH"
       - name: Build the assessed images from this revision
         run: |

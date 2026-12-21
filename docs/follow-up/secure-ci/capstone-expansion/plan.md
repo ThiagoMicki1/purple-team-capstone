@@ -67,4 +67,4 @@ Reuse the existing CI tools and finding records. Limit the core study to two Com
 
 When a phase passes, save expected and observed results. Diagnose failed checks, make a targeted correction, and rerun the affected checks. Record unresolved dependencies and keep the relevant gate open.
 
-Remote GitHub changes or hosted runs, configured schedules on a real repo, a reviewed target-app patch, an exact release promotion, and temporary runtime gate activation require action-specific authorization. Reuse an existing approval only when it covers the exact action. Mark simulations clearly in disposable fixtures. Follow [AGENTS.md](../../../../AGENTS.md) and preserve the capstone holdout restrictions.
+Remote GitHub changes or hosted runs, configured schedules on a real repo, a reviewed target-app patch, an exact release promotion, and temporary runtime gate activation require action-specific authorization. Reuse an existing approval only when it covers the exact action. Mark simulations clearly in disposable fixtures. Follow data-access rules and preserve the capstone holdout restrictions.

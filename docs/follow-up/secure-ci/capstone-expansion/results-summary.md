@@ -31,4 +31,4 @@ The synthetic later-advisory replay is not part of the real finding state. The h
 
 ## Holdout boundary
 
-Public source metadata and repositories were read for candidate assessment, but no candidate archive or row was downloaded or parsed. No holdout, raw source, private audit, split-membership artifact, or CapstonePhase2Staging entry was accessed in this continuation. The earlier authorized extension evaluation is documented separately. See [AGENTS.md](../../../../AGENTS.md) and the [data-readiness report](../../../../evidence/capstone-expansion/phase-5-data-readiness.md).
+Public source metadata and repositories were read for candidate assessment, but no candidate archive or row was downloaded or parsed. No holdout, raw source, private audit, split-membership artifact, or CapstonePhase2Staging entry was accessed in this continuation. The earlier authorized extension evaluation is documented separately. See data-access rules and the [data-readiness report](../../../../evidence/capstone-expansion/phase-5-data-readiness.md).

@@ -7,7 +7,7 @@ From the repository root, create a Python 3.12 virtual environment, install the 
 ```sh
 python3.12 -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements-detector.txt
+python -m pip install -r requirements-detector.lock
 export LOCALAPPDATA="$HOME/Library/Application Support"
 ```
 
@@ -33,7 +33,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts/verify_lab.ps1 -Evid
 From the repository root, use Python 3.12.4 and the pinned dependencies. These commands use the checked-in validation report and frozen model bundles. They check the archived digests and cutoffs and run an offline smoke test against each bundle.
 
 ```sh
-python -m pip install -r requirements-detector.txt
+python -m pip install -r requirements-detector.lock
 python -B scripts/evaluate_frozen.py evidence/phase-3/default/validation-report.json --verify-only
 python -B scripts/offline_detector.py evidence/phase-3/default/baseline
 python -B scripts/offline_detector.py evidence/phase-3/default/separate
@@ -59,7 +59,7 @@ python -B scripts/evaluate_frozen.py "$rebuild/validation-report.json" --verify-
 ```
 
 ```powershell
-python -m pip install -r requirements-detector.txt
+python -m pip install -r requirements-detector.lock
 python -B scripts/train_detectors.py "$env:TEMP/CapstoneRebuild"
 python -B scripts/evaluate_frozen.py "$env:TEMP/CapstoneRebuild/validation-report.json" --verify-only
 ```

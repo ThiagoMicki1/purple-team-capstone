@@ -1467,7 +1467,7 @@ The synthetic benign sets were also frozen before fitting and grouped by templat
 
 ### Additional source audit
 
-No external archive or raw source records were downloaded or opened. The repository holdout rule in [AGENTS.md](../AGENTS.md) limits Phase 5 model-development reads to the two named exports. Publisher metadata was audited only:
+No external archive or raw source records were downloaded or opened. The repository holdout rule in data-access rules limits Phase 5 model-development reads to the two named exports. Publisher metadata was audited only:
 
 | Lead | Readiness findings | Disposition |
 | --- | --- | --- |

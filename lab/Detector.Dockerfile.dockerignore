@@ -1,5 +1,5 @@
 **
-!requirements-detector.txt
+!requirements-detector.lock
 !lab/
 !lab/protection/
 !lab/protection/ids.py

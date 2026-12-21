@@ -27,7 +27,7 @@ The pinned reference app base is Juice Shop source revision `36870cbbdfe7864698e
 | Model contract | SHA-256 `a739015d32e2e500f523de4e9118e6c6527fc459d1445a7e47222d34c9117246` |
 | Model files | `shared.joblib`: `05a49b0bf0c70fa289b976010aa61b1c9ddf0902eb485c852f37dd229f5c2828`; `tfidf.joblib`: `bd9ec5824b779b263e4b6ac17891ef64e9b43a86063abc1c04a8fffe145180cd` |
 | Runtime code | `offline_detector.py`: `683e282c5f34b2419279eafaa61aea193ea79865b9d30c383317cf5fb3e4bf68` |
-| Requirements | `requirements-detector.txt`: `e60b311cb4bfcd42e1627036821f64565c64f0bc9d06c14cc5a7c24b730d0707` |
+| Requirements | `requirements-detector.lock`: `e60b311cb4bfcd42e1627036821f64565c64f0bc9d06c14cc5a7c24b730d0707` |
 | Frozen model cutoffs | SQLi `0.20708153611682614`; XSS `0.23780463217514838`. These are the frozen lab validation cutoffs, not authorization to block. Final evaluation is pending. |
 
 Reference Compose and proxy configuration hashes: `lab/compose.yaml` `d5bd89c497c4c8a279b3605323b3b09dd5f1b1020f02e1bad872dec6f22d6226`; `lab/compose.ids.yaml` `636f9ad39e1992cf6b31b72481a43c3568db12f4f160aa9601883f09959bd362`; `lab/nginx.ids.conf` `f2e94ca763769d73882871eff2fa7bf60c74043048cddc81b729669ef1314a25`; `lab/Detector.Dockerfile` `04841712e2b02dd9ba8d8682860b821307aadf6ccf9cbd04efff74b20513766e`.

@@ -4,14 +4,14 @@ The saved project files support the verification checks below. The main study's 
 
 ## Environment
 
-- Python 3.12.4 with the pinned dependencies in `requirements-detector.txt`
+- Python 3.12.4 with the pinned dependencies in `requirements-detector.lock`
 - Docker with Compose for the local lab checks
 - A free loopback port 8080 for the Compose lab
 
 On Windows, install the dependencies from PowerShell.
 
 ```powershell
-py -3.12 -m pip install -r requirements-detector.txt
+py -3.12 -m pip install -r requirements-detector.lock
 ```
 
 On macOS, create a virtual environment first.
@@ -19,7 +19,7 @@ On macOS, create a virtual environment first.
 ```sh
 python3.12 -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements-detector.txt
+python -m pip install -r requirements-detector.lock
 ```
 
 ## Verify the frozen classifiers
