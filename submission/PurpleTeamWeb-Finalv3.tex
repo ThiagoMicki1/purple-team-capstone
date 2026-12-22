@@ -5,7 +5,7 @@
 \usepackage[hidelinks]{hyperref}
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
 \title{PurpleTeamWeb: An Agentic-Assisted Workflow for Web Application Security}
-\author{Thiago Micki\\Fordham University\\New York, NY\\\texttt{tom6@fordham.edu}}
+\author{Thiago Micki}
 \begin{document}\maketitle
 \begin{abstract}
 An app owner using a coding agent still needs a security team workflow to review findings, fixes, and releases. PurpleTeamWeb lets the owner point an agent at an application and coordinate scoped assessment, code and secret checks, dependency review, application tests, continuous integration, monitoring, remediation, and independent retesting. The workflow handles findings from more sources than its model catalog. Five model-backed families met the project’s current evidence and release requirements: SQL injection, cross-site scripting, command injection, path traversal, and distributed denial of service. Other model candidates remain outside the released catalog for future work or non-ML review. Alerts are monitor-only by default; any temporary block requires a verified pilot and owner approval. In public request benchmarks, the shared model achieved F1 of 0.9936 for SQL injection and 0.9961 for cross-site scripting. Separate models achieved F1 of 0.9876 for command injection and 0.9975 for path traversal. The DDoS model reached window-level F1 of 1.0000 on synthetic flow summaries. In one dependency-closure case, both handoff paths verified the owner-approved replacement: an independent access-control test passed, a fresh scan found no advisory match, and re-verification preserved closure. End-to-end workflow checks succeeded on two intentionally vulnerable applications, separately from the model evaluations.
