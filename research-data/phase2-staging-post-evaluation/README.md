@@ -8,4 +8,4 @@ To restore one compressed database using Python 3, run a streaming decompression
 
 python -c "import lzma,shutil; shutil.copyfileobj(lzma.open(r'PATH_TO_FILE.sqlite.xz','rb'),open(r'PATH_TO_FILE.sqlite','wb'))"
 
-Change both paths to the desired file. The standard-library lzma module is included with Python. The separate paper dataset and source attribution are documented in docs/dataset-audit.md. This staging archive includes both the accepted baseline and the WAMM audit candidate, which the study excluded from model fitting and final scoring.
+Change both paths to the desired file. The standard-library lzma module is included with Python. The paper dataset sources and attribution are documented in [docs/datasets.md](../../docs/datasets.md). This staging archive includes both the accepted baseline and the WAMM audit candidate, which the study excluded from model fitting and final scoring.
