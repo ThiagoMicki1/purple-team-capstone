@@ -78,4 +78,4 @@ docker compose -f lab/compose.yaml -f lab/compose.checks.yaml run --rm -T checks
 docker compose -f lab/compose.yaml -f lab/compose.checks.yaml down
 ```
 
-The DDoS training source fingerprint includes four protocol and audit files in `docs/`. They support the paper's synthetic DDoS experiment and remain at their original paths so the saved model fingerprint remains verifiable.
+Twenty of the 21 DDoS source files listed in `evidence/ddos-flow-blocking/frozen-attempt-02/frozen.json` are preserved in [`source-at-freeze.zip`](../evidence/ddos-flow-blocking/frozen-attempt-02/source-at-freeze.zip), with their SHA-256 values in the adjacent manifest. The original frozen version of `tests/test_ddos_flow.py` could not be recovered. Its expected hash remains in `frozen.json`, while the current regression test is retained at its project path.

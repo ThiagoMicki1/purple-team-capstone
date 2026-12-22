@@ -1,0 +1,115 @@
+{
+  "artifact": "PT-DDOS-FLOW-001 frozen attempt 02",
+  "files": [
+    {
+      "archive_path": "docs/ddos-flow-data-audit.md",
+      "repository_path": "docs/ddos-flow-data-audit.md",
+      "sha256": "e816a815ca2f6645713b9b1ea585a89769ebec4e3fc35455df030356457fa0a7"
+    },
+    {
+      "archive_path": "docs/ddos-flow-protocol-synthetic-v1.md",
+      "repository_path": "docs/ddos-flow-protocol-synthetic-v1.md",
+      "sha256": "01fcf2685c089ce482134262b49dfcb0d074516ecd68a1b3f30eb88e94fbf3ae"
+    },
+    {
+      "archive_path": "docs/ddos-flow-runbook.md",
+      "repository_path": "docs/ddos-flow-runbook.md",
+      "sha256": "0c862673833250835da2dfa4c7a673e6ed326ef507473445925cbe8f8693d55b"
+    },
+    {
+      "archive_path": "docs/ddos-flow-runtime-followup.md",
+      "repository_path": "docs/ddos-flow-runtime-followup.md",
+      "sha256": "6fc6447c996a93ee283547c784b5237a98c2b2b48092831ff689fc2a98dcfd71"
+    },
+    {
+      "archive_path": "lab/Detector.Dockerfile",
+      "repository_path": "lab/Detector.Dockerfile",
+      "sha256": "d021b24115ff8d94acb2d358e766e2842c2e832bb178bf375b888b0401516745"
+    },
+    {
+      "archive_path": "lab/Detector.Dockerfile.dockerignore",
+      "repository_path": "lab/Detector.Dockerfile.dockerignore",
+      "sha256": "45b61fd7543a783c67998d62e956366e84a4d96fd23b1d687e469a97d3d85dc8"
+    },
+    {
+      "archive_path": "lab/ddos_flow/compose.yaml",
+      "repository_path": "lab/ddos_flow/compose.yaml",
+      "sha256": "73cef2ba3e31a771d69e117574a765e338904338903d711eded6283124a76366"
+    },
+    {
+      "archive_path": "lab/ddos_flow/demo.py",
+      "repository_path": "lab/ddos_flow/demo.py",
+      "sha256": "7fcf92367677078ab692e033af7bc87945b3e9ef568a25eaf8e4579ed52f7788"
+    },
+    {
+      "archive_path": "lab/ddos_flow/gate_operator.py",
+      "repository_path": "lab/ddos_flow/gate_operator.py",
+      "sha256": "8207c3008a28079e82d2aee1efeaa43127ab6086dc311bbcf7df177ee1880835"
+    },
+    {
+      "archive_path": "lab/ddos_flow/proxy.py",
+      "repository_path": "lab/ddos_flow/proxy.py",
+      "sha256": "088e5edaf9fadfa1a374c1110c7ad3d6b1007848239caeec836531d17e2892cd"
+    },
+    {
+      "archive_path": "lab/ddos_flow/recorder.py",
+      "repository_path": "lab/ddos_flow/recorder.py",
+      "sha256": "f5bf5e1be4ae02e780c22a74a87fd2e2d31bf334d15df8286b3a1acb4f5ac898"
+    },
+    {
+      "archive_path": "lab/protection/ddos_flow.py",
+      "repository_path": "lab/protection/ddos_flow.py",
+      "sha256": "402d8d87980ac65df44f8afaccd93d93a4bd53c8510540ed75bedf203e728285"
+    },
+    {
+      "archive_path": "lab/protection/ids.py",
+      "repository_path": "lab/protection/ids.py",
+      "sha256": "8f065ff89a5b5fcf8ed16171cd3645d765eb062955377faaf1ec8ffcf3b97c59"
+    },
+    {
+      "archive_path": "lab/protection/input_profiles.py",
+      "repository_path": "lab/protection/input_profiles.py",
+      "sha256": "bb4b064ba63103162d309c212e0e6514852be07e9ee60dbe2f4408bc44e002c4"
+    },
+    {
+      "archive_path": "lab/protection/runtime.py",
+      "repository_path": "lab/protection/runtime.py",
+      "sha256": "bdf9c860f0802f5bd40dcc6006b77759c372c5a3761e0c76d5a29c592822827c"
+    },
+    {
+      "archive_path": "requirements-detector.txt",
+      "repository_path": "requirements-detector.txt",
+      "sha256": "e60b311cb4bfcd42e1627036821f64565c64f0bc9d06c14cc5a7c24b730d0707"
+    },
+    {
+      "archive_path": "scripts/ddos_flow_benchmark.py",
+      "repository_path": "scripts/ddos_flow_benchmark.py",
+      "sha256": "15d1221bbadfa2f943a5cbd9028d09097e932963644379108cea0b0aa96afa03"
+    },
+    {
+      "archive_path": "scripts/evaluate_ddos_flow.py",
+      "repository_path": "scripts/evaluate_ddos_flow.py",
+      "sha256": "deb2495563b59fb797fd9143d5f7952ef46e0fe230afd512808a22c134b10699"
+    },
+    {
+      "archive_path": "scripts/prepare_ddos_synthetic.py",
+      "repository_path": "scripts/prepare_ddos_synthetic.py",
+      "sha256": "4ec96caed4b1695d209fa68b274a6fdb9ea171dc34d9b6186322ca842e6d3e1f"
+    },
+    {
+      "archive_path": "scripts/train_ddos_flow.py",
+      "repository_path": "scripts/train_ddos_flow.py",
+      "sha256": "80c1871453c18925a7450538d5a6c945a92d8d8b083f3fee3f3660dadac8242a"
+    }
+  ],
+  "freeze_record": "evidence/ddos-flow-blocking/frozen-attempt-02/frozen.json",
+  "hash_algorithm": "SHA-256",
+  "note": "The unavailable file is the historical regression-test source. The current project regression test is retained separately and has a different hash. No cohort rows are included in this source archive.",
+  "unavailable_files": [
+    {
+      "expected_sha256": "494c1b7421b06cbaba734be51bd5fa7c989d2cc54302a92af02eb007b11234f4",
+      "reason": "exact source bytes unavailable",
+      "repository_path": "tests/test_ddos_flow.py"
+    }
+  ]
+}
