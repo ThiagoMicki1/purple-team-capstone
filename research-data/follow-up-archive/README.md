@@ -1,6 +1,6 @@
 # Post-evaluation follow-up archive
 
-This private archive preserves project-generated follow-up inputs, model bundles, split manifests, and run artifacts that were staged on the previous laptop. It was assembled after the associated evaluations. The archives and file-level SHA-256 values are listed in [manifest.json](manifest.json).
+This archive preserves project-generated follow-up inputs, model bundles, split manifests, and run artifacts that were staged on the previous laptop. It was assembled after the associated evaluations. The archives and file-level SHA-256 values are listed in [manifest.json](manifest.json).
 
 ## Contents
 
@@ -22,7 +22,7 @@ The script defaults to `%LOCALAPPDATA%`. It validates each archive and every enc
 
 ## Access and use limits
 
-The test rows, random seeds, split membership, and audit material in these bundles are now exposed to every collaborator with access to the private repository. This post-evaluation archival did not rerun or change the reported results. Use the records to trace historical results only. Do not tune against an archived test set or present it as new confirmatory evidence. A future confirmatory study needs a fresh independent holdout and an approved protocol.
+The test rows, random seeds, split membership, and audit material in these bundles are now exposed to every reader who can access this repository. This post-evaluation archival did not rerun or change the reported results. Use the records to trace historical results only. Do not tune against an archived test set or present it as new confirmatory evidence. A future confirmatory study needs a fresh independent holdout and an approved protocol.
 
 ## Materials intentionally kept out of this archive
 
